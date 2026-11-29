@@ -110,6 +110,12 @@ class Pipeline:
         self.state.add_cost("bfl", "image", 1, usd, job_id, estimated=meta.get("source") != "api", meta=meta)
 
     def _llm(self, prompt: str, job_id: str | None, what: str, est: float = 0.05, **kw):
+        if getattr(self.cfg, "live", False) and self.cfg.pipeline.get("llm_checks", True) is False:
+            # owner, 29 Nov 2026: "Skip it" (no Anthropic API key). Claude's daily run is the only check; nothing
+            # here calls the API. Callers already treat this as "could not run" (precheck skipped, video held for
+            # Claude, safety net near the slot).
+            from .providers.llm import LLMError
+            raise LLMError("Anthropic API is switched off (llm_checks: false); Claude's daily run checks videos")
         if self.cfg.live:
             self.budget.authorize(est, what, job_id)
         r = self.llm.ask(prompt, **kw)
@@ -573,7 +579,7 @@ class Pipeline:
         already paid ~$0.07 for the voice plus ~5 Actions minutes of rendering. This runs the same story critic on
         the text (words + what each shot shows) on Haiku (~$0.003) before the voice; a BLOCKING point holds the
         video for Claude at once. It never drops a video, and any error just skips it (the final check still runs)."""
-        if not self.cfg.pipeline.get("precheck_prewritten", True) or \
+        if not self.cfg.pipeline.get("precheck_prewritten", True) or (getattr(self.cfg, "live", False) and self.cfg.pipeline.get("llm_checks", True) is False) or \
                 (getattr(self, "_topic_notes", None) or {}).get("precheck") is False:
             return {"skipped": True}
         try:

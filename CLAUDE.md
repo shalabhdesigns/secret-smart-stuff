@@ -64,8 +64,9 @@
 - **Scripts are written by Claude in session, not by the API** (owner, 18 Nov 2026: "$20 every 3-4 days is way too
   much ... create a video on the first try"). Claude researches, writes and fact-checks each day's scripts and picks
   every shot from `assets/official/shots.json` in `scripts/gta_scripts.py` -> `config/gta_scripts.json` ->
-  `notes.script`. The pipeline then skips the paid script/review/repair/storyboard stages; one Haiku final check;
-  a failing video is held for Claude, never dropped. API cost per video: a few cents.
+  `notes.script`. The pipeline then skips the paid script/review/repair/storyboard stages. Owner, 29 Nov 2026: no
+  Anthropic API key ("Skip it"; `llm_checks: false`): no automatic pre-check or final check, no Telegram fix button;
+  every video is held for Claude's daily check (then approved), with the 90-min safety net. API cost per video: $0.
 - **GTA branding on every first screen** (owner, 20 Nov 2026: "GTA 5 or GTA 6 branding in the thumbnail or first
   screen gains instant views"; his best Reels showed Lucia's face or GTA V cover art). Owner, 20 Nov 2026: "use the
   actual GTA 6 logo ... only". Every GTA video: the real GTA VI logo (`assets/brand/gta6_logo.png`, cut unchanged

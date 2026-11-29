@@ -378,6 +378,10 @@ def self_review(p: Pipeline, job: str, rounds: int = 3) -> dict:
     from shorts.budget import BudgetExceeded
     for r in range(1, rounds + 1):
         try:
+            if p.cfg.live and p.cfg.pipeline.get("llm_checks", True) is False:      # owner, 29 Nov 2026: no Anthropic API
+                p.state.log("final check off (llm_checks: false): held for Claude's daily check", "info", job)
+                return {"passed": False, "check_error": True,
+                        "summary": "automatic check is off; waiting for Claude's daily check (not a verdict)"}
             c = p.critique(job, r, prev)
         except BudgetExceeded as e:
             return {**(prev or {}), "passed": False, "budget_stop": True,
@@ -676,6 +680,10 @@ def do_decision(p: Pipeline, req: dict) -> int:
             return 0
         if j["status"] not in ("review", "approved"):
             notify.send(p.state, f"{job} is '{j['status']}', so it can't be fixed now.")
+            return 0
+        if p.cfg.live and p.cfg.pipeline.get("llm_checks", True) is False:
+            notify.send(p.state, "✏️ The fix button is off (no Anthropic key, 29 Nov). Tell Claude in the Claude app "
+                                 "what to change, or ⏸ Stop it.")
             return 0
         fetch_bundle(job, d / "prior")
         for f in ("script.json", "review.json"):
