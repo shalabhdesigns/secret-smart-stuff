@@ -2636,7 +2636,9 @@ S["gta6-tourist-trap"] = dict(
     open="motion",
     experiment="E7-send-first",
     beats=[
-        ("Before you finish GTA 6's first chapter, move your money. Here's why.", "CLIP:trailer_2_00188", None,
+        # 29 Nov: was trailer_2_00188, whose kept piece opened on a porch and a stranger for 2.5 s (E7 needs a face
+        # from frame 1); launch_trailer_00119 = Jason face-forward on the phone at a marina (previewed 29 Nov)
+        ("Before you finish GTA 6's first chapter, move your money. Here's why.", "CLIP:launch_trailer_00119", None,
          "serious"),
         ("In the mission Tourist Trap, Jason's house in Key Lento burns.", "OFFICIAL:vi_Jason_and_Lucia_08",
          "TOURIST TRAP", None),
@@ -2851,6 +2853,16 @@ def check(topic: str, s: dict) -> list[str]:
     lo, hi = (65, 95) if s.get("open") == "motion" else (95, 175)   # E7 send-first videos: 25-35 s
     if not lo <= words <= hi:
         errs.append(f"{topic}: {words} words (want {lo}-{hi})")
+    # 29 Nov 2026: an E7 video (no title card) opens on beat 1's footage, so that shot must be one clean CLIP of a
+    # Jason/Lucia face: the first E7 render (tourist-trap) opened on a porch and a stranger for 2.5 s ("opens on X,
+    # then Y" shots keep only their middle piece).
+    if s.get("open") == "motion" and s["scenes"]:
+        kind, _, sid = s["images"].get(s["scenes"][0]["image"], "").partition(":")
+        shows = (shots.get(sid) or {}).get("shows", "") if kind == "CLIP" else ""
+        import re as _re0
+        if kind != "CLIP" or _re0.search(r"opens on|from behind|\bback\b|no face", shows) or not _re0.search(
+                r"\b(Jason|Lucia)\b", shows):
+            errs.append(f"{topic}: E7 beat 1 needs one clean moving Jason/Lucia face shot (has {kind}:{sid})")
     # 29 Nov 2026: the pipeline refuses a story script outside these beat counts (lucia-flowers failed with 7)
     blo = 6 if s.get("open") == "motion" else 8
     if not blo <= len(s["scenes"]) <= 28:
