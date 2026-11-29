@@ -738,6 +738,37 @@ def do_decision(p: Pipeline, req: dict) -> int:
     return 0
 
 
+def do_longform_thumbs(p: Pipeline, req: dict) -> int:
+    """{"action":"longform_thumbs","id":"<spec id>","variants":[{"still":"vi_...","lines":["..",".."],"side":"left",
+    "focus_x":0.6,"zoom":1.2}, ...],"set":<index or null>}: renders thumb_v<n>.jpg into the release long-<id>; with
+    "set", that variant becomes the video's YouTube thumbnail (owner, 30 Nov 2026)."""
+    from shorts import longform as LF
+    from shorts.publish.youtube import set_thumbnail
+    sid = req["id"]
+    job = LF.slug(sid)
+    d = ROOT / "build" / job
+    d.mkdir(parents=True, exist_ok=True)
+    files = []
+    for i, v in enumerate(req.get("variants") or [], 1):
+        out = d / f"thumb_v{i}.jpg"
+        LF.thumbnail_still(v["still"], v["lines"], out, v.get("side", "left"), v.get("focus_x"), v.get("zoom", 1.0))
+        files.append(out)
+    if files:
+        subprocess.run(["gh", "release", "upload", job, *map(str, files), "--clobber"], check=True)
+    pick = req.get("set")
+    if pick:
+        row = p.state.db.execute("SELECT video_id FROM uploads WHERE job_id=? AND video_id IS NOT NULL", (job,)).fetchone()
+        if not row:
+            print(f"{job}: no uploaded video")
+            return 1
+        t = set_thumbnail(row[0], d / f"thumb_v{int(pick)}.jpg", p.state)
+        p.state.set_setting(f"thumb:{job}", "set v%s" % pick if t["ok"] else "retry " + t.get("error", "")[:200])
+        print(f"{job}: thumbnail v{pick} {'set' if t['ok'] else t}")
+        return 0 if t["ok"] else 1
+    print(f"{job}: {len(files)} thumbnails in release {job}")
+    return 0
+
+
 def do_longform(p: Pipeline, req: dict) -> int:
     """Long-form GTA 6 video (owner, 29 Nov 2026). {"action":"longform","id":"<spec id>","mode":"preview"|"publish",
     "publish_at":"<RFC 3339>"?}. preview = render + bundle in the draft release long-<id> (nothing public).
@@ -1597,6 +1628,8 @@ def main(path: str) -> int:
         return 0
     if action == "longform":
         return do_longform(p, req)
+    if action == "longform_thumbs":
+        return do_longform_thumbs(p, req)
     if action == "rerender":
         return do_rerender(p, req)
     if action == "status":

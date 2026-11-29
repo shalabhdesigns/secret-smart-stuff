@@ -280,3 +280,66 @@ def description(spec: dict, chapters: list[tuple[float, str]]) -> str:
 
 def slug(spec_id: str) -> str:
     return "long-" + re.sub(r"[^a-z0-9-]+", "-", spec_id.lower()).strip("-")
+
+
+# ---------------- thumbnails v2 (owner, 30 Nov 2026: "not at all catchy or visually striking") ----------------
+
+def thumbnail_still(key: str, lines: list[str], out: Path, side: str = "left", focus_x: float | None = None,
+                    zoom: float = 1.0) -> Path:
+    """1280x720 click thumbnail from an official 4K still: a big, bright face (punchier colour, a light vignette),
+    2 lines of huge text (white + yellow, thick black outline and shadow) on the side away from the face, and the
+    real GTA VI logo. Rockstar's official screenshots are far sharper than trailer frames."""
+    from PIL import ImageEnhance
+    from . import official as OF
+    src = Image.open(OF.path_for(key)).convert("RGB")
+    fx = focus_x if focus_x is not None else float((OF.catalogue().get(key) or {}).get("focus_x", 0.5))
+    # crop to 16:9 around the face, zoomed in so the face is big
+    sw, sh = src.size
+    ch = int(min(sh, sw * 9 / 16) / zoom)
+    cw = int(ch * 16 / 9)
+    x0 = int(min(max(fx * sw - cw / 2, 0), sw - cw))
+    y0 = int((sh - ch) * 0.35)
+    im = src.crop((x0, y0, x0 + cw, y0 + ch)).resize((1280, 720), Image.LANCZOS)
+    im = ImageEnhance.Color(im).enhance(1.35)
+    im = ImageEnhance.Contrast(im).enhance(1.18)
+    im = ImageEnhance.Brightness(im).enhance(1.08).convert("RGBA")
+    # side shade behind the text + soft vignette
+    shade = Image.new("L", (1280, 720), 0)
+    sd = ImageDraw.Draw(shade)
+    for i in range(640):
+        xx = i if side == "left" else 1279 - i
+        sd.line([(xx, 0), (xx, 720)], fill=int(170 * (1 - i / 640) ** 1.6))
+    dark = Image.new("RGBA", (1280, 720), (0, 0, 0, 255))
+    dark.putalpha(shade)
+    im = Image.alpha_composite(im, dark)
+    vig = Image.new("L", (1280, 720), 0)
+    ImageDraw.Draw(vig).ellipse([-260, -200, 1540, 920], fill=255)
+    vig = vig.filter(ImageFilter.GaussianBlur(120))
+    black = Image.new("RGBA", (1280, 720), (0, 0, 0, 255))
+    black.putalpha(Image.eval(vig, lambda v: int((255 - v) * 0.55)))
+    im = Image.alpha_composite(im, black)
+    # text
+    dr = ImageDraw.Draw(im)
+    lines = [s.upper() for s in lines]
+    size = 160
+    f = _font("Archivo-Black.ttf", size)
+    while max(dr.textlength(s, font=f) for s in lines) > 600 and size > 72:
+        size -= 4
+        f = _font("Archivo-Black.ttf", size)
+    lh = int(size * 1.02)
+    y = (720 - lh * len(lines)) // 2 + 40
+    cols = [(255, 255, 255, 255), (255, 225, 64, 255)]
+    for j, s in enumerate(lines):
+        tw = dr.textlength(s, font=f)
+        tx = 48 if side == "left" else 1280 - 48 - tw
+        sh_layer = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
+        ImageDraw.Draw(sh_layer).text((tx + 8, y + 10), s, font=f, fill=(0, 0, 0, 200), stroke_width=10,
+                                      stroke_fill=(0, 0, 0, 200))
+        im = Image.alpha_composite(im, sh_layer.filter(ImageFilter.GaussianBlur(6)))
+        dr = ImageDraw.Draw(im)
+        dr.text((tx, y), s, font=f, fill=cols[j % 2], stroke_width=9, stroke_fill=(0, 0, 0, 255))
+        y += lh
+    lg = L.logo(BADGE, 230)
+    im.alpha_composite(lg, (36 if side == "left" else 1280 - lg.width - 36, 22))
+    im.convert("RGB").save(out, quality=93)
+    return out
