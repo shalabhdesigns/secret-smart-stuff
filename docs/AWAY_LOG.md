@@ -275,3 +275,36 @@ Results of each scheduled run while the owner is away (newest last). Simple word
     first 3 seconds before approving.
 - **Still needs the owner (no action taken, not messaged):** the Anthropic API key (GitHub secret
   `ANTHROPIC_API_KEY`) has been invalid since 24 Nov. Videos still go out through my daily check and the safety net.
+
+## 29 Nov 2026 (daily run, 12:41 IST)
+- **Today's videos: all 5 checked by me and scheduled** (the final check still can't run: Anthropic API key 401).
+  - IST: 17:30 men buying flowers (E7) · 19:30 Lucia Files #1 · 22:30 hunting · 01:30 Tourist Trap (E7) ·
+    07:30 (30 Nov) losing the cops.
+  - Fixed: the flowers video failed before the voice (an E7 short has 7 beats; the code wanted at least 8). Code
+    fixed (E7 shorts may have 6-9 beats; the script checker now checks this too), remade, checked, scheduled.
+  - Fixed: Tourist Trap's no-title-card opening showed a porch and a stranger for 2.5 s. Remade on a Jason face shot
+    (same words, so the old voice was reused). The checker now demands a clean Jason/Lucia face shot on the first beat
+    of every E7 video.
+  - First E7 openings looked at: footage and spoken caption from frame 1, mid-size logo at the top, no title card.
+  - Covers looked at: real GTA VI logo, 3 readable lines, big lit faces, no repeats. No fixes needed.
+  - Contact sheets and audio checked (no gaps; first word complete).
+- **Cost:** last 24 h $0.24 (voice only, $0.04-0.07 a video). Waste $0 in the window; today's 2 remakes about
+  $0.06 (one new voice). November $125.71 of $155. Nothing safe left to cut: voice is the only cost, and E7 shorts
+  already use ~40 % less of it.
+- **Experiments:**
+  - E5 (older-GTA hook) ADOPTED as rule R9: +18 % IG views (1,711 vs 1,453 median). Its "ages" video got the best
+    send rate since 21 Nov (9.6 per 1,000; normal 0.8).
+  - E6 (still covers) DROPPED: 0 % (1,499 vs 1,504). Stills stay as extra cover pictures.
+  - E7 (send-first shorts) and E8 (Lucia Files) running; first videos go out today. Judged 2 Dec.
+- **Learnings:** F35 (older-GTA hooks win, numbers above), F36 (still covers no better). R8 re-checked: holds
+  (12:00 slot still best: 1,580 IG / 1,219 YouTube median).
+- **Tomorrow (30 Nov), IST:**
+  - 17:30 GTA 6 Lucia Files #2: the Lucia scene you can miss (E8)
+  - 19:30 GTA 6 hides Michael's boat from GTA 5 at Jason's house (R9)
+  - 22:30 GTA 6 lets you keep a sheriff's truck. Here's how (E7, know before you play)
+  - 01:30 GTA 6 punishes you for leaving your partner alone (E7, couple debate)
+  - 07:30 (1 Dec) GTA 6 has a Bigfoot hunter. Here's what he finds (R9 + one secret as a story)
+  - All 5: face cover (2 new stills previewed today), side-taking last line, facts from 2+ sources except the sheriff
+    truck (one report of a Reddit find; the script says "sometimes").
+- **Still needs the owner (no action taken, not messaged):** the Anthropic API key (GitHub secret
+  `ANTHROPIC_API_KEY`) has been invalid since 24 Nov. Videos still go out through my daily check and the safety net.
