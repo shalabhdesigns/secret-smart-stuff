@@ -738,6 +738,83 @@ def do_decision(p: Pipeline, req: dict) -> int:
     return 0
 
 
+def do_longform(p: Pipeline, req: dict) -> int:
+    """Long-form GTA 6 video (owner, 29 Nov 2026). {"action":"longform","id":"<spec id>","mode":"preview"|"publish",
+    "publish_at":"<RFC 3339>"?}. preview = render + bundle in the draft release long-<id> (nothing public).
+    publish = upload the previewed file (same spec) to YouTube, scheduled for publish_at (or the spec's), + thumbnail.
+    Voice is cached per chapter in the release, so a re-render after a fix re-voices only changed chapters."""
+    import hashlib
+    from shorts import longform as LF
+    sid = req["id"]
+    spec = LF.load(sid)
+    errs = LF.check(spec)
+    if errs:
+        print("longform spec problems:\n- " + "\n- ".join(errs))
+        return 1
+    job = LF.slug(sid)
+    tag = job
+    d = ROOT / "build" / job
+    d.mkdir(parents=True, exist_ok=True)
+    cache = d / "vcache"
+    cache.mkdir(exist_ok=True)
+    spec_hash = hashlib.sha1(json.dumps(spec, sort_keys=True).encode()).hexdigest()[:12]
+    have = subprocess.run(["gh", "release", "view", tag, "--json", "assets", "-q", ".assets[].name"],
+                          capture_output=True, text=True)
+    names = have.stdout.split() if have.returncode == 0 else []
+    for n in names:
+        if n.startswith("vo_"):
+            subprocess.run(["gh", "release", "download", tag, "-p", n, "-D", str(cache), "--clobber"], check=False)
+    mode = req.get("mode", "preview")
+    final, thumb, meta_f = d / "final.mp4", d / "thumbnail.jpg", d / "render.json"
+    reuse = mode == "publish" and f"final-{spec_hash}.mp4" in names
+    if reuse:
+        subprocess.run(["gh", "release", "download", tag, "-p", f"final-{spec_hash}.mp4", "-p", "thumbnail.jpg",
+                        "-p", "render.json", "-D", str(d), "--clobber"], check=True)
+        (d / f"final-{spec_hash}.mp4").rename(final)
+        info = json.loads(meta_f.read_text())
+    else:
+        if not p.cfg.live:
+            print("dry-run mode: long-form needs live mode (real voice)")
+            return 1
+        recs = LF.voice(spec, d, p.tts, cache=cache)
+        spent = sum(r["usd"] for r in recs if not r.get("reused"))
+        p.state.add_cost("elevenlabs", "tts_chars", sum(r["chars"] for r in recs if not r.get("reused")), spent, job,
+                         estimated=False, meta={"longform": sid})
+        out = LF.render(spec, d, recs)
+        LF.thumbnail(spec, d)
+        info = {"duration": out["duration"], "chapters": out["chapters"], "spec_hash": spec_hash,
+                "voice_reused": sum(1 for r in recs if r.get("reused")), "voice_new": sum(1 for r in recs if not r.get("reused")),
+                "voice_usd": round(spent, 3)}
+        meta_f.write_text(json.dumps(info, indent=1))
+        shutil_copy = __import__("shutil").copy
+        shutil_copy(final, d / f"final-{spec_hash}.mp4")
+        # contact sheet: one frame every 20 s, for Claude's check
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(final), "-vf",
+                        "fps=1/20,scale=384:216,tile=6x8", "-frames:v", "1", str(d / "sheet.jpg")], check=False)
+        files = [str(d / f"final-{spec_hash}.mp4"), str(thumb), str(meta_f), str(d / "sheet.jpg")]
+        files += [str(x) for x in cache.glob("vo_*")]
+        if names:
+            subprocess.run(["gh", "release", "upload", tag, *files, "--clobber"], check=True)
+        else:
+            subprocess.run(["gh", "release", "create", tag, *files, "--draft", "--title", f"Long video: {sid}",
+                            "--notes", f"Long-form preview for {sid} (not public)."], check=True)
+        print(f"longform {sid}: {info['duration']:.0f} s, {len(info['chapters'])} chapters, voice new "
+              f"{info['voice_new']} / reused {info['voice_reused']} (${info['voice_usd']}); bundle in release {tag}")
+    if mode != "publish":
+        return 0
+    from shorts.publish.youtube import VideoMeta, set_thumbnail, upload
+    when = req.get("publish_at") or spec.get("publish_at")
+    chapters = [tuple(c) for c in info["chapters"]]
+    vm = VideoMeta(spec["title"], LF.description(spec, chapters), spec.get("tags") or [], "20", "en", False, True, when)
+    rec = upload(p.state, job, final, vm)
+    if rec.get("video_id"):
+        t = set_thumbnail(rec["video_id"], thumb, p.state)
+        p.state.set_setting(f"thumb:{job}", "set" if t["ok"] else "retry " + t.get("error", "")[:200])
+        p.state.log(f"long video uploaded: {rec.get('url')} (public {when}); thumbnail {'set' if t['ok'] else t}", "info", job)
+    print(f"longform {sid}: uploaded {rec.get('url')} scheduled {when}")
+    return 0
+
+
 def do_rerender(p: Pipeline, req: dict) -> int:
     job = req["job"]
     if not JOB_RE.fullmatch(job):
@@ -1518,6 +1595,8 @@ def main(path: str) -> int:
         if req.get("note"):
             notify.send(p.state, req["note"], silent=True)
         return 0
+    if action == "longform":
+        return do_longform(p, req)
     if action == "rerender":
         return do_rerender(p, req)
     if action == "status":

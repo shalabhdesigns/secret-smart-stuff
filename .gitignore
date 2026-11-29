@@ -10,3 +10,7 @@ __pycache__/
 issue.md
 status.txt
 summary.md
+
+# official clips live in the Actions cache only (public repo)
+assets/official/clips/
+build/

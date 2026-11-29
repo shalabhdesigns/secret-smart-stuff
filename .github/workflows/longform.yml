@@ -1,0 +1,69 @@
+# Long-form videos (owner, 29 Nov 2026): same as command.yml, with time for a 10-16 minute render.
+# One entry point for every action. Triggered by:
+#  - the owner's Telegram (Cloudflare Worker -> workflow_dispatch with a JSON "request")
+#  - Claude committing commands/request.json
+# See scripts/run_command.py for the actions.
+name: longform
+on:
+  workflow_dispatch:
+    inputs:
+      request:
+        description: 'JSON request, e.g. {"action":"status"}'
+        required: true
+        default: '{"action":"longform","id":"lucia-file","mode":"preview"}'
+concurrency: { group: shorts-state, cancel-in-progress: false, queue: max }
+permissions: { contents: write, issues: write }
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    env:
+      SHORTS_MODE: ${{ vars.SHORTS_MODE || 'dry_run' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      BFL_API_KEY: ${{ secrets.BFL_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+      IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}       # only the Worker deploy uses it
+      GH_TOKEN: ${{ github.token }}
+      REQUEST: ${{ github.event.inputs.request }}   # via env, never inlined into the shell
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - run: scripts/install_ffmpeg.sh
+        timeout-minutes: 15
+      - run: pip install -q -r requirements.txt
+      - run: scripts/state_sync.sh pull
+      - name: Official game images (Actions cache; see official.yml)
+        uses: actions/cache/restore@v4
+        with:
+          path: assets/official/img
+          key: official-v1-none
+          restore-keys: official-v1-
+      - name: Official game clips (Actions cache; see official.yml)
+        uses: actions/cache/restore@v4
+        with:
+          path: assets/official/clips
+          key: official-clips-v1-none
+          restore-keys: official-clips-v1-
+      - name: Run the requested command
+        run: |
+          if [ -n "$REQUEST" ]; then printf '%s' "$REQUEST" > "$RUNNER_TEMP/request.json"; f="$RUNNER_TEMP/request.json"
+          else f=commands/request.json; fi
+          python -c 'import json,sys; json.load(open(sys.argv[1]))' "$f"
+          set -o pipefail
+          python scripts/run_command.py "$f" 2>&1 | tee "$RUNNER_TEMP/out.log"
+      - name: Save state
+        if: always()
+        run: scripts/state_sync.sh push
+      - name: Tell the owner if this run crashed
+        if: failure()
+        run: |
+          python scripts/post_failure_log.py "$RUNNER_TEMP/out.log" "Run ${{ github.run_id }} failed (longform)"
+          python scripts/notify_failure.py "long video run ${{ github.run_id }} failed"
