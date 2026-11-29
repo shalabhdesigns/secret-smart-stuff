@@ -172,6 +172,13 @@ def github_minutes(state) -> dict:
     if not rows:
         return {"source": "unavailable", "why": "no run timings yet"}
     used = sum((r["b"] or 0) for r in rows) / 60000
+    # 29 Nov 2026: the repo is public, and GitHub Actions minutes are free and unlimited for public repos. Counting
+    # them against the 2,000 private-repo allowance sent the owner a false "GitHub Critical" alert every day.
+    if _repo_public():
+        return {"source": "measured", "unit": "minutes", "used": round(used), "limit": None, "left": None,
+                "unlimited": True, "resets": _next_month(),
+                "by_workflow": {r["workflow"]: round((r["b"] or 0) / 60000) for r in rows},
+                "note": "public repo: GitHub Actions minutes are free and unlimited (shown for information only)"}
     man = manual(state)
     lim = ((man.get("limits") or {}).get("github") or {}).get("github_minutes")
     limit = float(lim or GITHUB_FREE_MINUTES)
@@ -181,6 +188,16 @@ def github_minutes(state) -> dict:
             "limit_source": "manual" if lim else "GitHub Free plan default",
             "note": "measured run time per workflow run (GitHub bills each job rounded up to a whole minute, so the "
                     "bill can be a little higher)"}
+
+
+def _repo_public() -> bool:
+    tok = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    repo = os.environ.get("GITHUB_REPOSITORY", "shalabhdesigns/secret-smart-stuff")
+    try:
+        h = {"Accept": "application/vnd.github+json"} | ({"Authorization": f"Bearer {tok}"} if tok else {})
+        return requests.get(f"https://api.github.com/repos/{repo}", headers=h, timeout=20).json().get("private") is False
+    except Exception:  # noqa: BLE001
+        return False
 
 
 def _next_month() -> str:
@@ -299,7 +316,7 @@ def check(state, notify_fn=None) -> dict:
                 item["videos_left"] = int(v["left_usd"] // pv)
                 item["per_video_usd"] = round(pv, 2)
                 days = item["videos_left"] / plan_per_day
-        if k == "github" and v.get("source") == "measured":
+        if k == "github" and v.get("source") == "measured" and not v.get("unlimited"):
             burn = _gh_burn(state)
             if burn:
                 item["per_day"] = round(burn)

@@ -371,6 +371,7 @@ function resourcesTab() {
     else if (k === "bfl") { add("Credits left", `${nf(v.left)} (${usd(v.usd_left)})`, "measured"); add("Per video", v.per_video_usd ? usd(v.per_video_usd) : null, "estimated"); }
     else if (k === "anthropic") { add("Spent this month", usd(v.spent_month_calc), "calculated"); add("Billed this month", v.billed_month != null ? usd(v.billed_month) : null, "measured");
       add("Balance left", v.left_usd != null ? usd(v.left_usd) : "unknown", v.left_usd != null ? "allocated" : "unavailable"); add("Per video", v.per_video_usd ? usd(v.per_video_usd) : null, "calculated"); }
+    else if (k === "github" && v.unlimited) { add("Minutes used", `${nf(v.used)} (unlimited: public repo)`, "measured"); add("Resets", v.resets); }
     else if (k === "github") { add("Minutes used", `${nf(v.used)} / ${nf(v.limit)}`, "measured"); add("Per day (7-day avg)", v.per_day ? nf(v.per_day) : null); add("Runs out", v.runs_out); add("Resets", v.resets); add("Allowance", v.limit_source); }
     else if (k === "instagram") { add("Posts used (24 h)", `${nf(v.used)} / ${nf(v.limit)}`, "measured"); add("Login expires", v.login_expires); add("Followers", nf(v.followers)); }
     else if (k === "youtube") { add("Login", v.login); add("Subscribers", nf(v.subscribers)); add("API quota", "not reported", "unavailable"); }
