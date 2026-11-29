@@ -504,8 +504,12 @@ class Pipeline:
     def _validate_script(self, s: dict) -> None:
         scenes = s.get("scenes") or []
         story = self._story
-        if not (8 <= len(scenes) <= 28 if story else 9 <= len(scenes) <= 14):
-            raise StageFailed(f"script has {len(scenes)} beats (want {'10-24' if story else '11-13'})")
+        # 29 Nov 2026: E7 send-first shorts (open="motion", 65-95 words) have 6-9 beats; the 8-beat minimum failed
+        # the first one (lucia-flowers, 7 beats) before the voice.
+        motion = (getattr(self, "_topic_notes", None) or {}).get("open") == "motion"
+        lo_b = 6 if (story and motion) else 8
+        if not (lo_b <= len(scenes) <= 28 if story else 9 <= len(scenes) <= 14):
+            raise StageFailed(f"script has {len(scenes)} beats (want {f'{lo_b}-28' if story else '11-13'})")
         words = sum(len(sc.get("narration", "").split()) for sc in scenes)
         lo, hi = self._word_range()
         if words > hi * 1.08 or words < lo * 0.75:

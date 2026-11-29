@@ -2851,6 +2851,10 @@ def check(topic: str, s: dict) -> list[str]:
     lo, hi = (65, 95) if s.get("open") == "motion" else (95, 175)   # E7 send-first videos: 25-35 s
     if not lo <= words <= hi:
         errs.append(f"{topic}: {words} words (want {lo}-{hi})")
+    # 29 Nov 2026: the pipeline refuses a story script outside these beat counts (lucia-flowers failed with 7)
+    blo = 6 if s.get("open") == "motion" else 8
+    if not blo <= len(s["scenes"]) <= 28:
+        errs.append(f"{topic}: {len(s['scenes'])} beats (want {blo}-28)")
     for sc in s["scenes"]:
         if len(sc["callout"] or "") > 34:
             errs.append(f"{topic}: long callout {sc['callout']}")
