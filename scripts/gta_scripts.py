@@ -2728,6 +2728,249 @@ S["gta6-lose-cops"] = dict(
     hashtags=["#GTA6", "#GTA6Tips", "#GTAVI"],
 )
 
+S["gta6-lucia-files-2"] = dict(
+    title="GTA 6 Lucia Files #2: the Lucia scene you can miss",
+    thumb_text="LUCIA FILES #2",
+    hook_card="LUCIA FILES #2",
+    cover_lines=["LUCIA FILES #2", "A LUCIA SCENE YOU", "CAN MISS FOREVER?"],
+    cover_frame={"shot": "trailer_1_00065", "f": 0.5, "x": 0.33},   # Lucia at a barred window (faces list; last cover 23 Nov)
+    experiment="E8-lucia-files",
+    beats=[
+        ("Lucia Files, number two: a Lucia moment you can miss forever.", "OFFICIAL:vi_Lucia_Caminos_09", None,
+         "curious"),
+        ("It's in Chapter 1, at Jason's house in Key Lento.", "OFFICIAL:vi_Leonida_Keys_01", "CHAPTER 1, KEY LENTO",
+         None),
+        ("After the mission Down to Earth, go back to the house in the morning.", "OFFICIAL:vi_Leonida_Keys_03",
+         "1. AFTER DOWN TO EARTH", None),
+        ("Find Lucia in the kitchen and talk to her.", "CLIP:extended_look_03869", "2. TALK TO LUCIA", None),
+        ("Wait until she says she's going to meditate.", "CLIP:extended_look_10196", None, None),
+        ("Follow her to the balcony with the workout gear, and accept.", "CLIP:extended_look_10387",
+         "3. BALCONY: ACCEPT", None),
+        ("Then Lucia guides Jason through a meditation session.", "OFFICIAL:vi_Jason_and_Lucia_13", None, "softly"),
+        ("Now the catch. Once you're in Chapter 2, it's gone for good.", "OFFICIAL:vi_Lucia_Caminos_08",
+         "GONE IN CHAPTER 2", "serious"),
+        ("And at launch, GTA 6 has no mission replay, so you can't go back for it.",
+         "OFFICIAL:vi_Jason_and_Lucia_08", None, None),
+        ("Why bother? Meditations count toward one hundred percent. You need fifteen of the eighteen.",
+         "OFFICIAL:vi_Lucia_Caminos_03", "15 OF 18 FOR 100%", None),
+        ("Whether this one counts for the trophy isn't confirmed yet. So just do it.",
+         "OFFICIAL:vi_Lucia_Caminos_02", None, None),
+        ("Calm Lucia on the balcony, or Lucia with a bandana robbing a store: which is the real Lucia? Pick a side.",
+         "OFFICIAL:vi_Jason_and_Lucia_15", None, None),
+    ],
+    facts=[
+        {"claim": "GameRiv (Ali Ahmed Akib, 18 Nov 2026), 'GTA 6: Don't Miss This Secret Lucia Activity in Chapter 1': "
+                  "the meditation is at Jason's house in Key Lento in Chapter 1; it can appear in the morning after the "
+                  "main mission 'Down to Earth'; return to Jason's house, find Lucia in the kitchen, talk to her and "
+                  "wait for her to say she's going to meditate, follow her to the balcony with the workout equipment, "
+                  "look at her (L2/LT) and select 'Accept'; Lucia then guides Jason through a meditation session; it "
+                  "is exclusive to Chapter 1 and 'becomes permanently unavailable after Chapter 1'; 18 meditation "
+                  "activities, the 100% checklist needs 15 of 18; whether it counts for the Positive Mental Attitude "
+                  "trophy is unconfirmed; GTA 6 has no traditional mission replay system.",
+         "sources": ["https://gameriv.com/gta-6-dont-miss-this-secret-lucia-activity-in-chapter-1/"], "main": True},
+        {"claim": "FinalBoss (19-20 Nov 2026), GTA 6 missables guide: GTA 6 has no mission replay at launch; Lucia's "
+                  "balcony meditation: after Down to Earth, check Jason's house in morning free roam, follow Lucia to "
+                  "the balcony by the workout equipment, face her and accept; 15 meditation credits are needed for 100%.",
+         "sources": ["https://finalboss.io/gta-6-missables"], "main": True},
+    ],
+    description="The Lucia Files #2: after Down to Earth, find Lucia in the kitchen at Jason's Key Lento house in the "
+                "morning, follow her to the balcony and accept - she guides Jason through a meditation. It's Chapter 1 "
+                "only, and there's no mission replay at launch. 100% needs 15 of 18 meditations.\n"
+                "Sources: GameRiv, FinalBoss.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTAVI"],
+)
+
+S["gta6-michael-boat"] = dict(
+    title="GTA 6 hides Michael's boat from GTA 5 at Jason's house",
+    thumb_text="MICHAEL'S BOAT",
+    hook_card="MICHAEL'S BOAT?",
+    cover_lines=["MICHAEL'S STOLEN", "BOAT FROM GTA 5", "IS IN JASON'S YARD?"],
+    cover_frame={"shot": "trailer_2_00631", "f": 0.5, "x": 0.43},   # Lucia in the prison yard (faces list; last cover 23 Nov)
+    experiment="R9-older-gta",
+    beats=[
+        ("Jason's yard in GTA 6 hides a boat stolen in GTA 5.", "CLIP:extended_look_10330", None, "curious"),
+        ("It's parked by his stilt house in Key Lento, from the start of the game.", "OFFICIAL:vi_Leonida_Keys_01",
+         "KEY LENTO", None),
+        ("It's a Marquis, the same model of boat Michael owned in GTA 5.", "OFFICIAL:v_9ca23774eb",
+         "SAME BOAT AS MICHAEL'S", None),
+        ("Here's the proof. In Chapter 1, walk up to it and look at the GPS on the dashboard.",
+         "OFFICIAL:vi_Jason_and_Lucia_17", "CHECK THE GPS", None),
+        ("It doesn't show Leonida. It shows the map of Los Santos.", "OFFICIAL:v_3360902d78", "MAP: LOS SANTOS",
+         "surprised"),
+        ("Remember the GTA 5 mission Father/Son? Michael's son Jimmy tries to sell that boat.",
+         "OFFICIAL:v_24ba6644de", "GTA 5: FATHER/SON", None),
+        ("The buyers tow it away, and Michael and Franklin chase it down the highway.", "OFFICIAL:v_9ca23774eb",
+         None, None),
+        ("After that, it's gone for good. Now we know where it ended up.", "CLIP:launch_trailer_00026", None, None),
+        ("Fans spotted it in the second trailer, and Michael's actor, Ned Luke, joked: I'm coming, Jason, for my boat.",
+         "OFFICIAL:v_07edb091bb", "QUOTE: NED LUKE", "amused"),
+        ("One tip: don't mix it up with the fishing boat at the dock. Jason uses that one for early jobs.",
+         "OFFICIAL:vi_Jason_Duval_03", "NOT THE FISHING BOAT", None),
+        ("So should Jason keep Michael's boat, or give it back? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_01",
+         None, None),
+    ],
+    facts=[
+        {"claim": "GameRant (Sarah Fields, 20 Nov 2026): outside Jason's safe house at the start of the game is a "
+                  "Marquis, the same model Michael De Santa owned in GTA 5; the boat's GPS shows the map of Los Santos, "
+                  "not Leonida; Michael loses the boat early in GTA 5 when his son tries to sell it and it is stolen; "
+                  "it was briefly seen in GTA 6 trailers.",
+         "sources": ["https://gamerant.com/grand-theft-auto-6-gta-5-easter-egg-michael-boat/"], "main": True},
+        {"claim": "KeenGamer, '11 Biggest GTA Series Easter Eggs in GTA 6': the Marquis is parked beside Jason's stilt "
+                  "house in Key Lento; its dashboard GPS shows Los Santos; in GTA 5's 'Father/Son' Jimmy tries to sell "
+                  "it, buyers take it on a trailer and Michael and Franklin chase it down the highway; it is gone for "
+                  "good; walk up to it during Chapter 1 and check the GPS; do not confuse it with the fishing boat tied "
+                  "to the dock, which Jason uses for early jobs; Ned Luke replied on X: 'I'm coming Jason... for my boat.'",
+         "sources": ["https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/"],
+         "main": True},
+        {"claim": "Sportskeeda and Dexerto: fans spotted the boat outside Jason's house in GTA 6's second trailer; Ned "
+                  "Luke (Michael's actor) replied 'I'm coming Jason...For my boat', which the outlets call a joke.",
+         "sources": ["https://www.sportskeeda.com/gta/he-s-coming-boat-gta-6-fans-speculate-gta-5-s-michael-return-in-vice-city",
+                     "https://jamtest.dexerto.com/gta/gta-6-fans-discover-michael-connection-in-trailer-the-voice-actor-is-on-board-3193455"],
+         "main": False},
+    ],
+    description="The boat by Jason's stilt house in Key Lento is a Marquis - Michael's boat from GTA 5. Check its GPS "
+                "in Chapter 1: it shows Los Santos. In GTA 5's Father/Son, Jimmy tried to sell it and it was towed "
+                "away. Ned Luke joked on X: 'I'm coming Jason... for my boat.'\nSources: GameRant, KeenGamer, "
+                "Sportskeeda, Dexerto.",
+    hashtags=["#GTA6", "#GTA5", "#GTAVI"],
+)
+
+S["gta6-sheriff-truck"] = dict(
+    title="GTA 6 lets you keep a sheriff's truck. Here's how",
+    thumb_text="KEEP A SHERIFF TRUCK",
+    hook_card="SHERIFF TRUCK",
+    cover_lines=["OWN A SHERIFF'S", "TRUCK WITH SIRENS?", "THE ONE CATCH"],
+    cover_frame={"image": "img4", "zone": "lower"},   # vi_Jason_Duval_19: Jason driving at night, face high (29 Nov preview)
+    open="motion",
+    experiment="E7-send-first",
+    beats=[
+        ("You can own a sheriff's truck in GTA 6, sirens and all.", "CLIP:extended_look_10132", None, "excited"),
+        ("In Mariana County, a construction Bison sometimes spawns as a Sheriff version.", "CLIP:trailer_2_01188",
+         "SHERIFF BISON", None),
+        ("The game counts it as a normal truck, so register it at a vehicle shop.", "CLIP:extended_look_09432",
+         "1. REGISTER IT", None),
+        ("Not there? Split Jason and Lucia far apart, then switch to reroll it.", "OFFICIAL:vi_Jason_Duval_19",
+         "2. SWITCH TO REROLL", None),
+        ("It keeps its livery and working sirens.", "CLIP:trailer_2_00452", "SIRENS WORK", None),
+        ("The catch: never respray it. That look is gone for good.", "OFFICIAL:vi_Jason_Duval_07", "NEVER RESPRAY",
+         "serious"),
+        ("And traffic won't pull over for you.", "CLIP:extended_look_04835", None, None),
+        ("Sheriff truck or supercar: which would you drive? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_09", None,
+         None),
+    ],
+    facts=[
+        {"claim": "ComicBook.com (Darrus Myles Jr., 28 Nov 2026), 'GTA 6 Secret Lets You Own a Police Car', from a "
+                  "post by Reddit user u/Fireboy759: in Mariana County a Construction Bison can sometimes spawn as a "
+                  "Sheriff-equipped version; the game treats it as an ordinary Bison, so it can be taken to a vehicle "
+                  "shop and registered as the player's own; it keeps its Sheriff livery and working sirens; switching "
+                  "between Jason and Lucia rerolls the spawn if the two are separated and far enough apart; respraying "
+                  "removes the livery and the game warns it cannot be bought again; the sirens do not make other "
+                  "vehicles pull over.",
+         "sources": ["https://comicbook.com/gaming/news/gta-6-secret-lets-you-own-a-police-car/"], "main": True},
+        {"claim": "GTABase lists the Bravado Bison 1800 Police (class Emergency), a variant of the standard Bison 1800.",
+         "sources": ["https://www.gtabase.com/vehicles/gta-6/bison-1800-police"], "main": False},
+    ],
+    description="In Mariana County a construction Bison sometimes spawns as a Sheriff version. The game counts it as a "
+                "normal Bison, so you can register it at a vehicle shop and keep the livery and sirens. Not spawning? "
+                "Split Jason and Lucia far apart and switch to reroll. Never respray it - the look can't be bought "
+                "back.\nSources: ComicBook.com (via Reddit u/Fireboy759), GTABase.",
+    hashtags=["#GTA6", "#GTA6Tips", "#GTAVI"],
+)
+
+S["gta6-love-meter"] = dict(
+    title="GTA 6 punishes you for leaving your partner alone",
+    thumb_text="LOVE METER DROPS",
+    hook_card="TOO CLINGY?",
+    cover_lines=["ONE DAY APART", "AND LUCIA COOLS OFF?", "IS THE GAME CLINGY?"],
+    cover_frame={"shot": "trailer_1_00728", "f": 0.5, "x": 0.3},   # Lucia leaning over Jason (faces list; last cover 22 Nov)
+    open="motion",
+    experiment="E7-send-first",
+    beats=[
+        ("Players say one day apart from your partner costs you in GTA 6.", "CLIP:trailer_1_00728", None,
+         "surprised"),
+        ("Jason and Lucia have four levels, from Hot Together down to Running on Empty.",
+         "OFFICIAL:vi_Jason_and_Lucia_06", "4 LEVELS", None),
+        ("Time apart and ignoring their calls make it drop.", "CLIP:extended_look_02226", None, None),
+        ("One player was apart for less than a day and lost a level.", "OFFICIAL:vi_Lucia_Caminos_04", None, None),
+        ("And it matters: some story paths need the top two levels.", "OFFICIAL:vi_Jason_and_Lucia_14",
+         "TOP 2 LEVELS", "serious"),
+        ("The fix: check in on the phone, and do crimes together.", "OFFICIAL:vi_Jason_and_Lucia_02",
+         "CALL + ROB TOGETHER", None),
+        ("Is GTA 6 too clingy, or is that just a real relationship? Pick a side, and send this to your partner.",
+         "OFFICIAL:vi_Jason_and_Lucia_07", None, None),
+    ],
+    facts=[
+        {"claim": "VIP Game News (Leon Green, 27 Nov 2026): four relationship levels - 4/4 Hot Together, 3/4 Crazy in "
+                  "Love, 2/4 Not So Hot, 1/4 Running on Empty; the meter falls through extended time apart, ignoring "
+                  "communication and abandoning a partner during shared travel; a 24 Nov r/GTA6 thread describes losing "
+                  "a level after less than a full in-game day apart; the exact decay window is not established; it "
+                  "rises through time together, robberies as a pair, and answering calls or messages.",
+         "sources": ["https://vipgamenews.com/gta-6-jason-lucia-relationship-decay"], "main": True},
+        {"claim": "GameRant (Daniel Morris, 24 Nov 2026): a Reddit thread says the relationship drops too fast when "
+                  "playing solo (about one in-game day apart); certain story paths need the couple at 'Crazy in Love' "
+                  "or 'Hot Together'; to recover, hang out and commit crimes together; checking in with the other "
+                  "partner via the in-game phone helps.",
+         "sources": ["https://gamerant.com/gta-6-jason-lucia-relationship-deterioration-quickly/"], "main": True},
+    ],
+    description="Jason and Lucia's relationship has four levels, from Hot Together to Running on Empty. Players report "
+                "losing a level after less than an in-game day apart, and some story paths need the top two levels. "
+                "The fix: check in on the phone and do crimes together.\nSources: GameRant, VIP Game News.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#GTAVI"],
+)
+
+S["gta6-skunk-ape"] = dict(
+    title="GTA 6 has a Bigfoot hunter. Here's what he finds",
+    thumb_text="GTA 6'S BIGFOOT",
+    hook_card="BIGFOOT IN GTA 6?",
+    cover_lines=["BIGFOOT IN LEONIDA?", "A HUNTER TRACKS IT", "AT NIGHT. THEN THIS"],
+    cover_frame={"image": "img1", "zone": "lower"},   # vi_Jason_Duval_05: Jason aiming a rifle at night, face high (29 Nov preview)
+    experiment="R9-older-gta",
+    beats=[
+        ("GTA 6 has its own Bigfoot, and one man is obsessed with catching it.", "OFFICIAL:vi_Jason_Duval_05", None,
+         "curious"),
+        ("The game calls it a Skunk Ape, named Mister Mangrove.", "CLIP:trailer_1_00183",
+         "MR. MANGROVE", None),
+        ("One writer heard a screech in the wetlands south of Hamlet, then saw it run, leaving a stench behind.",
+         "OFFICIAL:vi_Grassrivers_08", "SOUTH OF HAMLET", None),
+        ("The hunt starts with a flyer, like the one at Skeeter's bar in Hamlet.", "OFFICIAL:vi_Grassrivers_01",
+         "SKEETER'S BAR", None),
+        ("It's from Kirk, a Skunk Ape hunter. Call him, and he'll only meet you at night.",
+         "OFFICIAL:vi_Grassrivers_02", "KIRK: NIGHT ONLY", None),
+        ("He tracks it with a drone, out in the swamps of Mariana County.", "OFFICIAL:vi_Grassrivers_03", None, None),
+        ("You find where it feeds, and claw marks on a tree.", "OFFICIAL:vi_Grassrivers_05", None, None),
+        ("Then you chase it. But you can't catch Mister Mangrove.", "OFFICIAL:vi_Grassrivers_04", None, "excited"),
+        ("At the edge of the woods, there's an effigy carved into a tree. Kirk thinks it's a warning to scare him off.",
+         "OFFICIAL:vi_Grassrivers_06", "AN EFFIGY", None),
+        ("And then something charges you. Not Bigfoot. A huge wild boar.", "CLIP:extended_look_04645",
+         "A HUGE BOAR", "laughs softly"),
+        ("KeenGamer calls the Skunk Ape a nod to San Andreas.", "OFFICIAL:v_3360902d78", None, None),
+        ("So is Mister Mangrove real, or is Kirk losing it? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_01", None,
+         None),
+    ],
+    facts=[
+        {"claim": "GTABase, 'Skunk Apeology 101 (Search Skunk Ape)': a Strangers & Freaks side mission given by Kirk; "
+                  "read one of Kirk's Skunk Ape flyers (one at Skeeter's bar in Hamlet), which adds him to your phone, "
+                  "and call him; the mission can only be played at night; marker in the swamps of Mariana County; Kirk "
+                  "hunts the 'Skunk Ape, or Mr. Mangrove' with a drone; check the feeding site and claw marks on a tree; "
+                  "you can't catch Mr. Mangrove; at the edge of the woods inspect an effigy carved on a tree; Kirk "
+                  "thinks Mr. Mangrove left it to scare him off; a huge wild boar appears and rams you.",
+         "sources": ["https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape"], "main": True},
+        {"claim": "Esports.gg (Matt Pryor): GTA 6 has a skunk ape named Mr. Mangrove, 'sort of' a Bigfoot; in the "
+                  "wetlands south of Hamlet the writer heard a screech and saw the creature, with a stench trailing "
+                  "behind it; it fled; Kirk offers a quest to search for tree effigies.",
+         "sources": ["https://esports.gg/guides/grand-theft-auto-6/bigfoot-in-gta-6/"], "main": True},
+        {"claim": "KeenGamer, '11 Biggest GTA Series Easter Eggs in GTA 6', lists 'Skunk Ape (Bigfoot)' as a San "
+                  "Andreas reference, near Cottonmouth Lake, with a side quest from Kirk, a Skunk Ape hunter.",
+         "sources": ["https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/"],
+         "main": False},
+    ],
+    description="GTA 6's Bigfoot is a Skunk Ape called Mr. Mangrove. Find Kirk's flyer (one is at Skeeter's bar in "
+                "Hamlet), call him and hunt it at night in the Mariana County swamps: a feeding site, claw marks, a "
+                "carved tree effigy - and a huge wild boar. KeenGamer calls it a nod to San Andreas.\n"
+                "Sources: GTABase, Esports.gg, KeenGamer.",
+    hashtags=["#GTA6", "#GTAVI", "#Bigfoot"],
+)
+
 S["gta6-trailer-songs"] = dict(
     title="GTA 6's trailers brought two old songs back to life",
     thumb_text="TWO OLD SONGS",

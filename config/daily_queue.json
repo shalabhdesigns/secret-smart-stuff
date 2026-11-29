@@ -16418,7 +16418,7 @@
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:trailer_2_00188",
+       "img1": "CLIP:launch_trailer_00119",
        "img2": "OFFICIAL:vi_Jason_and_Lucia_08",
        "img3": "CLIP:extended_look_04835",
        "img4": "OFFICIAL:vi_Jason_Duval_15",
@@ -16872,6 +16872,1340 @@
       }
      },
      "publish_at": "2026-11-30T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-lucia-files-2",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lucia-files-2-2026-11-30",
+   "day": "2026-11-30",
+   "topic_def": {
+    "id": "gta6-lucia-files-2",
+    "title": "GTA 6 Lucia Files #2: the Lucia scene you can miss",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 Lucia Files #2: the Lucia scene you can miss",
+     "angle": "VERIFIED 29 Nov 2026. Publishes 30 Nov 12:00 UTC (E8 Lucia Files #2; R8 character video at 12:00; E7 control). Script in gta_scripts.py. GameRiv (18 Nov) + FinalBoss (19-20 Nov): after Down to Earth, morning at Jason's Key Lento house, talk to Lucia in the kitchen until she says she'll meditate, follow her to the balcony by the workout gear, accept; she guides Jason through a meditation; Chapter 1 only; no mission replay at launch; 15 of 18 meditations for 100%; trophy count unconfirmed. CTA: calm Lucia or robbing Lucia? FORMAT FOR THIS VIDEO (its own look and feel): Tone: warm insider, Lucia fan. Shape: Lucia Files #2 -> where -> 3 numbered steps -> the scene -> the catch (Chapter 1 only, no replay) -> why it matters (100%) -> which Lucia.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      110,
+      170
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 Lucia Files #2: the Lucia scene you can miss",
+      "thumb_text": "LUCIA FILES #2",
+      "hook_card": "LUCIA FILES #2",
+      "hooks": [
+       "Lucia Files, number two: a Lucia moment you can miss forever."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "OFFICIAL:vi_Lucia_Caminos_09",
+       "img2": "OFFICIAL:vi_Leonida_Keys_01",
+       "img3": "OFFICIAL:vi_Leonida_Keys_03",
+       "img4": "CLIP:extended_look_03869",
+       "img5": "CLIP:extended_look_10196",
+       "img6": "CLIP:extended_look_10387",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_13",
+       "img8": "OFFICIAL:vi_Lucia_Caminos_08",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_08",
+       "img10": "OFFICIAL:vi_Lucia_Caminos_03",
+       "img11": "OFFICIAL:vi_Lucia_Caminos_02",
+       "img12": "OFFICIAL:vi_Jason_and_Lucia_15"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia Files, number two: a Lucia moment you can miss forever.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "It's in Chapter 1, at Jason's house in Key Lento.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "CHAPTER 1, KEY LENTO",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "After the mission Down to Earth, go back to the house in the morning.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "1. AFTER DOWN TO EARTH",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Find Lucia in the kitchen and talk to her.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "2. TALK TO LUCIA",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Wait until she says she's going to meditate.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Follow her to the balcony with the workout gear, and accept.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "3. BALCONY: ACCEPT",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Then Lucia guides Jason through a meditation session.",
+        "image": "img7",
+        "delivery": "softly",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Now the catch. Once you're in Chapter 2, it's gone for good.",
+        "image": "img8",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "GONE IN CHAPTER 2",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "And at launch, GTA 6 has no mission replay, so you can't go back for it.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Why bother? Meditations count toward one hundred percent. You need fifteen of the eighteen.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "15 OF 18 FOR 100%",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Whether this one counts for the trophy isn't confirmed yet. So just do it.",
+        "image": "img11",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Calm Lucia on the balcony, or Lucia with a bandana robbing a store: which is the real Lucia? Pick a side.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "GameRiv (Ali Ahmed Akib, 18 Nov 2026), 'GTA 6: Don't Miss This Secret Lucia Activity in Chapter 1': the meditation is at Jason's house in Key Lento in Chapter 1; it can appear in the morning after the main mission 'Down to Earth'; return to Jason's house, find Lucia in the kitchen, talk to her and wait for her to say she's going to meditate, follow her to the balcony with the workout equipment, look at her (L2/LT) and select 'Accept'; Lucia then guides Jason through a meditation session; it is exclusive to Chapter 1 and 'becomes permanently unavailable after Chapter 1'; 18 meditation activities, the 100% checklist needs 15 of 18; whether it counts for the Positive Mental Attitude trophy is unconfirmed; GTA 6 has no traditional mission replay system.",
+        "sources": [
+         "https://gameriv.com/gta-6-dont-miss-this-secret-lucia-activity-in-chapter-1/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "FinalBoss (19-20 Nov 2026), GTA 6 missables guide: GTA 6 has no mission replay at launch; Lucia's balcony meditation: after Down to Earth, check Jason's house in morning free roam, follow Lucia to the balcony by the workout equipment, face her and accept; 15 meditation credits are needed for 100%.",
+        "sources": [
+         "https://finalboss.io/gta-6-missables"
+        ],
+        "main": true
+       }
+      ],
+      "description": "The Lucia Files #2: after Down to Earth, find Lucia in the kitchen at Jason's Key Lento house in the morning, follow her to the balcony and accept - she guides Jason through a meditation. It's Chapter 1 only, and there's no mission replay at launch. 100% needs 15 of 18 meditations.\nSources: GameRiv, FinalBoss.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "E8-lucia-files",
+      "open": null,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA FILES #2",
+        "A LUCIA SCENE YOU",
+        "CAN MISS FOREVER?"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00065",
+        "f": 0.5,
+        "x": 0.33
+       }
+      }
+     },
+     "publish_at": "2026-11-30T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-michael-boat",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-michael-boat-2026-11-30",
+   "day": "2026-11-30",
+   "topic_def": {
+    "id": "gta6-michael-boat",
+    "title": "GTA 6 hides Michael's boat from GTA 5 at Jason's house",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 hides Michael's boat from GTA 5 at Jason's house",
+     "angle": "VERIFIED 29 Nov 2026. Publishes 30 Nov 14:00 UTC (R9 older-GTA link; E7 control). Script in gta_scripts.py. GameRant (20 Nov) + KeenGamer: a Marquis by Jason's Key Lento stilt house, GPS shows Los Santos; GTA 5 Father/Son: Jimmy tries to sell it, towed away, Michael and Franklin chase; don't confuse with the fishing boat at the dock. Sportskeeda/Dexerto: Ned Luke joked 'I'm coming Jason... for my boat.' CTA: keep it or give it back? FORMAT FOR THIS VIDEO (its own look and feel): Tone: delighted detective. Shape: stolen boat in Jason's yard -> the model -> the GPS proof (Los Santos map) -> GTA 5 Father/Son -> where it ended up -> Ned Luke's joke -> tip -> keep or give back.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      110,
+      170
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 hides Michael's boat from GTA 5 at Jason's house",
+      "thumb_text": "MICHAEL'S BOAT",
+      "hook_card": "MICHAEL'S BOAT?",
+      "hooks": [
+       "Jason's yard in GTA 6 hides a boat stolen in GTA 5."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10330",
+       "img2": "OFFICIAL:vi_Leonida_Keys_01",
+       "img3": "OFFICIAL:v_9ca23774eb",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_17",
+       "img5": "OFFICIAL:v_3360902d78",
+       "img6": "OFFICIAL:v_24ba6644de",
+       "img7": "CLIP:launch_trailer_00026",
+       "img8": "OFFICIAL:v_07edb091bb",
+       "img9": "OFFICIAL:vi_Jason_Duval_03",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_01"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason's yard in GTA 6 hides a boat stolen in GTA 5.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "It's parked by his stilt house in Key Lento, from the start of the game.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "KEY LENTO",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "It's a Marquis, the same model of boat Michael owned in GTA 5.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "SAME BOAT AS MICHAEL'S",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Here's the proof. In Chapter 1, walk up to it and look at the GPS on the dashboard.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "CHECK THE GPS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "It doesn't show Leonida. It shows the map of Los Santos.",
+        "image": "img5",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "MAP: LOS SANTOS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Remember the GTA 5 mission Father/Son? Michael's son Jimmy tries to sell that boat.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "GTA 5: FATHER/SON",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "The buyers tow it away, and Michael and Franklin chase it down the highway.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "After that, it's gone for good. Now we know where it ended up.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Fans spotted it in the second trailer, and Michael's actor, Ned Luke, joked: I'm coming, Jason, for my boat.",
+        "image": "img8",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "QUOTE: NED LUKE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "One tip: don't mix it up with the fishing boat at the dock. Jason uses that one for early jobs.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "NOT THE FISHING BOAT",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "So should Jason keep Michael's boat, or give it back? Pick a side.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "GameRant (Sarah Fields, 20 Nov 2026): outside Jason's safe house at the start of the game is a Marquis, the same model Michael De Santa owned in GTA 5; the boat's GPS shows the map of Los Santos, not Leonida; Michael loses the boat early in GTA 5 when his son tries to sell it and it is stolen; it was briefly seen in GTA 6 trailers.",
+        "sources": [
+         "https://gamerant.com/grand-theft-auto-6-gta-5-easter-egg-michael-boat/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "KeenGamer, '11 Biggest GTA Series Easter Eggs in GTA 6': the Marquis is parked beside Jason's stilt house in Key Lento; its dashboard GPS shows Los Santos; in GTA 5's 'Father/Son' Jimmy tries to sell it, buyers take it on a trailer and Michael and Franklin chase it down the highway; it is gone for good; walk up to it during Chapter 1 and check the GPS; do not confuse it with the fishing boat tied to the dock, which Jason uses for early jobs; Ned Luke replied on X: 'I'm coming Jason... for my boat.'",
+        "sources": [
+         "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Sportskeeda and Dexerto: fans spotted the boat outside Jason's house in GTA 6's second trailer; Ned Luke (Michael's actor) replied 'I'm coming Jason...For my boat', which the outlets call a joke.",
+        "sources": [
+         "https://www.sportskeeda.com/gta/he-s-coming-boat-gta-6-fans-speculate-gta-5-s-michael-return-in-vice-city",
+         "https://jamtest.dexerto.com/gta/gta-6-fans-discover-michael-connection-in-trailer-the-voice-actor-is-on-board-3193455"
+        ],
+        "main": false
+       }
+      ],
+      "description": "The boat by Jason's stilt house in Key Lento is a Marquis - Michael's boat from GTA 5. Check its GPS in Chapter 1: it shows Los Santos. In GTA 5's Father/Son, Jimmy tried to sell it and it was towed away. Ned Luke joked on X: 'I'm coming Jason... for my boat.'\nSources: GameRant, KeenGamer, Sportskeeda, Dexerto.",
+      "hashtags": [
+       "#GTA6",
+       "#GTA5",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R9-older-gta",
+      "open": null,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "MICHAEL'S STOLEN",
+        "BOAT FROM GTA 5",
+        "IS IN JASON'S YARD?"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00631",
+        "f": 0.5,
+        "x": 0.43
+       }
+      }
+     },
+     "publish_at": "2026-11-30T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-sheriff-truck",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-sheriff-truck-2026-11-30",
+   "day": "2026-11-30",
+   "topic_def": {
+    "id": "gta6-sheriff-truck",
+    "title": "GTA 6 lets you keep a sheriff's truck. Here's how",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 lets you keep a sheriff's truck. Here's how",
+     "angle": "VERIFIED 29 Nov 2026. Publishes 30 Nov 17:00 UTC (E7 send-first, open=motion: know before you play). Script in gta_scripts.py. ComicBook.com (28 Nov, via Reddit u/Fireboy759): Mariana County construction Bison sometimes spawns as a Sheriff version; counts as a normal Bison, register at a vehicle shop; keeps livery and sirens; switch characters when far apart to reroll; never respray (can't buy the look back); traffic won't pull over. CTA: sheriff truck or supercar? FORMAT FOR THIS VIDEO (its own look and feel): Tone: sneaky friend sharing a trick (E7, 25-35 s). Shape: own a sheriff truck -> where -> register -> reroll -> what it keeps -> the catch -> pick a side.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 lets you keep a sheriff's truck. Here's how",
+      "thumb_text": "KEEP A SHERIFF TRUCK",
+      "hook_card": "SHERIFF TRUCK",
+      "hooks": [
+       "You can own a sheriff's truck in GTA 6, sirens and all."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10132",
+       "img2": "CLIP:trailer_2_01188",
+       "img3": "CLIP:extended_look_09432",
+       "img4": "OFFICIAL:vi_Jason_Duval_19",
+       "img5": "CLIP:trailer_2_00452",
+       "img6": "OFFICIAL:vi_Jason_Duval_07",
+       "img7": "CLIP:extended_look_04835",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_09"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "You can own a sheriff's truck in GTA 6, sirens and all.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "In Mariana County, a construction Bison sometimes spawns as a Sheriff version.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "SHERIFF BISON",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "The game counts it as a normal truck, so register it at a vehicle shop.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "1. REGISTER IT",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Not there? Split Jason and Lucia far apart, then switch to reroll it.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "2. SWITCH TO REROLL",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "It keeps its livery and working sirens.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "SIRENS WORK",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "The catch: never respray it. That look is gone for good.",
+        "image": "img6",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "NEVER RESPRAY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And traffic won't pull over for you.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Sheriff truck or supercar: which would you drive? Pick a side.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "ComicBook.com (Darrus Myles Jr., 28 Nov 2026), 'GTA 6 Secret Lets You Own a Police Car', from a post by Reddit user u/Fireboy759: in Mariana County a Construction Bison can sometimes spawn as a Sheriff-equipped version; the game treats it as an ordinary Bison, so it can be taken to a vehicle shop and registered as the player's own; it keeps its Sheriff livery and working sirens; switching between Jason and Lucia rerolls the spawn if the two are separated and far enough apart; respraying removes the livery and the game warns it cannot be bought again; the sirens do not make other vehicles pull over.",
+        "sources": [
+         "https://comicbook.com/gaming/news/gta-6-secret-lets-you-own-a-police-car/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GTABase lists the Bravado Bison 1800 Police (class Emergency), a variant of the standard Bison 1800.",
+        "sources": [
+         "https://www.gtabase.com/vehicles/gta-6/bison-1800-police"
+        ],
+        "main": false
+       }
+      ],
+      "description": "In Mariana County a construction Bison sometimes spawns as a Sheriff version. The game counts it as a normal Bison, so you can register it at a vehicle shop and keep the livery and sirens. Not spawning? Split Jason and Lucia far apart and switch to reroll. Never respray it - the look can't be bought back.\nSources: ComicBook.com (via Reddit u/Fireboy759), GTABase.",
+      "hashtags": [
+       "#GTA6",
+       "#GTA6Tips",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "E7-send-first",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "OWN A SHERIFF'S",
+        "TRUCK WITH SIRENS?",
+        "THE ONE CATCH"
+       ],
+       "why": "written in session",
+       "frame": {
+        "image": "img4",
+        "zone": "lower"
+       }
+      }
+     },
+     "publish_at": "2026-11-30T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-love-meter",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-love-meter-2026-11-30",
+   "day": "2026-11-30",
+   "topic_def": {
+    "id": "gta6-love-meter",
+    "title": "GTA 6 punishes you for leaving your partner alone",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 punishes you for leaving your partner alone",
+     "angle": "VERIFIED 29 Nov 2026. Publishes 30 Nov 20:00 UTC (E7 send-first, open=motion: couple debate). Script in gta_scripts.py. VIP Game News (27 Nov) + GameRant (24 Nov): four levels Hot Together -> Running on Empty; time apart and ignoring calls lower it; a player lost a level after less than an in-game day apart; some story paths need the top two levels; fix: check in by phone, crimes together. CTA: too clingy or real? FORMAT FOR THIS VIDEO (its own look and feel): Tone: playful couple debate (E7, 25-35 s). Shape: one day apart -> 4 levels -> what drops it -> the player -> why it matters -> the fix -> too clingy?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 punishes you for leaving your partner alone",
+      "thumb_text": "LOVE METER DROPS",
+      "hook_card": "TOO CLINGY?",
+      "hooks": [
+       "Players say one day apart from your partner costs you in GTA 6."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_1_00728",
+       "img2": "OFFICIAL:vi_Jason_and_Lucia_06",
+       "img3": "CLIP:extended_look_02226",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_04",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_14",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_02",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_07"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Players say one day apart from your partner costs you in GTA 6.",
+        "image": "img1",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Jason and Lucia have four levels, from Hot Together down to Running on Empty.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "4 LEVELS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Time apart and ignoring their calls make it drop.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "One player was apart for less than a day and lost a level.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "And it matters: some story paths need the top two levels.",
+        "image": "img5",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "TOP 2 LEVELS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "The fix: check in on the phone, and do crimes together.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "CALL + ROB TOGETHER",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Is GTA 6 too clingy, or is that just a real relationship? Pick a side, and send this to your partner.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "VIP Game News (Leon Green, 27 Nov 2026): four relationship levels - 4/4 Hot Together, 3/4 Crazy in Love, 2/4 Not So Hot, 1/4 Running on Empty; the meter falls through extended time apart, ignoring communication and abandoning a partner during shared travel; a 24 Nov r/GTA6 thread describes losing a level after less than a full in-game day apart; the exact decay window is not established; it rises through time together, robberies as a pair, and answering calls or messages.",
+        "sources": [
+         "https://vipgamenews.com/gta-6-jason-lucia-relationship-decay"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GameRant (Daniel Morris, 24 Nov 2026): a Reddit thread says the relationship drops too fast when playing solo (about one in-game day apart); certain story paths need the couple at 'Crazy in Love' or 'Hot Together'; to recover, hang out and commit crimes together; checking in with the other partner via the in-game phone helps.",
+        "sources": [
+         "https://gamerant.com/gta-6-jason-lucia-relationship-deterioration-quickly/"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Jason and Lucia's relationship has four levels, from Hot Together to Running on Empty. Players report losing a level after less than an in-game day apart, and some story paths need the top two levels. The fix: check in on the phone and do crimes together.\nSources: GameRant, VIP Game News.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonAndLucia",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "E7-send-first",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "ONE DAY APART",
+        "AND LUCIA COOLS OFF?",
+        "IS THE GAME CLINGY?"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00728",
+        "f": 0.5,
+        "x": 0.3
+       }
+      }
+     },
+     "publish_at": "2026-11-30T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-skunk-ape",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-skunk-ape-2026-11-30",
+   "day": "2026-11-30",
+   "topic_def": {
+    "id": "gta6-skunk-ape",
+    "title": "GTA 6 has a Bigfoot hunter. Here's what he finds",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 has a Bigfoot hunter. Here's what he finds",
+     "angle": "VERIFIED 29 Nov 2026. Publishes 1 Dec 02:00 UTC (R6 one secret as a story + R9 San Andreas link; E7 control). Script in gta_scripts.py. GTABase (Skunkapeology 101): Kirk's flyer (Skeeter's bar, Hamlet), night only, drone, feeding site, claw marks, can't catch Mr. Mangrove, effigy on a tree, a huge wild boar. Esports.gg: screech and stench south of Hamlet. KeenGamer: a San Andreas reference. CTA: real or is Kirk losing it? FORMAT FOR THIS VIDEO (its own look and feel): Tone: campfire story, spooky then funny. Shape: GTA 6 has a Bigfoot -> its name -> a sighting -> the flyer -> Kirk at night -> clues -> the chase -> the effigy -> the boar twist -> San Andreas nod -> real or not?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      110,
+      170
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 has a Bigfoot hunter. Here's what he finds",
+      "thumb_text": "GTA 6'S BIGFOOT",
+      "hook_card": "BIGFOOT IN GTA 6?",
+      "hooks": [
+       "GTA 6 has its own Bigfoot, and one man is obsessed with catching it."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "OFFICIAL:vi_Jason_Duval_05",
+       "img2": "CLIP:trailer_1_00183",
+       "img3": "OFFICIAL:vi_Grassrivers_08",
+       "img4": "OFFICIAL:vi_Grassrivers_01",
+       "img5": "OFFICIAL:vi_Grassrivers_02",
+       "img6": "OFFICIAL:vi_Grassrivers_03",
+       "img7": "OFFICIAL:vi_Grassrivers_05",
+       "img8": "OFFICIAL:vi_Grassrivers_04",
+       "img9": "OFFICIAL:vi_Grassrivers_06",
+       "img10": "CLIP:extended_look_04645",
+       "img11": "OFFICIAL:v_3360902d78",
+       "img12": "OFFICIAL:vi_Jason_and_Lucia_01"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "GTA 6 has its own Bigfoot, and one man is obsessed with catching it.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "The game calls it a Skunk Ape, named Mister Mangrove.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "MR. MANGROVE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "One writer heard a screech in the wetlands south of Hamlet, then saw it run, leaving a stench behind.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "SOUTH OF HAMLET",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "The hunt starts with a flyer, like the one at Skeeter's bar in Hamlet.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "SKEETER'S BAR",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "It's from Kirk, a Skunk Ape hunter. Call him, and he'll only meet you at night.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "KIRK: NIGHT ONLY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "He tracks it with a drone, out in the swamps of Mariana County.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "You find where it feeds, and claw marks on a tree.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Then you chase it. But you can't catch Mister Mangrove.",
+        "image": "img8",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "At the edge of the woods, there's an effigy carved into a tree. Kirk thinks it's a warning to scare him off.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "AN EFFIGY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "And then something charges you. Not Bigfoot. A huge wild boar.",
+        "image": "img10",
+        "delivery": "laughs softly",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "A HUGE BOAR",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "KeenGamer calls the Skunk Ape a nod to San Andreas.",
+        "image": "img11",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "So is Mister Mangrove real, or is Kirk losing it? Pick a side.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "GTABase, 'Skunk Apeology 101 (Search Skunk Ape)': a Strangers & Freaks side mission given by Kirk; read one of Kirk's Skunk Ape flyers (one at Skeeter's bar in Hamlet), which adds him to your phone, and call him; the mission can only be played at night; marker in the swamps of Mariana County; Kirk hunts the 'Skunk Ape, or Mr. Mangrove' with a drone; check the feeding site and claw marks on a tree; you can't catch Mr. Mangrove; at the edge of the woods inspect an effigy carved on a tree; Kirk thinks Mr. Mangrove left it to scare him off; a huge wild boar appears and rams you.",
+        "sources": [
+         "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Esports.gg (Matt Pryor): GTA 6 has a skunk ape named Mr. Mangrove, 'sort of' a Bigfoot; in the wetlands south of Hamlet the writer heard a screech and saw the creature, with a stench trailing behind it; it fled; Kirk offers a quest to search for tree effigies.",
+        "sources": [
+         "https://esports.gg/guides/grand-theft-auto-6/bigfoot-in-gta-6/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "KeenGamer, '11 Biggest GTA Series Easter Eggs in GTA 6', lists 'Skunk Ape (Bigfoot)' as a San Andreas reference, near Cottonmouth Lake, with a side quest from Kirk, a Skunk Ape hunter.",
+        "sources": [
+         "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/"
+        ],
+        "main": false
+       }
+      ],
+      "description": "GTA 6's Bigfoot is a Skunk Ape called Mr. Mangrove. Find Kirk's flyer (one is at Skeeter's bar in Hamlet), call him and hunt it at night in the Mariana County swamps: a feeding site, claw marks, a carved tree effigy - and a huge wild boar. KeenGamer calls it a nod to San Andreas.\nSources: GTABase, Esports.gg, KeenGamer.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#Bigfoot"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R9-older-gta",
+      "open": null,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "BIGFOOT IN LEONIDA?",
+        "A HUNTER TRACKS IT",
+        "AT NIGHT. THEN THIS"
+       ],
+       "why": "written in session",
+       "frame": {
+        "image": "img1",
+        "zone": "lower"
+       }
+      }
+     },
+     "publish_at": "2026-12-01T02:00:00Z",
      "batch": "gta6-launch-footage",
      "seo": {
       "category_id": "20",
