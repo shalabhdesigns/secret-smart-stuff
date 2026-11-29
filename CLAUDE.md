@@ -82,6 +82,15 @@
   not only ones in the video); preview with the `shotframes` workflow; rotate them. Not nudity, gore or a picture
   the video contradicts: YouTube and Instagram stop recommending those, which costs the reach we want. Never make the channel itself look
   like Rockstar's; descriptions keep "fan commentary, not affiliated".
+- **Long-form videos** (owner, 29 Nov 2026: "go ahead with now creating and uploading long form videos"): strategy doc
+  https://claude.ai/artifact/V7JWPtqiGjhd1YHzDNx81f. Claude writes and fact-checks each spec in
+  `scripts/longform_specs.py` -> `config/longform/<id>.json` (chapters of beats [line, shot, callout]; cold open with no
+  title card; no ending spoilers; no exploits). `.github/workflows/longform.yml` runs `shorts/longform.py`:
+  `{"action":"longform","id","mode":"preview"}` renders into the draft release long-<id> (look at sheet.jpg +
+  thumbnail.jpg + render.json), then `{"mode":"publish","publish_at"}` uploads that file (category Gaming) with
+  chapters + sources in the description and the thumbnail. Voice per chapter is cached. Video 1 "Who Is Lucia?"
+  (8:10) public 29 Nov 15:30 UTC (https://youtu.be/ozF6h3E9sKA). Pilot: 1 a week; the owner has no console, so
+  trailers only until a gameplay source exists. Mark speaks ~170 words a minute: 1,700-2,300 words for 10-14 min.
 - **Daily cost check** (owner, 18 Nov 2026: "each day check how much we are spending on each video and find ways to
   further reduce it ... bring it down to bare minimum"). Every day run `scripts/cost_report.py` on the state db, report
   cost per video and the waste (spend on videos not published), find the biggest remaining cost and cut it.
