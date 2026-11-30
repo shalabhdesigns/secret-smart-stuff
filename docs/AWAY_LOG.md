@@ -320,6 +320,7 @@ Results of each scheduled run while the owner is away (newest last). Simple word
       highway.
     - Bigfoot hunter: "a huge wild boar" landed on an elk; "effigy" label sat on a hunter. Now the boar line stays on
       the boars; wrong labels removed.
+  - All 5 uploaded private and scheduled (YouTube; Instagram posts at the same minute).
   - First seconds of both E7 videos looked at: footage + caption from frame 1, logo at the top, no title card.
   - Covers looked at: real logo, 3 readable lines, lit faces, no repeats.
 - **Cost:** last 24 h $0.88 ($0.61 of it is the long video's voice). Shorts $0.04-0.07 each. Real waste $0 (the
