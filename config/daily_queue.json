@@ -18231,6 +18231,1340 @@
   },
   {
    "action": "produce",
+   "topic": "gta6-lucia-files-3",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lucia-files-3-2026-12-01",
+   "day": "2026-12-01",
+   "topic_def": {
+    "id": "gta6-lucia-files-3",
+    "title": "GTA 6 Lucia Files #3: why Lucia went to prison",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 Lucia Files #3: why Lucia went to prison",
+     "angle": "VERIFIED 30 Nov 2026. Publishes 1 Dec 12:00 UTC (E8 Lucia Files #3 + long-form cut of 'Who Is Lucia?'; R8 character slot). Script in gta_scripts.py. Rockstar bio via GTA BOOM: fighting for her family -> Leonida Penitentiary, sheer luck got her out, only smart moves; Notebookcheck: prison prologue; IBTimes UK: Jason preps the house and picks her up. CTA: family or excuse? FORMAT FOR THIS VIDEO (its own look and feel): Tone: true-crime file, calm and direct. Shape: Lucia locked up -> the prologue -> why (family) -> taught to fight -> how she got out (sheer luck) -> Jason gets ready -> pickup -> her promise -> the bandana twist -> full story on the channel -> family or excuse?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      110,
+      170
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 Lucia Files #3: why Lucia went to prison",
+      "thumb_text": "LUCIA FILES #3",
+      "hook_card": "LUCIA FILES #3",
+      "hooks": [
+       "Lucia Files, number three: GTA 6 starts with Lucia locked up. So what did she do?"
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "OFFICIAL:vi_Lucia_Caminos_05",
+       "img2": "CLIP:trailer_2_00498",
+       "img3": "CLIP:trailer_1_00065",
+       "img4": "CLIP:extended_look_10387",
+       "img5": "OFFICIAL:vi_Lucia_Caminos_08",
+       "img6": "CLIP:trailer_2_00188",
+       "img7": "OFFICIAL:vi_Jason_Duval_02",
+       "img8": "OFFICIAL:vi_Lucia_Caminos_03",
+       "img9": "CLIP:extended_look_07171",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img11": "OFFICIAL:vi_Lucia_Caminos_09"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia Files, number three: GTA 6 starts with Lucia locked up. So what did she do?",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "The game opens with her prison prologue, in the Leonida Penitentiary.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "LEONIDA PENITENTIARY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Rockstar keeps the reason short. Fighting for her family landed her there.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "FOR HER FAMILY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "And it fits: her father taught her to fight as soon as she could walk.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "So how did she get out? Rockstar's answer is two words: sheer luck.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "SHEER LUCK",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Outside, Jason gets his house ready for her: groceries, repairs, flowers.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "JASON PREPS THE HOUSE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Then he waits for her call, and picks her up from prison himself.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "And her promise to herself? Only smart moves from here.",
+        "image": "img8",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "ONLY SMART MOVES",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "But Rockstar's own footage shows her robbing a store in a red bandana.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Her whole story is in our long video on the channel, Who Is Lucia?",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "So is Lucia fighting for her family, or is that just a good excuse? Pick a side.",
+        "image": "img11",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Rockstar's character descriptions (via GTA BOOM): 'Lucia's father taught her to fight as soon as she could walk.' She was incarcerated at the Leonida Penitentiary for a crime connected to 'fighting for her family'; Rockstar describes her release as 'sheer luck'; her line: 'only smart moves from here'. In the trailers she robs a convenience store in a red bandana mask.",
+        "sources": [
+         "https://www.gtaboom.com/everything-confirmed-about-jason-and-lucia-in-gta-6-cc2c"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Notebookcheck (25 Nov 2026): the game opens with 'Lucia's prison prologue'.",
+        "sources": [
+         "https://www.notebookcheck.net/GTA-6-PC-ports-reach-gameplay-despite-Take-Two-s-GitHub-DMCA.1459752.0.html"
+        ],
+        "main": true
+       },
+       {
+        "claim": "IBTimes UK (Seneca Cabrera, 23 Nov 2026): optional tasks in the opening chapter while Jason prepares for Lucia's return from prison include flowers, groceries and repairs (steps, roof, railing, a wall); once the errands are done, Jason waits for Lucia's call before collecting her from prison.",
+        "sources": [
+         "https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Our long video 'Who Is Lucia? The Full Story of GTA 6's Real Main Character' (public 29 Nov 2026) tells the full story.",
+        "sources": [
+         "https://youtu.be/ozF6h3E9sKA"
+        ],
+        "main": false
+       }
+      ],
+      "description": "The Lucia Files #3: GTA 6 opens with Lucia's prison prologue. Rockstar's bio says fighting for her family put her in the Leonida Penitentiary and sheer luck got her out - now it's only smart moves. Jason gets the house ready and picks her up himself. Full story: our long video Who Is Lucia? (https://youtu.be/ozF6h3E9sKA)\nSources: Rockstar Games character text via GTA BOOM, Notebookcheck, IBTimes UK.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "E8-lucia-files+cut",
+      "open": null,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA FILES #3",
+        "WHY WAS LUCIA",
+        "IN PRISON?"
+       ],
+       "why": "written in session",
+       "frame": {
+        "image": "img1",
+        "zone": "lower"
+       }
+      }
+     },
+     "publish_at": "2026-12-01T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-lucia-fear",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lucia-fear-2026-12-01",
+   "day": "2026-12-01",
+   "topic_def": {
+    "id": "gta6-lucia-fear",
+    "title": "GTA 6: Lucia's actress named her biggest fear",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6: Lucia's actress named her biggest fear",
+     "angle": "VERIFIED 30 Nov 2026. Publishes 1 Dec 14:00 UTC (E7 send-first, open=motion, character debate + long-form cut). Script in gta_scripts.py. Yahoo: Manni Perez 2018 Paz Magazine 'my biggest fear is to play a woman that needs to be saved by a man'; LADbible: Muay Thai, BJJ, MMA; Rockstar bio: taught to fight; Jason picks her up. CTA: who needs who? FORMAT FOR THIS VIDEO (its own look and feel): Tone: punchy debate (E7, 25-35 s). Shape: her biggest fear -> who said it -> Lucia was raised to fight -> the actress fights too -> but it's a couple -> full story -> who needs who?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6: Lucia's actress named her biggest fear",
+      "thumb_text": "LUCIA'S BIGGEST FEAR",
+      "hook_card": "HER BIGGEST FEAR",
+      "hooks": [
+       "Lucia's actress once said her biggest fear was playing a woman who needs to be saved by a man."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10196",
+       "img2": "CLIP:extended_look_10132",
+       "img3": "CLIP:extended_look_10387",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_03",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_07"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia's actress once said her biggest fear was playing a woman who needs to be saved by a man.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "That's Manni L. Perez, back in 2018.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "MANNI L. PEREZ, 2018",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Now Lucia: her father taught her to fight as soon as she could walk.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "And Perez trains in Muay Thai, jiu-jitsu and MMA.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "MUAY THAI, BJJ, MMA",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "But it's Jason who picks her up from prison.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Her full story is on our channel: Who Is Lucia?",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "So does Lucia need Jason, or does Jason need Lucia? Pick a side, and send this to someone who'll argue.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Yahoo (19 Nov 2026): Lucia's voice actor is Manni Perez; in a 2018 Paz Magazine interview she said 'my biggest fear is to play a woman that needs to be saved by a man'.",
+        "sources": [
+         "https://www.yahoo.com/entertainment/celebrity/article/the-gta-6-voice-actor-for-lucia-has-finally-been-revealed-what-to-know-about-manni-perez-161144388.html"
+        ],
+        "main": true
+       },
+       {
+        "claim": "LADbible (19 Nov 2026): Lucia is played by Manni L Perez, who trains Muay Thai, Brazilian jiu-jitsu and MMA.",
+        "sources": [
+         "https://www.ladbible.com/entertainment/gaming/gta-6-jason-lucia-manni-perez-dylan-rourke-484374-20261119"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Rockstar's character text (via GTA BOOM): 'Lucia's father taught her to fight as soon as she could walk.' IBTimes UK (23 Nov 2026): Jason waits for Lucia's call before collecting her from prison. Rob Nelson (Rockstar North) to IGN: Rockstar built the game on two characters in a relationship.",
+        "sources": [
+         "https://www.gtaboom.com/everything-confirmed-about-jason-and-lucia-in-gta-6-cc2c",
+         "https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967",
+         "https://www.dexerto.com/gta/gta-6-almost-had-four-playable-characters-instead-of-just-jason-and-lucia-3403255/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Our long video 'Who Is Lucia?' (public 29 Nov 2026).",
+        "sources": [
+         "https://youtu.be/ozF6h3E9sKA"
+        ],
+        "main": false
+       }
+      ],
+      "description": "In 2018, Manni L. Perez - now the voice and face of Lucia - said her biggest fear was playing a woman who needs to be saved by a man. She trains Muay Thai, BJJ and MMA, and Rockstar's Lucia was taught to fight as soon as she could walk. Full story: our long video Who Is Lucia? (https://youtu.be/ozF6h3E9sKA)\nSources: Yahoo (Paz Magazine 2018 quote), LADbible, GTA BOOM, IBTimes UK, Dexerto.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#ManniPerez"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "E7-send-first+cut",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA'S ACTRESS",
+        "FEARED ONE ROLE.",
+        "WHICH ONE?"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00882",
+        "f": 0.5,
+        "x": 0.39
+       }
+      }
+     },
+     "publish_at": "2026-12-01T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-ufo-trophy",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-ufo-trophy-2026-12-01",
+   "day": "2026-12-01",
+   "topic_def": {
+    "id": "gta6-ufo-trophy",
+    "title": "GTA 6 has a UFO that abducts you. Here's where",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 has a UFO that abducts you. Here's where",
+     "angle": "VERIFIED 30 Nov 2026. Publishes 1 Dec 17:00 UTC (R9 GTA 5 Mount Chiliad link + R6 one secret as a story, 3 steps). Script in gta_scripts.py. Beebom + GamesFuze (19 Nov): Kelly County near the Starlet Motel, after 2 AM, after Chapter 1; parked car with flashing lights; trail to the light; the UFO abducts you; trophy The Truth Is Out There; three days gone. GamesRadar+: GTA 5 mural. CTA: which UFO secret is better? FORMAT FOR THIS VIDEO (its own look and feel): Tone: late-night X-Files story. Shape: GTA 5's 12-year UFO hunt -> GTA 6 hands you one -> where -> when -> the car -> the light -> the abduction -> help her -> taken instead -> the trophy -> three days gone -> which UFO secret wins?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      110,
+      170
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 has a UFO that abducts you. Here's where",
+      "thumb_text": "UFO IN GTA 6",
+      "hook_card": "A REAL UFO?",
+      "hooks": [
+       "GTA 5 players chased a UFO mystery for almost twelve years. GTA 6 just lets a UFO take you."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "OFFICIAL:vi_Jason_Duval_02",
+       "img2": "OFFICIAL:v_3360902d78",
+       "img3": "OFFICIAL:vi_Port_Gellhorn_01",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_06",
+       "img5": "OFFICIAL:vi_Port_Gellhorn_04",
+       "img6": "OFFICIAL:vi_Grassrivers_08",
+       "img7": "CLIP:launch_trailer_00685",
+       "img8": "OFFICIAL:vi_Lucia_Caminos_14",
+       "img9": "CLIP:trailer_1_00300",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_20",
+       "img11": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img12": "OFFICIAL:vi_Jason_and_Lucia_01"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "GTA 5 players chased a UFO mystery for almost twelve years. GTA 6 just lets a UFO take you.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "GTA 5's Mount Chiliad mural showed a UFO, an egg and a jetpack.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "GTA 5: MOUNT CHILIAD",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "In GTA 6, the UFO is out in Kelly County, near the Starlet Motel, east of Port Gellhorn.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "1. NEAR STARLET MOTEL",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Drive out there after two in the morning, once Chapter 1 is done.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "2. AFTER 2 AM",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Look for a parked car by the road, with flashing lights, open doors and clothes on the ground.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "3. FIND THE CAR",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Follow the trail into the woods, toward a bright light.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "There's a UFO, pulling a woman up into its beam.",
+        "image": "img7",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Help her, and she asks you to bring back her car.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "But on the way, the UFO comes back and takes you instead.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "That unlocks a secret trophy, The Truth Is Out There.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "TRUTH IS OUT THERE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "And when you wake up as Jason, Lucia calls, asking where you've been for three whole days.",
+        "image": "img11",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "3 DAYS GONE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "GTA 5's mural or GTA 6's abduction: which UFO secret is better? Pick a side.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Beebom (Bipradeep Biswas, 19 Nov 2026): the UFO is in Kelly County, east of Port Gellhorn in a rural area, near the Starlet Motel safehouse; at night, at 2:00 AM in-game; Chapter 2 must be unlocked; a parked car with flashing lights and open doors, scattered clothes, a beam of light from the UFO; help the stranger, who asks you to retrieve their vehicle; completing it earns The Truth Is Out There (bronze trophy); heading back to the car, 'the UFO comes back and abducts you instead'; you wake up as Jason and Lucia calls asking where you have been 'for three whole days'.",
+        "sources": [
+         "https://beebom.com/gta-6-ufo-location-trophy-guide/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GamesFuze (Haider Hassan, 19 Nov 2026, updated 25 Nov): complete Chapter 1; after 2 AM in-game; rural road in Kelly County near the Starlet Motel outside Port Gellhorn; a parked car with flashing lights, doors open, trunk open, clothes scattered; follow the trail into the woods toward a bright blue light; a UFO with a woman being pulled into it; agree to help, return to the car; the UFO abducts your character and the trophy unlocks; you wake with several in-game days passed; the spawn has a random element.",
+        "sources": [
+         "https://gamesfuze.com/guides/gta-6-ufo-event-location-the-truth-is-out-there-trophy/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GamesRadar+ (Catherine Lewis, 14 Aug 2025): GTA 5's Mount Chiliad mystery - a mural whose three main symbols are a UFO, an egg and a jetpack - was chased by players for almost 12 years.",
+        "sources": [
+         "https://www.gamesradar.com/games/grand-theft-auto/gta-5-sleuths-finally-work-out-the-infamous-mount-chiliad-mystery-after-12-years-in-the-most-anticlimatic-way-possible-right-before-gta-6-likely-gives-them-another-mystery-to-solve"
+        ],
+        "main": true
+       }
+      ],
+      "description": "GTA 6's UFO: after Chapter 1, drive to Kelly County near the Starlet Motel (east of Port Gellhorn) after 2 AM. Find the parked car with flashing lights, follow the trail to the light, help the woman - and the UFO takes you instead. Trophy: The Truth Is Out There. The spawn can be random: if the car isn't there, come back later.\nSources: Beebom, GamesFuze, GamesRadar+ (GTA 5's Mount Chiliad).",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#UFO"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R9-older-gta",
+      "open": null,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "A UFO TAKES YOU",
+        "FOR THREE DAYS?",
+        "HERE'S WHERE"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00976",
+        "f": 0.2,
+        "x": 0.46
+       }
+      }
+     },
+     "publish_at": "2026-12-01T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-hell-mission",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-hell-mission-2026-12-01",
+   "day": "2026-12-01",
+   "topic_def": {
+    "id": "gta6-hell-mission",
+    "title": "GTA 6 lets you fight Satan. Here's how to find him",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 lets you fight Satan. Here's how to find him",
+     "angle": "VERIFIED 30 Nov 2026. Publishes 1 Dec 20:00 UTC (R6 one secret as a story + 3 steps; control). Script in gta_scripts.py. GamingBible (23 Nov, via The GTA 6 Bulletin): northern Port Gellhorn garage at night, Beelzebub, 'It's Good', van to the campfire, stare into the flames, black/red health bar, rewards (health upgrade unverified), Chapter 2. CTA: best secret or too far? FORMAT FOR THIS VIDEO (its own look and feel): Tone: deadpan horror-comedy walkthrough. Shape: you can fight Satan -> the garage -> night only -> Beelzebub -> the van -> the campfire -> into Hell -> how to hurt him -> rewards -> the unverified upgrade -> when you can do it -> too far?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      110,
+      170
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 lets you fight Satan. Here's how to find him",
+      "thumb_text": "FIGHT SATAN",
+      "hook_card": "FIGHT SATAN?",
+      "hooks": [
+       "GTA 6 has a secret mission where you fight Satan himself."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "OFFICIAL:vi_Jason_Duval_10",
+       "img2": "OFFICIAL:vi_Port_Gellhorn_06",
+       "img3": "OFFICIAL:vi_Port_Gellhorn_04",
+       "img4": "OFFICIAL:vi_Port_Gellhorn_02",
+       "img5": "OFFICIAL:vi_Port_Gellhorn_03",
+       "img6": "OFFICIAL:vi_Port_Gellhorn_05",
+       "img7": "CLIP:trailer_2_01113",
+       "img8": "OFFICIAL:vi_Lucia_Caminos_11",
+       "img9": "OFFICIAL:vi_Lucia_Caminos_03",
+       "img10": "OFFICIAL:vi_Jason_Duval_15",
+       "img11": "OFFICIAL:vi_Jason_and_Lucia_07",
+       "img12": "OFFICIAL:vi_Jason_and_Lucia_05"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "GTA 6 has a secret mission where you fight Satan himself.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "It starts in northern Port Gellhorn, in Kelly County, at a house with an open garage.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "1. NORTH PORT GELLHORN",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Go at night. If the garage is closed, come back later.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Two metalheads hang out there, and one of them is called Beelzebub.",
+        "image": "img4",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "MEET BEELZEBUB",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Ask if they're having fun, answer that it's good, and a van pulls up.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "2. \"IT'S GOOD\"",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Climb in the back. It drives you to a camp of Satanists around a fire.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Stare into the flames, and you're sent to Hell.",
+        "image": "img7",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "3. STARE INTO THE FIRE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Satan can't be hurt while his health bar is black. Shoot the exploding minions, then hit him when it turns red.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BLACK BAR = NO DAMAGE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Win, and you get a shotgun by his throne, a Circles of Hell top, and reportedly a tattoo.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Walkthroughs also list a permanent health upgrade, but the exact boost isn't verified.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "+ MAX HEALTH?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "You need Port Gellhorn open, from Chapter 2. You don't have to finish the story.",
+        "image": "img11",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Genius secret, or a step too far for Rockstar? Pick a side.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "GamingBible (Richard Breslin, 23 Nov 2026), 'GTA 6's secret Hell mission...', as highlighted by The GTA 6 Bulletin: northern Port Gellhorn (Kelly County), a house with an open garage, the 'Circles of Hell House'; appears only at night (if the garage is closed, return later); speak to two metalheads, Beelzebub and another; select 'Having Fun?', then 'It's Good'; a van arrives; climb into the back to a campsite of Satanists around a fire; hold L2/LT to stare into the flames to be transported to Hell; Satan's health bar is invulnerable when black - shoot the exploding minions to make him vulnerable, attack when it turns red; rewards: the 'Hellspawn Comshot 12' shotgun beside the throne, the 'Circles of Hell' top, an exclusive tattoo design that 'can reportedly be accessed', and a permanent maximum health upgrade 'listed as a reward in several walkthroughs, although the exact increase hasn't been independently verified'; earliest at Chapter 2 'Paradise Lost' when Port Gellhorn opens; finishing the main story is not required.",
+        "sources": [
+         "https://www.gamingbible.com/news/gta-6-secret-hell-mission-satan-location-rewards-623661-20261123"
+        ],
+        "main": true
+       }
+      ],
+      "description": "GTA 6's secret Hell mission: at night in northern Port Gellhorn (Kelly County), find the house with the open garage, talk to Beelzebub and his friend ('Having Fun?' -> 'It's Good'), ride the van to the campfire and stare into the flames. Satan only takes damage when his bar is red. Rewards include a shotgun and a Circles of Hell top; a max-health upgrade is listed by walkthroughs but not verified. From Chapter 2.\nSources: GamingBible (via The GTA 6 Bulletin).",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GTA6Secrets"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": null,
+      "open": null,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "FIGHT SATAN",
+        "IN LEONIDA?",
+        "THE SECRET MISSION"
+       ],
+       "why": "written in session",
+       "frame": {
+        "image": "img9",
+        "zone": "lower"
+       }
+      }
+     },
+     "publish_at": "2026-12-01T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-love-lock",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-love-lock-2026-12-01",
+   "day": "2026-12-01",
+   "topic_def": {
+    "id": "gta6-love-lock",
+    "title": "GTA 6 can lock Jason and Lucia's love meter. Here's how",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 can lock Jason and Lucia's love meter. Here's how",
+     "angle": "VERIFIED 30 Nov 2026. Publishes 2 Dec 02:00 UTC (E7 send-first, open=motion: know before you play). Script in gta_scripts.py. TheGamer (29 Nov, via Reddit u/THUNDERZVO1CE): postgame save locks the relationship (padlock), no decline in free roam; GTABase: what lowers it. CTA: cheat code or killjoy? FORMAT FOR THIS VIDEO (its own look and feel): Tone: quick 'know this' tip (E7, 25-35 s). Shape: a hidden lock -> what normally drops it -> beat the story -> the padlock -> what it means -> nobody noticed -> cheat code or killjoy?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 can lock Jason and Lucia's love meter. Here's how",
+      "thumb_text": "LOVE METER LOCK",
+      "hook_card": "LOCKED LOVE",
+      "hooks": [
+       "GTA 6 hides a feature that stops Jason and Lucia's love meter dropping."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_07899",
+       "img2": "OFFICIAL:vi_Jason_and_Lucia_20",
+       "img3": "OFFICIAL:vi_Jason_and_Lucia_06",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_14",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img6": "OFFICIAL:vi_Jason_Duval_02",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_13"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "GTA 6 hides a feature that stops Jason and Lucia's love meter dropping.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Normally it falls if you ignore their calls, or spend too long apart.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "But beat the story, and load your postgame save.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "1. BEAT THE STORY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "A padlock appears on their relationship status. It's locked.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "2. LOOK FOR THE PADLOCK",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Now it won't go down, so you can roam as either one with no date nights.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "The game never tells you. A Redditor spotted it.",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Locked love: a cheat code, or a killjoy? Pick a side, and send this to your gaming partner.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "TheGamer (George Foster, 29 Nov 2026), 'GTA 6 Locks In Jason And Lucia's Relationship Status After A Certain Point', as pointed out by Redditor THUNDERZVO1CE on the GTA subreddit: after beating the story and loading a pre-finale, postgame save, the relationship status is locked, shown by a padlock on the status screen; in free roam it no longer declines, so you can play as either character without romance upkeep; the game never tells you; the author's 100 hours of play, many after the story: 'I had no idea this was a thing.'",
+        "sources": [
+         "https://www.thegamer.com/gta-6-jason-lucia-relationship-status-lock-postgame-mechanic/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GTABase relationship guide (updated 24 Nov 2026): the relationship is lowered by ignoring your partner's calls and messages, spending lots of time apart, and abandoning your partner while travelling together.",
+        "sources": [
+         "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained"
+        ],
+        "main": true
+       }
+      ],
+      "description": "GTA 6 quietly locks Jason and Lucia's relationship once you beat the story: load the postgame save and a padlock appears on their status, so it can't drop in free roam. Before that, ignoring calls and time apart lower it.\nSources: TheGamer (via Reddit u/THUNDERZVO1CE), GTABase.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonAndLucia",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "E7-send-first",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "THE LOVE METER",
+        "CAN LOCK FOR GOOD?",
+        "HERE'S HOW"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_07899",
+        "f": 0.5,
+        "x": 0.62
+       }
+      }
+     },
+     "publish_at": "2026-12-02T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
    "topic": "gta6-trailer-songs",
    "fresh": true,
    "nonce": "gta-reserve-gta6-trailer-songs",

@@ -2971,6 +2971,269 @@ S["gta6-skunk-ape"] = dict(
     hashtags=["#GTA6", "#GTAVI", "#Bigfoot"],
 )
 
+# ---- 1 Dec 2026 batch (written 30 Nov; first long-form cuts: lucia-files-3 + lucia-fear from "Who Is Lucia?") ----
+S["gta6-lucia-files-3"] = dict(
+    title="GTA 6 Lucia Files #3: why Lucia went to prison",
+    thumb_text="LUCIA FILES #3",
+    hook_card="LUCIA FILES #3",
+    cover_lines=["LUCIA FILES #3", "WHY WAS LUCIA", "IN PRISON?"],
+    cover_frame={"image": "img1", "zone": "lower"},   # Lucia_Caminos_05 (beat 1): Lucia in prison orange, face lit and high (30 Nov preview)
+    experiment="E8-lucia-files+cut",
+    beats=[
+        ("Lucia Files, number three: GTA 6 starts with Lucia locked up. So what did she do?",
+         "OFFICIAL:vi_Lucia_Caminos_05", None, "curious"),
+        ("The game opens with her prison prologue, in the Leonida Penitentiary.", "CLIP:trailer_2_00498",
+         "LEONIDA PENITENTIARY", None),
+        ("Rockstar keeps the reason short. Fighting for her family landed her there.", "CLIP:trailer_1_00065",
+         "FOR HER FAMILY", "serious"),
+        ("And it fits: her father taught her to fight as soon as she could walk.",
+         "CLIP:extended_look_10387", None, None),
+        ("So how did she get out? Rockstar's answer is two words: sheer luck.", "OFFICIAL:vi_Lucia_Caminos_08",
+         "SHEER LUCK", None),
+        ("Outside, Jason gets his house ready for her: groceries, repairs, flowers.", "CLIP:trailer_2_00188",
+         "JASON PREPS THE HOUSE", None),
+        ("Then he waits for her call, and picks her up from prison himself.", "OFFICIAL:vi_Jason_Duval_02", None, None),
+        ("And her promise to herself? Only smart moves from here.", "OFFICIAL:vi_Lucia_Caminos_03",
+         "ONLY SMART MOVES", "amused"),
+        ("But Rockstar's own footage shows her robbing a store in a red bandana.", "CLIP:extended_look_07171", None,
+         None),
+        ("Her whole story is in our long video on the channel, Who Is Lucia?", "OFFICIAL:vi_Jason_and_Lucia_03",
+         None, None),
+        ("So is Lucia fighting for her family, or is that just a good excuse? Pick a side.",
+         "OFFICIAL:vi_Lucia_Caminos_09", None, None),
+    ],
+    facts=[
+        {"claim": "Rockstar's character descriptions (via GTA BOOM): 'Lucia's father taught her to fight as soon as "
+                  "she could walk.' She was incarcerated at the Leonida Penitentiary for a crime connected to "
+                  "'fighting for her family'; Rockstar describes her release as 'sheer luck'; her line: 'only smart "
+                  "moves from here'. In the trailers she robs a convenience store in a red bandana mask.",
+         "sources": ["https://www.gtaboom.com/everything-confirmed-about-jason-and-lucia-in-gta-6-cc2c"], "main": True},
+        {"claim": "Notebookcheck (25 Nov 2026): the game opens with 'Lucia's prison prologue'.",
+         "sources": ["https://www.notebookcheck.net/GTA-6-PC-ports-reach-gameplay-despite-Take-Two-s-GitHub-DMCA.1459752.0.html"],
+         "main": True},
+        {"claim": "IBTimes UK (Seneca Cabrera, 23 Nov 2026): optional tasks in the opening chapter while Jason prepares "
+                  "for Lucia's return from prison include flowers, groceries and repairs (steps, roof, railing, a "
+                  "wall); once the errands are done, Jason waits for Lucia's call before collecting her from prison.",
+         "sources": ["https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967"], "main": True},
+        {"claim": "Our long video 'Who Is Lucia? The Full Story of GTA 6's Real Main Character' (public 29 Nov 2026) "
+                  "tells the full story.",
+         "sources": ["https://youtu.be/ozF6h3E9sKA"], "main": False},
+    ],
+    description="The Lucia Files #3: GTA 6 opens with Lucia's prison prologue. Rockstar's bio says fighting for her "
+                "family put her in the Leonida Penitentiary and sheer luck got her out - now it's only smart moves. "
+                "Jason gets the house ready and picks her up himself. Full story: our long video Who Is Lucia? "
+                "(https://youtu.be/ozF6h3E9sKA)\nSources: Rockstar Games character text via GTA BOOM, Notebookcheck, "
+                "IBTimes UK.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTAVI"],
+)
+
+S["gta6-lucia-fear"] = dict(
+    title="GTA 6: Lucia's actress named her biggest fear",
+    thumb_text="LUCIA'S BIGGEST FEAR",
+    hook_card="HER BIGGEST FEAR",
+    cover_lines=["LUCIA'S ACTRESS", "FEARED ONE ROLE.", "WHICH ONE?"],
+    cover_frame={"shot": "trailer_2_00882", "f": 0.5, "x": 0.39},   # Lucia in the kitchen (faces list; last cover 23 Nov; Lucia_14 previewed 30 Nov: hair hides her face)
+    open="motion",
+    experiment="E7-send-first+cut",
+    beats=[
+        ("Lucia's actress once said her biggest fear was playing a woman who needs to be saved by a man.",
+         "CLIP:extended_look_10196", None, "curious"),
+        ("That's Manni L. Perez, back in 2018.", "CLIP:extended_look_10132",
+         "MANNI L. PEREZ, 2018", None),
+        ("Now Lucia: her father taught her to fight as soon as she could walk.", "CLIP:extended_look_10387",
+         None, None),
+        ("And Perez trains in Muay Thai, jiu-jitsu and MMA.",
+         "OFFICIAL:vi_Lucia_Caminos_03", "MUAY THAI, BJJ, MMA", None),
+        ("But it's Jason who picks her up from prison.",
+         "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+        ("Her full story is on our channel: Who Is Lucia?", "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
+        ("So does Lucia need Jason, or does Jason need Lucia? Pick a side, and send this to someone who'll argue.",
+         "OFFICIAL:vi_Jason_and_Lucia_07", None, None),
+    ],
+    facts=[
+        {"claim": "Yahoo (19 Nov 2026): Lucia's voice actor is Manni Perez; in a 2018 Paz Magazine interview she said "
+                  "'my biggest fear is to play a woman that needs to be saved by a man'.",
+         "sources": ["https://www.yahoo.com/entertainment/celebrity/article/the-gta-6-voice-actor-for-lucia-has-finally-been-revealed-what-to-know-about-manni-perez-161144388.html"],
+         "main": True},
+        {"claim": "LADbible (19 Nov 2026): Lucia is played by Manni L Perez, who trains Muay Thai, Brazilian jiu-jitsu "
+                  "and MMA.",
+         "sources": ["https://www.ladbible.com/entertainment/gaming/gta-6-jason-lucia-manni-perez-dylan-rourke-484374-20261119"],
+         "main": True},
+        {"claim": "Rockstar's character text (via GTA BOOM): 'Lucia's father taught her to fight as soon as she could "
+                  "walk.' IBTimes UK (23 Nov 2026): Jason waits for Lucia's call before collecting her from prison. "
+                  "Rob Nelson (Rockstar North) to IGN: Rockstar built the game on two characters in a relationship.",
+         "sources": ["https://www.gtaboom.com/everything-confirmed-about-jason-and-lucia-in-gta-6-cc2c",
+                     "https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967",
+                     "https://www.dexerto.com/gta/gta-6-almost-had-four-playable-characters-instead-of-just-jason-and-lucia-3403255/"],
+         "main": True},
+        {"claim": "Our long video 'Who Is Lucia?' (public 29 Nov 2026).", "sources": ["https://youtu.be/ozF6h3E9sKA"],
+         "main": False},
+    ],
+    description="In 2018, Manni L. Perez - now the voice and face of Lucia - said her biggest fear was playing a woman "
+                "who needs to be saved by a man. She trains Muay Thai, BJJ and MMA, and Rockstar's Lucia was taught to "
+                "fight as soon as she could walk. Full story: our long video Who Is Lucia? "
+                "(https://youtu.be/ozF6h3E9sKA)\nSources: Yahoo (Paz Magazine 2018 quote), LADbible, GTA BOOM, "
+                "IBTimes UK, Dexerto.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#ManniPerez"],
+)
+
+S["gta6-ufo-trophy"] = dict(
+    title="GTA 6 has a UFO that abducts you. Here's where",
+    thumb_text="UFO IN GTA 6",
+    hook_card="A REAL UFO?",
+    cover_lines=["A UFO TAKES YOU", "FOR THREE DAYS?", "HERE'S WHERE"],
+    cover_frame={"shot": "trailer_2_00976", "f": 0.2, "x": 0.46},   # Jason close-up in a car (30 Nov preview: face clear; last cover 24 Nov)
+    experiment="R9-older-gta",
+    beats=[
+        ("GTA 5 players chased a UFO mystery for almost twelve years. GTA 6 just lets a UFO take you.",
+         "OFFICIAL:vi_Jason_Duval_02", None, "curious"),
+        ("GTA 5's Mount Chiliad mural showed a UFO, an egg and a jetpack.", "OFFICIAL:v_3360902d78",
+         "GTA 5: MOUNT CHILIAD", None),
+        ("In GTA 6, the UFO is out in Kelly County, near the Starlet Motel, east of Port Gellhorn.",
+         "OFFICIAL:vi_Port_Gellhorn_01", "1. NEAR STARLET MOTEL", None),
+        ("Drive out there after two in the morning, once Chapter 1 is done.", "OFFICIAL:vi_Jason_and_Lucia_06",
+         "2. AFTER 2 AM", None),
+        ("Look for a parked car by the road, with flashing lights, open doors and clothes on the ground.",
+         "OFFICIAL:vi_Port_Gellhorn_04", "3. FIND THE CAR", None),
+        ("Follow the trail into the woods, toward a bright light.", "OFFICIAL:vi_Grassrivers_08", None, None),
+        ("There's a UFO, pulling a woman up into its beam.", "CLIP:launch_trailer_00685", None, "surprised"),
+        ("Help her, and she asks you to bring back her car.", "OFFICIAL:vi_Lucia_Caminos_14", None, None),
+        ("But on the way, the UFO comes back and takes you instead.", "CLIP:trailer_1_00300", None, None),
+        ("That unlocks a secret trophy, The Truth Is Out There.", "OFFICIAL:vi_Jason_and_Lucia_20",
+         "TRUTH IS OUT THERE", None),
+        ("And when you wake up as Jason, Lucia calls, asking where you've been for three whole days.",
+         "OFFICIAL:vi_Lucia_Caminos_10", "3 DAYS GONE", "amused"),
+        ("GTA 5's mural or GTA 6's abduction: which UFO secret is better? Pick a side.",
+         "OFFICIAL:vi_Jason_and_Lucia_01", None, None),
+    ],
+    facts=[
+        {"claim": "Beebom (Bipradeep Biswas, 19 Nov 2026): the UFO is in Kelly County, east of Port Gellhorn in a rural "
+                  "area, near the Starlet Motel safehouse; at night, at 2:00 AM in-game; Chapter 2 must be unlocked; a "
+                  "parked car with flashing lights and open doors, scattered clothes, a beam of light from the UFO; help "
+                  "the stranger, who asks you to retrieve their vehicle; completing it earns The Truth Is Out There "
+                  "(bronze trophy); heading back to the car, 'the UFO comes back and abducts you instead'; you wake up "
+                  "as Jason and Lucia calls asking where you have been 'for three whole days'.",
+         "sources": ["https://beebom.com/gta-6-ufo-location-trophy-guide/"], "main": True},
+        {"claim": "GamesFuze (Haider Hassan, 19 Nov 2026, updated 25 Nov): complete Chapter 1; after 2 AM in-game; "
+                  "rural road in Kelly County near the Starlet Motel outside Port Gellhorn; a parked car with flashing "
+                  "lights, doors open, trunk open, clothes scattered; follow the trail into the woods toward a bright "
+                  "blue light; a UFO with a woman being pulled into it; agree to help, return to the car; the UFO "
+                  "abducts your character and the trophy unlocks; you wake with several in-game days passed; the spawn "
+                  "has a random element.",
+         "sources": ["https://gamesfuze.com/guides/gta-6-ufo-event-location-the-truth-is-out-there-trophy/"],
+         "main": True},
+        {"claim": "GamesRadar+ (Catherine Lewis, 14 Aug 2025): GTA 5's Mount Chiliad mystery - a mural whose three main "
+                  "symbols are a UFO, an egg and a jetpack - was chased by players for almost 12 years.",
+         "sources": ["https://www.gamesradar.com/games/grand-theft-auto/gta-5-sleuths-finally-work-out-the-infamous-mount-chiliad-mystery-after-12-years-in-the-most-anticlimatic-way-possible-right-before-gta-6-likely-gives-them-another-mystery-to-solve"],
+         "main": True},
+    ],
+    description="GTA 6's UFO: after Chapter 1, drive to Kelly County near the Starlet Motel (east of Port Gellhorn) "
+                "after 2 AM. Find the parked car with flashing lights, follow the trail to the light, help the woman - "
+                "and the UFO takes you instead. Trophy: The Truth Is Out There. The spawn can be random: if the car "
+                "isn't there, come back later.\nSources: Beebom, GamesFuze, GamesRadar+ (GTA 5's Mount Chiliad).",
+    hashtags=["#GTA6", "#GTAVI", "#UFO"],
+)
+
+S["gta6-hell-mission"] = dict(
+    title="GTA 6 lets you fight Satan. Here's how to find him",
+    thumb_text="FIGHT SATAN",
+    hook_card="FIGHT SATAN?",
+    cover_lines=["FIGHT SATAN", "IN LEONIDA?", "THE SECRET MISSION"],
+    cover_frame={"image": "img9", "zone": "lower"},   # Lucia_Caminos_03 (beat 9): Lucia in a leather jacket, face lit at the top (30 Nov preview)
+    beats=[
+        ("GTA 6 has a secret mission where you fight Satan himself.", "OFFICIAL:vi_Jason_Duval_10",
+         None, "curious"),
+        ("It starts in northern Port Gellhorn, in Kelly County, at a house with an open garage.",
+         "OFFICIAL:vi_Port_Gellhorn_06", "1. NORTH PORT GELLHORN", None),
+        ("Go at night. If the garage is closed, come back later.", "OFFICIAL:vi_Port_Gellhorn_04",
+         None, None),
+        ("Two metalheads hang out there, and one of them is called Beelzebub.", "OFFICIAL:vi_Port_Gellhorn_02",
+         "MEET BEELZEBUB", "amused"),
+        ("Ask if they're having fun, answer that it's good, and a van pulls up.", "OFFICIAL:vi_Port_Gellhorn_03",
+         "2. \"IT'S GOOD\"", None),
+        ("Climb in the back. It drives you to a camp of Satanists around a fire.", "OFFICIAL:vi_Port_Gellhorn_05",
+         None, None),
+        ("Stare into the flames, and you're sent to Hell.", "CLIP:trailer_2_01113", "3. STARE INTO THE FIRE",
+         "serious"),
+        ("Satan can't be hurt while his health bar is black. Shoot the exploding minions, then hit him when it turns "
+         "red.", "OFFICIAL:vi_Lucia_Caminos_11", "BLACK BAR = NO DAMAGE", None),
+        ("Win, and you get a shotgun by his throne, a Circles of Hell top, and reportedly a tattoo.",
+         "OFFICIAL:vi_Lucia_Caminos_03", None, None),
+        ("Walkthroughs also list a permanent health upgrade, but the exact boost isn't verified.",
+         "OFFICIAL:vi_Jason_Duval_15", "+ MAX HEALTH?", None),
+        ("You need Port Gellhorn open, from Chapter 2. You don't have to finish the story.",
+         "OFFICIAL:vi_Jason_and_Lucia_07", None, None),
+        ("Genius secret, or a step too far for Rockstar? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_05",
+         None, None),
+    ],
+    facts=[
+        {"claim": "GamingBible (Richard Breslin, 23 Nov 2026), 'GTA 6's secret Hell mission...', as highlighted by The "
+                  "GTA 6 Bulletin: northern Port Gellhorn (Kelly County), a house with an open garage, the 'Circles of "
+                  "Hell House'; appears only at night (if the garage is closed, return later); speak to two metalheads, "
+                  "Beelzebub and another; select 'Having Fun?', then 'It's Good'; a van arrives; climb into the back "
+                  "to a campsite of Satanists around a fire; hold L2/LT to stare into the flames to be transported to "
+                  "Hell; Satan's health bar is invulnerable when black - shoot the exploding minions to make him "
+                  "vulnerable, attack when it turns red; rewards: the 'Hellspawn Comshot 12' shotgun beside the "
+                  "throne, the 'Circles of Hell' top, an exclusive tattoo design that 'can reportedly be accessed', and "
+                  "a permanent maximum health upgrade 'listed as a reward in several walkthroughs, although the exact "
+                  "increase hasn't been independently verified'; earliest at Chapter 2 'Paradise Lost' when Port "
+                  "Gellhorn opens; finishing the main story is not required.",
+         "sources": ["https://www.gamingbible.com/news/gta-6-secret-hell-mission-satan-location-rewards-623661-20261123"],
+         "main": True},
+    ],
+    description="GTA 6's secret Hell mission: at night in northern Port Gellhorn (Kelly County), find the house with "
+                "the open garage, talk to Beelzebub and his friend ('Having Fun?' -> 'It's Good'), ride the van to the "
+                "campfire and stare into the flames. Satan only takes damage when his bar is red. Rewards include a "
+                "shotgun and a Circles of Hell top; a max-health upgrade is listed by walkthroughs but not verified. "
+                "From Chapter 2.\nSources: GamingBible (via The GTA 6 Bulletin).",
+    hashtags=["#GTA6", "#GTAVI", "#GTA6Secrets"],
+)
+
+S["gta6-love-lock"] = dict(
+    title="GTA 6 can lock Jason and Lucia's love meter. Here's how",
+    thumb_text="LOVE METER LOCK",
+    hook_card="LOCKED LOVE",
+    cover_lines=["THE LOVE METER", "CAN LOCK FOR GOOD?", "HERE'S HOW"],
+    cover_frame={"shot": "extended_look_07899", "f": 0.5, "x": 0.62},   # Lucia in a car (faces list, checked 21 Nov; last cover 24 Nov)
+    open="motion",
+    experiment="E7-send-first",
+    beats=[
+        ("GTA 6 hides a feature that stops Jason and Lucia's love meter dropping.",
+         "CLIP:extended_look_07899", None, "curious"),
+        ("Normally it falls if you ignore their calls, or spend too long apart.", "OFFICIAL:vi_Jason_and_Lucia_20",
+         None, None),
+        ("But beat the story, and load your postgame save.", "OFFICIAL:vi_Jason_and_Lucia_06", "1. BEAT THE STORY",
+         None),
+        ("A padlock appears on their relationship status. It's locked.", "OFFICIAL:vi_Jason_and_Lucia_14",
+         "2. LOOK FOR THE PADLOCK", None),
+        ("Now it won't go down, so you can roam as either one with no date nights.",
+         "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+        ("The game never tells you. A Redditor spotted it.",
+         "OFFICIAL:vi_Jason_Duval_02", None, "amused"),
+        ("Locked love: a cheat code, or a killjoy? Pick a side, and send this to your gaming partner.",
+         "OFFICIAL:vi_Jason_and_Lucia_13", None, None),
+    ],
+    facts=[
+        {"claim": "TheGamer (George Foster, 29 Nov 2026), 'GTA 6 Locks In Jason And Lucia's Relationship Status After A "
+                  "Certain Point', as pointed out by Redditor THUNDERZVO1CE on the GTA subreddit: after beating the "
+                  "story and loading a pre-finale, postgame save, the relationship status is locked, shown by a padlock "
+                  "on the status screen; in free roam it no longer declines, so you can play as either character "
+                  "without romance upkeep; the game never tells you; the author's 100 hours of play, many after the "
+                  "story: 'I had no idea this was a thing.'",
+         "sources": ["https://www.thegamer.com/gta-6-jason-lucia-relationship-status-lock-postgame-mechanic/"],
+         "main": True},
+        {"claim": "GTABase relationship guide (updated 24 Nov 2026): the relationship is lowered by ignoring your "
+                  "partner's calls and messages, spending lots of time apart, and abandoning your partner while "
+                  "travelling together.",
+         "sources": ["https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained"],
+         "main": True},
+    ],
+    description="GTA 6 quietly locks Jason and Lucia's relationship once you beat the story: load the postgame save "
+                "and a padlock appears on their status, so it can't drop in free roam. Before that, ignoring calls "
+                "and time apart lower it.\nSources: TheGamer (via Reddit u/THUNDERZVO1CE), GTABase.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#GTAVI"],
+)
+
 S["gta6-trailer-songs"] = dict(
     title="GTA 6's trailers brought two old songs back to life",
     thumb_text="TWO OLD SONGS",
