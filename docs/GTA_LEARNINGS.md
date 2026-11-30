@@ -283,6 +283,24 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   place, object or myth found in GTA 6), shown with official GTA 5 images when GTA 5 is named (+18 % IG views, n=4 vs
   3; the best send rate since 21 Nov). Not a recap of the old game: one thing in GTA 6, told as a story.
 
+- R10 BOLD MODE (owner, 30 Nov 2026: "growth is the ONLY priority ... I would rather test 10 bold ideas than settle
+  for one safe, mediocre idea"). Replaces the "at most 2 experiments" rule for Shorts:
+  - Every one of the 5 daily Shorts is a test of a bold format from this list (rotate; never 2 of one format a day
+    unless it is a proven winner): 1 hot take / ranking ("Jason is GTA's worst hero? The case"), 2 "you're playing
+    GTA 6 wrong" mistakes, 3 jaw-drop secrets (UFOs, Satan, cut content), 4 couple drama / debate, 5 the real crime
+    or real place behind a mission, 6 Rockstar vs fans controversy (real quotes), 7 a number that breaks brains next
+    to something everyone knows, 8 myth test with a verdict, 9 series cliffhanger (Lucia Files: ends on the next
+    part's question), 10 POV storytelling ("POV: you're Lucia on day one").
+  - Kill / double down at 3 runs per format: a format whose 3 runs are all below the day's median on sends+saves
+    per 1,000 reached AND YouTube views is dropped for a week; a format with a breakout (IG reach >= 3,000 or YouTube
+    >= 5,000) or >= 3x median sends gets 2 slots the next day.
+  - Titles: shout. 1-2 power words in CAPS, a curiosity gap, under 60 characters, "GTA 6" somewhere (not
+    necessarily first). Every promise is paid off in the video and true: false or misleading titles get videos
+    pulled and the channel struck, which ends growth.
+  - Covers: 3 lines; line 2 is the payoff word (rendered in the loud yellow block); a big, lit face or the wildest
+    thing in the video (UFO, explosion, prison). No nudity or sexual topics: Instagram stopped recommending Lucia
+    Files #1 (strip club topic) - reach 2 people vs ~1,200 for every other Reel.
+
 ## Experiments log
 <!-- 30 Nov: E7 + E8 running, no new experiment (max 2). E7 not judged (n=2 vs 2 with numbers; judge 2 Dec at n=6). E8: #1 got no Instagram reach (F37); #2 today, #3 tomorrow. 1 Dec batch: E7 test = lucia-fear (14:00), love-lock (02:00); E7 control = lucia-files-3, ufo-trophy, hell-mission; E8 = lucia-files-3 (12:00). -->
 <!-- 29 Nov: E5 ADOPTED (R9), E6 DROPPED. E7 + E8 running (first videos publish today; the first E7 video failed at the script stage - 7 beats, below the 8-beat minimum - fixed and remade). 30 Nov batch: E7 test = sheriff-truck (17:00), love-meter (20:00); E7 control = lucia-files-2, michael-boat, skunk-ape; E8 = lucia-files-2 (Lucia Files #2, 12:00). -->

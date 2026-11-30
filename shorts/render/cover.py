@@ -140,6 +140,9 @@ def _crop_bars(im: Image.Image) -> Image.Image:
 
 def render(picture: Path, lines: list[str], out: Path, zone: str | None = None, badge: str | None = None) -> Path:
     base = _fill(Image.open(picture))
+    # owner, 30 Nov 2026 ("pure growth", bold thumbnails that stop the scroll): punchier picture
+    from PIL import ImageEnhance as _E
+    base = _E.Brightness(_E.Contrast(_E.Color(base.convert("RGB")).enhance(1.3)).enhance(1.15)).enhance(1.05)
     from . import logo as _logo
     real = _logo.has_logo(badge)
     zones = ZONES_LOGO if real else ZONES_BADGE if badge else ZONES
@@ -183,7 +186,8 @@ def render(picture: Path, lines: list[str], out: Path, zone: str | None = None, 
     base = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), base, shadow.filter(ImageFilter.GaussianBlur(14)))
     d = ImageDraw.Draw(base)
     for (t, f, tw, th, ox, oy, i), (x, yb, bw, bh) in zip(blocks, rects):
-        bg, fg = (ULTRA, WHITE) if i == 0 else (BLUSH, ULTRA)
+        # the key line in a loud yellow block (owner, 30 Nov 2026: stop the scroll); brand colours for the rest
+        bg, fg = (ULTRA, WHITE) if i == 0 else ((255, 222, 40), (10, 10, 10)) if i == 1 else (BLUSH, ULTRA)
         d.rounded_rectangle((x, yb, x + bw, yb + bh), radius=radius, fill=bg)
         d.text((x + pad_x - ox, yb + pad_y - oy), t, font=f, fill=fg)
     base.save(out, "JPEG", quality=90, optimize=True)

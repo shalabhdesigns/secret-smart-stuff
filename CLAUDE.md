@@ -91,6 +91,11 @@
   chapters + sources in the description and the thumbnail. Voice per chapter is cached. Video 1 "Who Is Lucia?"
   (8:10) public 29 Nov 15:30 UTC (https://youtu.be/ozF6h3E9sKA). Pilot: 1 a week; the owner has no console, so
   trailers only until a gameplay source exists. Mark speaks ~170 words a minute: 1,700-2,300 words for 10-14 min.
+- **Pure growth / bold mode** (owner, 30 Nov 2026: "growth is the ONLY priority ... NO PLAYING SAFE"): rule R10 in
+  docs/GTA_LEARNINGS.md - every daily Short tests a bold format, shouting titles, loud covers (yellow payoff line),
+  kill losers fast, double down on winners; long videos 2 a week (Wed + Sat 21:00 IST). Limits that stay, because
+  breaking them kills reach or the channel: true claims only, no nudity/sexual topics (Instagram suppression), no
+  exploits, never pass the channel off as Rockstar's.
 - **Daily cost check** (owner, 18 Nov 2026: "each day check how much we are spending on each video and find ways to
   further reduce it ... bring it down to bare minimum"). Every day run `scripts/cost_report.py` on the state db, report
   cost per video and the waste (spend on videos not published), find the biggest remaining cost and cut it.

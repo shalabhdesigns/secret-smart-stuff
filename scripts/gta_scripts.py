@@ -2973,10 +2973,10 @@ S["gta6-skunk-ape"] = dict(
 
 # ---- 1 Dec 2026 batch (written 30 Nov; first long-form cuts: lucia-files-3 + lucia-fear from "Who Is Lucia?") ----
 S["gta6-lucia-files-3"] = dict(
-    title="GTA 6 Lucia Files #3: why Lucia went to prison",
+    title="GTA 6 Starts With Lucia in PRISON. Here's What She Did",
     thumb_text="LUCIA FILES #3",
     hook_card="LUCIA FILES #3",
-    cover_lines=["LUCIA FILES #3", "WHY WAS LUCIA", "IN PRISON?"],
+    cover_lines=["LOCKED UP", "ON DAY ONE.", "WHAT DID SHE DO?"],
     cover_frame={"image": "img1", "zone": "lower"},   # Lucia_Caminos_05 (beat 1): Lucia in prison orange, face lit and high (30 Nov preview)
     experiment="E8-lucia-files+cut",
     beats=[
@@ -3028,10 +3028,10 @@ S["gta6-lucia-files-3"] = dict(
 )
 
 S["gta6-lucia-fear"] = dict(
-    title="GTA 6: Lucia's actress named her biggest fear",
+    title="Lucia's Actress Had ONE Fear. GTA 6 Flipped It",
     thumb_text="LUCIA'S BIGGEST FEAR",
     hook_card="HER BIGGEST FEAR",
-    cover_lines=["LUCIA'S ACTRESS", "FEARED ONE ROLE.", "WHICH ONE?"],
+    cover_lines=["HER ONE FEAR", "AS AN ACTRESS?", "GTA 6 FLIPPED IT"],
     cover_frame={"shot": "trailer_2_00882", "f": 0.5, "x": 0.39},   # Lucia in the kitchen (faces list; last cover 23 Nov; Lucia_14 previewed 30 Nov: hair hides her face)
     open="motion",
     experiment="E7-send-first+cut",
@@ -3078,10 +3078,10 @@ S["gta6-lucia-fear"] = dict(
 )
 
 S["gta6-ufo-trophy"] = dict(
-    title="GTA 6 has a UFO that abducts you. Here's where",
+    title="A UFO ABDUCTS You in GTA 6 for 3 Days. Here's Where",
     thumb_text="UFO IN GTA 6",
     hook_card="A REAL UFO?",
-    cover_lines=["A UFO TAKES YOU", "FOR THREE DAYS?", "HERE'S WHERE"],
+    cover_lines=["ABDUCTED", "FOR 3 DAYS", "BY A UFO?!"],
     cover_frame={"shot": "trailer_2_00976", "f": 0.2, "x": 0.46},   # Jason close-up in a car (30 Nov preview: face clear; last cover 24 Nov)
     experiment="R9-older-gta",
     beats=[
@@ -3135,10 +3135,10 @@ S["gta6-ufo-trophy"] = dict(
 )
 
 S["gta6-hell-mission"] = dict(
-    title="GTA 6 lets you fight Satan. Here's how to find him",
+    title="You Can FIGHT SATAN in GTA 6. Here's the Secret Mission",
     thumb_text="FIGHT SATAN",
     hook_card="FIGHT SATAN?",
-    cover_lines=["FIGHT SATAN", "IN LEONIDA?", "THE SECRET MISSION"],
+    cover_lines=["YOU CAN FIGHT", "SATAN IN GTA 6?!", "SECRET MISSION"],
     cover_frame={"image": "img9", "zone": "lower"},   # Lucia_Caminos_03 (beat 9): Lucia in a leather jacket, face lit at the top (30 Nov preview)
     beats=[
         ("GTA 6 has a secret mission where you fight Satan himself.", "OFFICIAL:vi_Jason_Duval_10",
@@ -3190,10 +3190,10 @@ S["gta6-hell-mission"] = dict(
 )
 
 S["gta6-love-lock"] = dict(
-    title="GTA 6 can lock Jason and Lucia's love meter. Here's how",
+    title="The Hidden GTA 6 Trick That Stops Lucia Falling Out of Love",
     thumb_text="LOVE METER LOCK",
     hook_card="LOCKED LOVE",
-    cover_lines=["THE LOVE METER", "CAN LOCK FOR GOOD?", "HERE'S HOW"],
+    cover_lines=["LOCK LUCIA'S", "LOVE FOR GOOD", "(HIDDEN TRICK)"],
     cover_frame={"shot": "extended_look_07899", "f": 0.5, "x": 0.62},   # Lucia in a car (faces list, checked 21 Nov; last cover 24 Nov)
     open="motion",
     experiment="E7-send-first",
