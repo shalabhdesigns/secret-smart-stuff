@@ -2733,7 +2733,7 @@ S["gta6-lucia-files-2"] = dict(
     thumb_text="LUCIA FILES #2",
     hook_card="LUCIA FILES #2",
     cover_lines=["LUCIA FILES #2", "A LUCIA SCENE YOU", "CAN MISS FOREVER?"],
-    cover_frame={"shot": "trailer_1_00065", "f": 0.5, "x": 0.33},   # Lucia at a barred window (faces list; last cover 23 Nov)
+    cover_frame={"image": "img1", "zone": "lower"},   # 30 Nov fix: Lucia_Caminos_09 (beat 1, bright, face high); 00065 at f 0.5 was a dark backlit profile
     experiment="E8-lucia-files",
     beats=[
         ("Lucia Files, number two: a Lucia moment you can miss forever.", "OFFICIAL:vi_Lucia_Caminos_09", None,
@@ -2756,7 +2756,7 @@ S["gta6-lucia-files-2"] = dict(
         ("Whether this one counts for the trophy isn't confirmed yet. So just do it.",
          "OFFICIAL:vi_Lucia_Caminos_02", None, None),
         ("Calm Lucia on the balcony, or Lucia with a bandana robbing a store: which is the real Lucia? Pick a side.",
-         "OFFICIAL:vi_Jason_and_Lucia_15", None, None),
+         "CLIP:extended_look_07171", None, None),   # 30 Nov fix: _15 is an "avoid" still and showed masked Jason
     ],
     facts=[
         {"claim": "GameRiv (Ali Ahmed Akib, 18 Nov 2026), 'GTA 6: Don't Miss This Secret Lucia Activity in Chapter 1': "
@@ -2845,7 +2845,7 @@ S["gta6-sheriff-truck"] = dict(
     experiment="E7-send-first",
     beats=[
         ("You can own a sheriff's truck in GTA 6, sirens and all.", "CLIP:extended_look_10132", None, "excited"),
-        ("In Mariana County, a construction Bison sometimes spawns as a Sheriff version.", "CLIP:trailer_2_01188",
+        ("In Mariana County, a construction Bison sometimes spawns as a Sheriff version.", "CLIP:trailer_2_00136",
          "SHERIFF BISON", None),
         ("The game counts it as a normal truck, so register it at a vehicle shop.", "CLIP:extended_look_09432",
          "1. REGISTER IT", None),
@@ -2854,7 +2854,7 @@ S["gta6-sheriff-truck"] = dict(
         ("It keeps its livery and working sirens.", "CLIP:trailer_2_00452", "SIRENS WORK", None),
         ("The catch: never respray it. That look is gone for good.", "OFFICIAL:vi_Jason_Duval_07", "NEVER RESPRAY",
          "serious"),
-        ("And traffic won't pull over for you.", "CLIP:extended_look_04835", None, None),
+        ("And traffic won't pull over for you.", "CLIP:trailer_2_00346", None, None),   # 30 Nov fix: 04835 = a man at a garage
         ("Sheriff truck or supercar: which would you drive? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_09", None,
          None),
     ],
@@ -2940,9 +2940,9 @@ S["gta6-skunk-ape"] = dict(
         ("You find where it feeds, and claw marks on a tree.", "OFFICIAL:vi_Grassrivers_05", None, None),
         ("Then you chase it. But you can't catch Mister Mangrove.", "OFFICIAL:vi_Grassrivers_04", None, "excited"),
         ("At the edge of the woods, there's an effigy carved into a tree. Kirk thinks it's a warning to scare him off.",
-         "OFFICIAL:vi_Grassrivers_06", "AN EFFIGY", None),
+         "OFFICIAL:vi_Grassrivers_06", None, None),   # 30 Nov: the still is a hunter, not the effigy
         ("And then something charges you. Not Bigfoot. A huge wild boar.", "CLIP:extended_look_04645",
-         "A HUGE BOAR", "laughs softly"),
+         None, "laughs softly"),   # 30 Nov: the shot ends on an elk, so no "boar" label
         ("KeenGamer calls the Skunk Ape a nod to San Andreas.", "OFFICIAL:v_3360902d78", None, None),
         ("So is Mister Mangrove real, or is Kirk losing it? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_01", None,
          None),
@@ -3092,6 +3092,10 @@ def check(topic: str, s: dict) -> list[str]:
             errs.append(f"{topic}: bad shot {sid}")
         if kind == "OFFICIAL" and sid not in cat:
             errs.append(f"{topic}: bad image {sid}")
+        # 30 Nov 2026: lucia-files-2 used vi_Jason_and_Lucia_15 ("avoid: violence"; it showed masked Jason with a gun
+        # over a line about Lucia). Older published scripts use some of these, so it is a warning, not an error.
+        if kind == "OFFICIAL" and (cat.get(sid) or {}).get("avoid"):
+            print(f"  warning {topic}: image {sid} is marked avoid ({cat[sid]['avoid']})")
     words = sum(len(sc["narration"].split()) for sc in s["scenes"])
     lo, hi = (65, 95) if s.get("open") == "motion" else (95, 175)   # E7 send-first videos: 25-35 s
     if not lo <= words <= hi:

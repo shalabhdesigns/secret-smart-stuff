@@ -16942,7 +16942,7 @@
        "img9": "OFFICIAL:vi_Jason_and_Lucia_08",
        "img10": "OFFICIAL:vi_Lucia_Caminos_03",
        "img11": "OFFICIAL:vi_Lucia_Caminos_02",
-       "img12": "OFFICIAL:vi_Jason_and_Lucia_15"
+       "img12": "CLIP:extended_look_07171"
       },
       "scenes": [
        {
@@ -17161,9 +17161,8 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "trailer_1_00065",
-        "f": 0.5,
-        "x": 0.33
+        "image": "img1",
+        "zone": "lower"
        }
       }
      },
@@ -17515,12 +17514,12 @@
       "chosen_hook": 0,
       "images": {
        "img1": "CLIP:extended_look_10132",
-       "img2": "CLIP:trailer_2_01188",
+       "img2": "CLIP:trailer_2_00136",
        "img3": "CLIP:extended_look_09432",
        "img4": "OFFICIAL:vi_Jason_Duval_19",
        "img5": "CLIP:trailer_2_00452",
        "img6": "OFFICIAL:vi_Jason_Duval_07",
-       "img7": "CLIP:extended_look_04835",
+       "img7": "CLIP:trailer_2_00346",
        "img8": "OFFICIAL:vi_Jason_and_Lucia_09"
       },
       "scenes": [
@@ -18105,7 +18104,7 @@
         "focus": null,
         "motion": "drift",
         "transition": "cut",
-        "callout": "AN EFFIGY",
+        "callout": null,
         "pop": null,
         "arrow": null,
         "card_text": null,
@@ -18120,7 +18119,7 @@
         "focus": null,
         "motion": "push",
         "transition": "cut",
-        "callout": "A HUGE BOAR",
+        "callout": null,
         "pop": null,
         "arrow": null,
         "card_text": null,
