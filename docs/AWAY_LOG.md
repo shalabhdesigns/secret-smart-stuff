@@ -308,3 +308,33 @@ Results of each scheduled run while the owner is away (newest last). Simple word
     truck (one report of a Reddit find; the script says "sometimes").
 - **Still needs the owner (no action taken, not messaged):** the Anthropic API key (GitHub secret
   `ANTHROPIC_API_KEY`) has been invalid since 24 Nov. Videos still go out through my daily check and the safety net.
+
+## 30 Nov 2026 (daily run, 12:41 IST)
+- **Today's videos: all 5 checked by me and scheduled** (no automatic check since 29 Nov: no API key, owner's choice).
+  - IST: 17:30 Lucia Files #2 · 19:30 Michael's boat · 22:30 sheriff truck (E7) · 01:30 love meter (E7) ·
+    07:30 (1 Dec) Bigfoot hunter.
+  - Fixed before upload (3 remakes, voices reused, $0):
+    - Lucia Files #2: the "Lucia in a bandana" line showed masked Jason; the cover was a dark profile. Now Lucia in
+      the bandana, and a bright Lucia cover.
+    - Sheriff truck: "construction truck" showed a scuffle, "traffic" showed a man at a garage. Now a pickup and a
+      highway.
+    - Bigfoot hunter: "a huge wild boar" landed on an elk; "effigy" label sat on a hunter. Now the boar line stays on
+      the boars; wrong labels removed.
+  - First seconds of both E7 videos looked at: footage + caption from frame 1, logo at the top, no title card.
+  - Covers looked at: real logo, 3 readable lines, lit faces, no repeats.
+- **Cost:** last 24 h $0.88 ($0.61 of it is the long video's voice). Shorts $0.04-0.07 each. Real waste $0 (the
+  cost report now counts long videos and voice-reusing remakes correctly). November $126.63 of $155.
+- **Experiments:** E7 (send-first) and E8 (Lucia Files) running; judged 2 Dec. Early E7: the flowers video got 4.9
+  sends per 1,000 (normal 0.8).
+- **Learned:**
+  - F37: Instagram showed Lucia Files #1 to 2 people (others 1,000+). Likely cause: it described a strip-club job.
+    Scripts now avoid those words (the checker warns).
+  - F38: wrong shots in 3 of 5 videos, all caught and fixed. The checker now warns on "avoid" stills.
+  - R8 re-checked: holds (12:00 slot still best).
+  - Long video "Who Is Lucia?": 23 YouTube views in 14 h. Tomorrow's 2 Shorts point to it.
+- **Tomorrow (1 Dec), IST:**
+  - 17:30 GTA 6 Lucia Files #3: why Lucia went to prison (E8 + cut of the long video)
+  - 19:30 GTA 6: Lucia's actress named her biggest fear (E7 + cut of the long video)
+  - 22:30 GTA 6 has a UFO that abducts you. Here's where (R9: GTA 5's Mount Chiliad)
+  - 01:30 GTA 6 lets you fight Satan. Here's how to find him (one secret as a story)
+  - 07:30 (2 Dec) GTA 6 can lock Jason and Lucia's love meter. Here's how (E7)
