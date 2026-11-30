@@ -2941,7 +2941,7 @@ S["gta6-skunk-ape"] = dict(
         ("Then you chase it. But you can't catch Mister Mangrove.", "OFFICIAL:vi_Grassrivers_04", None, "excited"),
         ("At the edge of the woods, there's an effigy carved into a tree. Kirk thinks it's a warning to scare him off.",
          "OFFICIAL:vi_Grassrivers_06", None, None),   # 30 Nov: the still is a hunter, not the effigy
-        ("And then something charges you. Not Bigfoot. A huge wild boar.", "CLIP:extended_look_04645",
+        ("And then something charges you. Not Bigfoot. A huge wild boar.", "CLIP:extended_look_04646",
          None, "laughs softly"),   # 30 Nov: the shot ends on an elk, so no "boar" label
         ("KeenGamer calls the Skunk Ape a nod to San Andreas.", "OFFICIAL:v_3360902d78", None, None),
         ("So is Mister Mangrove real, or is Kirk losing it? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_01", None,
