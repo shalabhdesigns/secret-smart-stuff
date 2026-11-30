@@ -3359,6 +3359,11 @@ def check(topic: str, s: dict) -> list[str]:
         # over a line about Lucia). Older published scripts use some of these, so it is a warning, not an error.
         if kind == "OFFICIAL" and (cat.get(sid) or {}).get("avoid"):
             print(f"  warning {topic}: image {sid} is marked avoid ({cat[sid]['avoid']})")
+    # 30 Nov 2026 (F37): the one Reel that described a strip-club job ("bartender and dancer") got Instagram reach 2
+    import re as _rs
+    for sc in s["scenes"]:
+        if _rs.search(r"strip|stripper|dancer|pole|sex|naked|nude|lap dance|private dance", sc["narration"], _rs.I):
+            print(f"  warning {topic} {sc['id']}: suggestive word (Instagram may not recommend the Reel, F37)")
     words = sum(len(sc["narration"].split()) for sc in s["scenes"])
     lo, hi = (65, 95) if s.get("open") == "motion" else (95, 175)   # E7 send-first videos: 25-35 s
     if not lo <= words <= hi:
