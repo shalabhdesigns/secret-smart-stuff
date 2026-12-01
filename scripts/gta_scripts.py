@@ -1886,7 +1886,7 @@ S["gta6-mario-caps"] = dict(
     beats=[
         ("Players found a secret in GTA 6 that gives Jason and Lucia Mario and Luigi-style caps.",
          "CLIP:extended_look_10081", None, "excited"),
-        ("It's in the far north of Leonida, past Mount Kalaga, at some old stone ruins.", "CLIP:extended_look_06960",
+        ("It's in the far north of Leonida, past Mount Kalaga, at some old stone ruins.", "CLIP:trailer_1_00183",
          "NORTH OF MOUNT KALAGA", None),
         ("First, find a purple tarp near the ruins and interact with it.", "CLIP:extended_look_04675",
          "1. PURPLE TARP", None),
@@ -3094,7 +3094,7 @@ S["gta6-ufo-trophy"] = dict(
         ("Drive out there after two in the morning, once Chapter 1 is done.", "OFFICIAL:vi_Jason_and_Lucia_06",
          "2. AFTER 2 AM", None),
         ("Look for a parked car by the road, with flashing lights, open doors and clothes on the ground.",
-         "CLIP:extended_look_06960", "3. FIND THE CAR", None),   # 1 Dec: was Port_Gellhorn_04 (a strip-club sign; F37)
+         "OFFICIAL:vi_Ambrosia_05", "3. FIND THE CAR", None),   # 1 Dec: was Port_Gellhorn_04 (strip-club sign, F37); the uploaded v2 has extended_look_06960 (a masked gunman, mis-described; now avoid)
         ("Follow the trail into the woods, toward a bright light.", "OFFICIAL:vi_Grassrivers_08", None, None),
         ("There's a UFO, pulling a woman up into its beam.", "CLIP:launch_trailer_00685", None, "surprised"),
         ("Help her, and she asks you to bring back her car.", "OFFICIAL:vi_Lucia_Caminos_14", None, None),

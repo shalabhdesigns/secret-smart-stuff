@@ -344,7 +344,8 @@
    "clip": "extended_look",
    "start": 696.0,
    "end": 701.83,
-   "shows": "Man stands by an old dark convertible on a dusty roadside with palm trees in golden-hour backlight"
+   "shows": "Masked man aims a pistol and runs to an old dark convertible on a sunny palm-lined roadside (1 Dec render; the old 'man stands by a car' text was wrong)",
+   "avoid": "gun aimed, robbery"
   },
   "extended_look_07018": {
    "clip": "extended_look",

@@ -268,7 +268,7 @@ SPECS["old-gta-secrets"] = {
     "thumbnail": {"shot": "trailer_2_00081", "f": 0.5, "x": 0.5, "side": "left", "lines": ["GTA 5 IS", "INSIDE?!"]},
     "chapters": [
         {"title": None, "beats": [
-            ["In GTA 5, Michael loses his sailboat when his son tries to sell it, and it gets stolen.", "launch_trailer_00026", None],
+            ["In GTA 5, Michael loses his sailboat when his son tries to sell it, and it gets stolen.", "out_now_00112", None],
             ["Thirteen years later, a boat just like it is parked in Jason's yard.", "trailer_2_00081", None],
             ["And its GPS still shows the map of Los Santos.", "extended_look_10330", "LOS SANTOS GPS"],
             ["That's not even the strangest thing Rockstar hid in GTA 6.", "extended_look_10196", None],
@@ -373,7 +373,7 @@ SPECS["old-gta-secrets"] = {
             ["Red Bull reports they're discussing a secret bunker full of jetpacks, under a mountain.",
              "launch_trailer_00685", "JETPACK BUNKER"],
             ["The Chiliad mystery lives on.", "extended_look_15698", None],
-            ["Secret number twelve takes it further.", "extended_look_06960", "#12"],
+            ["Secret number twelve takes it further.", "trailer_2_00996", "#12"],
             ["Out in Kelly County, near the Starlet Motel, after two in the morning, there's a car with its doors open.",
              "trailer_2_01188", None],
             ["Follow the trail into the woods, and there's a UFO, pulling a woman into its beam.",
