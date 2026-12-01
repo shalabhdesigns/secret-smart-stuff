@@ -15135,6 +15135,893 @@
    }
   }
  },
+ "gta6-belville-house": {
+  "viable": true,
+  "title": "This GTA 6 House Was HIDDEN in San Andreas Since 2021",
+  "thumb_text": "HIDDEN SINCE 2021",
+  "hook_card": "HIDDEN IN 2021",
+  "hooks": [
+   "Rockstar hid a GTA 6 house inside a San Andreas remaster, five years early."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_03021",
+   "img2": "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01",
+   "img3": "OFFICIAL:vi_Vice_City_03",
+   "img4": "OFFICIAL:vi_Jason_Duval_09",
+   "img5": "CLIP:extended_look_07018",
+   "img6": "OFFICIAL:vi_Ambrosia_02",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_03",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_09"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Rockstar hid a GTA 6 house inside a San Andreas remaster, five years early.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "In 2021, fans spotted a photo: a house, palm trees and a UFO.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "SAN ANDREAS, 2021",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Fans guessed it was the first GTA 6 screenshot.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "THE FIRST GTA 6 PIC?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "They were right. It's in Belville, right down to the garage.",
+    "image": "img4",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "BELVILLE, LEONARD CO.",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Break in, and the man inside thinks he lives in a video game.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "His notes: people can't die, there are no children, nobody can leave.",
+    "image": "img6",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Only two people seem free. He calls them J and L.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "WHO IS J? WHO IS L?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Crazy, or the only one who sees it? Pick a side.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Dexerto (Michael Gwilliam, 19 Nov 2026): in 2021 a picture in the Lil' Probe'Inn, a UFO-themed bar in the San Andreas remaster (Definitive Edition), showed 'a suburban house with palm trees and a UFO flying overhead'; fans theorized 'that Rockstar had secretly included the first-ever GTA 6 screenshot'; the house is in Belville, Leonard County, 'almost identical to its 2021 appearance, right down to the garage'; 'players who break into the garage will discover' 'the hideout of a conspiracy theorist who has seemingly figured out that he's living inside a video game'; he names 'two individuals, known only as J and L, who appear immune to the strange limitations of his world'.",
+    "sources": [
+     "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Beebom (Ishan Adhikary, updated 23 Nov 2026), 'San Andreas Mystery House': southwest of Belville in Leonard County; break into the garage; the NPC believes 'there are no children, people cannot die, the number 6 holds special significance, and they cannot leave'; his notes ask 'Who is L? Who is J?'.",
+    "sources": [
+     "https://beebom.com/gta-6-easter-eggs/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Red Bull (Phil Briel, 24 Nov 2026): the photograph of a suburban house with two palm trees appeared in the Lil' Probe Inn in the remastered version of GTA: San Andreas; break into the garage.",
+    "sources": [
+     "https://www.redbull.com/us-en/gta-6-easter-eggs"
+    ],
+    "main": false
+   }
+  ],
+  "description": "In 2021, fans found a photo of a suburban house with palm trees and a UFO in the San Andreas remaster's Lil' Probe'Inn and guessed it was the first GTA 6 screenshot. The house is in GTA 6: Belville, Leonard County. Break into the garage to meet a man who thinks he lives in a video game - and only 'J' and 'L' are free.\nSources: Dexerto, Beebom, Red Bull.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#SanAndreas"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-jaw-drop-secret",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "HIDDEN IN",
+    "SAN ANDREAS",
+    "5 YEARS EARLY?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "extended_look_10132",
+    "f": 0.5,
+    "x": 0.4
+   }
+  }
+ },
+ "gta6-vice-portal": {
+  "viable": true,
+  "title": "GTA 6 Has a SECRET Portal Back to 2002 Vice City",
+  "thumb_text": "PORTAL TO 2002",
+  "hook_card": "BACK TO 2002",
+  "hooks": [
+   "GTA 6 hides a portal back to the 2002 Vice City."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_10132",
+   "img2": "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02",
+   "img3": "OFFICIAL:vi_Ambrosia_04",
+   "img4": "OFFICIAL:vi_Vice_City_08",
+   "img5": "OFFICIAL:vi_Ambrosia_02",
+   "img6": "OFFICIAL:vi_Vice_City_17",
+   "img7": "OFFICIAL:vi_Vice_City_24",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_09"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "GTA 6 hides a portal back to the 2002 Vice City.",
+    "image": "img1",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "It starts at a Key Lento radio tower, where a TV flashes the Malibu Club logo.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "1. BADGER RADIO TOWER",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Then you hit twelve power substations across Leonida.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "2. 12 SUBSTATIONS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "Their clues spell an old Vice City cheat: life is passing me by.",
+    "image": "img4",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "LIFEISPASSINGMEBY",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "A text sends you to Reactor 2 at Turtle Head, at night.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "3. REACTOR 2, 7PM-6AM",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "A purple portal opens into the old Malibu Club, with Kent Paul inside.",
+    "image": "img6",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Come back, and you get Tommy Vercetti's shirt.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "TOMMY'S SHIRT",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Best easter egg ever, or too much work for a shirt? Pick a side.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "VICE (Brent Koepp, 23 Nov 2026): 'the secret quest starts at the Badger R&D Radio Tower in Key Lento'; flipping a switch and pressing a button 'makes the Malibu Club logo flash on a TV'; 'the puzzle sends players to 12 LPL substations scattered across Leonida'; the clues spell 'LIFE IS PASSING ME BY', 'a cheat code from the original GTA: Vice City that sped up the in-game clock'; a text 'U-235 REACTOR2 19-06' points to Reactor 2 at the LPL Turtle Head Power Station, where 'a purple portal opens between 7 PM and 6 AM in-game'; inside, the Malibu Club 'complete with PS2-style graphics and an appearance from Kent Paul'; 'Once you return, you'll unlock Tommy Vercetti's blue Hawaiian shirt'; 'you may need to progress the game at least to GTA 6 Chapter 3'.",
+    "sources": [
+     "https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Beebom (Ishan Adhikary, updated 23 Nov 2026), 'Old 2002 Vice City Portal': Badger R&D Radio Tower in Key Lento; 'you need to visit 12 LPL power stations across the GTA 6 map and either pull down a lever or press a button'; the writings 'spell out LIFEISPASSINGMEBY'; it 'transports you back to the original 2002 low-poly Vice City' with Kent Paul at the Malibu Club; reward: Tommy Vercetti's Hawaiian shirt.",
+    "sources": [
+     "https://beebom.com/gta-6-easter-eggs/"
+    ],
+    "main": true
+   }
+  ],
+  "description": "GTA 6's Vice City portal: start at the Badger R&D Radio Tower in Key Lento, activate the 12 LPL substations (they spell the 2002 cheat LIFEISPASSINGMEBY), then go to Reactor 2 at the Turtle Head Power Station between 7 PM and 6 AM. Reward: Tommy Vercetti's shirt. Avoid fast travel mid-puzzle; you may need Chapter 3.\nSources: VICE, Beebom.",
+  "hashtags": [
+   "#GTA6",
+   "#ViceCity",
+   "#GTAVI"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-jaw-drop-secret",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "A PORTAL TO",
+    "2002 VICE CITY",
+    "HIDDEN IN LEONIDA?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_00232",
+    "f": 0.5,
+    "x": 0.6
+   }
+  }
+ },
+ "gta6-eat-first": {
+  "viable": true,
+  "title": "You're Playing GTA 6 WRONG If You Skip Meals",
+  "thumb_text": "EAT FIRST",
+  "hook_card": "EAT FIRST",
+  "hooks": [
+   "You're playing GTA 6 wrong if you skip meals."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:trailer_2_00795",
+   "img2": "OFFICIAL:vi_Jason_Duval_06",
+   "img3": "OFFICIAL:vi_Jason_Duval_11",
+   "img4": "OFFICIAL:vi_Jason_Duval_19",
+   "img5": "OFFICIAL:vi_Vice_City_22",
+   "img6": "OFFICIAL:vi_Jason_Duval_15",
+   "img7": "CLIP:extended_look_04707"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "You're playing GTA 6 wrong if you skip meals.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Food and drinks buff your health, stamina and focus, Kotaku says.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "HEALTH, STAMINA, FOCUS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "So you take more damage, run longer, and slow time down more in a fight.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "Eat before a big mission. You can even eat while you run, shoot or drive.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "1. EAT BEFORE MISSIONS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Hurt mid-fight? Pop Zombix. If it's not on the shelf, ask the clerk.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "2. ZOMBIX HEALS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "But don't binge. Too much food without the gym, and you gain body fat.",
+    "image": "img6",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "3. HIT THE GYM",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Snack first, or play hungry? Pick a side, and send this to the friend who never eats.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Kotaku (Zack Zwiezen, 18 Nov 2026), '32 spoiler-free tips': 'These items will buff your health, stamina, and focus meter', 'letting you take more damage, run longer, and slow down time more during combat'; 'you can move, shoot, run, hold hands, and even drive while holding and eating food'; 'Zombix is the in-game medicine that you can pop during combat to heal up'; 'Just talk to the clerk to buy some, as it's often not stocked in the store like food and drinks.'",
+    "sources": [
+     "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Inven Global (Kyuman Kim, 18 Nov 2026): 'Eating food temporarily increases max health, while drinks help raise maximum stamina and focus'; 'Before heading into intense combat or missions, consider what to eat and drink'; 'bingeing endlessly on food is not recommended, as excessive consumption leads to body fat gain'; 'regular exercise kept body fat from rising easily'.",
+    "sources": [
+     "https://www.invenglobal.com/articles/28810/13-beginner-tips-for-gta-6-i-wish-i-knew-from-the-start"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Food and drinks in GTA 6 buff health, stamina and focus (Kotaku); one guide says food raises max health and drinks raise max stamina and focus (Inven Global). Eat before missions, carry Zombix (ask the clerk), and don't binge without the gym.\nSources: Kotaku, Inven Global.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#GTA6Tips"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-playing-wrong",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "PLAYING GTA 6",
+    "WRONG?!",
+    "EAT BEFORE MISSIONS"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "extended_look_10387",
+    "f": 0.5,
+    "x": 0.5
+   }
+  }
+ },
+ "gta6-first-person": {
+  "viable": true,
+  "title": "Rockstar Just KILLED GTA 6's First-Person Trick",
+  "thumb_text": "FIRST-PERSON GONE",
+  "hook_card": "PATCHED OUT",
+  "hooks": [
+   "Rockstar just patched out the trick players used to play GTA 6 in first person."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_07899",
+   "img2": "OFFICIAL:vi_Jason_and_Lucia_06",
+   "img3": "OFFICIAL:vi_Jason_Duval_19",
+   "img4": "CLIP:trailer_2_00346",
+   "img5": "OFFICIAL:vi_Vice_City_11",
+   "img6": "OFFICIAL:vi_Lucia_Caminos_10",
+   "img7": "CLIP:extended_look_15524",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_07"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Rockstar just patched out the trick players used to play GTA 6 in first person.",
+    "image": "img1",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "The game has no first-person option, and Rockstar hasn't announced one.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "So players found a phone trick in cars that locked the camera in first person.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "Then came the November 30 update.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "UPDATE 930.087.001",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "The notes say they fixed players getting stuck in first person after using the phone.",
+    "image": "img5",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "THE PATCH NOTES",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "To Rockstar, a bug. To players, a feature.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Fans fired back: no fun allowed. It's a single-player game.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "FANS: NO FUN ALLOWED",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Right call, or should first person be a menu option? Pick a side.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Dexerto (Joe Pring, 30 Nov 2026), 'GTA 6 players demand first-person mode after Rockstar patches out glitch to access it': the glitch used 'a combination of inputs while accessing the in-game phone inside a vehicle' and locked the camera in first person; Rockstar's notes: 'Fixed an issue that resulted in the player being stuck in a first-person view after using the in-game phone'; Rockstar 'hasn't outlined any such plans' for a first-person mode; player comments quoted: 'No fun allowed', 'honestly why do they care so much? It's a single-player game.'",
+    "sources": [
+     "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Title Update 930.087.001 for PS5 and Xbox Series X|S was released on 30 Nov 2026 (Rockstar Support notes; reported by GamingBible and Mixed-News).",
+    "sources": [
+     "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "https://www.gamingbible.com/news/gta-6-patch-notes-update-930087001-framerate-autosave-017690-20261130"
+    ],
+    "main": true
+   }
+  ],
+  "description": "GTA 6's 30 Nov update (930.087.001) fixed 'the player being stuck in a first-person view after using the in-game phone' - the trick players used to get first person. GTA 6 has no first-person option and Rockstar hasn't announced plans for one.\nSources: Dexerto, Rockstar Support, GamingBible.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#FirstPerson"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-rockstar-vs-fans",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "FIRST-PERSON",
+    "PATCHED OUT",
+    "FANS WANT IT BACK"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "extended_look_09026",
+    "f": 0.5,
+    "x": 0.58
+   }
+  }
+ },
+ "gta6-billboard-no1": {
+  "viable": true,
+  "title": "GTA 6's Album Just BEAT Olivia Rodrigo to No. 1",
+  "thumb_text": "NO. 1 ON BILLBOARD",
+  "hook_card": "NO. 1 IN AMERICA",
+  "hooks": [
+   "For the first time ever, a video game soundtrack is number one in America."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_10196",
+   "img2": "OFFICIAL:vi_DreQuan_Priest_04",
+   "img3": "OFFICIAL:vi_Real_Dimez_04",
+   "img4": "OFFICIAL:vi_ULTIMATE_EDITION_STOCK_305_02",
+   "img5": "OFFICIAL:vi_Vice_City_13",
+   "img6": "OFFICIAL:vi_Vice_City_08",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_06"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "For the first time ever, a video game soundtrack is number one in America.",
+    "image": "img1",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Grand Theft Auto Six: The Album just topped the Billboard 200.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "BILLBOARD 200: NO. 1",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "It earned 165,000 units in one week. Olivia Rodrigo came second with 64,000.",
+    "image": "img3",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "165,000 VS 64,000",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "Fans bought 57,000 vinyl records, the biggest vinyl week for a multi-artist soundtrack since 1991.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "57,000 VINYLS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "And almost 81 million streams in the US.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "80.79M STREAMS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "The last game soundtrack this high? Clair Obscur, at number 29, in February.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "BEFORE: NO. 29",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Best game music ever, or just hype? Pick a side, and send this to a friend.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Complex (Mark Elibert, 30 Nov 2026), citing Billboard/Luminate: Grand Theft Auto VI: The Album 'leads the chart dated Dec. 5 with 165,000 equivalent album units earned in the U.S. in the week ending Nov. 26'; 'becoming the first video game soundtrack ever to claim the top spot'; 'vinyl made up 57,000 of that across 11 variants', 'the biggest vinyl week for a multi-artist soundtrack since tracking began in 1991'; 'SEA units added 78,000, equal to 80.79 million on-demand streams'; Olivia Rodrigo 'sits at No. 2 with 64,000 units'.",
+    "sources": [
+     "https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut",
+     "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Dexerto (James Busby, 30 Nov 2026): 'the first video game soundtrack to reach No. 1 on the Billboard 200'; earlier game soundtracks on the chart include Clair Obscur: Expedition 33 (No. 29, Feb 2026), BTS World (No. 26, 2019) and Halo 4 (No. 50, 2012).",
+    "sources": [
+     "https://www.dexerto.com/gta/gta-6-becomes-first-video-game-soundtrack-to-top-billboard-200-3432065/"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Grand Theft Auto VI: The Album is No. 1 on the Billboard 200 (chart dated 5 Dec): 165,000 units, the first video game soundtrack ever to top it. Olivia Rodrigo is No. 2 with 64,000. 57,000 vinyl sales - the biggest vinyl week for a multi-artist soundtrack since 1991 - and 80.79 million US streams.\nSources: Complex (Billboard/Luminate), Dexerto.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#Billboard"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-brain-number",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "GAME MUSIC",
+    "BEAT OLIVIA RODRIGO",
+    "ON BILLBOARD?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "launch_trailer_00631",
+    "f": 0.2,
+    "x": 0.56
+   }
+  }
+ },
  "gta6-trailer-songs": {
   "viable": true,
   "title": "GTA 6's trailers brought two old songs back to life",

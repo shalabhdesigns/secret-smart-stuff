@@ -3234,6 +3234,244 @@ S["gta6-love-lock"] = dict(
     hashtags=["#GTA6", "#JasonAndLucia", "#GTAVI"],
 )
 
+# ---- 2 Dec 2026 batch (written 1 Dec; BOLD MODE R10: 5 formats; the older-GTA secret format doubled after Michael's
+# boat got 13.3 sends per 1,000 reached, F41) ----
+S["gta6-belville-house"] = dict(
+    title="This GTA 6 House Was HIDDEN in San Andreas Since 2021",
+    thumb_text="HIDDEN SINCE 2021",
+    hook_card="HIDDEN IN 2021",
+    cover_lines=["HIDDEN IN", "SAN ANDREAS", "5 YEARS EARLY?!"],
+    cover_frame={"shot": "extended_look_10132", "f": 0.5, "x": 0.4},   # Lucia crop top + Jason (faces list; not a cover since 22 Nov)
+    open="motion",
+    experiment="R10-jaw-drop-secret",
+    beats=[
+        ("Rockstar hid a GTA 6 house inside a San Andreas remaster, five years early.",
+         "CLIP:extended_look_03021", None, "curious"),
+        ("In 2021, fans spotted a photo: a house, palm trees and a UFO.",
+         "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01", "SAN ANDREAS, 2021", None),
+        ("Fans guessed it was the first GTA 6 screenshot.", "OFFICIAL:vi_Vice_City_03",
+         "THE FIRST GTA 6 PIC?", None),
+        ("They were right. It's in Belville, right down to the garage.",
+         "OFFICIAL:vi_Jason_Duval_09", "BELVILLE, LEONARD CO.", "surprised"),
+        ("Break in, and the man inside thinks he lives in a video game.",
+         "CLIP:extended_look_07018", None, None),
+        ("His notes: people can't die, there are no children, nobody can leave.",
+         "OFFICIAL:vi_Ambrosia_02", None, "serious"),
+        ("Only two people seem free. He calls them J and L.", "OFFICIAL:vi_Jason_and_Lucia_03",
+         "WHO IS J? WHO IS L?", None),
+        ("Crazy, or the only one who sees it? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_09",
+         None, None),
+    ],
+    facts=[
+        {"claim": "Dexerto (Michael Gwilliam, 19 Nov 2026): in 2021 a picture in the Lil' Probe'Inn, a UFO-themed bar in "
+                  "the San Andreas remaster (Definitive Edition), showed 'a suburban house with palm trees and a UFO "
+                  "flying overhead'; fans theorized 'that Rockstar had secretly included the first-ever GTA 6 "
+                  "screenshot'; the house is in Belville, Leonard County, 'almost identical to its 2021 appearance, "
+                  "right down to the garage'; 'players who break into the garage will discover' 'the hideout of a "
+                  "conspiracy theorist who has seemingly figured out that he's living inside a video game'; he names "
+                  "'two individuals, known only as J and L, who appear immune to the strange limitations of his world'.",
+         "sources": ["https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"],
+         "main": True},
+        {"claim": "Beebom (Ishan Adhikary, updated 23 Nov 2026), 'San Andreas Mystery House': southwest of Belville in "
+                  "Leonard County; break into the garage; the NPC believes 'there are no children, people cannot die, "
+                  "the number 6 holds special significance, and they cannot leave'; his notes ask 'Who is L? Who is J?'.",
+         "sources": ["https://beebom.com/gta-6-easter-eggs/"], "main": True},
+        {"claim": "Red Bull (Phil Briel, 24 Nov 2026): the photograph of a suburban house with two palm trees appeared in "
+                  "the Lil' Probe Inn in the remastered version of GTA: San Andreas; break into the garage.",
+         "sources": ["https://www.redbull.com/us-en/gta-6-easter-eggs"], "main": False},
+    ],
+    description="In 2021, fans found a photo of a suburban house with palm trees and a UFO in the San Andreas remaster's "
+                "Lil' Probe'Inn and guessed it was the first GTA 6 screenshot. The house is in GTA 6: Belville, Leonard "
+                "County. Break into the garage to meet a man who thinks he lives in a video game - and only 'J' and 'L' "
+                "are free.\nSources: Dexerto, Beebom, Red Bull.",
+    hashtags=["#GTA6", "#GTAVI", "#SanAndreas"],
+)
+
+S["gta6-vice-portal"] = dict(
+    title="GTA 6 Has a SECRET Portal Back to 2002 Vice City",
+    thumb_text="PORTAL TO 2002",
+    hook_card="BACK TO 2002",
+    cover_lines=["A PORTAL TO", "2002 VICE CITY", "HIDDEN IN LEONIDA?!"],
+    cover_frame={"shot": "trailer_2_00232", "f": 0.5, "x": 0.6},   # Jason driving (faces list; not a cover since 21 Nov)
+    open="motion",
+    experiment="R10-jaw-drop-secret",
+    beats=[
+        ("GTA 6 hides a portal back to the 2002 Vice City.",
+         "CLIP:extended_look_10132", None, "excited"),
+        ("It starts at a Key Lento radio tower, where a TV flashes the Malibu Club logo.",
+         "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02", "1. BADGER RADIO TOWER", None),
+        ("Then you hit twelve power substations across Leonida.", "OFFICIAL:vi_Ambrosia_04",
+         "2. 12 SUBSTATIONS", None),
+        ("Their clues spell an old Vice City cheat: life is passing me by.",
+         "OFFICIAL:vi_Vice_City_08", "LIFEISPASSINGMEBY", "amused"),
+        ("A text sends you to Reactor 2 at Turtle Head, at night.",
+         "OFFICIAL:vi_Ambrosia_02", "3. REACTOR 2, 7PM-6AM", None),
+        ("A purple portal opens into the old Malibu Club, with Kent Paul inside.",
+         "OFFICIAL:vi_Vice_City_17", None, "surprised"),
+        ("Come back, and you get Tommy Vercetti's shirt.", "OFFICIAL:vi_Vice_City_24",
+         "TOMMY'S SHIRT", None),
+        ("Best easter egg ever, or too much work for a shirt? Pick a side.",
+         "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+    ],
+    facts=[
+        {"claim": "VICE (Brent Koepp, 23 Nov 2026): 'the secret quest starts at the Badger R&D Radio Tower in Key "
+                  "Lento'; flipping a switch and pressing a button 'makes the Malibu Club logo flash on a TV'; 'the "
+                  "puzzle sends players to 12 LPL substations scattered across Leonida'; the clues spell 'LIFE IS "
+                  "PASSING ME BY', 'a cheat code from the original GTA: Vice City that sped up the in-game clock'; a "
+                  "text 'U-235 REACTOR2 19-06' points to Reactor 2 at the LPL Turtle Head Power Station, where 'a "
+                  "purple portal opens between 7 PM and 6 AM in-game'; inside, the Malibu Club 'complete with PS2-style "
+                  "graphics and an appearance from Kent Paul'; 'Once you return, you'll unlock Tommy Vercetti's blue "
+                  "Hawaiian shirt'; 'you may need to progress the game at least to GTA 6 Chapter 3'.",
+         "sources": ["https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/"], "main": True},
+        {"claim": "Beebom (Ishan Adhikary, updated 23 Nov 2026), 'Old 2002 Vice City Portal': Badger R&D Radio Tower in "
+                  "Key Lento; 'you need to visit 12 LPL power stations across the GTA 6 map and either pull down a lever "
+                  "or press a button'; the writings 'spell out LIFEISPASSINGMEBY'; it 'transports you back to the "
+                  "original 2002 low-poly Vice City' with Kent Paul at the Malibu Club; reward: Tommy Vercetti's "
+                  "Hawaiian shirt.",
+         "sources": ["https://beebom.com/gta-6-easter-eggs/"], "main": True},
+    ],
+    description="GTA 6's Vice City portal: start at the Badger R&D Radio Tower in Key Lento, activate the 12 LPL "
+                "substations (they spell the 2002 cheat LIFEISPASSINGMEBY), then go to Reactor 2 at the Turtle Head "
+                "Power Station between 7 PM and 6 AM. Reward: Tommy Vercetti's shirt. Avoid fast travel mid-puzzle; you "
+                "may need Chapter 3.\nSources: VICE, Beebom.",
+    hashtags=["#GTA6", "#ViceCity", "#GTAVI"],
+)
+
+S["gta6-eat-first"] = dict(
+    title="You're Playing GTA 6 WRONG If You Skip Meals",
+    thumb_text="EAT FIRST",
+    hook_card="EAT FIRST",
+    cover_lines=["PLAYING GTA 6", "WRONG?!", "EAT BEFORE MISSIONS"],
+    cover_frame={"shot": "extended_look_10387", "f": 0.5, "x": 0.5},   # Lucia bench pressing, face up (faces list; never a cover)
+    open="motion",
+    experiment="R10-playing-wrong",
+    beats=[
+        ("You're playing GTA 6 wrong if you skip meals.", "CLIP:trailer_2_00795", None, "curious"),
+        ("Food and drinks buff your health, stamina and focus, Kotaku says.", "OFFICIAL:vi_Jason_Duval_06",
+         "HEALTH, STAMINA, FOCUS", None),
+        ("So you take more damage, run longer, and slow time down more in a fight.",
+         "OFFICIAL:vi_Jason_Duval_11", None, None),
+        ("Eat before a big mission. You can even eat while you run, shoot or drive.",
+         "OFFICIAL:vi_Jason_Duval_19", "1. EAT BEFORE MISSIONS", None),
+        ("Hurt mid-fight? Pop Zombix. If it's not on the shelf, ask the clerk.",
+         "OFFICIAL:vi_Vice_City_22", "2. ZOMBIX HEALS", None),
+        ("But don't binge. Too much food without the gym, and you gain body fat.", "OFFICIAL:vi_Jason_Duval_15",
+         "3. HIT THE GYM", "amused"),
+        ("Snack first, or play hungry? Pick a side, and send this to the friend who never eats.",
+         "CLIP:extended_look_04707", None, None),
+    ],
+    facts=[
+        {"claim": "Kotaku (Zack Zwiezen, 18 Nov 2026), '32 spoiler-free tips': 'These items will buff your health, "
+                  "stamina, and focus meter', 'letting you take more damage, run longer, and slow down time more during "
+                  "combat'; 'you can move, shoot, run, hold hands, and even drive while holding and eating food'; "
+                  "'Zombix is the in-game medicine that you can pop during combat to heal up'; 'Just talk to the clerk "
+                  "to buy some, as it's often not stocked in the store like food and drinks.'",
+         "sources": ["https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"],
+         "main": True},
+        {"claim": "Inven Global (Kyuman Kim, 18 Nov 2026): 'Eating food temporarily increases max health, while drinks "
+                  "help raise maximum stamina and focus'; 'Before heading into intense combat or missions, consider what "
+                  "to eat and drink'; 'bingeing endlessly on food is not recommended, as excessive consumption leads to "
+                  "body fat gain'; 'regular exercise kept body fat from rising easily'.",
+         "sources": ["https://www.invenglobal.com/articles/28810/13-beginner-tips-for-gta-6-i-wish-i-knew-from-the-start"],
+         "main": True},
+    ],
+    description="Food and drinks in GTA 6 buff health, stamina and focus (Kotaku); one guide says food raises max health "
+                "and drinks raise max stamina and focus (Inven Global). Eat before missions, carry Zombix (ask the "
+                "clerk), and don't binge without the gym.\nSources: Kotaku, Inven Global.",
+    hashtags=["#GTA6", "#GTAVI", "#GTA6Tips"],
+)
+
+S["gta6-first-person"] = dict(
+    title="Rockstar Just KILLED GTA 6's First-Person Trick",
+    thumb_text="FIRST-PERSON GONE",
+    hook_card="PATCHED OUT",
+    cover_lines=["FIRST-PERSON", "PATCHED OUT", "FANS WANT IT BACK"],
+    cover_frame={"shot": "extended_look_09026", "f": 0.5, "x": 0.58},   # Lucia driving, looking back (faces list; not a cover since 23 Nov)
+    open="motion",
+    experiment="R10-rockstar-vs-fans",
+    beats=[
+        ("Rockstar just patched out the trick players used to play GTA 6 in first person.",
+         "CLIP:extended_look_07899", None, "serious"),
+        ("The game has no first-person option, and Rockstar hasn't announced one.", "OFFICIAL:vi_Jason_and_Lucia_06",
+         None, None),
+        ("So players found a phone trick in cars that locked the camera in first person.",
+         "OFFICIAL:vi_Jason_Duval_19", None, None),
+        ("Then came the November 30 update.", "CLIP:trailer_2_00346", "UPDATE 930.087.001", None),
+        ("The notes say they fixed players getting stuck in first person after using the phone.",
+         "OFFICIAL:vi_Vice_City_11", "THE PATCH NOTES", "amused"),
+        ("To Rockstar, a bug. To players, a feature.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("Fans fired back: no fun allowed. It's a single-player game.", "CLIP:extended_look_15524",
+         "FANS: NO FUN ALLOWED", None),
+        ("Right call, or should first person be a menu option? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_07",
+         None, None),
+    ],
+    facts=[
+        {"claim": "Dexerto (Joe Pring, 30 Nov 2026), 'GTA 6 players demand first-person mode after Rockstar patches out "
+                  "glitch to access it': the glitch used 'a combination of inputs while accessing the in-game phone "
+                  "inside a vehicle' and locked the camera in first person; Rockstar's notes: 'Fixed an issue that "
+                  "resulted in the player being stuck in a first-person view after using the in-game phone'; Rockstar "
+                  "'hasn't outlined any such plans' for a first-person mode; player comments quoted: 'No fun allowed', "
+                  "'honestly why do they care so much? It's a single-player game.'",
+         "sources": ["https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/"],
+         "main": True},
+        {"claim": "Title Update 930.087.001 for PS5 and Xbox Series X|S was released on 30 Nov 2026 (Rockstar Support "
+                  "notes; reported by GamingBible and Mixed-News).",
+         "sources": ["https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+                     "https://www.gamingbible.com/news/gta-6-patch-notes-update-930087001-framerate-autosave-017690-20261130"],
+         "main": True},
+    ],
+    description="GTA 6's 30 Nov update (930.087.001) fixed 'the player being stuck in a first-person view after using "
+                "the in-game phone' - the trick players used to get first person. GTA 6 has no first-person option and "
+                "Rockstar hasn't announced plans for one.\nSources: Dexerto, Rockstar Support, GamingBible.",
+    hashtags=["#GTA6", "#GTAVI", "#FirstPerson"],
+)
+
+S["gta6-billboard-no1"] = dict(
+    title="GTA 6's Album Just BEAT Olivia Rodrigo to No. 1",
+    thumb_text="NO. 1 ON BILLBOARD",
+    hook_card="NO. 1 IN AMERICA",
+    cover_lines=["GAME MUSIC", "BEAT OLIVIA RODRIGO", "ON BILLBOARD?!"],
+    cover_frame={"shot": "launch_trailer_00631", "f": 0.2, "x": 0.56},   # Lucia on a rooftop at sunset (faces list; not a cover since 24 Nov)
+    open="motion",
+    experiment="R10-brain-number",
+    beats=[
+        ("For the first time ever, a video game soundtrack is number one in America.",
+         "CLIP:extended_look_10196", None, "excited"),
+        ("Grand Theft Auto Six: The Album just topped the Billboard 200.", "OFFICIAL:vi_DreQuan_Priest_04",
+         "BILLBOARD 200: NO. 1", None),
+        ("It earned 165,000 units in one week. Olivia Rodrigo came second with 64,000.",
+         "OFFICIAL:vi_Real_Dimez_04", "165,000 VS 64,000", "surprised"),
+        ("Fans bought 57,000 vinyl records, the biggest vinyl week for a multi-artist soundtrack since 1991.",
+         "OFFICIAL:vi_ULTIMATE_EDITION_STOCK_305_02", "57,000 VINYLS", None),
+        ("And almost 81 million streams in the US.", "OFFICIAL:vi_Vice_City_13", "80.79M STREAMS", None),
+        ("The last game soundtrack this high? Clair Obscur, at number 29, in February.",
+         "OFFICIAL:vi_Vice_City_08", "BEFORE: NO. 29", None),
+        ("Best game music ever, or just hype? Pick a side, and send this to a friend.",
+         "OFFICIAL:vi_Jason_and_Lucia_06", None, None),
+    ],
+    facts=[
+        {"claim": "Complex (Mark Elibert, 30 Nov 2026), citing Billboard/Luminate: Grand Theft Auto VI: The Album 'leads "
+                  "the chart dated Dec. 5 with 165,000 equivalent album units earned in the U.S. in the week ending Nov. "
+                  "26'; 'becoming the first video game soundtrack ever to claim the top spot'; 'vinyl made up 57,000 of "
+                  "that across 11 variants', 'the biggest vinyl week for a multi-artist soundtrack since tracking began "
+                  "in 1991'; 'SEA units added 78,000, equal to 80.79 million on-demand streams'; Olivia Rodrigo 'sits "
+                  "at No. 2 with 64,000 units'.",
+         "sources": ["https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut",
+                     "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"],
+         "main": True},
+        {"claim": "Dexerto (James Busby, 30 Nov 2026): 'the first video game soundtrack to reach No. 1 on the Billboard "
+                  "200'; earlier game soundtracks on the chart include Clair Obscur: Expedition 33 (No. 29, Feb 2026), "
+                  "BTS World (No. 26, 2019) and Halo 4 (No. 50, 2012).",
+         "sources": ["https://www.dexerto.com/gta/gta-6-becomes-first-video-game-soundtrack-to-top-billboard-200-3432065/"],
+         "main": True},
+    ],
+    description="Grand Theft Auto VI: The Album is No. 1 on the Billboard 200 (chart dated 5 Dec): 165,000 units, the "
+                "first video game soundtrack ever to top it. Olivia Rodrigo is No. 2 with 64,000. 57,000 vinyl sales - "
+                "the biggest vinyl week for a multi-artist soundtrack since 1991 - and 80.79 million US streams.\n"
+                "Sources: Complex (Billboard/Luminate), Dexerto.",
+    hashtags=["#GTA6", "#GTAVI", "#Billboard"],
+)
+
 S["gta6-trailer-songs"] = dict(
     title="GTA 6's trailers brought two old songs back to life",
     thumb_text="TWO OLD SONGS",
