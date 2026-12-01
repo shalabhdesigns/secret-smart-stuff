@@ -75,6 +75,7 @@ def _fact_card(frame: Image.Image, text: str, dt: float, pal: Palette) -> Image.
     thing being said (most in-game secrets: we only have trailers and promo stills), the beat shows the fact itself as
     big words over the blurred picture, instead of an unrelated scene. Lines split on "|"; the last line is yellow."""
     q = ease(min(1.0, dt / 0.22))
+    fw, fh = frame.size                    # 9:16 Shorts and 16:9 long videos
     bg = frame.convert("RGB").filter(ImageFilter.GaussianBlur(26))
     bg = Image.blend(bg, Image.new("RGB", bg.size, (8, 10, 30)), 0.55)
     d = ImageDraw.Draw(bg, "RGBA")
@@ -82,17 +83,17 @@ def _fact_card(frame: Image.Image, text: str, dt: float, pal: Palette) -> Image.
     size = 96
     while size > 52:
         f = _font(size, "Black")
-        if all(d.textlength(x, font=f) <= W - 200 for x in lines):
+        if all(d.textlength(x, font=f) <= fw - 200 for x in lines):
             break
         size -= 6
     f = _font(size, "Black")
     gap = int(size * 0.32)
     hs = [size + 30 for _ in lines]
     total = sum(hs) + gap * (len(lines) - 1)
-    y = 560 - total / 2 + (1 - q) * 60
+    y = (560 if fh > fw else fh * 0.45) - total / 2 + (1 - q) * 60
     for i, ln in enumerate(lines):
         tw = d.textlength(ln, font=f)
-        x = (W - tw) / 2
+        x = (fw - tw) / 2
         last = i == len(lines) - 1 and len(lines) > 1
         fill_bg = (255, 222, 40, int(255 * q)) if last else pal.ink + (int(255 * q),)
         fill_tx = (10, 10, 10, int(255 * q)) if last else (255, 255, 255, int(255 * q))

@@ -48,6 +48,25 @@ def words_count(text: str) -> int:
     return len(text.split())
 
 
+def _fact_segment(prev: Path | None, text: str, dur: float, out: Path) -> Path:
+    """A FACT beat for a long video: the last frame of the previous beat, blurred, with the fact in big words."""
+    from PIL import Image
+    from .render.beats import _fact_card
+    from .render.compose import Palette
+    pal = Palette.from_cfg({"paper": "#FFFFFF", "ink": "#1F3BFF", "accent": "#1F3BFF", "highlight": "#FFD6E0"})
+    png = out.with_suffix(".png")
+    base = Image.new("RGB", (W, H), (12, 14, 40))
+    if prev and prev.exists():
+        A.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.1", "-i", str(prev), "-frames:v", "1",
+               "-vf", f"scale={W}:{H}", str(png)])
+        if png.exists():
+            base = Image.open(png).convert("RGB")
+    _fact_card(base, text, 1.0, pal).convert("RGB").save(png)
+    A.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(png), "-t", f"{dur:.3f}", "-r", "30",
+           "-vf", f"scale={W}:{H},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(out)])
+    return out
+
+
 def check(spec: dict, shots: dict | None = None) -> list[str]:
     """Problems that must be fixed before any money is spent (empty = OK)."""
     shots = shots if shots is not None else oc.shots_catalogue()
@@ -65,10 +84,22 @@ def check(spec: dict, shots: dict | None = None) -> list[str]:
         for bi, b in enumerate(ch.get("beats") or []):
             text, shot = b[0], b[1]
             total += words_count(text)
+            if shot == "FACT":
+                ls_ = [x for x in str(b[2] if len(b) > 2 else "").split("|") if x.strip()]
+                if not 1 <= len(ls_) <= 3 or any(len(x.strip()) > 26 for x in ls_):
+                    errs.append(f"ch{ci} b{bi}: FACT needs 1-3 lines of at most 26 characters in the callout")
+                prev = shot
+                continue
             if shot not in shots:
                 errs.append(f"ch{ci} b{bi}: unknown shot {shot}")
             elif shots[shot].get("avoid"):
                 errs.append(f"ch{ci} b{bi}: shot {shot} is marked avoid ({shots[shot]['avoid']})")
+            elif not spec.get("legacy_runon"):
+                # 1 Dec 2026: beats no longer run on into the next shots; Mark speaks ~2.8 words a second
+                secs, have = words_count(text) / 2.8, shots[shot]["end"] - shots[shot]["start"]
+                if have * 1.6 < secs - 0.3:
+                    errs.append(f"ch{ci} b{bi}: line ~{secs:.1f}s but shot {shot} is {have:.1f}s (split the line "
+                                "over more shots, or use FACT)")
             if shot == prev:
                 errs.append(f"ch{ci} b{bi}: same shot as the beat before ({shot})")
             prev = shot
@@ -235,6 +266,14 @@ def render(spec: dict, d: Path, recs: list[dict]) -> dict:
         for bi, ((s, e), b) in enumerate(zip(times, ch["beats"])):
             dur = max(0.6, e - s)
             raw = d / f"seg_{ci:02d}_{bi:03d}_raw.mp4"
+            if b[1] == "FACT":
+                # 1 Dec 2026 (owner: pictures often don't match the words): no shot shows this, so the fact itself
+                # in big words over the previous picture, blurred (callout = "LINE 1|LINE 2")
+                _fact_segment(segs[-1] if segs else None, str(b[2] or ""), dur, raw)
+                segs.append(_conform(raw, d / f"seg_{ci:02d}_{bi:03d}.mp4", dur))
+                raw.unlink(missing_ok=True)
+                k += 1
+                continue
             oc.segment(b[1], raw, dur)
             segs.append(_conform(raw, d / f"seg_{ci:02d}_{bi:03d}.mp4", dur))
             raw.unlink(missing_ok=True)

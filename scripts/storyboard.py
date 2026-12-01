@@ -30,6 +30,10 @@ def main(out: Path, which: str) -> None:
                 for i, beat in enumerate(ch["beats"], 1):
                     line, shot = beat[0], beat[1]
                     call = beat[2] if len(beat) > 2 else None
+                    if shot == "FACT":
+                        scenes.append({"id": f"c{n}b{i}", "narration": line, "image": scenes[-1]["image"] if scenes
+                                       else None, "fact": call})
+                        continue
                     key = f"img{len(images) + 1}"
                     images[key] = shot if ":" in shot else f"CLIP:{shot}"
                     scenes.append({"id": f"c{n}b{i}", "narration": line, "image": key, "callout": call})

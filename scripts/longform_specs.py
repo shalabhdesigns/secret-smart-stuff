@@ -18,6 +18,7 @@ SPECS = {}
 
 SPECS["lucia-file"] = {
     "id": "lucia-file",
+    "legacy_runon": True,   # published before the 1 Dec 2026 shot-length rule (its beats ran on into next shots)
     "title": "Who Is Lucia? The Full Story of GTA 6's Real Main Character",
     "publish_at": None,
     "music": "series_epic_tech",
@@ -255,6 +256,7 @@ SPECS["lucia-file"] = {
 # No ending spoilers (Niko is only teased, never named), no exploits.
 SPECS["old-gta-secrets"] = {
     "id": "old-gta-secrets",
+    "legacy_runon": True,   # published before the 1 Dec 2026 shot-length rule (its beats ran on into next shots)
     "title": "Rockstar HID 20 Old GTA Secrets Inside GTA 6",
     "publish_at": None,
     "music": "series_epic_tech",
