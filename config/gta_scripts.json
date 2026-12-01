@@ -15146,13 +15146,10 @@
   "chosen_hook": 0,
   "images": {
    "img1": "CLIP:extended_look_03021",
-   "img2": "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01",
-   "img3": "OFFICIAL:vi_Vice_City_03",
-   "img4": "OFFICIAL:vi_Jason_Duval_09",
-   "img5": "CLIP:extended_look_07018",
-   "img6": "OFFICIAL:vi_Ambrosia_02",
-   "img7": "OFFICIAL:vi_Jason_and_Lucia_03",
-   "img8": "OFFICIAL:vi_Jason_and_Lucia_09"
+   "img2": "OFFICIAL:vi_Vice_City_03",
+   "img3": "OFFICIAL:vi_Jason_Duval_09",
+   "img4": "OFFICIAL:vi_Jason_and_Lucia_03",
+   "img5": "OFFICIAL:vi_Jason_and_Lucia_09"
   },
   "scenes": [
    {
@@ -15173,22 +15170,23 @@
    {
     "id": "b2",
     "narration": "In 2021, fans spotted a photo: a house, palm trees and a UFO.",
-    "image": "img2",
+    "image": "img1",
     "delivery": null,
     "focus": null,
     "motion": "push",
     "transition": "cut",
-    "callout": "SAN ANDREAS, 2021",
+    "callout": null,
     "pop": null,
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null
+    "markers": null,
+    "fact": "SAN ANDREAS, 2021|HOUSE + PALMS + UFO"
    },
    {
     "id": "b3",
     "narration": "Fans guessed it was the first GTA 6 screenshot.",
-    "image": "img3",
+    "image": "img2",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -15203,7 +15201,7 @@
    {
     "id": "b4",
     "narration": "They were right. It's in Belville, right down to the garage.",
-    "image": "img4",
+    "image": "img3",
     "delivery": "surprised",
     "focus": null,
     "motion": "push",
@@ -15218,7 +15216,7 @@
    {
     "id": "b5",
     "narration": "Break in, and the man inside thinks he lives in a video game.",
-    "image": "img5",
+    "image": "img3",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -15228,12 +15226,13 @@
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null
+    "markers": null,
+    "fact": "THE MAN INSIDE|THINKS IT'S A GAME"
    },
    {
     "id": "b6",
     "narration": "His notes: people can't die, there are no children, nobody can leave.",
-    "image": "img6",
+    "image": "img3",
     "delivery": "serious",
     "focus": null,
     "motion": "drift",
@@ -15243,12 +15242,13 @@
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null
+    "markers": null,
+    "fact": "NO DEATH. NO KIDS.|NO WAY OUT."
    },
    {
     "id": "b7",
     "narration": "Only two people seem free. He calls them J and L.",
-    "image": "img7",
+    "image": "img4",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -15263,7 +15263,7 @@
    {
     "id": "b8",
     "narration": "Crazy, or the only one who sees it? Pick a side.",
-    "image": "img8",
+    "image": "img5",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -15335,13 +15335,10 @@
   "chosen_hook": 0,
   "images": {
    "img1": "CLIP:extended_look_10132",
-   "img2": "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02",
-   "img3": "OFFICIAL:vi_Ambrosia_04",
-   "img4": "OFFICIAL:vi_Vice_City_08",
-   "img5": "OFFICIAL:vi_Ambrosia_02",
-   "img6": "OFFICIAL:vi_Vice_City_17",
-   "img7": "OFFICIAL:vi_Vice_City_24",
-   "img8": "OFFICIAL:vi_Jason_and_Lucia_09"
+   "img2": "OFFICIAL:vi_Ambrosia_04",
+   "img3": "OFFICIAL:vi_Ambrosia_02",
+   "img4": "OFFICIAL:vi_Vice_City_17",
+   "img5": "OFFICIAL:vi_Jason_and_Lucia_09"
   },
   "scenes": [
    {
@@ -15363,23 +15360,24 @@
    {
     "id": "b2",
     "narration": "Shuru ek radio tower se, jahan TV par Malibu Club ka logo chamakta hai.",
-    "image": "img2",
+    "image": "img1",
     "delivery": null,
     "focus": null,
     "motion": "push",
     "transition": "cut",
-    "callout": "1. BADGER RADIO TOWER",
+    "callout": null,
     "pop": null,
     "arrow": null,
     "card_text": null,
     "tone": "normal",
     "markers": null,
-    "say": "शुरू एक radio tower से, जहाँ TV पर Malibu Club का logo चमकता है।"
+    "say": "शुरू एक radio tower से, जहाँ TV पर Malibu Club का logo चमकता है।",
+    "fact": "1. RADIO TOWER|MALIBU CLUB LOGO"
    },
    {
     "id": "b3",
     "narration": "Phir Leonida ke barah substations par jao.",
-    "image": "img3",
+    "image": "img2",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -15395,23 +15393,24 @@
    {
     "id": "b4",
     "narration": "Unke clues se banta hai purana Vice City cheat: life is passing me by.",
-    "image": "img4",
+    "image": "img2",
     "delivery": "curious",
     "focus": null,
     "motion": "push",
     "transition": "cut",
-    "callout": "LIFEISPASSINGMEBY",
+    "callout": null,
     "pop": null,
     "arrow": null,
     "card_text": null,
     "tone": "normal",
     "markers": null,
-    "say": "उनके clues से बनता है पुराना Vice City cheat: life is passing me by."
+    "say": "उनके clues से बनता है पुराना Vice City cheat: life is passing me by.",
+    "fact": "THE 2002 CHEAT|LIFEISPASSINGMEBY"
    },
    {
     "id": "b5",
     "narration": "Phir text aata hai: raat mein Reactor 2 par jao.",
-    "image": "img5",
+    "image": "img3",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -15427,7 +15426,7 @@
    {
     "id": "b6",
     "narration": "Wahan purple portal khulta hai, seedha purane Malibu Club mein, Kent Paul ke saath.",
-    "image": "img6",
+    "image": "img4",
     "delivery": "surprised",
     "focus": null,
     "motion": "drift",
@@ -15443,23 +15442,24 @@
    {
     "id": "b7",
     "narration": "Wapas aao, to milti hai Tommy Vercetti ki shirt.",
-    "image": "img7",
+    "image": "img4",
     "delivery": null,
     "focus": null,
     "motion": "push",
     "transition": "cut",
-    "callout": "TOMMY'S SHIRT",
+    "callout": null,
     "pop": null,
     "arrow": null,
     "card_text": null,
     "tone": "normal",
     "markers": null,
-    "say": "वापस आओ, तो मिलती है Tommy Vercetti की shirt।"
+    "say": "वापस आओ, तो मिलती है Tommy Vercetti की shirt।",
+    "fact": "REWARD|TOMMY'S SHIRT"
    },
    {
     "id": "b8",
     "narration": "Best easter egg ever, ya ek shirt ke liye itni mehnat? Comment mein batao.",
-    "image": "img8",
+    "image": "img5",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -15695,11 +15695,9 @@
    "img1": "CLIP:extended_look_07899",
    "img2": "OFFICIAL:vi_Jason_and_Lucia_06",
    "img3": "OFFICIAL:vi_Jason_Duval_19",
-   "img4": "CLIP:trailer_2_00346",
-   "img5": "OFFICIAL:vi_Vice_City_11",
-   "img6": "OFFICIAL:vi_Lucia_Caminos_10",
-   "img7": "CLIP:extended_look_15524",
-   "img8": "OFFICIAL:vi_Jason_and_Lucia_07"
+   "img4": "OFFICIAL:vi_Lucia_Caminos_10",
+   "img5": "CLIP:extended_look_15524",
+   "img6": "OFFICIAL:vi_Jason_and_Lucia_07"
   },
   "scenes": [
    {
@@ -15750,37 +15748,39 @@
    {
     "id": "b4",
     "narration": "Then came the November 30 update.",
-    "image": "img4",
+    "image": "img3",
     "delivery": null,
     "focus": null,
     "motion": "push",
     "transition": "cut",
-    "callout": "UPDATE 930.087.001",
+    "callout": null,
     "pop": null,
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null
+    "markers": null,
+    "fact": "NOV 30 UPDATE|930.087.001"
    },
    {
     "id": "b5",
     "narration": "The notes say they fixed players getting stuck in first person after using the phone.",
-    "image": "img5",
+    "image": "img3",
     "delivery": "amused",
     "focus": null,
     "motion": "push",
     "transition": "cut",
-    "callout": "THE PATCH NOTES",
+    "callout": null,
     "pop": null,
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null
+    "markers": null,
+    "fact": "FIXED: STUCK IN|FIRST-PERSON VIEW"
    },
    {
     "id": "b6",
     "narration": "To Rockstar, a bug. To players, a feature.",
-    "image": "img6",
+    "image": "img4",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -15795,7 +15795,7 @@
    {
     "id": "b7",
     "narration": "Fans fired back: no fun allowed. It's a single-player game.",
-    "image": "img7",
+    "image": "img5",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -15810,7 +15810,7 @@
    {
     "id": "b8",
     "narration": "Right call, or should first person be a menu option? Pick a side.",
-    "image": "img8",
+    "image": "img6",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -15880,8 +15880,7 @@
    "img3": "OFFICIAL:vi_Real_Dimez_04",
    "img4": "OFFICIAL:vi_ULTIMATE_EDITION_STOCK_305_02",
    "img5": "OFFICIAL:vi_Vice_City_13",
-   "img6": "OFFICIAL:vi_Vice_City_08",
-   "img7": "OFFICIAL:vi_Jason_and_Lucia_06"
+   "img6": "OFFICIAL:vi_Jason_and_Lucia_06"
   },
   "scenes": [
    {
@@ -15962,22 +15961,23 @@
    {
     "id": "b6",
     "narration": "The last game soundtrack this high? Clair Obscur, at number 29, in February.",
-    "image": "img6",
+    "image": "img5",
     "delivery": null,
     "focus": null,
     "motion": "drift",
     "transition": "cut",
-    "callout": "BEFORE: NO. 29",
+    "callout": null,
     "pop": null,
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null
+    "markers": null,
+    "fact": "BEFORE: CLAIR OBSCUR|NO. 29"
    },
    {
     "id": "b7",
     "narration": "Best game music ever, or just hype? Pick a side, and send this to a friend.",
-    "image": "img7",
+    "image": "img6",
     "delivery": null,
     "focus": null,
     "motion": "push",

@@ -96,6 +96,16 @@
   kill losers fast, double down on winners; long videos 2 a week (Wed + Sat 21:00 IST). Limits that stay, because
   breaking them kills reach or the channel: true claims only, no nudity/sexual topics (Instagram suppression), no
   exploits, never pass the channel off as Rockstar's.
+- **Every picture shows what is said** (owner, 1 Dec 2026: "more often than not the voiceover ... does not match what's
+  being shown on the video, for both short and long videos"). Checked 1 Dec: UFO Short 3 of 12 beats matched, Satan
+  Short put "MEET BEELZEBUB" on an unrelated man; character videos (Lucia) matched well. Rules (F38 in
+  docs/GTA_LEARNINGS.md): (1) pick topics the official footage can SHOW (people, places, trailer moments); an in-game
+  secret we have no footage of is told with at most 3 FACT cards (shot "FACT", callout "LINE 1|LINE 2": big words over
+  the previous picture, blurred), never a "close enough" scene; (2) a beat shows only its own shot (no run-on into the
+  next shots; `official_clips.RUN_ON = False`); a line longer than its shot x1.6 is refused; (3) a name label only over
+  that person; (4) BEFORE committing scripts, dispatch `storyboard.yml` (`inputs[which]` = topic ids or
+  `long:<id>`) and LOOK at every row of the sheets in the draft release "storyboard"; AFTER the render, every review
+  bundle has `match.jpg` (frames at the beat's real time + its words) - look at it before approving.
 - **Hinglish test H1** (owner, 1 Dec 2026: "experiment with Hindi commentary"; same channel, no duplicate videos;
   he picked the voice "Raunak M - Viral & Relatable Reel Voice" after samples): 2-8 Dec, 1 of the 5 daily Shorts (the
   14:00 UTC = 19:30 IST slot) is Hinglish. Script: `voice="raunak"`, `lang="hinglish"`, `experiment="H1-hinglish"`,

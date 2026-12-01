@@ -575,3 +575,13 @@ Videos with 24 h numbers: 68 of 73.
   bold formats. Control: the 4 English Shorts of the same days, and the 14:00 slot's English results 22 Nov - 1 Dec.
 - First: gta6-vice-portal (2 Dec), Vice City nostalgia.
 - Decide on 9 Dec with numbers: views, IG reach, sends per 1,000 reached, YT stayed %, subscribers gained.
+
+
+## F38 - pictures that don't show the words (1 Dec 2026, owner complaint)
+- Beat-by-beat check of the 1 Dec Shorts (frame at each beat's real time vs its words): ufo-trophy 3/12 beats showed
+  what was said; hell-mission ~3/12 and labelled an unrelated man "MEET BEELZEBUB"; lucia-fear 7/7 matched.
+- Causes: (1) topics about in-game missions/secrets we have no footage of (only trailers + promo stills), so shots were
+  picked for mood; (2) clips shorter than their line ran on into the next, unrelated shots; (3) no check of picture vs
+  words before approval.
+- Changes: FACT cards (max 3), no run-on, shot-length and name-label rules in the checker, storyboard sheets before
+  writing is final, match.jpg after render. Topic choice: prefer what the footage can show.
