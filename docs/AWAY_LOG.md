@@ -339,3 +339,41 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - 22:30 GTA 6 has a UFO that abducts you. Here's where (R9: GTA 5's Mount Chiliad)
   - 01:30 GTA 6 lets you fight Satan. Here's how to find him (one secret as a story)
   - 07:30 (2 Dec) GTA 6 can lock Jason and Lucia's love meter. Here's how (E7)
+
+## 1 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all fixed, checked and scheduled.**
+  - Found: yesterday's bold titles and loud covers never reached the videos. The script checker stopped on one cover
+    line, so the old quiet titles were used. Fixed the line and remade all 5 (same voices, $0).
+  - Found: a strip-club sign ("hiring dancers") in the UFO and Satan videos. Instagram held back Lucia Files #1 for
+    this kind of picture. Swapped it out; the picture is now blocked for all videos.
+  - Satan video: one "avoid" gun still swapped out too.
+  - Known small flaw left in: the UFO video shows a masked gunman for ~4 s over "look for a parked car" (the clip was
+    described wrongly). A second remake would need a 7th upload in one YouTube quota day, which would put tomorrow's
+    slots at risk. The clip is now blocked everywhere.
+  - Covers looked at: real logo, 3 lines, yellow payoff line, big lit faces, no repeats.
+  - IST: 17:30 GTA 6 Starts With Lucia in PRISON. Here's What She Did · 19:30 Lucia's Actress Had ONE Fear. Did GTA 6
+    Make It Real? · 22:30 A UFO ABDUCTS You in GTA 6 for 3 Days. Here's Where · 01:30 You Can FIGHT SATAN in GTA 6.
+    Here's the Secret Mission · 07:30 (2 Dec) The HIDDEN GTA 6 Trick That Stops Lucia Falling Out of Love.
+- **Winners and losers (24 h numbers):**
+  - Winner: Michael's boat (older-GTA secret): 13.3 sends per 1,000 reached (normal ~0.8), 47.5 likes per 1,000 (best
+    ever), lowest skip (19 %). Doubled: 2 older-GTA secrets tomorrow.
+  - Lucia Files #2 reached 1,907 people (top of the normal range). The series is fine; #1 was held back for its topic.
+  - Send-first shorts (E7): 1.0 sends per 1,000 vs 0.5 for the rest, not the 3x needed. YouTube lower. Final call 2 Dec.
+  - Still 0 breakouts (no Reel past ~1,900 reach).
+- **Long video 2 made and scheduled:** "Rockstar HID 20 Old GTA Secrets Inside GTA 6" (10:17), public Wed 2 Dec 21:00
+  IST (https://youtu.be/V8ZuuZ-LRqg). 20 sourced callbacks (Michael's boat, the Wade podcast, Liberty City, the Chiliad
+  legend, the 2002 Vice City portal) and a twist (a GTA 6 house hidden in a 2021 San Andreas remaster). No ending
+  spoilers. Frames checked; one wrong opening shot and one gun clip fixed before upload (voice reused, $0).
+  Thumbnail: 4 made, picked Jason's big face + "GTA 5 IS INSIDE?!". 3 Dec Shorts: 2 cuts of it.
+  - Video 1 ("Who Is Lucia?"): 119 views at 36 h, 1 like. Video 2 has a louder title, our best-sending topic and a
+    faster open.
+- **Cost:** last 24 h $0.28 ($0.04-0.07 a Short). Waste $0 (remakes reused voices). Long video 2 voice $0.74.
+  November total $126.63 of $155. December so far ~$1.
+- **Tomorrow (2 Dec), IST - every video tests a different bold format:**
+  - 17:30 This GTA 6 House Was HIDDEN in San Andreas Since 2021 (older-GTA secret)
+  - 19:30 GTA 6 Has a SECRET Portal Back to 2002 Vice City (older-GTA secret, doubled)
+  - 22:30 You're Playing GTA 6 WRONG If You Skip Meals (playing it wrong)
+  - 01:30 (3 Dec) Rockstar Just KILLED GTA 6's First-Person Trick (Rockstar vs fans)
+  - 07:30 (3 Dec) GTA 6's Album Just BEAT Olivia Rodrigo to No. 1 (a number that breaks brains)
+- **YouTube quota note for the 2 Dec run:** the long video uploads today, in the YouTube quota day that ends 08:00
+  UTC on 2 Dec. Tomorrow's 5 Shorts fit (6 uploads); no extra remake upload before 08:00 UTC.
