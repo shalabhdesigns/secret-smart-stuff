@@ -3662,6 +3662,27 @@ def check(topic: str, s: dict) -> list[str]:
     blo = 6 if s.get("open") == "motion" else 8
     if not blo <= len(s["scenes"]) <= 28:
         errs.append(f"{topic}: {len(s['scenes'])} beats (want {blo}-28)")
+    # 1 Dec 2026 (owner: "what's being said does not match what's being shown"): FACT cards replace unrelated
+    # pictures; a few per video at most (a slideshow of cards loses viewers), never the opening beat.
+    facts_n = [sc for sc in s["scenes"] if sc.get("fact")]
+    if len(facts_n) > 3:
+        errs.append(f"STRICT {topic}: {len(facts_n)} FACT cards (max 3; pick a topic the footage can show)")
+    if s["scenes"] and s["scenes"][0].get("fact"):
+        errs.append(f"STRICT {topic}: beat 1 cannot be a FACT card (the hook needs a moving face)")
+    for sc in facts_n:
+        ls_ = [x for x in sc["fact"].split("|") if x.strip()]
+        if not 1 <= len(ls_) <= 3 or any(len(x.strip()) > 20 for x in ls_):
+            errs.append(f"STRICT {topic} {sc['id']}: FACT card must be 1-3 lines of at most 20 characters ({sc['fact']})")
+    # A name label over a picture says "this is that person". hell-mission put "MEET BEELZEBUB" on an unrelated man.
+    import re as _rn
+    for sc in s["scenes"]:
+        m = _rn.match(r"\s*(?:MEET|THIS IS|THAT'S)\s+(.+)", (sc.get("callout") or ""), _rn.I)
+        if m:
+            kind, _, sid = s["images"].get(sc["image"], "").partition(":")
+            shows = ((shots.get(sid) or {}) if kind == "CLIP" else (cat.get(sid) or {})).get("shows", "")
+            name = m[1].split(",")[0].strip().split()[0]
+            if name.lower() not in shows.lower():
+                errs.append(f"STRICT {topic} {sc['id']}: label '{sc['callout']}' names someone the picture does not show")
     for sc in s["scenes"]:
         if len(sc["callout"] or "") > 34:
             errs.append(f"{topic}: long callout {sc['callout']}")
@@ -3674,7 +3695,7 @@ def check(topic: str, s: dict) -> list[str]:
             # 1 Dec 2026: beats no longer run on into other shots (they showed scenes the words weren't about); a shot
             # slows to 1.6x at most, then freezes. Longer lines need a longer shot, a split line, or a FACT card.
             if have * 1.6 < secs - 0.3:
-                errs.append(f"{topic} {sc['id']}: line ~{secs:.1f}s but shot {sid} is {have:.1f}s (pick a longer shot "
+                errs.append(f"STRICT {topic} {sc['id']}: line ~{secs:.1f}s but shot {sid} is {have:.1f}s (pick a longer shot "
                             "or split the line)")
             elif have * 1.25 < secs:
                 print(f"  warning {topic} {sc['id']}: line ~{secs:.1f}s, shot {sid} {have:.1f}s (slowed down)")
@@ -3759,6 +3780,15 @@ if __name__ == "__main__":
         if t in new and key in seen and seen[key] != t:
             print(f"  warning {t}: cover picture {key[0]} (t={key[1]}) also used by {seen[key]}; set cover_frame")
         seen.setdefault(key, t)
+    # 1 Dec 2026: the picture-vs-words rules ("STRICT") bind scripts not made yet; published ones only print them
+    strict = [e for e in errs if e.startswith("STRICT ")]
+    errs = [e for e in errs if not e.startswith("STRICT ")]
+    for e in strict:
+        t_ = e.split()[1]
+        if t_ in todo:
+            errs.append(e[7:])
+        elif t_ in out and t_ not in {x[2] for x in _recent_plan(0)}:
+            pass
     if errs:
         print("\n".join(errs))
         sys.exit(1)

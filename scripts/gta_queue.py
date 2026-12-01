@@ -469,7 +469,9 @@ PLAN = [
 # 20 Nov 2026 (owner away 21-27 Nov): evergreen scripts (no time words) that fill any GTA slot the script desk
 # could not fill. Each needs a finished, fact-checked script in scripts/gta_scripts.py. The daily run uses them in
 # this order and only once.
-RESERVE = ["gta6-trailer-songs", "gta6-vice-city-1986"]
+# 1 Dec 2026: both reserves (gta6-trailer-songs, gta6-vice-city-1986) put 4-7 s lines on 1.5-2.6 s shots, which ran on
+# into other scenes; they fail the new picture-vs-words rules. The daily run writes new reserves that pass.
+RESERVE = []
 
 
 def build():
