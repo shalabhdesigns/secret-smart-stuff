@@ -377,3 +377,12 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - 07:30 (3 Dec) GTA 6's Album Just BEAT Olivia Rodrigo to No. 1 (a number that breaks brains)
 - **YouTube quota note for the 2 Dec run:** the long video uploads today, in the YouTube quota day that ends 08:00
   UTC on 2 Dec. Tomorrow's 5 Shorts fit (6 uploads); no extra remake upload before 08:00 UTC.
+
+## 1 Dec 2026 (in session, with the owner)
+- Owner: pictures often don't match the words (Shorts and long videos). Fixes: FACT cards, no clip run-on, checker
+  rules, storyboard.yml before writing, match.jpg after render (CLAUDE.md "Every picture shows what is said", F38).
+  2 Dec Shorts: 9 beats changed to FACT cards after storyboard review.
+- Long video 2 (https://youtu.be/V8ZuuZ-LRqg): owner chose to set it Private (Option B). Remade as old-gta-secrets-v2
+  (10:04, 159 beats: 60 footage beats checked frame by frame, 99 FACT cards over moving blurred footage), uploaded and
+  scheduled 6 Dec 15:30 UTC: https://youtu.be/VcBEC-8DgnM, thumbnail v1 (Jason on a boat, "GTA 5 IS / INSIDE?!").
+- Hinglish test H1 starts 2 Dec (14:00 UTC slot, voice Raunak M): gta6-vice-portal.
