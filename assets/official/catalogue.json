@@ -519,8 +519,9 @@
   },
   "vi_Port_Gellhorn_04": {
    "game": "GTA VI",
-   "shows": "neon roadside signs at night on a rainy street",
-   "focus_x": 0.5
+   "shows": "Delights cabaret strip-club neon sign ('new girls', 'hiring dancers') on a rainy street at night",
+   "focus_x": 0.5,
+   "avoid": "adult (strip-club sign; Instagram held back Lucia Files #1, F37)"
   },
   "vi_Port_Gellhorn_05": {
    "game": "GTA VI",

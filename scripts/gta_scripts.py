@@ -3028,10 +3028,10 @@ S["gta6-lucia-files-3"] = dict(
 )
 
 S["gta6-lucia-fear"] = dict(
-    title="Lucia's Actress Had ONE Fear. GTA 6 Flipped It",
+    title="Lucia's Actress Had ONE Fear. Did GTA 6 Make It Real?",
     thumb_text="LUCIA'S BIGGEST FEAR",
     hook_card="HER BIGGEST FEAR",
-    cover_lines=["HER ONE FEAR", "AS AN ACTRESS?", "GTA 6 FLIPPED IT"],
+    cover_lines=["HER BIGGEST FEAR:", "SAVED BY A MAN", "DID GTA 6 DO IT?"],
     cover_frame={"shot": "trailer_2_00882", "f": 0.5, "x": 0.39},   # Lucia in the kitchen (faces list; last cover 23 Nov; Lucia_14 previewed 30 Nov: hair hides her face)
     open="motion",
     experiment="E7-send-first+cut",
@@ -3094,7 +3094,7 @@ S["gta6-ufo-trophy"] = dict(
         ("Drive out there after two in the morning, once Chapter 1 is done.", "OFFICIAL:vi_Jason_and_Lucia_06",
          "2. AFTER 2 AM", None),
         ("Look for a parked car by the road, with flashing lights, open doors and clothes on the ground.",
-         "OFFICIAL:vi_Port_Gellhorn_04", "3. FIND THE CAR", None),
+         "CLIP:extended_look_06960", "3. FIND THE CAR", None),   # 1 Dec: was Port_Gellhorn_04 (a strip-club sign; F37)
         ("Follow the trail into the woods, toward a bright light.", "OFFICIAL:vi_Grassrivers_08", None, None),
         ("There's a UFO, pulling a woman up into its beam.", "CLIP:launch_trailer_00685", None, "surprised"),
         ("Help her, and she asks you to bring back her car.", "OFFICIAL:vi_Lucia_Caminos_14", None, None),
@@ -3145,7 +3145,7 @@ S["gta6-hell-mission"] = dict(
          None, "curious"),
         ("It starts in northern Port Gellhorn, in Kelly County, at a house with an open garage.",
          "OFFICIAL:vi_Port_Gellhorn_06", "1. NORTH PORT GELLHORN", None),
-        ("Go at night. If the garage is closed, come back later.", "OFFICIAL:vi_Port_Gellhorn_04",
+        ("Go at night. If the garage is closed, come back later.", "OFFICIAL:vi_Jason_Duval_09",
          None, None),
         ("Two metalheads hang out there, and one of them is called Beelzebub.", "OFFICIAL:vi_Port_Gellhorn_02",
          "MEET BEELZEBUB", "amused"),
@@ -3156,7 +3156,7 @@ S["gta6-hell-mission"] = dict(
         ("Stare into the flames, and you're sent to Hell.", "CLIP:trailer_2_01113", "3. STARE INTO THE FIRE",
          "serious"),
         ("Satan can't be hurt while his health bar is black. Shoot the exploding minions, then hit him when it turns "
-         "red.", "OFFICIAL:vi_Lucia_Caminos_11", "BLACK BAR = NO DAMAGE", None),
+         "red.", "OFFICIAL:vi_Ambrosia_02", "BLACK BAR = NO DAMAGE", None),
         ("Win, and you get a shotgun by his throne, a Circles of Hell top, and reportedly a tattoo.",
          "OFFICIAL:vi_Lucia_Caminos_03", None, None),
         ("Walkthroughs also list a permanent health upgrade, but the exact boost isn't verified.",
@@ -3190,7 +3190,7 @@ S["gta6-hell-mission"] = dict(
 )
 
 S["gta6-love-lock"] = dict(
-    title="The Hidden GTA 6 Trick That Stops Lucia Falling Out of Love",
+    title="The HIDDEN GTA 6 Trick That Stops Lucia Falling Out of Love",
     thumb_text="LOVE METER LOCK",
     hook_card="LOCKED LOVE",
     cover_lines=["LOCK LUCIA'S", "LOVE FOR GOOD", "(HIDDEN TRICK)"],
