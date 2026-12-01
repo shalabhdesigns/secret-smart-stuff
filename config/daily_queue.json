@@ -19830,11 +19830,11 @@
      "badge": "GTA 6",
      "script": {
       "viable": true,
-      "title": "GTA 6 Has a SECRET Portal Back to 2002 Vice City",
+      "title": "GTA 6 Mein CHHUPA Hai 2002 Vice City Ka SECRET Portal (Hindi)",
       "thumb_text": "PORTAL TO 2002",
-      "hook_card": "BACK TO 2002",
+      "hook_card": "2002 MEIN WAPAS",
       "hooks": [
-       "GTA 6 hides a portal back to the 2002 Vice City."
+       "Bhai, GTA 6 mein 2002 wali Vice City ka secret portal chhupa hai."
       ],
       "chosen_hook": 0,
       "images": {
@@ -19850,7 +19850,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "GTA 6 hides a portal back to the 2002 Vice City.",
+        "narration": "Bhai, GTA 6 mein 2002 wali Vice City ka secret portal chhupa hai.",
         "image": "img1",
         "delivery": "excited",
         "focus": null,
@@ -19861,11 +19861,12 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "say": "भाई, GTA 6 में 2002 वाली Vice City का secret portal छुपा है।"
        },
        {
         "id": "b2",
-        "narration": "It starts at a Key Lento radio tower, where a TV flashes the Malibu Club logo.",
+        "narration": "Shuru ek radio tower se, jahan TV par Malibu Club ka logo chamakta hai.",
         "image": "img2",
         "delivery": null,
         "focus": null,
@@ -19876,11 +19877,12 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "say": "शुरू एक radio tower से, जहाँ TV पर Malibu Club का logo चमकता है।"
        },
        {
         "id": "b3",
-        "narration": "Then you hit twelve power substations across Leonida.",
+        "narration": "Phir Leonida ke barah substations par jao.",
         "image": "img3",
         "delivery": null,
         "focus": null,
@@ -19891,13 +19893,14 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "say": "फिर Leonida के बारह substations पर जाओ।"
        },
        {
         "id": "b4",
-        "narration": "Their clues spell an old Vice City cheat: life is passing me by.",
+        "narration": "Unke clues se banta hai purana Vice City cheat: life is passing me by.",
         "image": "img4",
-        "delivery": "amused",
+        "delivery": "curious",
         "focus": null,
         "motion": "push",
         "transition": "cut",
@@ -19906,11 +19909,12 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "say": "उनके clues से बनता है पुराना Vice City cheat: life is passing me by."
        },
        {
         "id": "b5",
-        "narration": "A text sends you to Reactor 2 at Turtle Head, at night.",
+        "narration": "Phir text aata hai: raat mein Reactor 2 par jao.",
         "image": "img5",
         "delivery": null,
         "focus": null,
@@ -19921,11 +19925,12 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "say": "फिर text आता है: रात में Reactor 2 पर जाओ।"
        },
        {
         "id": "b6",
-        "narration": "A purple portal opens into the old Malibu Club, with Kent Paul inside.",
+        "narration": "Wahan purple portal khulta hai, seedha purane Malibu Club mein, Kent Paul ke saath.",
         "image": "img6",
         "delivery": "surprised",
         "focus": null,
@@ -19936,11 +19941,12 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "say": "वहाँ purple portal खुलता है, सीधा पुराने Malibu Club में, Kent Paul के साथ।"
        },
        {
         "id": "b7",
-        "narration": "Come back, and you get Tommy Vercetti's shirt.",
+        "narration": "Wapas aao, to milti hai Tommy Vercetti ki shirt.",
         "image": "img7",
         "delivery": null,
         "focus": null,
@@ -19951,11 +19957,12 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "say": "वापस आओ, तो मिलती है Tommy Vercetti की shirt।"
        },
        {
         "id": "b8",
-        "narration": "Best easter egg ever, or too much work for a shirt? Pick a side.",
+        "narration": "Best easter egg ever, ya ek shirt ke liye itni mehnat? Comment mein batao.",
         "image": "img8",
         "delivery": null,
         "focus": null,
@@ -19966,7 +19973,8 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "say": "Best easter egg ever, या एक shirt के लिए इतनी मेहनत? Comment में बताओ।"
        }
       ],
       "facts": [
@@ -19985,22 +19993,24 @@
         "main": true
        }
       ],
-      "description": "GTA 6's Vice City portal: start at the Badger R&D Radio Tower in Key Lento, activate the 12 LPL substations (they spell the 2002 cheat LIFEISPASSINGMEBY), then go to Reactor 2 at the Turtle Head Power Station between 7 PM and 6 AM. Reward: Tommy Vercetti's shirt. Avoid fast travel mid-puzzle; you may need Chapter 3.\nSources: VICE, Beebom.",
+      "description": "GTA 6 mein 2002 wali Vice City ka secret portal (Hindi). GTA 6's Vice City portal: start at the Badger R&D Radio Tower in Key Lento, activate the 12 LPL substations (they spell the 2002 cheat LIFEISPASSINGMEBY), then go to Reactor 2 at the Turtle Head Power Station between 7 PM and 6 AM. Reward: Tommy Vercetti's shirt. Avoid fast travel mid-puzzle; you may need Chapter 3.\nSources: VICE, Beebom.",
       "hashtags": [
        "#GTA6",
-       "#ViceCity",
-       "#GTAVI"
+       "#GTA6Hindi",
+       "#ViceCity"
       ],
       "affiliate_product": null,
       "written_by": "Claude in session (verified)",
-      "experiment": "R10-jaw-drop-secret",
+      "experiment": "H1-hinglish",
       "open": "motion",
+      "voice": "raunak",
+      "lang": "hinglish",
       "cover": {
        "image": "img1",
        "lines": [
-        "A PORTAL TO",
-        "2002 VICE CITY",
-        "HIDDEN IN LEONIDA?!"
+        "2002 VICE CITY KA",
+        "SECRET PORTAL",
+        "LEONIDA MEIN?!"
        ],
        "why": "written in session",
        "frame": {

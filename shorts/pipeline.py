@@ -812,8 +812,11 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
         self._sync_hook(script)
         scenes = script["scenes"]
         TAGS = {"curious", "excited", "serious", "surprised", "laughs softly", "whispers", "short pause", "sarcastic"}
+        # 1 Dec 2026 (owner: Hindi commentary test, voice "Raunak M"): a Hinglish beat has "say" = the words the voice
+        # speaks (Hindi in Devanagari + English words), and "narration" = the same words in Roman letters for the
+        # captions, word for word (scripts/gta_scripts.py checks the counts match).
         text = " ".join((f"[{sc['delivery']}] " if self._story and str(sc.get("delivery") or "").lower() in TAGS else "")
-                        + sc["narration"].strip() for sc in scenes)
+                        + (sc.get("say") or sc["narration"]).strip() for sc in scenes)
         for word, say in (self.cfg.channel["voice"].get("pronunciations") or {}).items():
             text = re.sub(rf"\b{re.escape(word)}\b", say, text)
         reused = self._reuse_voice(d, text)
@@ -824,10 +827,19 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
         if self.cfg.live:
             est = len(text) / 1000 * self.cfg.pipeline["providers"]["tts"]["usd_per_1k_chars"]
             self.budget.authorize(est, "tts", job_id)
-        sp = self.tts.speak(text, d / "narration.mp3")
+        tts = self._tts_for(script.get("voice"), job_id)
+        sp = tts.speak(text, d / "narration.mp3")
+        if any(sc.get("say") for sc in scenes):
+            roman = " ".join(sc["narration"].strip() for sc in scenes).split()
+            if len(roman) == len(sp.words):
+                for w, r in zip(sp.words, roman):
+                    w.text = r
+            else:
+                self.state.log(f"Hinglish captions: voice gave {len(sp.words)} words, script has {len(roman)}; "
+                               "captions keep the spoken spelling", "warn", job_id)
         if sp.usd:
             self.state.add_cost("elevenlabs", "tts_chars", sp.chars, sp.usd, job_id,
-                                meta=dict(getattr(self.tts, "last_meta", None) or {}) or None)
+                                meta=dict(getattr(tts, "last_meta", None) or {}) or None)
         # Speech must start at second zero: trim leading silence and shift the word timings.
         # Keep 0.12 s before the aligned first word: alignment can mark a word's start after its first
         # consonant, and a tighter cut clipped first words (owner flagged it 3 times, Oct 2026).
@@ -844,6 +856,20 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
         (d / "words.json").write_text(json.dumps([w.__dict__ for w in sp.words]))
         (d / "voice_text.txt").write_text(text)
         return {"audio": str(audio), "words": str(d / "words.json"), "duration": sp.words[-1].end if sp.words else 0}
+
+    def _tts_for(self, name: str | None, job_id: str):
+        """The channel voice (Mark), or a named one from channel.yaml voices (1 Dec 2026: "raunak", Hinglish test)."""
+        if not name:
+            return self.tts
+        v = (self.cfg.channel.get("voices") or {}).get(name)
+        if not v:
+            raise StageFailed(f"unknown voice '{name}' (add it under voices: in config/channel.yaml)")
+        if not self.cfg.live:
+            return self.tts
+        from .providers.tts import ElevenLabsTTS
+        self.state.log(f"voice: {v.get('name', name)}", "info", job_id)
+        return ElevenLabsTTS(self.cfg.secret("ELEVENLABS_API_KEY"), v["voice_id"], v.get("model_id", "eleven_v4"),
+                             self.cfg.pipeline["providers"]["tts"]["usd_per_1k_chars"])
 
     # ---- reuse of a previous version's media (owner fixes) ----
     def _prior(self, d: Path) -> Path | None:

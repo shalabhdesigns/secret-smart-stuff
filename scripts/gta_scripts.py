@@ -3288,30 +3288,42 @@ S["gta6-belville-house"] = dict(
 )
 
 S["gta6-vice-portal"] = dict(
-    title="GTA 6 Has a SECRET Portal Back to 2002 Vice City",
+    # 1 Dec 2026 (owner: "experiment with Hindi commentary"; picked Raunak after samples): first Hinglish Short (H1).
+    # Vice City was huge in India, and 14:00 UTC is 19:30 IST, the evening slot for Indian viewers.
+    title="GTA 6 Mein CHHUPA Hai 2002 Vice City Ka SECRET Portal (Hindi)",
     thumb_text="PORTAL TO 2002",
-    hook_card="BACK TO 2002",
-    cover_lines=["A PORTAL TO", "2002 VICE CITY", "HIDDEN IN LEONIDA?!"],
+    hook_card="2002 MEIN WAPAS",
+    cover_lines=["2002 VICE CITY KA", "SECRET PORTAL", "LEONIDA MEIN?!"],
     cover_frame={"shot": "trailer_2_00232", "f": 0.5, "x": 0.6},   # Jason driving (faces list; not a cover since 21 Nov)
     open="motion",
-    experiment="R10-jaw-drop-secret",
+    voice="raunak",
+    lang="hinglish",
+    experiment="H1-hinglish",
     beats=[
-        ("GTA 6 hides a portal back to the 2002 Vice City.",
-         "CLIP:extended_look_10132", None, "excited"),
-        ("It starts at a Key Lento radio tower, where a TV flashes the Malibu Club logo.",
-         "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02", "1. BADGER RADIO TOWER", None),
-        ("Then you hit twelve power substations across Leonida.", "OFFICIAL:vi_Ambrosia_04",
-         "2. 12 SUBSTATIONS", None),
-        ("Their clues spell an old Vice City cheat: life is passing me by.",
-         "OFFICIAL:vi_Vice_City_08", "LIFEISPASSINGMEBY", "amused"),
-        ("A text sends you to Reactor 2 at Turtle Head, at night.",
-         "OFFICIAL:vi_Ambrosia_02", "3. REACTOR 2, 7PM-6AM", None),
-        ("A purple portal opens into the old Malibu Club, with Kent Paul inside.",
-         "OFFICIAL:vi_Vice_City_17", None, "surprised"),
-        ("Come back, and you get Tommy Vercetti's shirt.", "OFFICIAL:vi_Vice_City_24",
-         "TOMMY'S SHIRT", None),
-        ("Best easter egg ever, or too much work for a shirt? Pick a side.",
-         "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+        ("Bhai, GTA 6 mein 2002 wali Vice City ka secret portal chhupa hai.",
+         "CLIP:extended_look_10132", None, "excited",
+         "भाई, GTA 6 में 2002 वाली Vice City का secret portal छुपा है।"),
+        ("Shuru ek radio tower se, jahan TV par Malibu Club ka logo chamakta hai.",
+         "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02", "1. BADGER RADIO TOWER", None,
+         "शुरू एक radio tower से, जहाँ TV पर Malibu Club का logo चमकता है।"),
+        ("Phir Leonida ke barah substations par jao.", "OFFICIAL:vi_Ambrosia_04",
+         "2. 12 SUBSTATIONS", None,
+         "फिर Leonida के बारह substations पर जाओ।"),
+        ("Unke clues se banta hai purana Vice City cheat: life is passing me by.",
+         "OFFICIAL:vi_Vice_City_08", "LIFEISPASSINGMEBY", "curious",
+         "उनके clues से बनता है पुराना Vice City cheat: life is passing me by."),
+        ("Phir text aata hai: raat mein Reactor 2 par jao.",
+         "OFFICIAL:vi_Ambrosia_02", "3. REACTOR 2, 7PM-6AM", None,
+         "फिर text आता है: रात में Reactor 2 पर जाओ।"),
+        ("Wahan purple portal khulta hai, seedha purane Malibu Club mein, Kent Paul ke saath.",
+         "OFFICIAL:vi_Vice_City_17", None, "surprised",
+         "वहाँ purple portal खुलता है, सीधा पुराने Malibu Club में, Kent Paul के साथ।"),
+        ("Wapas aao, to milti hai Tommy Vercetti ki shirt.", "OFFICIAL:vi_Vice_City_24",
+         "TOMMY'S SHIRT", None,
+         "वापस आओ, तो मिलती है Tommy Vercetti की shirt।"),
+        ("Best easter egg ever, ya ek shirt ke liye itni mehnat? Comment mein batao.",
+         "OFFICIAL:vi_Jason_and_Lucia_09", None, None,
+         "Best easter egg ever, या एक shirt के लिए इतनी मेहनत? Comment में बताओ।"),
     ],
     facts=[
         {"claim": "VICE (Brent Koepp, 23 Nov 2026): 'the secret quest starts at the Badger R&D Radio Tower in Key "
@@ -3330,11 +3342,12 @@ S["gta6-vice-portal"] = dict(
                   "Hawaiian shirt.",
          "sources": ["https://beebom.com/gta-6-easter-eggs/"], "main": True},
     ],
-    description="GTA 6's Vice City portal: start at the Badger R&D Radio Tower in Key Lento, activate the 12 LPL "
-                "substations (they spell the 2002 cheat LIFEISPASSINGMEBY), then go to Reactor 2 at the Turtle Head "
-                "Power Station between 7 PM and 6 AM. Reward: Tommy Vercetti's shirt. Avoid fast travel mid-puzzle; you "
-                "may need Chapter 3.\nSources: VICE, Beebom.",
-    hashtags=["#GTA6", "#ViceCity", "#GTAVI"],
+    description="GTA 6 mein 2002 wali Vice City ka secret portal (Hindi). GTA 6's Vice City portal: start at the "
+                "Badger R&D Radio Tower in Key Lento, activate the 12 LPL substations (they spell the 2002 cheat "
+                "LIFEISPASSINGMEBY), then go to Reactor 2 at the Turtle Head Power Station between 7 PM and 6 AM. "
+                "Reward: Tommy Vercetti's shirt. Avoid fast travel mid-puzzle; you may need Chapter 3.\n"
+                "Sources: VICE, Beebom.",
+    hashtags=["#GTA6", "#GTA6Hindi", "#ViceCity"],
 )
 
 S["gta6-eat-first"] = dict(
@@ -3562,12 +3575,16 @@ S["gta6-vice-city-1986"] = dict(
 
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
-    for i, (text, shot, callout, delivery) in enumerate(v["beats"], 1):
+    for i, beat in enumerate(v["beats"], 1):
+        # 1 Dec 2026 (Hinglish test, H1): a 5th item is what the voice says (Hindi in Devanagari + English words); the
+        # 1st stays the caption text in Roman letters, word for word.
+        text, shot, callout, delivery = beat[:4]
         key = next((k for k, s in images.items() if s == shot), None) or f"img{len(images) + 1}"
         images[key] = shot
         scenes.append({"id": f"b{i}", "narration": text, "image": key, "delivery": delivery, "focus": None,
                        "motion": "push" if i % 3 else "drift", "transition": "cut", "callout": callout, "pop": None,
-                       "arrow": None, "card_text": None, "tone": "normal", "markers": None})
+                       "arrow": None, "card_text": None, "tone": "normal", "markers": None,
+                       **({"say": beat[4]} if len(beat) > 4 and beat[4] else {})})
         if callout:   # 19 Nov 2026: the caption font has no rupee sign (it rendered as an empty box)
             scenes[-1]["callout"] = callout.replace("₹", "RS ")
     return {"viable": True, "title": v["title"], "thumb_text": v["thumb_text"], "hook_card": v["hook_card"],
@@ -3576,6 +3593,8 @@ def build(topic: str, v: dict) -> dict:
             "affiliate_product": None, "written_by": "Claude in session (verified)",
             "experiment": v.get("experiment"),     # docs/GTA_LEARNINGS.md experiment id, e.g. "E1-short"
             "open": v.get("open"),                 # "motion" = no still title card (E7, 27 Nov 2026)
+            **({"voice": v["voice"]} if v.get("voice") else {}),   # a voice from channel.yaml voices (1 Dec: raunak)
+            **({"lang": v["lang"]} if v.get("lang") else {}),       # "hinglish" (H1 test)
             # cover + opening card words, written here (no paid cover call); the picture is the first beat's shot
             "cover": {"image": "img1", "lines": v.get("cover_lines") or [v["hook_card"]], "why": "written in session",
                       **({"frame": v["cover_frame"]} if v.get("cover_frame") else {})}}
@@ -3602,6 +3621,20 @@ def check(topic: str, s: dict) -> list[str]:
     for sc in s["scenes"]:
         if _rs.search(r"strip|stripper|dancer|pole|sex|naked|nude|lap dance|private dance", sc["narration"], _rs.I):
             print(f"  warning {topic} {sc['id']}: suggestive word (Instagram may not recommend the Reel, F37)")
+    # 1 Dec 2026 (H1 Hinglish test): captions are matched to the spoken words one for one, so "say" and "narration"
+    # must have the same number of words; a Hinglish script must name its voice.
+    if any(sc.get("say") for sc in s["scenes"]):
+        if not s.get("voice"):
+            errs.append(f"{topic}: a Hinglish script needs voice= (e.g. raunak)")
+        for sc in s["scenes"]:
+            say = sc.get("say") or ""
+            if not say:
+                errs.append(f"{topic} {sc['id']}: every beat needs a 'say' line in a Hinglish script")
+            elif len(say.split()) != len(sc["narration"].split()):
+                errs.append(f"{topic} {sc['id']}: say has {len(say.split())} words, captions "
+                            f"{len(sc['narration'].split())} (must match)")
+            if "[" in say:
+                errs.append(f"{topic} {sc['id']}: no audio tags inside 'say' (use the delivery field)")
     words = sum(len(sc["narration"].split()) for sc in s["scenes"])
     lo, hi = (65, 95) if s.get("open") == "motion" else (95, 175)   # E7 send-first videos: 25-35 s
     if not lo <= words <= hi:

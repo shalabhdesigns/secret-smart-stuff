@@ -96,6 +96,13 @@
   kill losers fast, double down on winners; long videos 2 a week (Wed + Sat 21:00 IST). Limits that stay, because
   breaking them kills reach or the channel: true claims only, no nudity/sexual topics (Instagram suppression), no
   exploits, never pass the channel off as Rockstar's.
+- **Hinglish test H1** (owner, 1 Dec 2026: "experiment with Hindi commentary"; same channel, no duplicate videos;
+  he picked the voice "Raunak M - Viral & Relatable Reel Voice" after samples): 2-8 Dec, 1 of the 5 daily Shorts (the
+  14:00 UTC = 19:30 IST slot) is Hinglish. Script: `voice="raunak"`, `lang="hinglish"`, `experiment="H1-hinglish"`,
+  each beat has a 5th item = what the voice says (Hindi in Devanagari + English words), while the 1st item is the
+  Roman-letter caption text with the SAME number of words (the checker enforces it; the pipeline maps captions word for
+  word). Title in Roman Hinglish ending "(Hindi)", cover lines in Roman Hinglish, hashtag #GTA6Hindi. Judge on 9 Dec vs
+  the English Shorts of the same days (views, IG reach, sends per 1k, YT stayed %); double down or stop.
 - **Daily cost check** (owner, 18 Nov 2026: "each day check how much we are spending on each video and find ways to
   further reduce it ... bring it down to bare minimum"). Every day run `scripts/cost_report.py` on the state db, report
   cost per video and the waste (spend on videos not published), find the biggest remaining cost and cut it.

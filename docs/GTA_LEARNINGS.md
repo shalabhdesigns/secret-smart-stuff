@@ -567,3 +567,11 @@ Videos with 24 h numbers: 68 of 73.
 
 **Bottom 3 (IG 24h):** The GTA 6 trailer that broke YouTube (133; hook: "Why did GTA 6's trailer come early?") | GTA 6 Lucia Files #1: Lucia's heist frie (6; hook: "") | GTA 6 sold 19 million copies? Here's the (None; hook: "")
 <!-- AUTO:END -->
+
+
+## H1 - Hinglish commentary (started 1 Dec 2026)
+- Why: no growth in views per video 21 Nov - 1 Dec (IG median ~1,300-1,500, YT ~1,000); India is a big GTA audience.
+- Test: 2-8 Dec, the 14:00 UTC (19:30 IST) Short each day in Hinglish (voice Raunak M), same footage, covers and
+  bold formats. Control: the 4 English Shorts of the same days, and the 14:00 slot's English results 22 Nov - 1 Dec.
+- First: gta6-vice-portal (2 Dec), Vice City nostalgia.
+- Decide on 9 Dec with numbers: views, IG reach, sends per 1,000 reached, YT stayed %, subscribers gained.

@@ -24,6 +24,14 @@ voice:
   backup_voice_id: null             # premade voices are not removed; set one if Alice is ever unavailable
   pronunciations: {}                # e.g. {"tiffin": "TIF-in"}
 
+# Other voices a script can pick with "voice": <name> (scripts/gta_scripts.py). 1 Dec 2026: owner chose Raunak for the
+# Hinglish test (1 of 5 daily Shorts for 7 days), after hearing samples of Abhishek, Raunak and Shyam.
+voices:
+  raunak:
+    name: "Raunak M - Viral & Relatable Reel Voice"
+    voice_id: oHxj8sUpVpscBK7Mmroq    # ElevenLabs Voice Library; added to the account on first use (providers/tts.py)
+    model_id: eleven_v4
+
 style:
   # Brand (29 Oct 2026, owner): Pull Tab logo; ultramarine + blush + white; Archivo type.
   palette: {paper: "#FFFFFF", ink: "#1F3BFF", accent: "#1F3BFF", highlight: "#FFD6E0"}
