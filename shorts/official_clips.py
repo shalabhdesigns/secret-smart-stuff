@@ -325,7 +325,7 @@ RUN_ON = False
 _OVERLAY = re.compile(r"social|livestream|in-game app|tv news|on-screen text|text card|suggestive", re.I)
 
 
-def segment(shot_id: str, out: Path, seconds: float) -> Path:
+def segment(shot_id: str, out: Path, seconds: float, offset: float = 0.0) -> Path:
     """The shot as its own muted file, at least `seconds` long (runs on into the next shot if it is shorter).
     Black bars are cropped off so the vertical frame is all picture."""
     sh = shots_catalogue()[shot_id]
@@ -358,6 +358,11 @@ def segment(shot_id: str, out: Path, seconds: float) -> Path:
             break                         # 19 Nov 2026: never run on into an in-game social post, TV or text card
         end = v["end"]
     start, end = _clean_range(src, start, end)
+    # 1 Dec 2026: a long video uses some shots several times; `offset` continues where the last use stopped (wrapping
+    # to the start) instead of replaying the same seconds
+    if offset > 0 and end - start > length:
+        off = offset % max(0.1, end - start)
+        start = start + off if start + off + length <= end else start
     avail = max(0.5, end - start - 0.05)
     vf = f"{_letterbox(src, start)}scale=-2:1080"
     take = min(avail, length)

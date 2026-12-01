@@ -259,6 +259,7 @@ def render(spec: dict, d: Path, recs: list[dict]) -> dict:
     logo_png = L.frame_png(BADGE, d / "logo_corner.png", 230, (W - 190, 110), size=(W, H))
     narr_parts = []
     last_real = None
+    used: dict[str, float] = {}
     for ci, (ch, rec) in enumerate(zip(spec["chapters"], recs)):
         times = beat_times(ch, rec)
         chapters.append((t0, ch.get("title") or spec.get("intro_title") or "Intro"))
@@ -276,7 +277,8 @@ def render(spec: dict, d: Path, recs: list[dict]) -> dict:
                 raw.unlink(missing_ok=True)
                 k += 1
                 continue
-            oc.segment(b[1], raw, dur)
+            oc.segment(b[1], raw, dur, offset=used.get(b[1], 0.0))
+            used[b[1]] = used.get(b[1], 0.0) + dur + 0.3
             segs.append(_conform(raw, d / f"seg_{ci:02d}_{bi:03d}.mp4", dur))
             last_real = segs[-1]
             raw.unlink(missing_ok=True)
