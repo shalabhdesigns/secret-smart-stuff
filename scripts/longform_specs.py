@@ -602,7 +602,7 @@ SPECS["old-gta-secrets-v2"] = {
             ["Rockstar's own description talks about her mom's dreams since their days in Liberty City.",
              "extended_look_10387", "FROM LIBERTY CITY"],
             ["So GTA 6's leading lady is a Liberty City girl.", "extended_look_10132", None],
-            ["Secret number nine is a book in Jason's house.", "trailer_2_00232", "#9"],
+            ["Secret number nine is a book in Jason's house.", "extended_look_10330", "#9"],
             ["It's on the side table by the back door.", "FACT", "#9|A BOOK BY THE DOOR"],
             ["Lethal by Design: A Liberty City Memoir.", "FACT", "LETHAL BY DESIGN|A LIBERTY CITY MEMOIR"],
             ["Red Bull describes it as the memoir of a former Mafioso from Liberty City, recounting events from 2008.",
