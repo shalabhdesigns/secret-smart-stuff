@@ -70,25 +70,21 @@ class Beat:
 
 # ---------------- fact card ----------------
 
-def _fact_card(frame: Image.Image, text: str, dt: float, pal: Palette) -> Image.Image:
-    """1 Dec 2026 (owner: "what's being said does not match what's being shown"): when no official shot shows the
-    thing being said (most in-game secrets: we only have trailers and promo stills), the beat shows the fact itself as
-    big words over the blurred picture, instead of an unrelated scene. Lines split on "|"; the last line is yellow."""
-    q = ease(min(1.0, dt / 0.22))
-    fw, fh = frame.size                    # 9:16 Shorts and 16:9 long videos
-    bg = frame.convert("RGB").filter(ImageFilter.GaussianBlur(26))
-    bg = Image.blend(bg, Image.new("RGB", bg.size, (8, 10, 30)), 0.55)
-    d = ImageDraw.Draw(bg, "RGBA")
+def fact_layer(size: tuple[int, int], text: str, pal: Palette, q: float = 1.0) -> Image.Image:
+    """The FACT card's words alone, on a transparent layer (lines split on "|"; the last line is yellow)."""
+    fw, fh = size                          # 9:16 Shorts and 16:9 long videos
+    layer = Image.new("RGBA", size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
     lines = [x.strip().upper() for x in text.split("|") if x.strip()][:4]
-    size = 96
-    while size > 52:
-        f = _font(size, "Black")
+    size_ = 96 if fh > fw else 104
+    while size_ > 52:
+        f = _font(size_, "Black")
         if all(d.textlength(x, font=f) <= fw - 200 for x in lines):
             break
-        size -= 6
-    f = _font(size, "Black")
-    gap = int(size * 0.32)
-    hs = [size + 30 for _ in lines]
+        size_ -= 6
+    f = _font(size_, "Black")
+    gap = int(size_ * 0.32)
+    hs = [size_ + 30 for _ in lines]
     total = sum(hs) + gap * (len(lines) - 1)
     y = (560 if fh > fw else fh * 0.45) - total / 2 + (1 - q) * 60
     for i, ln in enumerate(lines):
@@ -100,7 +96,17 @@ def _fact_card(frame: Image.Image, text: str, dt: float, pal: Palette) -> Image.
         d.rounded_rectangle([x - 26, y, x + tw + 26, y + hs[i]], radius=14, fill=fill_bg)
         d.text((x, y + 8), ln, font=f, fill=fill_tx)
         y += hs[i] + gap
-    return bg
+    return layer
+
+
+def _fact_card(frame: Image.Image, text: str, dt: float, pal: Palette) -> Image.Image:
+    """1 Dec 2026 (owner: "what's being said does not match what's being shown"): when no official shot shows the
+    thing being said (most in-game secrets: we only have trailers and promo stills), the beat shows the fact itself as
+    big words over the blurred, darkened (still moving) picture, instead of an unrelated scene."""
+    q = ease(min(1.0, dt / 0.22))
+    bg = frame.convert("RGB").filter(ImageFilter.GaussianBlur(26))
+    bg = Image.blend(bg, Image.new("RGB", bg.size, (8, 10, 30)), 0.55).convert("RGBA")
+    return Image.alpha_composite(bg, fact_layer(bg.size, text, pal, q)).convert("RGB")
 
 
 # ---------------- camera ----------------

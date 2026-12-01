@@ -49,21 +49,22 @@ def words_count(text: str) -> int:
 
 
 def _fact_segment(prev: Path | None, text: str, dur: float, out: Path) -> Path:
-    """A FACT beat for a long video: the last frame of the previous beat, blurred, with the fact in big words."""
-    from PIL import Image
-    from .render.beats import _fact_card
+    """A FACT beat for a long video: the previous beat's footage keeps moving behind, blurred and darkened, with the
+    fact in big words on top (1 Dec 2026: a still card for every missing picture felt like a slideshow)."""
+    from .render.beats import fact_layer
     from .render.compose import Palette
     pal = Palette.from_cfg({"paper": "#FFFFFF", "ink": "#1F3BFF", "accent": "#1F3BFF", "highlight": "#FFD6E0"})
     png = out.with_suffix(".png")
-    base = Image.new("RGB", (W, H), (12, 14, 40))
+    fact_layer((W, H), text, pal).save(png)
     if prev and prev.exists():
-        A.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.1", "-i", str(prev), "-frames:v", "1",
-               "-vf", f"scale={W}:{H}", str(png)])
-        if png.exists():
-            base = Image.open(png).convert("RGB")
-    _fact_card(base, text, 1.0, pal).convert("RGB").save(png)
-    A.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(png), "-t", f"{dur:.3f}", "-r", "30",
-           "-vf", f"scale={W}:{H},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(out)])
+        src = ["-stream_loop", "-1", "-i", str(prev)]
+        bg = f"[0:v]scale={W}:{H},setpts=PTS*1.6,boxblur=28:2,eq=brightness=-0.22:saturation=0.8[b]"
+    else:
+        src = ["-f", "lavfi", "-i", f"color=c=0x0c0e28:s={W}x{H}:r=30"]
+        bg = "[0:v]null[b]"
+    A.run(["ffmpeg", "-y", "-loglevel", "error", *src, "-loop", "1", "-i", str(png), "-t", f"{dur:.3f}",
+           "-filter_complex", f"{bg};[b][1:v]overlay=0:0,fps=30,format=yuv420p", "-an", "-c:v", "libx264",
+           "-preset", "veryfast", "-crf", "18", str(out)])
     return out
 
 
@@ -257,6 +258,7 @@ def render(spec: dict, d: Path, recs: list[dict]) -> dict:
     k = 0
     logo_png = L.frame_png(BADGE, d / "logo_corner.png", 230, (W - 190, 110), size=(W, H))
     narr_parts = []
+    last_real = None
     for ci, (ch, rec) in enumerate(zip(spec["chapters"], recs)):
         times = beat_times(ch, rec)
         chapters.append((t0, ch.get("title") or spec.get("intro_title") or "Intro"))
@@ -269,13 +271,14 @@ def render(spec: dict, d: Path, recs: list[dict]) -> dict:
             if b[1] == "FACT":
                 # 1 Dec 2026 (owner: pictures often don't match the words): no shot shows this, so the fact itself
                 # in big words over the previous picture, blurred (callout = "LINE 1|LINE 2")
-                _fact_segment(segs[-1] if segs else None, str(b[2] or ""), dur, raw)
+                _fact_segment(last_real, str(b[2] or ""), dur, raw)
                 segs.append(_conform(raw, d / f"seg_{ci:02d}_{bi:03d}.mp4", dur))
                 raw.unlink(missing_ok=True)
                 k += 1
                 continue
             oc.segment(b[1], raw, dur)
             segs.append(_conform(raw, d / f"seg_{ci:02d}_{bi:03d}.mp4", dur))
+            last_real = segs[-1]
             raw.unlink(missing_ok=True)
             if len(b) > 2 and b[2]:
                 overlays.append((_callout(d, k, str(b[2])), t0 + s + 0.25, t0 + s + min(dur, 4.5)))
