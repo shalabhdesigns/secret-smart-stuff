@@ -1482,7 +1482,9 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
                               indicator=indicator_at.get(k, "ring"),
                               callout_at=b_start + 0.25, pops=pops, arrow=arrow,
                               card_text=(sc.get("card_text") or "") if not img else "", markers=markers,
-                              tag_label=(sc.get("callout") or None) if (self._story and not sc.get("focus")) else None,
+                              fact=sc.get("fact") or "",
+                              tag_label=(sc.get("callout") or None) if (self._story and not sc.get("focus")
+                                                                         and not sc.get("fact")) else None,
                               # no opening text card: it would pop in on every replay and break the loop
                               hook_text=""))
         boxes = [b.focus for b in beats if b.focus]
@@ -1551,6 +1553,11 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
                         handle=((3.0, end - 2.5, self.cfg.channel["channel"]["handle"])
                                 if self.cfg.channel["style"].get("onscreen_handle") and end > 9 else None))
         final = A.finalize(video, audio, ass, d / "final.mp4", overlays=overlays)
+        try:        # 1 Dec 2026 (owner: pictures often don't match the words): beat-by-beat sheet for whoever approves
+            from .render import matchsheet
+            matchsheet.from_video(d)
+        except Exception as e:  # noqa: BLE001 - never blocks a video
+            self.state.log(f"match sheet not made: {e}", "warn", job_id)
         return {"video": str(final), "duration": end, "beats": len(beats), "music": str(music) if music else None}
 
     # ---- F (part 2): media QA

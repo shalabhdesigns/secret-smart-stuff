@@ -3579,12 +3579,21 @@ def build(topic: str, v: dict) -> dict:
         # 1 Dec 2026 (Hinglish test, H1): a 5th item is what the voice says (Hindi in Devanagari + English words); the
         # 1st stays the caption text in Roman letters, word for word.
         text, shot, callout, delivery = beat[:4]
-        key = next((k for k, s in images.items() if s == shot), None) or f"img{len(images) + 1}"
-        images[key] = shot
+        fact = None
+        if shot == "FACT":
+            # 1 Dec 2026 (owner: the pictures often don't match the words): no official shot shows this, so the beat
+            # shows the fact itself in big words ("LINE 1|LINE 2", callout field) over the previous beat's picture,
+            # blurred. Never an unrelated scene.
+            fact, callout = callout, None
+            key = scenes[-1]["image"]
+        else:
+            key = next((k for k, s in images.items() if s == shot), None) or f"img{len(images) + 1}"
+            images[key] = shot
         scenes.append({"id": f"b{i}", "narration": text, "image": key, "delivery": delivery, "focus": None,
                        "motion": "push" if i % 3 else "drift", "transition": "cut", "callout": callout, "pop": None,
                        "arrow": None, "card_text": None, "tone": "normal", "markers": None,
-                       **({"say": beat[4]} if len(beat) > 4 and beat[4] else {})})
+                       **({"say": beat[4]} if len(beat) > 4 and beat[4] else {}),
+                       **({"fact": fact} if fact else {})})
         if callout:   # 19 Nov 2026: the caption font has no rupee sign (it rendered as an empty box)
             scenes[-1]["callout"] = callout.replace("₹", "RS ")
     return {"viable": True, "title": v["title"], "thumb_text": v["thumb_text"], "hook_card": v["hook_card"],
@@ -3662,8 +3671,13 @@ def check(topic: str, s: dict) -> list[str]:
         if kind == "CLIP" and sid in shots:
             secs = len(sc["narration"].split()) / 2.8
             have = shots[sid]["end"] - shots[sid]["start"]
-            if have * 1.25 < secs:
-                print(f"  warning {topic} {sc['id']}: line ~{secs:.1f}s, shot {sid} {have:.1f}s (runs on)")
+            # 1 Dec 2026: beats no longer run on into other shots (they showed scenes the words weren't about); a shot
+            # slows to 1.6x at most, then freezes. Longer lines need a longer shot, a split line, or a FACT card.
+            if have * 1.6 < secs - 0.3:
+                errs.append(f"{topic} {sc['id']}: line ~{secs:.1f}s but shot {sid} is {have:.1f}s (pick a longer shot "
+                            "or split the line)")
+            elif have * 1.25 < secs:
+                print(f"  warning {topic} {sc['id']}: line ~{secs:.1f}s, shot {sid} {have:.1f}s (slowed down)")
             # 19 Nov 2026: "QUOTE: <name>" over a character reads as if that character were the real person. Long
             # shot ranges (> 8 s) often hide other scenes with people, so they are not safe either.
             import re as _re

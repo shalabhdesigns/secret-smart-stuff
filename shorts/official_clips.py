@@ -321,6 +321,7 @@ def _shot_piece(src: Path, start: float, end: float) -> tuple[float, float]:
     return start + a + (0.04 if a > 0 else 0.0), start + b - (0.04 if b < end - start else 0.0)
 
 
+RUN_ON = False
 _OVERLAY = re.compile(r"social|livestream|in-game app|tv news|on-screen text|text card|suggestive", re.I)
 
 
@@ -339,7 +340,10 @@ def segment(shot_id: str, out: Path, seconds: float) -> Path:
     cat = shots_catalogue()
     same = sorted((v for v in cat.values() if v["clip"] == sh["clip"]), key=lambda v: v["start"])
     end = own_end
-    for v in same:
+    # 1 Dec 2026 (owner: "what's being said does not match what's being shown"): running on into the next shots put
+    # other scenes under the words (a 2.6 s night aerial under a 3.9 s line showed a daytime street). A beat now shows
+    # only its own shot: slowed down (max 1.6x), then held. scripts/gta_scripts.py refuses lines too long for a shot.
+    for v in same if RUN_ON else []:
         if own_end < sh["end"] - 0.1:
             break                         # the shot itself holds a hidden cut: never run on past it
         if end - start >= length:

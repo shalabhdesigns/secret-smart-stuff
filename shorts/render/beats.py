@@ -58,6 +58,7 @@ class Beat:
     pops: list[Pop] = field(default_factory=list)
     arrow: Arrow | None = None
     card_text: str = ""                 # blueprint card instead of an image
+    fact: str = ""                      # 1 Dec 2026: fact card over the blurred picture (no matching footage exists)
     hook_text: str = ""                 # big headline shown over this beat (opening only)
     split_at: float | None = None       # diagonal reveal of image2 starting at this time
     labels: tuple[str, str] = ("", "")  # split labels
@@ -65,6 +66,40 @@ class Beat:
     clip: Path | None = None            # real-motion video clip (replaces the still + camera move)
     clip_from: float = 0.0              # seconds into the clip where this beat starts
     clip_dir: int = 1                   # 1 forward, -1 backward (the loop's last beat)
+
+
+# ---------------- fact card ----------------
+
+def _fact_card(frame: Image.Image, text: str, dt: float, pal: Palette) -> Image.Image:
+    """1 Dec 2026 (owner: "what's being said does not match what's being shown"): when no official shot shows the
+    thing being said (most in-game secrets: we only have trailers and promo stills), the beat shows the fact itself as
+    big words over the blurred picture, instead of an unrelated scene. Lines split on "|"; the last line is yellow."""
+    q = ease(min(1.0, dt / 0.22))
+    bg = frame.convert("RGB").filter(ImageFilter.GaussianBlur(26))
+    bg = Image.blend(bg, Image.new("RGB", bg.size, (8, 10, 30)), 0.55)
+    d = ImageDraw.Draw(bg, "RGBA")
+    lines = [x.strip().upper() for x in text.split("|") if x.strip()][:4]
+    size = 96
+    while size > 52:
+        f = _font(size, "Black")
+        if all(d.textlength(x, font=f) <= W - 200 for x in lines):
+            break
+        size -= 6
+    f = _font(size, "Black")
+    gap = int(size * 0.32)
+    hs = [size + 30 for _ in lines]
+    total = sum(hs) + gap * (len(lines) - 1)
+    y = 560 - total / 2 + (1 - q) * 60
+    for i, ln in enumerate(lines):
+        tw = d.textlength(ln, font=f)
+        x = (W - tw) / 2
+        last = i == len(lines) - 1 and len(lines) > 1
+        fill_bg = (255, 222, 40, int(255 * q)) if last else pal.ink + (int(255 * q),)
+        fill_tx = (10, 10, 10, int(255 * q)) if last else (255, 255, 255, int(255 * q))
+        d.rounded_rectangle([x - 26, y, x + tw + 26, y + hs[i]], radius=14, fill=fill_bg)
+        d.text((x, y + 8), ln, font=f, fill=fill_tx)
+        y += hs[i] + gap
+    return bg
 
 
 # ---------------- camera ----------------
@@ -382,6 +417,8 @@ def render(beats: list[Beat], total: float, out: Path, pal: Palette, caption_y: 
                 q = 1 + 0.22 * (1 - ease(dt / 0.3))
                 frame = frame.resize((int(W * q), int(H * q)), Image.BILINEAR).crop(
                     ((int(W * q) - W) // 2, (int(H * q) - H) // 2, (int(W * q) - W) // 2 + W, (int(H * q) - H) // 2 + H))
+            if b.fact:
+                frame = _fact_card(frame, b.fact, t - b.start, pal)
             frame = frame.convert("RGBA")
             if b.focus and b.callout_label is not None:
                 frame = _callout(frame, b, to_out, t, pal)
