@@ -1,9 +1,17 @@
 {
- "collected_at": "2026-11-30T08:39:16Z",
+ "collected_at": "2026-12-01T16:14:55Z",
  "errors": [
   "@simplethingshistories: ERROR: [youtube:tab] @simplethingshistories: This channel does not have a shorts tab"
  ],
  "all_titles": [
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Car Engines Are Switching From Iron to Aluminum?"
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know the Famous Tequila Worm Isn’t Actually in Tequila?"
+  },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Guns Can Fire Without Their Usual Loud Bang?"
@@ -1197,12 +1205,8 @@
    "title": "Did You Know People Used To Believe Mirrors Had Mysterious Powers?"
   },
   {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know That Exercise Was Once Discouraged by Medical Experts?"
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Knocking on Wood From Ancient Beliefs in Tree Spirits?"
+   "channel": "@nameexplain",
+   "title": "How Did Gen Alphas Get Their Name?"
   },
   {
    "channel": "@nameexplain",
@@ -1675,35 +1679,35 @@
    "title": "How Did Austria Get Its Name? #Shorts",
    "views": 290000,
    "url": "https://www.youtube.com/shorts/FL3QhU8Qnk0",
-   "multiple": 36.0
+   "multiple": 36.2
   },
   {
    "channel": "@nameexplain",
    "title": "How Did Albania Get Its Name? #Short",
    "views": 148000,
    "url": "https://www.youtube.com/shorts/ZBhLog20r7A",
-   "multiple": 18.4
+   "multiple": 18.5
   },
   {
    "channel": "@nameexplain",
    "title": "How Did Finland Get Its Name?",
    "views": 139000,
    "url": "https://www.youtube.com/shorts/9TfBENxGKM0",
-   "multiple": 17.3
+   "multiple": 17.4
   },
   {
    "channel": "@nameexplain",
    "title": "Why Slovakia & Slovenia Have Similar Names",
    "views": 117000,
    "url": "https://www.youtube.com/shorts/HVPXShUrUIc",
-   "multiple": 14.5
+   "multiple": 14.6
   },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Concrete and Cinder Blocks Differ?",
    "views": 21000,
    "url": "https://www.youtube.com/shorts/qWLqgquoGGE",
-   "multiple": 7.0
+   "multiple": 7.2
   },
   {
    "channel": "@nameexplain",
@@ -1720,18 +1724,18 @@
    "multiple": 5.6
   },
   {
-   "channel": "@nameexplain",
-   "title": "How Did East Timor Get Its Name? #shorts",
-   "views": 35000,
-   "url": "https://www.youtube.com/shorts/b4zrXLrj4Ow",
-   "multiple": 4.3
-  },
-  {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Copper Can Make You Serious Cash?💰",
    "views": 13000,
    "url": "https://www.youtube.com/shorts/hLRu5f6OFQw",
-   "multiple": 4.3
+   "multiple": 4.5
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "How Did East Timor Get Its Name? #shorts",
+   "views": 35000,
+   "url": "https://www.youtube.com/shorts/b4zrXLrj4Ow",
+   "multiple": 4.4
   },
   {
    "channel": "@nameexplain",
@@ -1759,14 +1763,14 @@
    "title": "Did You Know Speed Bumps Make Noise on Purpose?",
    "views": 11000,
    "url": "https://www.youtube.com/shorts/zAee9ZpFByE",
-   "multiple": 3.7
+   "multiple": 3.8
   },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Sliced Bread Was Once Banned?",
    "views": 11000,
    "url": "https://www.youtube.com/shorts/0GipLRJRt5M",
-   "multiple": 3.7
+   "multiple": 3.8
   },
   {
    "channel": "@nameexplain",
@@ -1790,6 +1794,20 @@
    "multiple": 3.5
   },
   {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Marble Used to Be Living Animals?",
+   "views": 10000,
+   "url": "https://www.youtube.com/shorts/jSVuPFRWvvk",
+   "multiple": 3.4
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did you know plugs have holes in the prongs for a reason?",
+   "views": 9900,
+   "url": "https://www.youtube.com/shorts/gdzta-jO0Bs",
+   "multiple": 3.4
+  },
+  {
    "channel": "@nameexplain",
    "title": "Grapes & Grapefruit!?",
    "views": 27000,
@@ -1798,16 +1816,9 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Marble Used to Be Living Animals?",
-   "views": 10000,
-   "url": "https://www.youtube.com/shorts/jSVuPFRWvvk",
-   "multiple": 3.3
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did you know plugs have holes in the prongs for a reason?",
-   "views": 9900,
-   "url": "https://www.youtube.com/shorts/gdzta-jO0Bs",
+   "title": "Did You Know Aluminum Doesn’t Rust Like Iron? ✨",
+   "views": 9600,
+   "url": "https://www.youtube.com/shorts/58rlT470JyU",
    "multiple": 3.3
   },
   {
@@ -1826,10 +1837,10 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Aluminum Doesn’t Rust Like Iron? ✨",
-   "views": 9600,
-   "url": "https://www.youtube.com/shorts/58rlT470JyU",
-   "multiple": 3.2
+   "title": "Did You Know Basketball Began as a Winter Game?",
+   "views": 8900,
+   "url": "https://www.youtube.com/shorts/GaED350XHFU",
+   "multiple": 3.1
   },
   {
    "channel": "@nameexplain",
@@ -1844,6 +1855,20 @@
    "views": 25000,
    "url": "https://www.youtube.com/shorts/a44QMU88JmE",
    "multiple": 3.1
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Some Dams Can Slow Earth’s Rotation?",
+   "views": 8600,
+   "url": "https://www.youtube.com/shorts/c2gY3ivfEGA",
+   "multiple": 3.0
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Glass Is Made From Melted Sand?",
+   "views": 8800,
+   "url": "https://www.youtube.com/shorts/UY0magmo8dQ",
+   "multiple": 3.0
   },
   {
    "channel": "@nameexplain",
@@ -1861,37 +1886,23 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Basketball Began as a Winter Game?",
-   "views": 8900,
-   "url": "https://www.youtube.com/shorts/GaED350XHFU",
-   "multiple": 3.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Some Dams Can Slow Earth’s Rotation?",
-   "views": 8600,
-   "url": "https://www.youtube.com/shorts/c2gY3ivfEGA",
-   "multiple": 2.9
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Glass Is Made From Melted Sand?",
-   "views": 8800,
-   "url": "https://www.youtube.com/shorts/UY0magmo8dQ",
-   "multiple": 2.9
-  },
-  {
-   "channel": "@historyofsimplethings",
    "title": "Did You Know Copper Turns Green to Protect Itself?",
    "views": 8300,
    "url": "https://www.youtube.com/shorts/82xqySd3ZmM",
-   "multiple": 2.8
+   "multiple": 2.9
   },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know the Side of the Road You Drive on Was Because of Battles?",
    "views": 8400,
    "url": "https://www.youtube.com/shorts/LIDbRE6CXpk",
+   "multiple": 2.9
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Cheese Came From Animal Stomachs?",
+   "views": 8100,
+   "url": "https://www.youtube.com/shorts/eE3K1cOYKDI",
    "multiple": 2.8
   },
   {
@@ -1899,20 +1910,41 @@
    "title": "How  Did Czechia Get Its Name? #Shorts",
    "views": 22000,
    "url": "https://www.youtube.com/shorts/kii5SIsYPH0",
-   "multiple": 2.7
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Cheese Came From Animal Stomachs?",
-   "views": 8100,
-   "url": "https://www.youtube.com/shorts/eE3K1cOYKDI",
-   "multiple": 2.7
+   "multiple": 2.8
   },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know the Cursor on Your Screen Tilts for a Reason?",
    "views": 7900,
    "url": "https://www.youtube.com/shorts/dfQpC80UsZQ",
+   "multiple": 2.7
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Oil Refineries Are Giant Boiling Towers? 🛢️🔥",
+   "views": 7500,
+   "url": "https://www.youtube.com/shorts/F4uJ3BpwL-k",
+   "multiple": 2.6
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Skyscrapers Are Built to Sway?",
+   "views": 7600,
+   "url": "https://www.youtube.com/shorts/MSI5uRtelVg",
+   "multiple": 2.6
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Phillips Was A Real Person? 🔩😮",
+   "views": 7400,
+   "url": "https://www.youtube.com/shorts/Bxa1bCf0hbA",
+   "multiple": 2.6
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Cigars Aren’t Meant to Be Inhaled?",
+   "views": 7600,
+   "url": "https://www.youtube.com/shorts/fR0dq4m2g1I",
    "multiple": 2.6
   },
   {
@@ -1938,37 +1970,23 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Oil Refineries Are Giant Boiling Towers? 🛢️🔥",
-   "views": 7500,
-   "url": "https://www.youtube.com/shorts/F4uJ3BpwL-k",
-   "multiple": 2.5
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Skyscrapers Are Built to Sway?",
-   "views": 7600,
-   "url": "https://www.youtube.com/shorts/MSI5uRtelVg",
-   "multiple": 2.5
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Phillips Was A Real Person? 🔩😮",
-   "views": 7400,
-   "url": "https://www.youtube.com/shorts/Bxa1bCf0hbA",
-   "multiple": 2.5
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Cigars Aren’t Meant to Be Inhaled?",
-   "views": 7600,
-   "url": "https://www.youtube.com/shorts/fR0dq4m2g1I",
-   "multiple": 2.5
-  },
-  {
-   "channel": "@historyofsimplethings",
    "title": "Did You Know Saltwater Destroys Iron Faster? 🌊",
    "views": 6900,
    "url": "https://www.youtube.com/shorts/TRm5hFjWhgI",
+   "multiple": 2.4
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Potato Chips Came From an Angry Chef?",
+   "views": 6700,
+   "url": "https://www.youtube.com/shorts/qeqXO3CHebI",
+   "multiple": 2.3
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Restaurants Were Created for Quick Meals?",
+   "views": 6700,
+   "url": "https://www.youtube.com/shorts/vumImdgkQ_w",
    "multiple": 2.3
   },
   {
@@ -1984,13 +2002,6 @@
    "views": 6800,
    "url": "https://www.youtube.com/shorts/f5YrzXU530w",
    "multiple": 2.3
-  },
-  {
-   "channel": "@nameexplain",
-   "title": "Is PS Short For Something?",
-   "views": 18000,
-   "url": "https://www.youtube.com/shorts/3B1J4kBTQBE",
-   "multiple": 2.2
   },
   {
    "channel": "@historyofsimplethings",
@@ -2022,16 +2033,30 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Potato Chips Came From an Angry Chef?",
-   "views": 6700,
-   "url": "https://www.youtube.com/shorts/qeqXO3CHebI",
+   "title": "Did You Know Uranium Holds Massive Energy?",
+   "views": 6400,
+   "url": "https://www.youtube.com/shorts/2lZgu-XWi1c",
    "multiple": 2.2
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Restaurants Were Created for Quick Meals?",
-   "views": 6700,
-   "url": "https://www.youtube.com/shorts/vumImdgkQ_w",
+   "title": "Did You Know Beer Was Safer to Drink Than Water?",
+   "views": 6300,
+   "url": "https://www.youtube.com/shorts/IYloQP55TLY",
+   "multiple": 2.2
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know the Hole in Soda Can Tabs Isn’t Just for Opening?",
+   "views": 6400,
+   "url": "https://www.youtube.com/shorts/KFdrdW_OgY8",
+   "multiple": 2.2
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "Is PS Short For Something?",
+   "views": 18000,
+   "url": "https://www.youtube.com/shorts/3B1J4kBTQBE",
    "multiple": 2.2
   },
   {
@@ -2043,24 +2068,31 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Uranium Holds Massive Energy?",
-   "views": 6400,
-   "url": "https://www.youtube.com/shorts/2lZgu-XWi1c",
-   "multiple": 2.1
+   "title": "Did You Know the Colosseum Had a Retractable Roof?",
+   "views": 5900,
+   "url": "https://www.youtube.com/shorts/ULH7Ps-5Xvs",
+   "multiple": 2.0
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Beer Was Safer to Drink Than Water?",
-   "views": 6300,
-   "url": "https://www.youtube.com/shorts/IYloQP55TLY",
-   "multiple": 2.1
+   "title": "Did You Know “Knots” Came From Rope Knots? ⚓😮",
+   "views": 5800,
+   "url": "https://www.youtube.com/shorts/SOP78XSWf8E",
+   "multiple": 2.0
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know the Hole in Soda Can Tabs Isn’t Just for Opening?",
-   "views": 6400,
-   "url": "https://www.youtube.com/shorts/KFdrdW_OgY8",
-   "multiple": 2.1
+   "title": "Did You Know “Roger That” Has A Military Origin?",
+   "views": 5900,
+   "url": "https://www.youtube.com/shorts/26nx6Wm8-zs",
+   "multiple": 2.0
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Oil Was Once Worthless?",
+   "views": 5900,
+   "url": "https://www.youtube.com/shorts/PmvCo8pIUSQ",
+   "multiple": 2.0
   }
  ]
 }
