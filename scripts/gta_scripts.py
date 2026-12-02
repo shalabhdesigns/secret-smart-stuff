@@ -3573,6 +3573,231 @@ S["gta6-vice-city-1986"] = dict(
 )
 
 
+# ---- 3 Dec 2026 batch (written 2 Dec by the daily run; R10 bold formats, every beat checked against the footage) ----
+S["gta6-lucia-first"] = dict(
+    title="Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUSTED",
+    thumb_text="NOT THE FIRST",
+    hook_card="MYTH: LUCIA WAS FIRST",
+    cover_lines=["LUCIA ISN'T GTA'S", "FIRST WOMAN", "HERE'S WHO WAS"],
+    cover_frame={"shot": "extended_look_10196", "f": 0.5, "x": 0.5},   # Lucia close-up, bright (faces list; last cover 25 Nov)
+    open="motion",
+    experiment="R10-myth-test",
+    beats=[
+        ("Lucia is GTA's first playable woman? That's a myth.", "CLIP:extended_look_10196", None, "curious"),
+        ("The very first GTA, back in 1997, let you play as four women.", "FACT",
+         "GTA 1 (1997)|DIVINE, MIKKI|KATIE, ULRIKA", None),
+        ("Then GTA 2 on the Game Boy Color added two more: Candy and Gretchen.", "FACT",
+         "GTA 2, GAME BOY|CANDY + GRETCHEN", "surprised"),
+        ("But Kotaku says they had no voices, and picking them changed nothing.", "FACT", "NO VOICES|NO STORY", None),
+        ("Lucia is different. She has a voice, a family and a past.", "OFFICIAL:vi_Lucia_Caminos_09", None, None),
+        ("Rockstar says fighting for her family landed her in prison.", "OFFICIAL:vi_Lucia_Caminos_05",
+         "LEONIDA PENITENTIARY", "serious"),
+        ("PC Gamer calls her the series' first proper leading lady.", "OFFICIAL:vi_Lucia_Caminos_06", None, None),
+        ("So, GTA's first woman? No. Its first real leading lady? Pick a side.", "OFFICIAL:vi_Lucia_Caminos_07",
+         None, None),
+    ],
+    facts=[
+        {"claim": "Kotaku (Zack Zwiezen, 27 Jul 2022, updated after the first trailer): the original GTA (1997) offered "
+                  "'four different women: Divine, Mikki, Katie, and Ulrika'; they weren't voiced, picking them changed "
+                  "nothing in the game; GTA 2's Game Boy Color port had 'two more women you could play as: Candy and "
+                  "Gretchen'.",
+         "sources": ["https://kotaku.com/gta-6-first-woman-female-playable-protagonists-gta2-1849338804"], "main": True},
+        {"claim": "Rockstar's description of Lucia (quoted by GamesRadar, 6 May 2025): 'Fighting for her family landed "
+                  "her in the Leonida Penitentiary.'",
+         "sources": ["https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"],
+         "main": True},
+        {"claim": "PC Gamer headline: 'With Grand Theft Auto 6's Lucia being the series' first proper leading lady, I'm "
+                  "hoping she doesn't become another caricature or stereotype'.",
+         "sources": ["https://www.pcgamer.com/with-grand-theft-auto-6s-lucia-being-the-series-first-proper-leading-lady-im-hoping-she-doesnt-become-another-caricature-or-stereotype"],
+         "main": False},
+    ],
+    description="Lucia isn't the first woman you can play in GTA. The original GTA (1997) let you pick Divine, Mikki, "
+                "Katie or Ulrika, and GTA 2 on the Game Boy Color added Candy and Gretchen - but they had no voices and "
+                "changed nothing (Kotaku). PC Gamer calls Lucia the series' first proper leading lady.\n"
+                "Sources: Kotaku, GamesRadar (Rockstar's description), PC Gamer.",
+    hashtags=["#GTA6", "#GTAVI", "#Lucia"],
+)
+
+S["gta6-lucia-maa"] = dict(
+    # H1 Hinglish (2 Dec run): a family story for Indian viewers, from Rockstar's own description of Lucia and Jason.
+    title="GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka Hai (Hindi)",
+    thumb_text="MAA KA SAPNA",
+    hook_card="MAA KA SAPNA",
+    cover_lines=["LUCIA KA SAPNA", "MAA KA SAPNA", "JAIL KE BAAD BHI?!"],
+    cover_frame={"shot": "launch_trailer_00263", "f": 0.5, "x": 0.25},   # Lucia at a red convertible (faces list; last cover 26 Nov)
+    open="motion",
+    voice="raunak",
+    lang="hinglish",
+    experiment="H1-hinglish",
+    beats=[
+        ("Bhai, GTA 6 ki Lucia ka sabse bada sapna, uski maa ka hai.", "CLIP:extended_look_10132", None, "curious",
+         "भाई, GTA 6 की Lucia का सबसे बड़ा सपना, उसकी माँ का है।"),
+        ("Rockstar kehta hai, papa ne use chalna seekhte hi ladna sikha diya.", "OFFICIAL:vi_Lucia_Caminos_14",
+         None, None,
+         "Rockstar कहता है, पापा ने उसे चलना सीखते ही लड़ना सिखा दिया।"),
+        ("Family ke liye ladi, aur seedha Leonida ki jail pahunch gayi.", "OFFICIAL:vi_Lucia_Caminos_05",
+         "LEONIDA PENITENTIARY", "serious",
+         "Family के लिए लड़ी, और सीधा Leonida की jail पहुँच गई।"),
+        ("Bahar kaise aayi? Rockstar ke shabdon mein: sheer luck.", "FACT", "BAHAR KAISE?|SHEER LUCK", None,
+         "बाहर कैसे आई? Rockstar के शब्दों में: sheer luck."),
+        ("Ab sirf smart moves, kyunki maa ka sapna hai ek achhi zindagi.", "OFFICIAL:vi_Lucia_Caminos_02",
+         None, None,
+         "अब सिर्फ smart moves, क्योंकि माँ का सपना है एक अच्छी ज़िंदगी।"),
+        ("Woh sapna jo maa Liberty City ke dino se dekh rahi hai.", "FACT", "MAA KA SAPNA|LIBERTY CITY SE", None,
+         "वो सपना जो माँ Liberty City के दिनों से देख रही है।"),
+        ("Aur Jason ke liye? Lucia sabse achhi ya sabse buri cheez ho sakti hai.", "OFFICIAL:vi_Jason_and_Lucia_03",
+         None, "surprised",
+         "और Jason के लिए? Lucia सबसे अच्छी या सबसे बुरी चीज़ हो सकती है।"),
+        ("Lucia Jason ki lucky charm hai, ya uski barbaadi? Comment mein batao.", "OFFICIAL:vi_Jason_and_Lucia_01",
+         None, None,
+         "Lucia Jason की lucky charm है, या उसकी बर्बादी? Comment में बताओ।"),
+    ],
+    facts=[
+        {"claim": "Rockstar's description of Lucia (quoted by GamesRadar, 6 May 2025): her 'father taught her to fight as "
+                  "soon as she could walk'; 'Fighting for her family landed her in the Leonida Penitentiary. Sheer luck "
+                  "got her out.'; 'Lucia's learned her lesson – only smart moves from here.'; 'More than anything, Lucia "
+                  "wants the good life her mom has dreamed of since their days in Liberty City'. Jason: meeting her "
+                  "'could be the best or worst thing to ever happen to him.'",
+         "sources": ["https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"],
+         "main": True},
+    ],
+    description="Lucia ka sabse bada sapna - uski maa ka sapna (Hindi). Rockstar's own description: Lucia's father taught "
+                "her to fight as soon as she could walk; fighting for her family landed her in the Leonida Penitentiary; "
+                "'sheer luck got her out'; she wants the good life her mom has dreamed of since their days in Liberty "
+                "City. For Jason, meeting her 'could be the best or worst thing to ever happen to him'.\n"
+                "Source: Rockstar Games (via GamesRadar).",
+    hashtags=["#GTA6", "#GTA6Hindi", "#Lucia"],
+)
+
+S["gta6-bonnie-clyde"] = dict(
+    title="The REAL Outlaw Couple Behind GTA 6's Jason and Lucia?",
+    thumb_text="BONNIE & CLYDE?",
+    hook_card="A REAL OUTLAW COUPLE",
+    cover_lines=["THE REAL COUPLE", "BONNIE & CLYDE", "BEHIND JASON & LUCIA?"],
+    cover_frame={"shot": "extended_look_06943", "f": 0.5, "x": 0.49},   # Lucia in a red bandana mask, eyes clear, robbery (faces list; last cover 24 Nov)
+    open="motion",
+    experiment="R10-real-crime",
+    beats=[
+        ("Jason and Lucia were reportedly modeled on a real outlaw couple.", "CLIP:trailer_1_00728", None, "curious"),
+        ("In 2022, a Bloomberg source said the leads were styled after Bonnie and Clyde.", "FACT",
+         "BLOOMBERG, 2022|BONNIE & CLYDE?", None),
+        ("In the 1930s, that couple travelled America robbing banks and small stores.", "FACT",
+         "THE 1930s|BANKS + SMALL STORES", None),
+        ("But History says they robbed far more gas stations and grocery stores than banks.",
+         "CLIP:extended_look_07238", "MORE STORES THAN BANKS", "surprised"),
+        ("Often, the loot was just five or ten dollars.", "CLIP:extended_look_07057", "$5 OR $10", None),
+        ("Now remember how the first GTA 6 trailer ends.", "CLIP:extended_look_06860", None, None),
+        ("Masks on, walking into a store.", "CLIP:trailer_1_00686", None, None),
+        ("A couple on the run, robbing small stores. Sound familiar?", "OFFICIAL:vi_Lucia_Caminos_07", None,
+         "amused"),
+        ("Modern Bonnie and Clyde, or something smarter? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_13", None, None),
+    ],
+    facts=[
+        {"claim": "TechRadar (Callum Bains, 27 Jul 2022) on Bloomberg's report: GTA 6 will 'center around a pair of "
+                  "characters styled after the American criminal duo Bonnie and Clyde', according to a source; one lead "
+                  "a Latina woman.",
+         "sources": ["https://techradar.com/news/gta-6-will-feature-a-female-protagonist-as-part-of-a-bonnie-and-clyde-pair"],
+         "main": True},
+        {"claim": "History.com (Christopher Klein): Bonnie and Clyde committed 'far more robberies of mom-and-pop gas "
+                  "stations and grocery stores than bank heists'; 'Oftentimes, their loot amounted to only $5 or $10.'",
+         "sources": ["https://www.history.com/articles/10-things-you-may-not-know-about-bonnie-and-clyde"], "main": True},
+        {"claim": "LBC (Kieran Kelly): Bonnie and Clyde, 'a notorious criminal couple who travelled through the United "
+                  "States in the 1930s robbing banks and small stores'; GTA 6's first trailer ends 'with Lucia and Jason "
+                  "about to a rob a store'.",
+         "sources": ["https://www.lbc.co.uk/article/bonnie-clyde-real-life-criminals-inspired-gta-6-vice-city-DWzkcP_2/"],
+         "main": True},
+    ],
+    description="In 2022 Bloomberg's source said GTA 6's leads were styled after Bonnie and Clyde (TechRadar). The real "
+                "couple robbed far more gas stations and grocery stores than banks, often for $5 or $10 (History.com) - "
+                "and GTA 6's first trailer ends with Jason and Lucia about to rob a store (LBC).\n"
+                "Sources: TechRadar (Bloomberg), History.com, LBC.",
+    hashtags=["#GTA6", "#GTAVI", "#BonnieAndClyde"],
+)
+
+S["gta6-music-best"] = dict(
+    title="GTA 6 Has the BEST Music in Gaming History? The Case",
+    thumb_text="BEST MUSIC EVER?",
+    hook_card="HOT TAKE",
+    cover_lines=["THE BEST MUSIC", "IN GAMING HISTORY?", "HERE'S THE CASE"],
+    cover_frame={"shot": "trailer_2_00795", "f": 0.5, "x": 0.31},   # Lucia + Jason with drinks at an outdoor bar (faces list; last cover 22 Nov)
+    open="motion",
+    experiment="R10-hot-take",
+    beats=[
+        ("Hot take: GTA 6 has the best music any game has ever had.", "CLIP:extended_look_07899", None, "excited"),
+        ("Exhibit one: its album just went number one on the Billboard 200.", "OFFICIAL:vi_DreQuan_Priest_04",
+         "BILLBOARD 200: NO. 1", None),
+        ("No video game soundtrack had ever done that.", "CLIP:extended_look_12606", "A FIRST", None),
+        ("Exhibit two: on December 11, Rockstar releases the game's original score.", "FACT",
+         "DECEMBER 11|THE ORIGINAL SCORE", None),
+        ("It's by Justice, the Grammy-winning French duo.", "FACT", "BY JUSTICE|GRAMMY WINNERS", "surprised"),
+        ("Thirty tracks plus bonus tracks: about three hours of music.", "CLIP:extended_look_12735",
+         "30 TRACKS, ~3 HOURS", None),
+        ("And inside the game, there are 24 radio stations.", "OFFICIAL:vi_Jason_Duval_19", "24 RADIO STATIONS", None),
+        ("Best music ever, or does Vice City's 2002 radio still win? Pick a side.", "OFFICIAL:vi_Vice_City_17",
+         None, None),
+    ],
+    facts=[
+        {"claim": "Complex (30 Nov 2026, Billboard/Luminate): Grand Theft Auto VI: The Album leads the Billboard 200 "
+                  "dated 5 Dec, 'becoming the first video game soundtrack ever to claim the top spot'.",
+         "sources": ["https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut",
+                     "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"],
+         "main": True},
+        {"claim": "GameRant (Daniel Morris, 26 Nov 2026): Rockstar releases Grand Theft Auto 6: Original Score on 11 Dec "
+                  "2026, by 'Justice, a Grammy-winning French duo'; Rockstar: it 'features 30 tracks and a number of bonus "
+                  "digital tracks comprising a 3 hour-long suite of material from the game'; the game 'features 24 radio "
+                  "stations across Leonida'. Screen Rant (30 Oct 2026): composer Justice (Gaspard Augé and Xavier de "
+                  "Rosnay), 30 tracks plus digital bonus tracks.",
+         "sources": ["https://gamerant.com/gta-6-original-score-release-december-11-2026/",
+                     "https://screenrant.com/gta-6-post-launch-release-plans-december-2026/"], "main": True},
+        {"claim": "GTA Vice City 'was released in October 2002 for the PlayStation 2' (Wikipedia). 'Best' here is our "
+                  "opinion, said as a hot take, not a sourced claim.",
+         "sources": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City"], "main": False},
+    ],
+    description="The case for GTA 6's music: its album is the first video game soundtrack ever to top the Billboard 200 "
+                "(Billboard/Luminate), Rockstar releases the original score by Grammy-winning duo Justice on 11 December "
+                "(30 tracks plus bonus tracks, about 3 hours), and the game has 24 radio stations (GameRant).\n"
+                "Sources: Complex, Billboard, GameRant, Screen Rant.",
+    hashtags=["#GTA6", "#GTAVI", "#Justice"],
+)
+
+S["gta6-pov-jason"] = dict(
+    title="POV: You're Jason in GTA 6. Then You Meet LUCIA",
+    thumb_text="POV: JASON",
+    hook_card="POV: YOU'RE JASON",
+    cover_lines=["POV: YOU'RE JASON", "YOU MEET LUCIA", "BEST OR WORST?!"],
+    cover_frame={"shot": "extended_look_03869", "f": 0.5, "x": 0.32},   # Jason in a tank top (faces list; not a recent cover)
+    open="motion",
+    experiment="R10-pov",
+    beats=[
+        ("POV: you're Jason Duval, and all you want is an easy life.", "CLIP:extended_look_10330", None, "curious"),
+        ("But things just keep getting harder.", "OFFICIAL:vi_Jason_Duval_10", None, "serious"),
+        ("You grew up around grifters and crooks.", "OFFICIAL:vi_Jason_Duval_14", None, None),
+        ("You joined the Army to shake off your troubled teens.", "FACT", "THE ARMY|TO ESCAPE HIS TEENS", None),
+        ("Now you're in the Keys, working for local drug runners.",
+         "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01", "THE KEYS", None),
+        ("Rockstar says it might be time to try something new.", "OFFICIAL:vi_Jason_Duval_08", None, None),
+        ("Then you meet Lucia.", "OFFICIAL:vi_Lucia_Caminos_09", None, "amused"),
+        ("Rockstar says she could be the best or worst thing to ever happen to you.",
+         "OFFICIAL:vi_Jason_and_Lucia_14", "BEST OR WORST?", None),
+        ("So, do you walk away, or ride with her? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_07", None, None),
+    ],
+    facts=[
+        {"claim": "Rockstar's description of Jason (quoted by GamesRadar, 6 May 2025): he 'wants an easy life, but things "
+                  "just keep getting harder'; he 'grew up around grifters and crooks'; 'after a stint in the Army trying to "
+                  "shake off his troubled teens', 'he found himself in the Keys doing what he knows best, working for "
+                  "local drug runners. It might be time to try something new.'; meeting Lucia 'could be the best or worst "
+                  "thing to ever happen to him.'",
+         "sources": ["https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"],
+         "main": True},
+    ],
+    description="POV: you're Jason Duval. Rockstar's own description: he wants an easy life, but things keep getting "
+                "harder; he grew up around grifters and crooks, did a stint in the Army to shake off his troubled teens, "
+                "and works for drug runners in the Keys. Meeting Lucia 'could be the best or worst thing to ever happen "
+                "to him'.\nSource: Rockstar Games (via GamesRadar).",
+    hashtags=["#GTA6", "#GTAVI", "#JasonDuval"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

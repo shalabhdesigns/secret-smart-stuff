@@ -16477,5 +16477,966 @@
     "x": 0.3
    }
   }
+ },
+ "gta6-lucia-first": {
+  "viable": true,
+  "title": "Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUSTED",
+  "thumb_text": "NOT THE FIRST",
+  "hook_card": "MYTH: LUCIA WAS FIRST",
+  "hooks": [
+   "Lucia is GTA's first playable woman? That's a myth."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_10196",
+   "img2": "OFFICIAL:vi_Lucia_Caminos_09",
+   "img3": "OFFICIAL:vi_Lucia_Caminos_05",
+   "img4": "OFFICIAL:vi_Lucia_Caminos_06",
+   "img5": "OFFICIAL:vi_Lucia_Caminos_07"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Lucia is GTA's first playable woman? That's a myth.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "The very first GTA, back in 1997, let you play as four women.",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "GTA 1 (1997)|DIVINE, MIKKI|KATIE, ULRIKA"
+   },
+   {
+    "id": "b3",
+    "narration": "Then GTA 2 on the Game Boy Color added two more: Candy and Gretchen.",
+    "image": "img1",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "GTA 2, GAME BOY|CANDY + GRETCHEN"
+   },
+   {
+    "id": "b4",
+    "narration": "But Kotaku says they had no voices, and picking them changed nothing.",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "NO VOICES|NO STORY"
+   },
+   {
+    "id": "b5",
+    "narration": "Lucia is different. She has a voice, a family and a past.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Rockstar says fighting for her family landed her in prison.",
+    "image": "img3",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "LEONIDA PENITENTIARY",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "PC Gamer calls her the series' first proper leading lady.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "So, GTA's first woman? No. Its first real leading lady? Pick a side.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Kotaku (Zack Zwiezen, 27 Jul 2022, updated after the first trailer): the original GTA (1997) offered 'four different women: Divine, Mikki, Katie, and Ulrika'; they weren't voiced, picking them changed nothing in the game; GTA 2's Game Boy Color port had 'two more women you could play as: Candy and Gretchen'.",
+    "sources": [
+     "https://kotaku.com/gta-6-first-woman-female-playable-protagonists-gta2-1849338804"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Rockstar's description of Lucia (quoted by GamesRadar, 6 May 2025): 'Fighting for her family landed her in the Leonida Penitentiary.'",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"
+    ],
+    "main": true
+   },
+   {
+    "claim": "PC Gamer headline: 'With Grand Theft Auto 6's Lucia being the series' first proper leading lady, I'm hoping she doesn't become another caricature or stereotype'.",
+    "sources": [
+     "https://www.pcgamer.com/with-grand-theft-auto-6s-lucia-being-the-series-first-proper-leading-lady-im-hoping-she-doesnt-become-another-caricature-or-stereotype"
+    ],
+    "main": false
+   }
+  ],
+  "description": "Lucia isn't the first woman you can play in GTA. The original GTA (1997) let you pick Divine, Mikki, Katie or Ulrika, and GTA 2 on the Game Boy Color added Candy and Gretchen - but they had no voices and changed nothing (Kotaku). PC Gamer calls Lucia the series' first proper leading lady.\nSources: Kotaku, GamesRadar (Rockstar's description), PC Gamer.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#Lucia"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-myth-test",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "LUCIA ISN'T GTA'S",
+    "FIRST WOMAN",
+    "HERE'S WHO WAS"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "extended_look_10196",
+    "f": 0.5,
+    "x": 0.5
+   }
+  }
+ },
+ "gta6-lucia-maa": {
+  "viable": true,
+  "title": "GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka Hai (Hindi)",
+  "thumb_text": "MAA KA SAPNA",
+  "hook_card": "MAA KA SAPNA",
+  "hooks": [
+   "Bhai, GTA 6 ki Lucia ka sabse bada sapna, uski maa ka hai."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_10132",
+   "img2": "OFFICIAL:vi_Lucia_Caminos_14",
+   "img3": "OFFICIAL:vi_Lucia_Caminos_05",
+   "img4": "OFFICIAL:vi_Lucia_Caminos_02",
+   "img5": "OFFICIAL:vi_Jason_and_Lucia_03",
+   "img6": "OFFICIAL:vi_Jason_and_Lucia_01"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Bhai, GTA 6 ki Lucia ka sabse bada sapna, uski maa ka hai.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "भाई, GTA 6 की Lucia का सबसे बड़ा सपना, उसकी माँ का है।"
+   },
+   {
+    "id": "b2",
+    "narration": "Rockstar kehta hai, papa ne use chalna seekhte hi ladna sikha diya.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "Rockstar कहता है, पापा ने उसे चलना सीखते ही लड़ना सिखा दिया।"
+   },
+   {
+    "id": "b3",
+    "narration": "Family ke liye ladi, aur seedha Leonida ki jail pahunch gayi.",
+    "image": "img3",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "LEONIDA PENITENTIARY",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "Family के लिए लड़ी, और सीधा Leonida की jail पहुँच गई।"
+   },
+   {
+    "id": "b4",
+    "narration": "Bahar kaise aayi? Rockstar ke shabdon mein: sheer luck.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "बाहर कैसे आई? Rockstar के शब्दों में: sheer luck.",
+    "fact": "BAHAR KAISE?|SHEER LUCK"
+   },
+   {
+    "id": "b5",
+    "narration": "Ab sirf smart moves, kyunki maa ka sapna hai ek achhi zindagi.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "अब सिर्फ smart moves, क्योंकि माँ का सपना है एक अच्छी ज़िंदगी।"
+   },
+   {
+    "id": "b6",
+    "narration": "Woh sapna jo maa Liberty City ke dino se dekh rahi hai.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "वो सपना जो माँ Liberty City के दिनों से देख रही है।",
+    "fact": "MAA KA SAPNA|LIBERTY CITY SE"
+   },
+   {
+    "id": "b7",
+    "narration": "Aur Jason ke liye? Lucia sabse achhi ya sabse buri cheez ho sakti hai.",
+    "image": "img5",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "और Jason के लिए? Lucia सबसे अच्छी या सबसे बुरी चीज़ हो सकती है।"
+   },
+   {
+    "id": "b8",
+    "narration": "Lucia Jason ki lucky charm hai, ya uski barbaadi? Comment mein batao.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "Lucia Jason की lucky charm है, या उसकी बर्बादी? Comment में बताओ।"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Rockstar's description of Lucia (quoted by GamesRadar, 6 May 2025): her 'father taught her to fight as soon as she could walk'; 'Fighting for her family landed her in the Leonida Penitentiary. Sheer luck got her out.'; 'Lucia's learned her lesson – only smart moves from here.'; 'More than anything, Lucia wants the good life her mom has dreamed of since their days in Liberty City'. Jason: meeting her 'could be the best or worst thing to ever happen to him.'",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Lucia ka sabse bada sapna - uski maa ka sapna (Hindi). Rockstar's own description: Lucia's father taught her to fight as soon as she could walk; fighting for her family landed her in the Leonida Penitentiary; 'sheer luck got her out'; she wants the good life her mom has dreamed of since their days in Liberty City. For Jason, meeting her 'could be the best or worst thing to ever happen to him'.\nSource: Rockstar Games (via GamesRadar).",
+  "hashtags": [
+   "#GTA6",
+   "#GTA6Hindi",
+   "#Lucia"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "H1-hinglish",
+  "open": "motion",
+  "voice": "raunak",
+  "lang": "hinglish",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "LUCIA KA SAPNA",
+    "MAA KA SAPNA",
+    "JAIL KE BAAD BHI?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "launch_trailer_00263",
+    "f": 0.5,
+    "x": 0.25
+   }
+  }
+ },
+ "gta6-bonnie-clyde": {
+  "viable": true,
+  "title": "The REAL Outlaw Couple Behind GTA 6's Jason and Lucia?",
+  "thumb_text": "BONNIE & CLYDE?",
+  "hook_card": "A REAL OUTLAW COUPLE",
+  "hooks": [
+   "Jason and Lucia were reportedly modeled on a real outlaw couple."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:trailer_1_00728",
+   "img2": "CLIP:extended_look_07238",
+   "img3": "CLIP:extended_look_07057",
+   "img4": "CLIP:extended_look_06860",
+   "img5": "CLIP:trailer_1_00686",
+   "img6": "OFFICIAL:vi_Lucia_Caminos_07",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_13"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason and Lucia were reportedly modeled on a real outlaw couple.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "In 2022, a Bloomberg source said the leads were styled after Bonnie and Clyde.",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "BLOOMBERG, 2022|BONNIE & CLYDE?"
+   },
+   {
+    "id": "b3",
+    "narration": "In the 1930s, that couple travelled America robbing banks and small stores.",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "THE 1930s|BANKS + SMALL STORES"
+   },
+   {
+    "id": "b4",
+    "narration": "But History says they robbed far more gas stations and grocery stores than banks.",
+    "image": "img2",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "MORE STORES THAN BANKS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Often, the loot was just five or ten dollars.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "$5 OR $10",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Now remember how the first GTA 6 trailer ends.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Masks on, walking into a store.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "A couple on the run, robbing small stores. Sound familiar?",
+    "image": "img6",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "Modern Bonnie and Clyde, or something smarter? Pick a side.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "TechRadar (Callum Bains, 27 Jul 2022) on Bloomberg's report: GTA 6 will 'center around a pair of characters styled after the American criminal duo Bonnie and Clyde', according to a source; one lead a Latina woman.",
+    "sources": [
+     "https://techradar.com/news/gta-6-will-feature-a-female-protagonist-as-part-of-a-bonnie-and-clyde-pair"
+    ],
+    "main": true
+   },
+   {
+    "claim": "History.com (Christopher Klein): Bonnie and Clyde committed 'far more robberies of mom-and-pop gas stations and grocery stores than bank heists'; 'Oftentimes, their loot amounted to only $5 or $10.'",
+    "sources": [
+     "https://www.history.com/articles/10-things-you-may-not-know-about-bonnie-and-clyde"
+    ],
+    "main": true
+   },
+   {
+    "claim": "LBC (Kieran Kelly): Bonnie and Clyde, 'a notorious criminal couple who travelled through the United States in the 1930s robbing banks and small stores'; GTA 6's first trailer ends 'with Lucia and Jason about to a rob a store'.",
+    "sources": [
+     "https://www.lbc.co.uk/article/bonnie-clyde-real-life-criminals-inspired-gta-6-vice-city-DWzkcP_2/"
+    ],
+    "main": true
+   }
+  ],
+  "description": "In 2022 Bloomberg's source said GTA 6's leads were styled after Bonnie and Clyde (TechRadar). The real couple robbed far more gas stations and grocery stores than banks, often for $5 or $10 (History.com) - and GTA 6's first trailer ends with Jason and Lucia about to rob a store (LBC).\nSources: TechRadar (Bloomberg), History.com, LBC.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#BonnieAndClyde"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-real-crime",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "THE REAL COUPLE",
+    "BONNIE & CLYDE",
+    "BEHIND JASON & LUCIA?"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "extended_look_06943",
+    "f": 0.5,
+    "x": 0.49
+   }
+  }
+ },
+ "gta6-music-best": {
+  "viable": true,
+  "title": "GTA 6 Has the BEST Music in Gaming History? The Case",
+  "thumb_text": "BEST MUSIC EVER?",
+  "hook_card": "HOT TAKE",
+  "hooks": [
+   "Hot take: GTA 6 has the best music any game has ever had."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_07899",
+   "img2": "OFFICIAL:vi_DreQuan_Priest_04",
+   "img3": "CLIP:extended_look_12606",
+   "img4": "CLIP:extended_look_12735",
+   "img5": "OFFICIAL:vi_Jason_Duval_19",
+   "img6": "OFFICIAL:vi_Vice_City_17"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Hot take: GTA 6 has the best music any game has ever had.",
+    "image": "img1",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Exhibit one: its album just went number one on the Billboard 200.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "BILLBOARD 200: NO. 1",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "No video game soundtrack had ever done that.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "A FIRST",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "Exhibit two: on December 11, Rockstar releases the game's original score.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "DECEMBER 11|THE ORIGINAL SCORE"
+   },
+   {
+    "id": "b5",
+    "narration": "It's by Justice, the Grammy-winning French duo.",
+    "image": "img3",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "BY JUSTICE|GRAMMY WINNERS"
+   },
+   {
+    "id": "b6",
+    "narration": "Thirty tracks plus bonus tracks: about three hours of music.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "30 TRACKS, ~3 HOURS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "And inside the game, there are 24 radio stations.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "24 RADIO STATIONS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Best music ever, or does Vice City's 2002 radio still win? Pick a side.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Complex (30 Nov 2026, Billboard/Luminate): Grand Theft Auto VI: The Album leads the Billboard 200 dated 5 Dec, 'becoming the first video game soundtrack ever to claim the top spot'.",
+    "sources": [
+     "https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut",
+     "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GameRant (Daniel Morris, 26 Nov 2026): Rockstar releases Grand Theft Auto 6: Original Score on 11 Dec 2026, by 'Justice, a Grammy-winning French duo'; Rockstar: it 'features 30 tracks and a number of bonus digital tracks comprising a 3 hour-long suite of material from the game'; the game 'features 24 radio stations across Leonida'. Screen Rant (30 Oct 2026): composer Justice (Gaspard Augé and Xavier de Rosnay), 30 tracks plus digital bonus tracks.",
+    "sources": [
+     "https://gamerant.com/gta-6-original-score-release-december-11-2026/",
+     "https://screenrant.com/gta-6-post-launch-release-plans-december-2026/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GTA Vice City 'was released in October 2002 for the PlayStation 2' (Wikipedia). 'Best' here is our opinion, said as a hot take, not a sourced claim.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City"
+    ],
+    "main": false
+   }
+  ],
+  "description": "The case for GTA 6's music: its album is the first video game soundtrack ever to top the Billboard 200 (Billboard/Luminate), Rockstar releases the original score by Grammy-winning duo Justice on 11 December (30 tracks plus bonus tracks, about 3 hours), and the game has 24 radio stations (GameRant).\nSources: Complex, Billboard, GameRant, Screen Rant.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#Justice"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-hot-take",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "THE BEST MUSIC",
+    "IN GAMING HISTORY?",
+    "HERE'S THE CASE"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_00795",
+    "f": 0.5,
+    "x": 0.31
+   }
+  }
+ },
+ "gta6-pov-jason": {
+  "viable": true,
+  "title": "POV: You're Jason in GTA 6. Then You Meet LUCIA",
+  "thumb_text": "POV: JASON",
+  "hook_card": "POV: YOU'RE JASON",
+  "hooks": [
+   "POV: you're Jason Duval, and all you want is an easy life."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_10330",
+   "img2": "OFFICIAL:vi_Jason_Duval_10",
+   "img3": "OFFICIAL:vi_Jason_Duval_14",
+   "img4": "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01",
+   "img5": "OFFICIAL:vi_Jason_Duval_08",
+   "img6": "OFFICIAL:vi_Lucia_Caminos_09",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_14",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_07"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "POV: you're Jason Duval, and all you want is an easy life.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "But things just keep getting harder.",
+    "image": "img2",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "You grew up around grifters and crooks.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "You joined the Army to shake off your troubled teens.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "THE ARMY|TO ESCAPE HIS TEENS"
+   },
+   {
+    "id": "b5",
+    "narration": "Now you're in the Keys, working for local drug runners.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "THE KEYS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Rockstar says it might be time to try something new.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Then you meet Lucia.",
+    "image": "img6",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Rockstar says she could be the best or worst thing to ever happen to you.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "BEST OR WORST?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "So, do you walk away, or ride with her? Pick a side.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Rockstar's description of Jason (quoted by GamesRadar, 6 May 2025): he 'wants an easy life, but things just keep getting harder'; he 'grew up around grifters and crooks'; 'after a stint in the Army trying to shake off his troubled teens', 'he found himself in the Keys doing what he knows best, working for local drug runners. It might be time to try something new.'; meeting Lucia 'could be the best or worst thing to ever happen to him.'",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"
+    ],
+    "main": true
+   }
+  ],
+  "description": "POV: you're Jason Duval. Rockstar's own description: he wants an easy life, but things keep getting harder; he grew up around grifters and crooks, did a stint in the Army to shake off his troubled teens, and works for drug runners in the Keys. Meeting Lucia 'could be the best or worst thing to ever happen to him'.\nSource: Rockstar Games (via GamesRadar).",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#JasonDuval"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-pov",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "POV: YOU'RE JASON",
+    "YOU MEET LUCIA",
+    "BEST OR WORST?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "extended_look_03869",
+    "f": 0.5,
+    "x": 0.32
+   }
+  }
  }
 }

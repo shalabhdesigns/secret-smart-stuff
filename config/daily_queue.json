@@ -20714,6 +20714,1222 @@
      "open": "motion"
     }
    }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-lucia-first",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lucia-first-2026-12-03",
+   "day": "2026-12-03",
+   "topic_def": {
+    "id": "gta6-lucia-first",
+    "title": "Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUSTED",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUSTED",
+     "angle": "VERIFIED 2 Dec 2026. Publishes 3 Dec 12:00 UTC (R10 myth test + R9 older GTA; names-first question title, F44). Script in gta_scripts.py. Kotaku (2022): GTA 1 (1997) let you play Divine, Mikki, Katie, Ulrika; GTA 2 GBC added Candy and Gretchen; no voices, changed nothing. Rockstar (via GamesRadar): fighting for her family landed her in the Leonida Penitentiary. PC Gamer: 'the series' first proper leading lady'. CTA: first woman or first real leading lady? FORMAT FOR THIS VIDEO (its own look and feel): Tone: myth-buster with a verdict (R10 myth test, 25-35 s). Shape: the myth -> 1997's four women -> GTA 2's two -> but no voices -> Lucia has a story -> prison -> 'first proper leading lady' -> which is it?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUSTED",
+      "thumb_text": "NOT THE FIRST",
+      "hook_card": "MYTH: LUCIA WAS FIRST",
+      "hooks": [
+       "Lucia is GTA's first playable woman? That's a myth."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10196",
+       "img2": "OFFICIAL:vi_Lucia_Caminos_09",
+       "img3": "OFFICIAL:vi_Lucia_Caminos_05",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_06",
+       "img5": "OFFICIAL:vi_Lucia_Caminos_07"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia is GTA's first playable woman? That's a myth.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "The very first GTA, back in 1997, let you play as four women.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "GTA 1 (1997)|DIVINE, MIKKI|KATIE, ULRIKA"
+       },
+       {
+        "id": "b3",
+        "narration": "Then GTA 2 on the Game Boy Color added two more: Candy and Gretchen.",
+        "image": "img1",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "GTA 2, GAME BOY|CANDY + GRETCHEN"
+       },
+       {
+        "id": "b4",
+        "narration": "But Kotaku says they had no voices, and picking them changed nothing.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "NO VOICES|NO STORY"
+       },
+       {
+        "id": "b5",
+        "narration": "Lucia is different. She has a voice, a family and a past.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Rockstar says fighting for her family landed her in prison.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "LEONIDA PENITENTIARY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "PC Gamer calls her the series' first proper leading lady.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "So, GTA's first woman? No. Its first real leading lady? Pick a side.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Kotaku (Zack Zwiezen, 27 Jul 2022, updated after the first trailer): the original GTA (1997) offered 'four different women: Divine, Mikki, Katie, and Ulrika'; they weren't voiced, picking them changed nothing in the game; GTA 2's Game Boy Color port had 'two more women you could play as: Candy and Gretchen'.",
+        "sources": [
+         "https://kotaku.com/gta-6-first-woman-female-playable-protagonists-gta2-1849338804"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Rockstar's description of Lucia (quoted by GamesRadar, 6 May 2025): 'Fighting for her family landed her in the Leonida Penitentiary.'",
+        "sources": [
+         "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"
+        ],
+        "main": true
+       },
+       {
+        "claim": "PC Gamer headline: 'With Grand Theft Auto 6's Lucia being the series' first proper leading lady, I'm hoping she doesn't become another caricature or stereotype'.",
+        "sources": [
+         "https://www.pcgamer.com/with-grand-theft-auto-6s-lucia-being-the-series-first-proper-leading-lady-im-hoping-she-doesnt-become-another-caricature-or-stereotype"
+        ],
+        "main": false
+       }
+      ],
+      "description": "Lucia isn't the first woman you can play in GTA. The original GTA (1997) let you pick Divine, Mikki, Katie or Ulrika, and GTA 2 on the Game Boy Color added Candy and Gretchen - but they had no voices and changed nothing (Kotaku). PC Gamer calls Lucia the series' first proper leading lady.\nSources: Kotaku, GamesRadar (Rockstar's description), PC Gamer.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#Lucia"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-myth-test",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA ISN'T GTA'S",
+        "FIRST WOMAN",
+        "HERE'S WHO WAS"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_10196",
+        "f": 0.5,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-03T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-lucia-maa",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lucia-maa-2026-12-03",
+   "day": "2026-12-03",
+   "topic_def": {
+    "id": "gta6-lucia-maa",
+    "title": "GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka Hai (Hindi)",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka Hai (Hindi)",
+     "angle": "VERIFIED 2 Dec 2026. Publishes 3 Dec 14:00 UTC (H1 Hinglish, voice Raunak; family story). Script in gta_scripts.py. Rockstar's Lucia/Jason descriptions (GamesRadar, 6 May 2025): father taught her to fight; family -> Leonida Penitentiary; sheer luck; only smart moves; the good life her mom dreamed of since Liberty City; best or worst thing for Jason. CTA: lucky charm or barbaadi? FORMAT FOR THIS VIDEO (its own look and feel): Tone: a friend telling a family story, warm then dramatic (H1 Hinglish, 25-35 s). Shape: her biggest dream is her mom's -> taught to fight -> jail for family -> sheer luck -> smart moves for mom's dream -> since Liberty City -> best or worst for Jason -> lucky charm ya barbaadi?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka Hai (Hindi)",
+      "thumb_text": "MAA KA SAPNA",
+      "hook_card": "MAA KA SAPNA",
+      "hooks": [
+       "Bhai, GTA 6 ki Lucia ka sabse bada sapna, uski maa ka hai."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10132",
+       "img2": "OFFICIAL:vi_Lucia_Caminos_14",
+       "img3": "OFFICIAL:vi_Lucia_Caminos_05",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_02",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_01"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Bhai, GTA 6 ki Lucia ka sabse bada sapna, uski maa ka hai.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "भाई, GTA 6 की Lucia का सबसे बड़ा सपना, उसकी माँ का है।"
+       },
+       {
+        "id": "b2",
+        "narration": "Rockstar kehta hai, papa ne use chalna seekhte hi ladna sikha diya.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "Rockstar कहता है, पापा ने उसे चलना सीखते ही लड़ना सिखा दिया।"
+       },
+       {
+        "id": "b3",
+        "narration": "Family ke liye ladi, aur seedha Leonida ki jail pahunch gayi.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "LEONIDA PENITENTIARY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "Family के लिए लड़ी, और सीधा Leonida की jail पहुँच गई।"
+       },
+       {
+        "id": "b4",
+        "narration": "Bahar kaise aayi? Rockstar ke shabdon mein: sheer luck.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "बाहर कैसे आई? Rockstar के शब्दों में: sheer luck.",
+        "fact": "BAHAR KAISE?|SHEER LUCK"
+       },
+       {
+        "id": "b5",
+        "narration": "Ab sirf smart moves, kyunki maa ka sapna hai ek achhi zindagi.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "अब सिर्फ smart moves, क्योंकि माँ का सपना है एक अच्छी ज़िंदगी।"
+       },
+       {
+        "id": "b6",
+        "narration": "Woh sapna jo maa Liberty City ke dino se dekh rahi hai.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "वो सपना जो माँ Liberty City के दिनों से देख रही है।",
+        "fact": "MAA KA SAPNA|LIBERTY CITY SE"
+       },
+       {
+        "id": "b7",
+        "narration": "Aur Jason ke liye? Lucia sabse achhi ya sabse buri cheez ho sakti hai.",
+        "image": "img5",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "और Jason के लिए? Lucia सबसे अच्छी या सबसे बुरी चीज़ हो सकती है।"
+       },
+       {
+        "id": "b8",
+        "narration": "Lucia Jason ki lucky charm hai, ya uski barbaadi? Comment mein batao.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "Lucia Jason की lucky charm है, या उसकी बर्बादी? Comment में बताओ।"
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Rockstar's description of Lucia (quoted by GamesRadar, 6 May 2025): her 'father taught her to fight as soon as she could walk'; 'Fighting for her family landed her in the Leonida Penitentiary. Sheer luck got her out.'; 'Lucia's learned her lesson – only smart moves from here.'; 'More than anything, Lucia wants the good life her mom has dreamed of since their days in Liberty City'. Jason: meeting her 'could be the best or worst thing to ever happen to him.'",
+        "sources": [
+         "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Lucia ka sabse bada sapna - uski maa ka sapna (Hindi). Rockstar's own description: Lucia's father taught her to fight as soon as she could walk; fighting for her family landed her in the Leonida Penitentiary; 'sheer luck got her out'; she wants the good life her mom has dreamed of since their days in Liberty City. For Jason, meeting her 'could be the best or worst thing to ever happen to him'.\nSource: Rockstar Games (via GamesRadar).",
+      "hashtags": [
+       "#GTA6",
+       "#GTA6Hindi",
+       "#Lucia"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "H1-hinglish",
+      "open": "motion",
+      "voice": "raunak",
+      "lang": "hinglish",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA KA SAPNA",
+        "MAA KA SAPNA",
+        "JAIL KE BAAD BHI?!"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "launch_trailer_00263",
+        "f": 0.5,
+        "x": 0.25
+       }
+      }
+     },
+     "publish_at": "2026-12-03T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-bonnie-clyde",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-bonnie-clyde-2026-12-03",
+   "day": "2026-12-03",
+   "topic_def": {
+    "id": "gta6-bonnie-clyde",
+    "title": "The REAL Outlaw Couple Behind GTA 6's Jason and Lucia?",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "The REAL Outlaw Couple Behind GTA 6's Jason and Lucia?",
+     "angle": "VERIFIED 2 Dec 2026. Publishes 3 Dec 17:00 UTC (R10 the real crime behind it). Script in gta_scripts.py. TechRadar on Bloomberg (2022): leads styled after Bonnie and Clyde (a source). History.com: far more gas stations and grocery stores than banks; often $5 or $10. LBC: trailer 1 ends with them about to rob a store. CTA: modern Bonnie and Clyde or smarter? FORMAT FOR THIS VIDEO (its own look and feel): Tone: true-crime narrator (R10 real crime, 30-40 s). Shape: a real outlaw couple -> Bloomberg 2022 -> the 1930s couple -> mostly small stores -> $5 or $10 -> trailer 1's ending -> masks on -> sound familiar -> pick a side.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "The REAL Outlaw Couple Behind GTA 6's Jason and Lucia?",
+      "thumb_text": "BONNIE & CLYDE?",
+      "hook_card": "A REAL OUTLAW COUPLE",
+      "hooks": [
+       "Jason and Lucia were reportedly modeled on a real outlaw couple."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_1_00728",
+       "img2": "CLIP:extended_look_07238",
+       "img3": "CLIP:extended_look_07057",
+       "img4": "CLIP:extended_look_06860",
+       "img5": "CLIP:trailer_1_00686",
+       "img6": "OFFICIAL:vi_Lucia_Caminos_07",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_13"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason and Lucia were reportedly modeled on a real outlaw couple.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "In 2022, a Bloomberg source said the leads were styled after Bonnie and Clyde.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "BLOOMBERG, 2022|BONNIE & CLYDE?"
+       },
+       {
+        "id": "b3",
+        "narration": "In the 1930s, that couple travelled America robbing banks and small stores.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "THE 1930s|BANKS + SMALL STORES"
+       },
+       {
+        "id": "b4",
+        "narration": "But History says they robbed far more gas stations and grocery stores than banks.",
+        "image": "img2",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "MORE STORES THAN BANKS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Often, the loot was just five or ten dollars.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "$5 OR $10",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Now remember how the first GTA 6 trailer ends.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Masks on, walking into a store.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "A couple on the run, robbing small stores. Sound familiar?",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Modern Bonnie and Clyde, or something smarter? Pick a side.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "TechRadar (Callum Bains, 27 Jul 2022) on Bloomberg's report: GTA 6 will 'center around a pair of characters styled after the American criminal duo Bonnie and Clyde', according to a source; one lead a Latina woman.",
+        "sources": [
+         "https://techradar.com/news/gta-6-will-feature-a-female-protagonist-as-part-of-a-bonnie-and-clyde-pair"
+        ],
+        "main": true
+       },
+       {
+        "claim": "History.com (Christopher Klein): Bonnie and Clyde committed 'far more robberies of mom-and-pop gas stations and grocery stores than bank heists'; 'Oftentimes, their loot amounted to only $5 or $10.'",
+        "sources": [
+         "https://www.history.com/articles/10-things-you-may-not-know-about-bonnie-and-clyde"
+        ],
+        "main": true
+       },
+       {
+        "claim": "LBC (Kieran Kelly): Bonnie and Clyde, 'a notorious criminal couple who travelled through the United States in the 1930s robbing banks and small stores'; GTA 6's first trailer ends 'with Lucia and Jason about to a rob a store'.",
+        "sources": [
+         "https://www.lbc.co.uk/article/bonnie-clyde-real-life-criminals-inspired-gta-6-vice-city-DWzkcP_2/"
+        ],
+        "main": true
+       }
+      ],
+      "description": "In 2022 Bloomberg's source said GTA 6's leads were styled after Bonnie and Clyde (TechRadar). The real couple robbed far more gas stations and grocery stores than banks, often for $5 or $10 (History.com) - and GTA 6's first trailer ends with Jason and Lucia about to rob a store (LBC).\nSources: TechRadar (Bloomberg), History.com, LBC.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#BonnieAndClyde"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-real-crime",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "THE REAL COUPLE",
+        "BONNIE & CLYDE",
+        "BEHIND JASON & LUCIA?"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_06943",
+        "f": 0.5,
+        "x": 0.49
+       }
+      }
+     },
+     "publish_at": "2026-12-03T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-music-best",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-music-best-2026-12-03",
+   "day": "2026-12-03",
+   "topic_def": {
+    "id": "gta6-music-best",
+    "title": "GTA 6 Has the BEST Music in Gaming History? The Case",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 Has the BEST Music in Gaming History? The Case",
+     "angle": "VERIFIED 2 Dec 2026. Publishes 3 Dec 20:00 UTC (R10 hot take + R9 Vice City 2002 radio). Script in gta_scripts.py. Billboard/Complex: first game soundtrack at No. 1 on the Billboard 200. GameRant + Screen Rant: Original Score by Justice (Grammy-winning French duo) on 11 Dec, 30 tracks + bonus, ~3 hours; 24 radio stations. CTA: GTA 6 or Vice City's 2002 radio? FORMAT FOR THIS VIDEO (its own look and feel): Tone: a lawyer making a fun case (R10 hot take, 25-35 s). Shape: the hot take -> exhibit one: Billboard No. 1 -> a first -> exhibit two: the Justice score -> 3 hours -> 24 stations -> GTA 6 or Vice City 2002?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 Has the BEST Music in Gaming History? The Case",
+      "thumb_text": "BEST MUSIC EVER?",
+      "hook_card": "HOT TAKE",
+      "hooks": [
+       "Hot take: GTA 6 has the best music any game has ever had."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_07899",
+       "img2": "OFFICIAL:vi_DreQuan_Priest_04",
+       "img3": "CLIP:extended_look_12606",
+       "img4": "CLIP:extended_look_12735",
+       "img5": "OFFICIAL:vi_Jason_Duval_19",
+       "img6": "OFFICIAL:vi_Vice_City_17"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Hot take: GTA 6 has the best music any game has ever had.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Exhibit one: its album just went number one on the Billboard 200.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BILLBOARD 200: NO. 1",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "No video game soundtrack had ever done that.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "A FIRST",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Exhibit two: on December 11, Rockstar releases the game's original score.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "DECEMBER 11|THE ORIGINAL SCORE"
+       },
+       {
+        "id": "b5",
+        "narration": "It's by Justice, the Grammy-winning French duo.",
+        "image": "img3",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "BY JUSTICE|GRAMMY WINNERS"
+       },
+       {
+        "id": "b6",
+        "narration": "Thirty tracks plus bonus tracks: about three hours of music.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "30 TRACKS, ~3 HOURS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And inside the game, there are 24 radio stations.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "24 RADIO STATIONS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Best music ever, or does Vice City's 2002 radio still win? Pick a side.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Complex (30 Nov 2026, Billboard/Luminate): Grand Theft Auto VI: The Album leads the Billboard 200 dated 5 Dec, 'becoming the first video game soundtrack ever to claim the top spot'.",
+        "sources": [
+         "https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut",
+         "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GameRant (Daniel Morris, 26 Nov 2026): Rockstar releases Grand Theft Auto 6: Original Score on 11 Dec 2026, by 'Justice, a Grammy-winning French duo'; Rockstar: it 'features 30 tracks and a number of bonus digital tracks comprising a 3 hour-long suite of material from the game'; the game 'features 24 radio stations across Leonida'. Screen Rant (30 Oct 2026): composer Justice (Gaspard Augé and Xavier de Rosnay), 30 tracks plus digital bonus tracks.",
+        "sources": [
+         "https://gamerant.com/gta-6-original-score-release-december-11-2026/",
+         "https://screenrant.com/gta-6-post-launch-release-plans-december-2026/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GTA Vice City 'was released in October 2002 for the PlayStation 2' (Wikipedia). 'Best' here is our opinion, said as a hot take, not a sourced claim.",
+        "sources": [
+         "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City"
+        ],
+        "main": false
+       }
+      ],
+      "description": "The case for GTA 6's music: its album is the first video game soundtrack ever to top the Billboard 200 (Billboard/Luminate), Rockstar releases the original score by Grammy-winning duo Justice on 11 December (30 tracks plus bonus tracks, about 3 hours), and the game has 24 radio stations (GameRant).\nSources: Complex, Billboard, GameRant, Screen Rant.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#Justice"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-hot-take",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "THE BEST MUSIC",
+        "IN GAMING HISTORY?",
+        "HERE'S THE CASE"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00795",
+        "f": 0.5,
+        "x": 0.31
+       }
+      }
+     },
+     "publish_at": "2026-12-03T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-pov-jason",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-pov-jason-2026-12-03",
+   "day": "2026-12-03",
+   "topic_def": {
+    "id": "gta6-pov-jason",
+    "title": "POV: You're Jason in GTA 6. Then You Meet LUCIA",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "POV: You're Jason in GTA 6. Then You Meet LUCIA",
+     "angle": "VERIFIED 2 Dec 2026. Publishes 4 Dec 02:00 UTC (R10 POV storytelling). Script in gta_scripts.py. Rockstar's Jason description (GamesRadar, 6 May 2025): easy life, harder; grifters and crooks; Army; the Keys, local drug runners; time to try something new; Lucia could be the best or worst thing. CTA: walk away or ride with her? FORMAT FOR THIS VIDEO (its own look and feel): Tone: second-person POV, cinematic (R10 POV, 25-35 s). Shape: you want an easy life -> it gets harder -> grifters -> Army -> the Keys -> try something new -> then Lucia -> best or worst -> walk away or ride?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "POV: You're Jason in GTA 6. Then You Meet LUCIA",
+      "thumb_text": "POV: JASON",
+      "hook_card": "POV: YOU'RE JASON",
+      "hooks": [
+       "POV: you're Jason Duval, and all you want is an easy life."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10330",
+       "img2": "OFFICIAL:vi_Jason_Duval_10",
+       "img3": "OFFICIAL:vi_Jason_Duval_14",
+       "img4": "OFFICIAL:vi_ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01",
+       "img5": "OFFICIAL:vi_Jason_Duval_08",
+       "img6": "OFFICIAL:vi_Lucia_Caminos_09",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_14",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_07"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "POV: you're Jason Duval, and all you want is an easy life.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "But things just keep getting harder.",
+        "image": "img2",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "You grew up around grifters and crooks.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "You joined the Army to shake off your troubled teens.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "THE ARMY|TO ESCAPE HIS TEENS"
+       },
+       {
+        "id": "b5",
+        "narration": "Now you're in the Keys, working for local drug runners.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "THE KEYS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Rockstar says it might be time to try something new.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Then you meet Lucia.",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Rockstar says she could be the best or worst thing to ever happen to you.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BEST OR WORST?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "So, do you walk away, or ride with her? Pick a side.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Rockstar's description of Jason (quoted by GamesRadar, 6 May 2025): he 'wants an easy life, but things just keep getting harder'; he 'grew up around grifters and crooks'; 'after a stint in the Army trying to shake off his troubled teens', 'he found himself in the Keys doing what he knows best, working for local drug runners. It might be time to try something new.'; meeting Lucia 'could be the best or worst thing to ever happen to him.'",
+        "sources": [
+         "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-lucia-and-jason-get-full-names-and-backstories-as-trailer-2-drops-and-rockstar-shares-loads-more-details-about-its-protagonists"
+        ],
+        "main": true
+       }
+      ],
+      "description": "POV: you're Jason Duval. Rockstar's own description: he wants an easy life, but things keep getting harder; he grew up around grifters and crooks, did a stint in the Army to shake off his troubled teens, and works for drug runners in the Keys. Meeting Lucia 'could be the best or worst thing to ever happen to him'.\nSource: Rockstar Games (via GamesRadar).",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#JasonDuval"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-pov",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "POV: YOU'RE JASON",
+        "YOU MEET LUCIA",
+        "BEST OR WORST?!"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_03869",
+        "f": 0.5,
+        "x": 0.32
+       }
+      }
+     },
+     "publish_at": "2026-12-04T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
   }
  ]
 }
