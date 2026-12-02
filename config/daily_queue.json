@@ -20014,9 +20014,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "trailer_2_00232",
+        "shot": "launch_trailer_00119",
         "f": 0.5,
-        "x": 0.6
+        "x": 0.67
        }
       }
      },
@@ -20465,9 +20465,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "extended_look_09026",
+        "shot": "trailer_1_00625",
         "f": 0.5,
-        "x": 0.58
+        "x": 0.44
        }
       }
      },
@@ -20534,10 +20534,8 @@
       "images": {
        "img1": "CLIP:extended_look_10196",
        "img2": "OFFICIAL:vi_DreQuan_Priest_04",
-       "img3": "OFFICIAL:vi_Real_Dimez_04",
-       "img4": "OFFICIAL:vi_ULTIMATE_EDITION_STOCK_305_02",
-       "img5": "OFFICIAL:vi_Vice_City_13",
-       "img6": "OFFICIAL:vi_Jason_and_Lucia_06"
+       "img3": "OFFICIAL:vi_Vice_City_13",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_06"
       },
       "scenes": [
        {
@@ -20573,37 +20571,39 @@
        {
         "id": "b3",
         "narration": "It earned 165,000 units in one week. Olivia Rodrigo came second with 64,000.",
-        "image": "img3",
+        "image": "img2",
         "delivery": "surprised",
         "focus": null,
         "motion": "drift",
         "transition": "cut",
-        "callout": "165,000 VS 64,000",
+        "callout": null,
         "pop": null,
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "fact": "165,000 UNITS|OLIVIA RODRIGO: 64,000"
        },
        {
         "id": "b4",
         "narration": "Fans bought 57,000 vinyl records, the biggest vinyl week for a multi-artist soundtrack since 1991.",
-        "image": "img4",
+        "image": "img2",
         "delivery": null,
         "focus": null,
         "motion": "push",
         "transition": "cut",
-        "callout": "57,000 VINYLS",
+        "callout": null,
         "pop": null,
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "fact": "57,000 VINYLS|BEST SINCE 1991"
        },
        {
         "id": "b5",
         "narration": "And almost 81 million streams in the US.",
-        "image": "img5",
+        "image": "img3",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -20618,7 +20618,7 @@
        {
         "id": "b6",
         "narration": "The last game soundtrack this high? Clair Obscur, at number 29, in February.",
-        "image": "img5",
+        "image": "img3",
         "delivery": null,
         "focus": null,
         "motion": "drift",
@@ -20634,7 +20634,7 @@
        {
         "id": "b7",
         "narration": "Best game music ever, or just hype? Pick a side, and send this to a friend.",
-        "image": "img6",
+        "image": "img4",
         "delivery": null,
         "focus": null,
         "motion": "push",

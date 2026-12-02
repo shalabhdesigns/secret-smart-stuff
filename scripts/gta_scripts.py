@@ -3294,7 +3294,7 @@ S["gta6-vice-portal"] = dict(
     thumb_text="PORTAL TO 2002",
     hook_card="2002 MEIN WAPAS",
     cover_lines=["2002 VICE CITY KA", "SECRET PORTAL", "LEONIDA MEIN?!"],
-    cover_frame={"shot": "trailer_2_00232", "f": 0.5, "x": 0.6},   # Jason driving (faces list; not a cover since 21 Nov)
+    cover_frame={"shot": "launch_trailer_00119", "f": 0.5, "x": 0.67},   # 2 Dec fix: Jason on the phone at the marina (00232 rendered dark, face cut)
     open="motion",
     voice="raunak",
     lang="hinglish",
@@ -3399,7 +3399,7 @@ S["gta6-first-person"] = dict(
     thumb_text="FIRST-PERSON GONE",
     hook_card="PATCHED OUT",
     cover_lines=["FIRST-PERSON", "PATCHED OUT", "FANS WANT IT BACK"],
-    cover_frame={"shot": "extended_look_09026", "f": 0.5, "x": 0.58},   # Lucia driving, looking back (faces list; not a cover since 23 Nov)
+    cover_frame={"shot": "trailer_1_00625", "f": 0.5, "x": 0.44},   # 2 Dec fix: Lucia with cash in a car (09026 rendered dark)
     open="motion",
     experiment="R10-rockstar-vs-fans",
     beats=[
@@ -3453,9 +3453,9 @@ S["gta6-billboard-no1"] = dict(
         ("Grand Theft Auto Six: The Album just topped the Billboard 200.", "OFFICIAL:vi_DreQuan_Priest_04",
          "BILLBOARD 200: NO. 1", None),
         ("It earned 165,000 units in one week. Olivia Rodrigo came second with 64,000.",
-         "OFFICIAL:vi_Real_Dimez_04", "165,000 VS 64,000", "surprised"),
+         "FACT", "165,000 UNITS|OLIVIA RODRIGO: 64,000", "surprised"),   # 2 Dec fix: Real Dimez was under Olivia's name
         ("Fans bought 57,000 vinyl records, the biggest vinyl week for a multi-artist soundtrack since 1991.",
-         "OFFICIAL:vi_ULTIMATE_EDITION_STOCK_305_02", "57,000 VINYLS", None),
+         "FACT", "57,000 VINYLS|BEST SINCE 1991", None),   # 2 Dec fix: the still showed a man by spray cans, not vinyl
         ("And almost 81 million streams in the US.", "OFFICIAL:vi_Vice_City_13", "80.79M STREAMS", None),
         ("The last game soundtrack this high? Clair Obscur, at number 29, in February.",
          "FACT", "BEFORE: CLAIR OBSCUR|NO. 29", None),
