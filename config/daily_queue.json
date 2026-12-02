@@ -20991,7 +20991,7 @@
       "chosen_hook": 0,
       "images": {
        "img1": "CLIP:extended_look_10132",
-       "img2": "OFFICIAL:vi_Lucia_Caminos_14",
+       "img2": "OFFICIAL:vi_Lucia_Caminos_09",
        "img3": "OFFICIAL:vi_Lucia_Caminos_05",
        "img4": "OFFICIAL:vi_Lucia_Caminos_02",
        "img5": "OFFICIAL:vi_Jason_and_Lucia_03",
@@ -21222,11 +21222,11 @@
       "thumb_text": "BONNIE & CLYDE?",
       "hook_card": "A REAL OUTLAW COUPLE",
       "hooks": [
-       "Jason and Lucia were reportedly modeled on a real outlaw couple."
+       "GTA 6's Jason and Lucia were reportedly based on a real outlaw couple."
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:trailer_1_00728",
+       "img1": "CLIP:extended_look_03021",
        "img2": "CLIP:extended_look_07238",
        "img3": "CLIP:extended_look_07057",
        "img4": "CLIP:extended_look_06860",
@@ -21237,7 +21237,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "Jason and Lucia were reportedly modeled on a real outlaw couple.",
+        "narration": "GTA 6's Jason and Lucia were reportedly based on a real outlaw couple.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -21268,7 +21268,7 @@
        },
        {
         "id": "b3",
-        "narration": "In the 1930s, that couple travelled America robbing banks and small stores.",
+        "narration": "In the 1930s, they travelled America robbing banks and small stores.",
         "image": "img1",
         "delivery": null,
         "focus": null,
@@ -21344,7 +21344,7 @@
        },
        {
         "id": "b8",
-        "narration": "A couple on the run, robbing small stores. Sound familiar?",
+        "narration": "A couple on the run, robbing stores. Sound familiar?",
         "image": "img6",
         "delivery": "amused",
         "focus": null,
