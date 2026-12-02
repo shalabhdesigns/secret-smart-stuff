@@ -386,3 +386,36 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   (10:04, 159 beats: 60 footage beats checked frame by frame, 99 FACT cards over moving blurred footage), uploaded and
   scheduled 6 Dec 15:30 UTC: https://youtu.be/VcBEC-8DgnM, thumbnail v1 (Jason on a boat, "GTA 5 IS / INSIDE?!").
 - Hinglish test H1 starts 2 Dec (14:00 UTC slot, voice Raunak M): gta6-vice-portal.
+
+## 2 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all checked frame by frame (match.jpg), fixed where needed, approved for their slots.**
+  - Billboard video: "Olivia Rodrigo came second" sat on an in-game singer (viewers would think she is Olivia), and
+    "57,000 vinyl records" sat on a man by spray cans. Both are now FACT cards. Remade (v2, same voice, $0).
+  - Two covers were dark or cut off (Hinglish portal video, first-person video). Re-made with bright Jason/Lucia faces.
+  - Hinglish video checked: Raunak's voice, Roman Hinglish captions, no caption warning.
+  - Small flaw left in: the San Andreas house video shows Jason in a garage over "It's in Belville, right down to the
+    garage" (no official picture of that house exists; FACT cards already at the max of 3).
+  - IST: 17:30 This GTA 6 House Was HIDDEN in San Andreas Since 2021 · 19:30 GTA 6 Mein CHHUPA Hai 2002 Vice City Ka
+    SECRET Portal (Hindi) · 22:30 You're Playing GTA 6 WRONG If You Skip Meals · 01:30 Rockstar Just KILLED GTA 6's
+    First-Person Trick · 07:30 (3 Dec) GTA 6's Album Just BEAT Olivia Rodrigo to No. 1.
+- **Winners and losers (24 h numbers):**
+  - Losers: in-game secrets told over mood shots. Bigfoot hunter reached 301 people, UFO 741, Satan 1,011 (normal ~1,200),
+    with 40-49 % skip. They got the most saves, but Instagram stopped showing them. No more secrets we can't show.
+  - Steady: Jason/Lucia videos 1,178-1,438 reach (Lucia's fear 1,438; love-lock 1,231; Lucia Files #3 1,178).
+  - Send-first shorts (E7) ended: 0.95 sends per 1,000 vs 2.4 needed. No breakout. Footage-first opening stays.
+  - Lucia Files series (E8) ended: no follower lift (YouTube +6 subscribers in 4 days vs +16 before).
+  - Still 0 breakouts. Accounts: YouTube 80 subscribers, Instagram 14 followers.
+- **Hinglish vs English:** the first Hinglish video goes out today 19:30 IST. First numbers tomorrow.
+- **Bold formats:** the first bold-mode videos go out today; first keep/kill decision on 5 Dec.
+- **Cost:** last 24 h $1.67. Shorts $0.04 each. $0.74 of it is the first long video 2 voice (that version was set
+  private on 1 Dec, so it is the only waste). December so far ~$2.
+- **Tomorrow (3 Dec), IST - 5 different bold formats, all with footage that shows the words (storyboards checked):**
+  - 17:30 Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUSTED (myth test)
+  - 19:30 GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka Hai (Hindi) (Hinglish)
+  - 22:30 The REAL Outlaw Couple Behind GTA 6's Jason and Lucia? (real crime: Bonnie and Clyde)
+  - 01:30 GTA 6 Has the BEST Music in Gaming History? The Case (hot take)
+  - 07:30 (4 Dec) POV: You're Jason in GTA 6. Then You Meet LUCIA (POV)
+  - Storyboard fixes before commit: a motel-bed opening swapped for a clean couple shot; "taught her to fight" now over
+    Lucia in fight gloves.
+- **Long video:** none today (Wednesday's was set private by the owner on 1 Dec). "Old GTA secrets" v2 is scheduled
+  for Sat 6 Dec 21:00 IST.
