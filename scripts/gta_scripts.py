@@ -3632,7 +3632,7 @@ S["gta6-lucia-maa"] = dict(
     beats=[
         ("Bhai, GTA 6 ki Lucia ka sabse bada sapna, uski maa ka hai.", "CLIP:extended_look_10132", None, "curious",
          "भाई, GTA 6 की Lucia का सबसे बड़ा सपना, उसकी माँ का है।"),
-        ("Rockstar kehta hai, papa ne use chalna seekhte hi ladna sikha diya.", "OFFICIAL:vi_Lucia_Caminos_14",
+        ("Rockstar kehta hai, papa ne use chalna seekhte hi ladna sikha diya.", "OFFICIAL:vi_Lucia_Caminos_09",
          None, None,
          "Rockstar कहता है, पापा ने उसे चलना सीखते ही लड़ना सिखा दिया।"),
         ("Family ke liye ladi, aur seedha Leonida ki jail pahunch gayi.", "OFFICIAL:vi_Lucia_Caminos_05",
@@ -3678,7 +3678,8 @@ S["gta6-bonnie-clyde"] = dict(
     open="motion",
     experiment="R10-real-crime",
     beats=[
-        ("Jason and Lucia were reportedly modeled on a real outlaw couple.", "CLIP:trailer_1_00728", None, "curious"),
+        ("GTA 6's Jason and Lucia were reportedly based on a real outlaw couple.", "CLIP:extended_look_03021", None,
+         "curious"),   # 2 Dec storyboard: 00728 (motel bed) swapped for a clean couple shot
         ("In 2022, a Bloomberg source said the leads were styled after Bonnie and Clyde.", "FACT",
          "BLOOMBERG, 2022|BONNIE & CLYDE?", None),
         ("In the 1930s, that couple travelled America robbing banks and small stores.", "FACT",
