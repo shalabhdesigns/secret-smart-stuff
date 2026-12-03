@@ -653,3 +653,33 @@ Videos with 24 h numbers: 78 of 84.
   words before approval.
 - Changes: FACT cards (max 3), no run-on, shot-length and name-label rules in the checker, storyboard sheets before
   writing is final, match.jpg after render. Topic choice: prefer what the footage can show.
+
+
+## Full analysis of 83 GTA Shorts (3 Dec 2026, owner asked; report https://claude.ai/artifact/2Ub8RvrfCP5uPbhCmVUmQk)
+Window for comparisons: 70 Shorts published 18 Nov - 1 Dec. Spearman r.
+- F39 The wall: 56 of 76 Reels reached 1,000-1,500; only 4 passed 1,500. YouTube median 998; 8 of 77 passed 1,500.
+  Daily totals flat since 20 Nov (YouTube 4,500-6,600 views/day, Instagram 4,500-6,800 reach/day) with 5 videos/day.
+- F40 Openings: Instagram reach vs skip rate r=-0.53, vs share of the video watched r=+0.62; YouTube views vs
+  share still watching at 10 s r=+0.38 (top 10: 89 %, bottom 10: 73 %). First sentence naming Lucia/Jason/the
+  actress/Michael/Niko: skip 25 % vs 30 %, YouTube median 1,302 vs 952. Worst: series label first (56 % skip), "GTA 6
+  has a secret ..." (39-49 %).
+- F41 Titles/slots/length: number in title YouTube median 717 vs 1,040 (18 vs 52 videos); question 694 vs 1,022
+  (8 vs 62). 12:00 UTC best (1,243 YouTube, 1,271 Instagram; Lucia videos alone 1,315). 120-150 words best on
+  Instagram (1,243); over 150 words YouTube % watched falls to 57 %.
+- F42 Topics: Lucia/Jason people videos YouTube median 1,232 (20 videos), real people behind Lucia (actress, real
+  couples) 2,367 (5); older-GTA callbacks 1,175 (6); tips 988; hidden secrets 954; real world 904; price/platform 672;
+  business/records/reviews 486 (11). All 4 YouTube videos over 2,000 are about Lucia. Search: 14 % of Lucia/Jason
+  YouTube views come from search (actress video 54 %), business 2 %. Secrets: 19.7 saves per 1,000 reached (people
+  4.2) but 39 % skip, 13 s watched: saves do not buy reach.
+- F43 Followers: 70,554 YouTube views -> 39 subscribers (0.6 per 1,000); Instagram 96,421 views -> +9 followers;
+  profile link taps 0. "Follow for more GTA 6 secrets" lines: 0.56 vs 0.55 subs per 1,000 (no effect). Likely
+  causes (untested): profile says "everyday things" with old non-GTA videos on the grid; no reason to come back.
+- R11 (from 4 Dec scripts): 3 of 5 daily Shorts about Lucia/Jason as people (actors, relationship, past, choices); at
+  least 1 a week about a real person behind a character; no business/price/sales/records unless huge and about a
+  person; no secrets we have no footage of. First sentence names the person and the surprise. Titles are statements
+  with a name: no numbers, no questions (checker refuses both for new scripts). Strongest Lucia video at 12:00 UTC.
+  120-150 words. Judge by skip rate + share watched (Instagram) and 10-second hold (YouTube), not saves.
+- E9 "Part 2 tomorrow" (from 4 Dec run, 7 days): 1 Short a day is part 1 or part 2 of a Lucia/Jason story. Part 1
+  ends on the open question + "Part 2 tomorrow, same time"; part 2 opens by naming part 1 in its first sentence (no
+  series label first). Measure: subscribers + Instagram followers gained per 1,000 views on E9 days vs before, and
+  part 2 views vs part 1. Control: the other 4 Shorts.

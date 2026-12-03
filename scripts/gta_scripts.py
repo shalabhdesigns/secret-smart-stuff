@@ -3803,7 +3803,7 @@ GR_CHARS = "https://www.gamesradar.com/games/grand-theft-auto/rockstar-gives-us-
 
 S["gta6-lucia-using"] = dict(
     # 3 Dec run: R10 couple drama / debate (first run of the format), from Rockstar's own Jason and Lucia pages.
-    title="Is Lucia USING Jason in GTA 6? Rockstar's Own Words",
+    title="Lucia Might Be USING Jason in GTA 6. Rockstar's Own Words",
     thumb_text="USING JASON?",
     hook_card="IS LUCIA USING JASON?",
     cover_lines=["IS LUCIA JUST", "USING JASON?!", "ROCKSTAR'S WORDS"],
@@ -3938,7 +3938,7 @@ S["gta6-jimmy-door"] = dict(
 
 S["gta6-downgrade"] = dict(
     # 3 Dec run: R10 Rockstar vs fans, with a verdict (Kotaku on Digital Foundry, 2 Dec 2026).
-    title="GTA 6 Got DOWNGRADED? Digital Foundry Found the TRUTH",
+    title="GTA 6's 'DOWNGRADE' Was Just the Weather. Digital Foundry Checked",
     thumb_text="DOWNGRADED?",
     hook_card="DOWNGRADE?",
     cover_lines=["FANS CRIED", "DOWNGRADE", "THE TRUTH IS WEIRDER"],
@@ -4065,6 +4065,23 @@ def check(topic: str, s: dict) -> list[str]:
     cat = json.loads((ROOT / "assets/official/catalogue.json").read_text())
     cat = cat.get("images", cat)
     errs = []
+    # 3 Dec 2026 (analysis of 83 GTA Shorts, F39-F43 in docs/GTA_LEARNINGS.md): titles with a number got a YouTube
+    # median of 717 views vs 1,040, questions 694 vs 1,022; openings that start with a series label or a vague
+    # "GTA 6 has a secret ..." had the worst skip rates (39-56 %). Binding for scripts not made yet.
+    import re as _r3
+    _t = _r3.sub(r"GTA ?(VI|V|IV|6|5|4|3)\b", "", s.get("title") or "")
+    if s.get("lang") != "hinglish":
+        if _r3.search(r"\d", _t):
+            errs.append(f"STRICT {topic}: no numbers in the title (F41: YouTube median 717 vs 1,040)")
+        if "?" in (s.get("title") or ""):
+            errs.append(f"STRICT {topic}: the title is a statement, not a question (F41: 694 vs 1,022)")
+    _h = (s["scenes"][0]["narration"] if s.get("scenes") else "").strip()
+    if _r3.match(r"(?i)(lucia files|part \d|episode|number one|#\d)", _h):
+        errs.append(f"STRICT {topic}: the first sentence cannot start with a series label (F40: 56 % skip)")
+    if _r3.match(r"(?i)GTA 6 has (a|its own) (secret|hidden)", _h):
+        errs.append(f"STRICT {topic}: no 'GTA 6 has a secret ...' opening; say the surprise with a name (F40)")
+    if not _r3.search(r"(?i)lucia|jason|actress|actor|michael|trevor|franklin|niko|tommy|cal\b|boobie|brian|real", _h):
+        print(f"  warning {topic}: the first sentence names no person (F40: named openings skip 25 % vs 30 %)")
     for k, ref in s["images"].items():
         kind, _, sid = ref.partition(":")
         if kind == "CLIP" and (sid not in shots or shots[sid].get("avoid")):
@@ -4234,7 +4251,7 @@ if __name__ == "__main__":
     strict = [e for e in errs if e.startswith("STRICT ")]
     errs = [e for e in errs if not e.startswith("STRICT ")]
     for e in strict:
-        t_ = e.split()[1]
+        t_ = e.split()[1].rstrip(":")
         if t_ in todo:
             errs.append(e[7:])
         elif t_ in out and t_ not in {x[2] for x in _recent_plan(0)}:

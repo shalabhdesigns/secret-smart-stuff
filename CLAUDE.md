@@ -106,6 +106,12 @@
   that person; (4) BEFORE committing scripts, dispatch `storyboard.yml` (`inputs[which]` = topic ids or
   `long:<id>`) and LOOK at every row of the sheets in the draft release "storyboard"; AFTER the render, every review
   bundle has `match.jpg` (frames at the beat's real time + its words) - look at it before approving.
+- **What works (full analysis, 3 Dec 2026; owner: "analyse each and every ... metric ... so that we can improve ...
+  and grow exponentially"; report https://claude.ai/artifact/2Ub8RvrfCP5uPbhCmVUmQk; F39-F43, R11, E9 in
+  docs/GTA_LEARNINGS.md):** every video stops at ~1,100 on both platforms unless people skip less and watch more;
+  Lucia/Jason people stories (above all the real actress/people behind them) are the only ones that broke 2,000 on
+  YouTube; business/price/records news does worst; almost nobody follows (0.6 subs per 1,000 views). R11 governs topic
+  mix, first sentence, titles (no numbers/questions; checker) and slot; E9 tests two-part stories for follows.
 - **Hinglish test H1** (owner, 1 Dec 2026: "experiment with Hindi commentary"; same channel, no duplicate videos;
   he picked the voice "Raunak M - Viral & Relatable Reel Voice" after samples): 2-8 Dec, 1 of the 5 daily Shorts (the
   14:00 UTC = 19:30 IST slot) is Hinglish. Script: `voice="raunak"`, `lang="hinglish"`, `experiment="H1-hinglish"`,
