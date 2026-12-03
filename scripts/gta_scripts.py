@@ -3853,7 +3853,7 @@ S["gta6-cal-dost"] = dict(
     experiment="H1-hinglish",
     beats=[
         ("Bhai, Jason ka ek dost hai jo poochta hai: agar internet pe sab sach ho toh?",
-         "CLIP:extended_look_03021", None, "curious",
+         "CLIP:extended_look_07899", None, "curious",   # 3 Dec storyboard: 03021 went dark
          "भाई, Jason का एक दोस्त है जो पूछता है: अगर internet पे सब सच हो तो?"),
         ("Naam hai Cal Hampton, Jason ka dost aur Brian ka saathi.", "OFFICIAL:vi_Cal_Hampton_01", "CAL HAMPTON", None,
          "नाम है Cal Hampton, Jason का दोस्त और Brian का साथी।"),
@@ -3867,7 +3867,7 @@ S["gta6-cal-dost"] = dict(
          "उसके हिसाब से, आसमान में ज़रूरत से ज़्यादा birds perfect formation में उड़ रहे हैं।"),
         ("Aur uska gyaan: psychopaths hi charge mein hain, aadat daal lo.", "OFFICIAL:vi_Cal_Hampton_02", None, None,
          "और उसका ज्ञान: psychopaths ही charge में हैं, आदत डाल लो।"),
-        ("Par Jason? Uske plans kaafi bade hain.", "OFFICIAL:vi_Jason_Duval_08", None, "serious",
+        ("Par Jason? Uske plans kaafi bade hain.", "OFFICIAL:vi_Jason_Duval_01", None, "serious",
          "पर Jason? उसके plans काफ़ी बड़े हैं।"),
         ("Cal paagal hai, ya sabse samajhdaar? Apne group ke Cal ko bhejo.", "OFFICIAL:vi_Cal_Hampton_03", None, None,
          "Cal पागल है, या सबसे समझदार? अपने group के Cal को भेजो।"),
@@ -3906,8 +3906,9 @@ S["gta6-jimmy-door"] = dict(
         ("Then Jimmy walks up, hoping for a VIP spot.", "FACT", "JIMMY WANTS|A VIP SPOT", None),
         ("He's a rich-kid influencer now, with a crypto-bro look.", "FACT", "RICH-KID INFLUENCER|CRYPTO-BRO LOOK",
          "amused"),
-        ("And you decide: let him in, or turn him away.", "CLIP:extended_look_10510", "LET HIM IN?", None),
-        ("GameRant says either way, you won't see him again.", "OFFICIAL:vi_Boobie_Ike_02", None, None),
+        ("And you decide: let him in, or turn him away.", "OFFICIAL:vi_Lucia_Caminos_03", "LET HIM IN?", None),
+        ("GameRant says either way, you won't see him again.", "OFFICIAL:vi_Jason_and_Lucia_07", None, None),
+        # 3 Dec storyboard: a stranger at a club door (10510) and Boobie Ike (Ike_02) would read as Jimmy
         ("So, does Michael's son get in? Pick a side.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
     ],
     facts=[
@@ -3945,17 +3946,16 @@ S["gta6-downgrade"] = dict(
     open="motion",
     experiment="R10-rockstar-vs-fans",
     beats=[
-        ("Fans said a GTA 6 patch made the game look worse. It didn't.", "CLIP:extended_look_11609", None, "curious"),
+        ("Fans said a GTA 6 patch made the game look worse. It didn't.", "CLIP:extended_look_10387", None, "curious"),   # 3 Dec storyboard: 11609 opened on a stranger
         ("They posted before and after shots: worse shadows, textures, hair, even fewer people.",
          "CLIP:extended_look_07446", "FEWER PEOPLE?", None),
         ("So Digital Foundry tested launch footage against the patched game.", "FACT",
          "DIGITAL FOUNDRY|BEFORE VS AFTER", None),
-        ("Their verdict: shadows are the same, image quality is the same.", "CLIP:extended_look_07501",
-         "SAME SHADOWS", "serious"),
-        ("So what really changed? The weather.", "CLIP:trailer_1_00499", None, "surprised"),
+        ("Their verdict: shadows are the same, image quality is the same. What changed? The weather.",
+         "CLIP:extended_look_07501", "SAME SHADOWS", "serious"),   # 3 Dec storyboard: trailer_1_00499 shows a strip-club caption
         ("At launch, the weather got stuck. The patch fixed it.", "FACT", "WEATHER WAS STUCK|PATCH FIXED IT", None),
         ("Clouds changed the shadows, colours and light.", "FACT", "CLOUDS CHANGED|LIGHT + SHADOWS", None),
-        ("When the sun came back, so did the launch look.", "CLIP:extended_look_10833", None, None),
+        ("When the sun came back, so did the launch look.", "CLIP:extended_look_10833", None, "surprised"),
         ("So, real downgrade, or did fans forget it rains in Vice City? Pick a side.",
          "OFFICIAL:vi_Jason_and_Lucia_09", None, "amused"),
     ],
@@ -3991,7 +3991,7 @@ S["gta6-settings-stop"] = dict(
     open="motion",
     experiment="R10-playing-it-wrong",
     beats=[
-        ("Stop. Change these GTA 6 settings before you play another minute.", "CLIP:launch_trailer_00119", None,
+        ("Stop. Change these GTA 6 settings before you play another minute.", "CLIP:extended_look_03869", None,
          "serious"),
         ("Kotaku says the aim settings are basically the game's difficulty slider.", "FACT",
          "AIM SETTINGS =|DIFFICULTY SLIDER", None),

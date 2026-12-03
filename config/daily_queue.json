@@ -22183,11 +22183,11 @@
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_03021",
+       "img1": "CLIP:extended_look_07899",
        "img2": "OFFICIAL:vi_Cal_Hampton_01",
        "img3": "OFFICIAL:vi_Cal_Hampton_03",
        "img4": "OFFICIAL:vi_Cal_Hampton_02",
-       "img5": "OFFICIAL:vi_Jason_Duval_08"
+       "img5": "OFFICIAL:vi_Jason_Duval_01"
       },
       "scenes": [
        {
@@ -22421,8 +22421,8 @@
        "img1": "CLIP:extended_look_10132",
        "img2": "OFFICIAL:v_9ca23774eb",
        "img3": "OFFICIAL:vi_Jason_and_Lucia_14",
-       "img4": "CLIP:extended_look_10510",
-       "img5": "OFFICIAL:vi_Boobie_Ike_02",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_03",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_07",
        "img6": "OFFICIAL:vi_Lucia_Caminos_10"
       },
       "scenes": [
@@ -22680,12 +22680,11 @@
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_11609",
+       "img1": "CLIP:extended_look_10387",
        "img2": "CLIP:extended_look_07446",
        "img3": "CLIP:extended_look_07501",
-       "img4": "CLIP:trailer_1_00499",
-       "img5": "CLIP:extended_look_10833",
-       "img6": "OFFICIAL:vi_Jason_and_Lucia_09"
+       "img4": "CLIP:extended_look_10833",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_09"
       },
       "scenes": [
        {
@@ -22736,7 +22735,7 @@
        },
        {
         "id": "b4",
-        "narration": "Their verdict: shadows are the same, image quality is the same.",
+        "narration": "Their verdict: shadows are the same, image quality is the same. What changed? The weather.",
         "image": "img3",
         "delivery": "serious",
         "focus": null,
@@ -22751,7 +22750,39 @@
        },
        {
         "id": "b5",
-        "narration": "So what really changed? The weather.",
+        "narration": "At launch, the weather got stuck. The patch fixed it.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "WEATHER WAS STUCK|PATCH FIXED IT"
+       },
+       {
+        "id": "b6",
+        "narration": "Clouds changed the shadows, colours and light.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "CLOUDS CHANGED|LIGHT + SHADOWS"
+       },
+       {
+        "id": "b7",
+        "narration": "When the sun came back, so did the launch look.",
         "image": "img4",
         "delivery": "surprised",
         "focus": null,
@@ -22765,59 +22796,12 @@
         "markers": null
        },
        {
-        "id": "b6",
-        "narration": "At launch, the weather got stuck. The patch fixed it.",
-        "image": "img4",
-        "delivery": null,
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "fact": "WEATHER WAS STUCK|PATCH FIXED IT"
-       },
-       {
-        "id": "b7",
-        "narration": "Clouds changed the shadows, colours and light.",
-        "image": "img4",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "fact": "CLOUDS CHANGED|LIGHT + SHADOWS"
-       },
-       {
         "id": "b8",
-        "narration": "When the sun came back, so did the launch look.",
-        "image": "img5",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b9",
         "narration": "So, real downgrade, or did fans forget it rains in Vice City? Pick a side.",
-        "image": "img6",
+        "image": "img5",
         "delivery": "amused",
         "focus": null,
-        "motion": "drift",
+        "motion": "push",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -22929,7 +22913,7 @@
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:launch_trailer_00119",
+       "img1": "CLIP:extended_look_03869",
        "img2": "CLIP:launch_trailer_00469",
        "img3": "CLIP:extended_look_07501",
        "img4": "CLIP:extended_look_11192",
