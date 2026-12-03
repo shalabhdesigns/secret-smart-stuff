@@ -419,3 +419,32 @@ Results of each scheduled run while the owner is away (newest last). Simple word
     Lucia in fight gloves.
 - **Long video:** none today (Wednesday's was set private by the owner on 1 Dec). "Old GTA secrets" v2 is scheduled
   for Sat 6 Dec 21:00 IST.
+
+## 3 Dec 2026 (daily run, 12:41 IST)
+- **Found and fixed: only 1 of today's 5 videos had been made.** GitHub's late schedule started the batch at 03:11 IST
+  and could not queue videos 2-5 (missing token). Token added to produce.yml. The 4 missing videos were made at
+  12:45 IST, each checked frame by frame (match.jpg) and by cover, and approved for their slots. Cost: normal ($0.04 each).
+  - Hinglish video checked: Raunak's voice, Roman Hinglish captions, lit Lucia cover.
+  - Small flaw left in: the Bonnie and Clyde video shows an unnamed man in a store over "they robbed far more ... grocery
+    stores" (a store picture; no remake, to keep YouTube quota).
+  - Lucia myth video goes out 19:00 IST, not 17:30: it was approved without its time, and the move failed (the YouTube
+    login lacks the scope for rescheduling). Every approve now carries its time.
+  - IST: 19:00 Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUSTED · 19:30 GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka
+    Hai (Hindi) · 22:30 The REAL Outlaw Couple Behind GTA 6's Jason and Lucia? · 01:30 GTA 6 Has the BEST Music in
+    Gaming History? The Case · 07:30 (4 Dec) POV: You're Jason in GTA 6. Then You Meet LUCIA
+- **Winners and losers (first bold-mode day, 2 Dec, ~17-24 h):**
+  - Winner: the Billboard No. 1 video: 4.3 sends and 36.4 likes per 1,000 reached (normal ~0.8 and ~15).
+  - Losers: skip-meals (playing it wrong) and first-person (Rockstar vs fans): 0 sends, 6.5 likes per 1,000.
+  - All 4 English videos reached 1,083-1,159 people. Still 0 breakouts. Kill/double-down needs 3 runs: first read 5 Dec.
+  - The Satan Short got 2 YouTube views in 36 h (Instagram 1,033). YouTube held it back. No more Satan/Hell topics.
+- **Hinglish vs English (2 Dec):** Hinglish portal video reached 559 people (English 1,083-1,159), 9.8 s watch (English
+  12.7-22.9 s), 115 YouTube views (English 712-1,260). Worse so far; 1 video only. Decision on 9 Dec as planned.
+- **Cost:** last 24 h $0.04 at the check (+$0.16 for the 4 videos made today). Waste $0.
+- **Tomorrow (4 Dec), IST - 5 different bold formats, storyboards checked (6 shots swapped before commit, incl. a
+  strip-club caption hidden in a storm clip and strangers that would have read as Jimmy):**
+  - 17:30 Is Lucia USING Jason in GTA 6? Rockstar's Own Words (couple drama, first run)
+  - 19:30 Har Group Mein Ek Aisa DOST Hota Hai: GTA 6 Ka CAL (Hindi) (Hinglish)
+  - 22:30 Michael's SON Is in GTA 6. You Can Turn Him AWAY (older-GTA secret, our best send format)
+  - 01:30 GTA 6 Got DOWNGRADED? Digital Foundry Found the TRUTH (Rockstar vs fans, with a verdict)
+  - 07:30 (5 Dec) STOP Playing GTA 6 Until You Change These SETTINGS (playing it wrong)
+- **Long video:** none today (Thursday). "Old GTA secrets" v2 stays scheduled for Sat 6 Dec 21:00 IST.
