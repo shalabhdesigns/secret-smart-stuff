@@ -17438,5 +17438,939 @@
     "x": 0.32
    }
   }
+ },
+ "gta6-lucia-using": {
+  "viable": true,
+  "title": "Is Lucia USING Jason in GTA 6? Rockstar's Own Words",
+  "thumb_text": "USING JASON?",
+  "hook_card": "IS LUCIA USING JASON?",
+  "hooks": [
+   "Is Lucia just using Jason? Rockstar's own words make you wonder."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_07899",
+   "img2": "OFFICIAL:vi_Lucia_Caminos_10",
+   "img3": "OFFICIAL:vi_Jason_and_Lucia_03",
+   "img4": "OFFICIAL:vi_Lucia_Caminos_05",
+   "img5": "CLIP:extended_look_10330",
+   "img6": "OFFICIAL:vi_Jason_and_Lucia_13",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_01"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Is Lucia just using Jason? Rockstar's own words make you wonder.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Her own words: the only thing that matters is who you know and what you got.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "And Rockstar says a life with Jason could be her way out.",
+    "image": "img3",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "HER WAY OUT?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "She's fresh out of prison, and committed to her plan, no matter what it takes.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "NO MATTER WHAT IT TAKES",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Now Jason's side. His words: if anything happens, I'm right behind you.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Rockstar says meeting her could be the best or worst thing to ever happen to him.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "BEST OR WORST?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "So, true love, or is Lucia using him? Pick a side.",
+    "image": "img7",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Rockstar's Lucia page (rockstargames.com/VI/lucia, read 3 Dec 2026): quote 'The only thing that matters is who you know and what you got.'; 'A life with Jason could be her way out.'; 'Fresh out of prison and ready to change the odds in her favor, Lucia's committed to her plan — no matter what it takes.'",
+    "sources": [
+     "https://www.rockstargames.com/VI/lucia"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Rockstar's Jason page (rockstargames.com/VI/jason, read 3 Dec 2026): quote 'If anything happens, I'm right behind you.'; 'Meeting Lucia could be the best or worst thing to ever happen to him.'",
+    "sources": [
+     "https://www.rockstargames.com/VI/jason"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Is Lucia using Jason? Rockstar's own pages: Lucia says 'The only thing that matters is who you know and what you got', 'a life with Jason could be her way out', and she's committed to her plan 'no matter what it takes'. Jason: 'If anything happens, I'm right behind you' - and meeting her 'could be the best or worst thing to ever happen to him'.\nSource: Rockstar Games (rockstargames.com/VI).",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#Lucia"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-couple-drama",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "IS LUCIA JUST",
+    "USING JASON?!",
+    "ROCKSTAR'S WORDS"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "launch_trailer_00670",
+    "f": 0.5,
+    "x": 0.6
+   }
+  }
+ },
+ "gta6-cal-dost": {
+  "viable": true,
+  "title": "Har Group Mein Ek Aisa DOST Hota Hai: GTA 6 Ka CAL (Hindi)",
+  "thumb_text": "CAL HAMPTON",
+  "hook_card": "JASON KA DOST",
+  "hooks": [
+   "Bhai, Jason ka ek dost hai jo poochta hai: agar internet pe sab sach ho toh?"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_03021",
+   "img2": "OFFICIAL:vi_Cal_Hampton_01",
+   "img3": "OFFICIAL:vi_Cal_Hampton_03",
+   "img4": "OFFICIAL:vi_Cal_Hampton_02",
+   "img5": "OFFICIAL:vi_Jason_Duval_08"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Bhai, Jason ka ek dost hai jo poochta hai: agar internet pe sab sach ho toh?",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "भाई, Jason का एक दोस्त है जो पूछता है: अगर internet पे सब सच हो तो?"
+   },
+   {
+    "id": "b2",
+    "narration": "Naam hai Cal Hampton, Jason ka dost aur Brian ka saathi.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "CAL HAMPTON",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "नाम है Cal Hampton, Jason का दोस्त और Brian का साथी।"
+   },
+   {
+    "id": "b3",
+    "narration": "Rockstar kehta hai, Cal ko sabse safe lagta hai ghar pe.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "Rockstar कहता है, Cal को सबसे safe लगता है घर पे।"
+   },
+   {
+    "id": "b4",
+    "narration": "Kuch beers, private browser tabs, aur Coast Guard ki radio pe jaasoosi.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "कुछ beers, private browser tabs, और Coast Guard की radio पे जासूसी।",
+    "fact": "BEERS + PRIVATE TABS|COAST GUARD JASOOSI"
+   },
+   {
+    "id": "b5",
+    "narration": "Uske hisaab se, aasmaan mein zaroorat se zyada birds perfect formation mein ud rahe hain.",
+    "image": "img3",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "उसके हिसाब से, आसमान में ज़रूरत से ज़्यादा birds perfect formation में उड़ रहे हैं।",
+    "fact": "BIRDS IN PERFECT|FORMATION?!"
+   },
+   {
+    "id": "b6",
+    "narration": "Aur uska gyaan: psychopaths hi charge mein hain, aadat daal lo.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "और उसका ज्ञान: psychopaths ही charge में हैं, आदत डाल लो।"
+   },
+   {
+    "id": "b7",
+    "narration": "Par Jason? Uske plans kaafi bade hain.",
+    "image": "img5",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "पर Jason? उसके plans काफ़ी बड़े हैं।"
+   },
+   {
+    "id": "b8",
+    "narration": "Cal paagal hai, ya sabse samajhdaar? Apne group ke Cal ko bhejo.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "say": "Cal पागल है, या सबसे समझदार? अपने group के Cal को भेजो।"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Rockstar's Cal Hampton page (rockstargames.com/VI/cal, read 3 Dec 2026): 'What if everything on the internet was true?'; 'Jason's friend and a fellow associate of Brian's, Cal feels safest hanging at home, snooping on Coast Guard comms with a few beers and some private browser tabs open.'; 'There are way too many birds flying around in perfect formation.'; 'The psychopaths are in charge. Get used to it.'; 'Casual paranoia loves company, but his friend Jason has bigger plans.'",
+    "sources": [
+     "https://www.rockstargames.com/VI/cal",
+     "https://www.gamesradar.com/games/grand-theft-auto/rockstar-gives-us-our-best-look-at-the-gta-6-characters-yet-from-a-beer-loving-conspiracy-believing-hermit-to-a-rap-duo-with-a-relentless-social-media-presence"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Har group mein ek aisa dost hota hai - GTA 6 mein woh hai Cal (Hindi). Rockstar's own words: Cal Hampton, Jason's friend and an associate of Brian's, 'feels safest hanging at home, snooping on Coast Guard comms with a few beers and some private browser tabs open'. His lines: 'What if everything on the internet was true?', 'There are way too many birds flying around in perfect formation', 'The psychopaths are in charge. Get used to it.'\nSource: Rockstar Games (rockstargames.com/VI/cal), GamesRadar.",
+  "hashtags": [
+   "#GTA6",
+   "#GTA6Hindi",
+   "#CalHampton"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "H1-hinglish",
+  "open": "motion",
+  "voice": "raunak",
+  "lang": "hinglish",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON KA DOST CAL",
+    "CONSPIRACY KING",
+    "HAR GROUP MEIN EK?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "image": "img3",
+    "zone": "lower"
+   }
+  }
+ },
+ "gta6-jimmy-door": {
+  "viable": true,
+  "title": "Michael's SON Is in GTA 6. You Can Turn Him AWAY",
+  "thumb_text": "JIMMY IS BACK",
+  "hook_card": "MICHAEL'S SON IS BACK",
+  "hooks": [
+   "In GTA 6, you can turn Michael's son away at the door."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_10132",
+   "img2": "OFFICIAL:v_9ca23774eb",
+   "img3": "OFFICIAL:vi_Jason_and_Lucia_14",
+   "img4": "CLIP:extended_look_10510",
+   "img5": "OFFICIAL:vi_Boobie_Ike_02",
+   "img6": "OFFICIAL:vi_Lucia_Caminos_10"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "In GTA 6, you can turn Michael's son away at the door.",
+    "image": "img1",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Yes, Jimmy De Santa, Michael's son from GTA 5.",
+    "image": "img1",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "JIMMY DE SANTA|MICHAEL'S SON, GTA 5"
+   },
+   {
+    "id": "b3",
+    "narration": "Michael was one of GTA 5's three playable heroes.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "In chapter four, Jason and Lucia work security at a Vice City club.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Then Jimmy walks up, hoping for a VIP spot.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "JIMMY WANTS|A VIP SPOT"
+   },
+   {
+    "id": "b6",
+    "narration": "He's a rich-kid influencer now, with a crypto-bro look.",
+    "image": "img3",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "RICH-KID INFLUENCER|CRYPTO-BRO LOOK"
+   },
+   {
+    "id": "b7",
+    "narration": "And you decide: let him in, or turn him away.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "LET HIM IN?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "GameRant says either way, you won't see him again.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "So, does Michael's son get in? Pick a side.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "GTABase (Taimoor Zia, 25 Nov 2026): Jimmy De Santa, Michael's son from GTA 5, makes a small cameo in the Chapter 4 mission 'Headliners'; Jason and Lucia are working as security for a club and the player can choose to accept or reject Jimmy's entry; either choice has no effect; he has curly hair and a light mustache, a 'crypto bro' look.",
+    "sources": [
+     "https://www.gtabase.com/gta-6/articles/all-returning-characters-from-past-games-in-gta-6"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GameRant (Jake Fillery, 20 Nov 2026): Jimmy appears in the Chapter 4 main mission 'Headliners', where Jason and Lucia guard a club; he can be admitted or turned away, and you won't see him again either way.",
+    "sources": [
+     "https://gamerant.com/gta-6-all-returning-characters/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "BoostBase (21 Nov 2026, updated 27 Nov): the club is the Jack of Hearts in Vice City; Jimmy plays a rich kid influencer who shows up in the crowd hoping for a VIP spot; it is his only scene.",
+    "sources": [
+     "https://www.boostbasegg.com/gta-6/guides/jimmy-de-santa"
+    ],
+    "main": false
+   },
+   {
+    "claim": "GTA V (2013) has three playable protagonists: Michael De Santa, Franklin Clinton and Trevor Philips (Wikipedia).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
+    ],
+    "main": false
+   }
+  ],
+  "description": "Michael's son Jimmy De Santa from GTA 5 is in GTA 6. In the Chapter 4 mission 'Headliners', Jason and Lucia work security at a Vice City club, Jimmy - now a rich-kid influencer - wants a VIP spot, and you choose to let him in or turn him away (GTABase, GameRant). Either way, you won't see him again.\nSources: GTABase, GameRant, BoostBase.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAV",
+   "#JimmyDeSanta"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-jaw-drop-older-gta",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "MICHAEL'S SON JIMMY",
+    "TURN HIM AWAY?!",
+    "AT YOUR CLUB DOOR"
+   ],
+   "why": "written in session",
+   "frame": {
+    "image": "img3",
+    "zone": "lower"
+   }
+  }
+ },
+ "gta6-downgrade": {
+  "viable": true,
+  "title": "GTA 6 Got DOWNGRADED? Digital Foundry Found the TRUTH",
+  "thumb_text": "DOWNGRADED?",
+  "hook_card": "DOWNGRADE?",
+  "hooks": [
+   "Fans said a GTA 6 patch made the game look worse. It didn't."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_11609",
+   "img2": "CLIP:extended_look_07446",
+   "img3": "CLIP:extended_look_07501",
+   "img4": "CLIP:trailer_1_00499",
+   "img5": "CLIP:extended_look_10833",
+   "img6": "OFFICIAL:vi_Jason_and_Lucia_09"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Fans said a GTA 6 patch made the game look worse. It didn't.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "They posted before and after shots: worse shadows, textures, hair, even fewer people.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "FEWER PEOPLE?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "So Digital Foundry tested launch footage against the patched game.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "DIGITAL FOUNDRY|BEFORE VS AFTER"
+   },
+   {
+    "id": "b4",
+    "narration": "Their verdict: shadows are the same, image quality is the same.",
+    "image": "img3",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "SAME SHADOWS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "So what really changed? The weather.",
+    "image": "img4",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "At launch, the weather got stuck. The patch fixed it.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "WEATHER WAS STUCK|PATCH FIXED IT"
+   },
+   {
+    "id": "b7",
+    "narration": "Clouds changed the shadows, colours and light.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "CLOUDS CHANGED|LIGHT + SHADOWS"
+   },
+   {
+    "id": "b8",
+    "narration": "When the sun came back, so did the launch look.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "So, real downgrade, or did fans forget it rains in Vice City? Pick a side.",
+    "image": "img6",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Kotaku (John Walker, 2 Dec 2026): social media users alleged patches reduced textures, pop-in, shadows, hair, traffic and crowd density and image quality, comparing before/after screenshots and footage. Digital Foundry compared launch footage on PS5 Pro, PS5 and Xbox Series X with patched versions: 'Shadows are the same, RTGI is the same, image quality is the same'; the one real difference was the weather - the launch build wasn't changing weather properly and the patch fixed it; cloudier conditions made shadows, colours and lighting look different, and the sun returning restored the original look. Patch note: 'Fixed an issue that resulted in the weather not changing for extended periods.'",
+    "sources": [
+     "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Vice City is GTA 6's Miami-inspired city in the state of Leonida, Rockstar's version of Florida (rockstargames.com/VI). 'Did fans forget it rains' is a joke question, not a claim.",
+    "sources": [
+     "https://www.rockstargames.com/VI"
+    ],
+    "main": false
+   }
+  ],
+  "description": "Did a GTA 6 patch downgrade the graphics? Digital Foundry compared launch footage with the patched game on PS5, PS5 Pro and Xbox Series X: 'Shadows are the same, RTGI is the same, image quality is the same.' The real change was the weather: at launch it got stuck, the patch fixed it, and cloudy skies made the game look different (Kotaku, 2 Dec 2026).\nSource: Kotaku (Digital Foundry).",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#DigitalFoundry"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-rockstar-vs-fans",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "FANS CRIED",
+    "DOWNGRADE",
+    "THE TRUTH IS WEIRDER"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_01418",
+    "f": 0.5,
+    "x": 0.42
+   }
+  }
+ },
+ "gta6-settings-stop": {
+  "viable": true,
+  "title": "STOP Playing GTA 6 Until You Change These SETTINGS",
+  "thumb_text": "CHANGE THESE",
+  "hook_card": "STOP PLAYING",
+  "hooks": [
+   "Stop. Change these GTA 6 settings before you play another minute."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:launch_trailer_00119",
+   "img2": "CLIP:launch_trailer_00469",
+   "img3": "CLIP:extended_look_07501",
+   "img4": "CLIP:extended_look_11192",
+   "img5": "OFFICIAL:vi_Jason_Duval_03",
+   "img6": "OFFICIAL:vi_Jason_Duval_02"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Stop. Change these GTA 6 settings before you play another minute.",
+    "image": "img1",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Kotaku says the aim settings are basically the game's difficulty slider.",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "AIM SETTINGS =|DIFFICULTY SLIDER"
+   },
+   {
+    "id": "b3",
+    "narration": "First, turn on auto equip helmet. Kotaku's reason: safety first.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "AUTO HELMET: ON",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "Then switch on the compass. Kotaku says it helps without babying you.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "COMPASS: ON",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Make the minimap icons bigger, so you're not squinting all day.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "BIGGER MAP ICONS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Fishing hurting your thumb? Swap the stick spin for button taps.",
+    "image": "img5",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "FISHING: TAP, NOT SPIN",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "And fix the safe zone, so your TV doesn't cut off the edges.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "SAFE ZONE|FIT YOUR TV"
+   },
+   {
+    "id": "b8",
+    "narration": "Settings first, or straight into the chaos? Pick a side.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Kotaku (2 Dec 2026), 'Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else': targeting and aim assist are 'essentially GTA VI's equivalent of a difficulty slider'; turn on auto equip helmet ('Safety first'); turn on the compass, ideally Dynamic ('super helpful in navigation without making it feel like the game's babying you'); make minimap icons bigger (no squinting); accessibility button presses can switch fishing from rotating the R stick to rapidly pressing a button (the default 'hurt my thumb'); adjust the safe zone so the edges aren't hidden beyond the TV's edges.",
+    "sources": [
+     "https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Kotaku's GTA 6 settings to change first: aim assist (basically the difficulty slider), auto equip helmet, the compass, bigger minimap icons, button taps instead of stick spins for fishing, and the safe zone so your TV doesn't cut off the edges.\nSource: Kotaku (2 Dec 2026).",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#GTA6Tips"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-playing-it-wrong",
+  "open": "motion",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "STOP PLAYING AND",
+    "CHANGE THESE",
+    "6 SETTINGS FIRST"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_00188",
+    "f": 0.2,
+    "x": 0.54
+   }
+  }
  }
 }

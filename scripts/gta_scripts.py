@@ -3799,6 +3799,230 @@ S["gta6-pov-jason"] = dict(
 )
 
 
+GR_CHARS = "https://www.gamesradar.com/games/grand-theft-auto/rockstar-gives-us-our-best-look-at-the-gta-6-characters-yet-from-a-beer-loving-conspiracy-believing-hermit-to-a-rap-duo-with-a-relentless-social-media-presence"
+
+S["gta6-lucia-using"] = dict(
+    # 3 Dec run: R10 couple drama / debate (first run of the format), from Rockstar's own Jason and Lucia pages.
+    title="Is Lucia USING Jason in GTA 6? Rockstar's Own Words",
+    thumb_text="USING JASON?",
+    hook_card="IS LUCIA USING JASON?",
+    cover_lines=["IS LUCIA JUST", "USING JASON?!", "ROCKSTAR'S WORDS"],
+    cover_frame={"shot": "launch_trailer_00670", "f": 0.5, "x": 0.6},   # Jason and Lucia embracing at sunset (faces list; not a cover this week)
+    open="motion",
+    experiment="R10-couple-drama",
+    beats=[
+        ("Is Lucia just using Jason? Rockstar's own words make you wonder.", "CLIP:extended_look_07899", None, "curious"),
+        ("Her own words: the only thing that matters is who you know and what you got.",
+         "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("And Rockstar says a life with Jason could be her way out.", "OFFICIAL:vi_Jason_and_Lucia_03",
+         "HER WAY OUT?", "serious"),
+        ("She's fresh out of prison, and committed to her plan, no matter what it takes.",
+         "OFFICIAL:vi_Lucia_Caminos_05", "NO MATTER WHAT IT TAKES", None),
+        ("Now Jason's side. His words: if anything happens, I'm right behind you.", "CLIP:extended_look_10330",
+         None, None),
+        ("Rockstar says meeting her could be the best or worst thing to ever happen to him.",
+         "OFFICIAL:vi_Jason_and_Lucia_13", "BEST OR WORST?", None),
+        ("So, true love, or is Lucia using him? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_01", None, "amused"),
+    ],
+    facts=[
+        {"claim": "Rockstar's Lucia page (rockstargames.com/VI/lucia, read 3 Dec 2026): quote 'The only thing that matters "
+                  "is who you know and what you got.'; 'A life with Jason could be her way out.'; 'Fresh out of prison and "
+                  "ready to change the odds in her favor, Lucia's committed to her plan — no matter what it takes.'",
+         "sources": ["https://www.rockstargames.com/VI/lucia"], "main": True},
+        {"claim": "Rockstar's Jason page (rockstargames.com/VI/jason, read 3 Dec 2026): quote 'If anything happens, I'm "
+                  "right behind you.'; 'Meeting Lucia could be the best or worst thing to ever happen to him.'",
+         "sources": ["https://www.rockstargames.com/VI/jason"], "main": True},
+    ],
+    description="Is Lucia using Jason? Rockstar's own pages: Lucia says 'The only thing that matters is who you know and "
+                "what you got', 'a life with Jason could be her way out', and she's committed to her plan 'no matter what "
+                "it takes'. Jason: 'If anything happens, I'm right behind you' - and meeting her 'could be the best or "
+                "worst thing to ever happen to him'.\nSource: Rockstar Games (rockstargames.com/VI).",
+    hashtags=["#GTA6", "#GTAVI", "#Lucia"],
+)
+
+S["gta6-cal-dost"] = dict(
+    # H1 Hinglish (3 Dec run): 'every friend group has this guy' - Jason's conspiracy friend Cal, in Rockstar's words.
+    title="Har Group Mein Ek Aisa DOST Hota Hai: GTA 6 Ka CAL (Hindi)",
+    thumb_text="CAL HAMPTON",
+    hook_card="JASON KA DOST",
+    cover_lines=["JASON KA DOST CAL", "CONSPIRACY KING", "HAR GROUP MEIN EK?!"],
+    cover_frame={"image": "img3", "zone": "lower"},   # Cal on a flamingo float (the video's subject; Jason would mislabel him)
+    open="motion",
+    voice="raunak",
+    lang="hinglish",
+    experiment="H1-hinglish",
+    beats=[
+        ("Bhai, Jason ka ek dost hai jo poochta hai: agar internet pe sab sach ho toh?",
+         "CLIP:extended_look_03021", None, "curious",
+         "भाई, Jason का एक दोस्त है जो पूछता है: अगर internet पे सब सच हो तो?"),
+        ("Naam hai Cal Hampton, Jason ka dost aur Brian ka saathi.", "OFFICIAL:vi_Cal_Hampton_01", "CAL HAMPTON", None,
+         "नाम है Cal Hampton, Jason का दोस्त और Brian का साथी।"),
+        ("Rockstar kehta hai, Cal ko sabse safe lagta hai ghar pe.", "OFFICIAL:vi_Cal_Hampton_03", None, None,
+         "Rockstar कहता है, Cal को सबसे safe लगता है घर पे।"),
+        ("Kuch beers, private browser tabs, aur Coast Guard ki radio pe jaasoosi.", "FACT",
+         "BEERS + PRIVATE TABS|COAST GUARD JASOOSI", None,
+         "कुछ beers, private browser tabs, और Coast Guard की radio पे जासूसी।"),
+        ("Uske hisaab se, aasmaan mein zaroorat se zyada birds perfect formation mein ud rahe hain.", "FACT",
+         "BIRDS IN PERFECT|FORMATION?!", "amused",
+         "उसके हिसाब से, आसमान में ज़रूरत से ज़्यादा birds perfect formation में उड़ रहे हैं।"),
+        ("Aur uska gyaan: psychopaths hi charge mein hain, aadat daal lo.", "OFFICIAL:vi_Cal_Hampton_02", None, None,
+         "और उसका ज्ञान: psychopaths ही charge में हैं, आदत डाल लो।"),
+        ("Par Jason? Uske plans kaafi bade hain.", "OFFICIAL:vi_Jason_Duval_08", None, "serious",
+         "पर Jason? उसके plans काफ़ी बड़े हैं।"),
+        ("Cal paagal hai, ya sabse samajhdaar? Apne group ke Cal ko bhejo.", "OFFICIAL:vi_Cal_Hampton_03", None, None,
+         "Cal पागल है, या सबसे समझदार? अपने group के Cal को भेजो।"),
+    ],
+    facts=[
+        {"claim": "Rockstar's Cal Hampton page (rockstargames.com/VI/cal, read 3 Dec 2026): 'What if everything on the "
+                  "internet was true?'; 'Jason's friend and a fellow associate of Brian's, Cal feels safest hanging at home, "
+                  "snooping on Coast Guard comms with a few beers and some private browser tabs open.'; 'There are way too "
+                  "many birds flying around in perfect formation.'; 'The psychopaths are in charge. Get used to it.'; "
+                  "'Casual paranoia loves company, but his friend Jason has bigger plans.'",
+         "sources": ["https://www.rockstargames.com/VI/cal", GR_CHARS], "main": True},
+    ],
+    description="Har group mein ek aisa dost hota hai - GTA 6 mein woh hai Cal (Hindi). Rockstar's own words: Cal Hampton, "
+                "Jason's friend and an associate of Brian's, 'feels safest hanging at home, snooping on Coast Guard comms "
+                "with a few beers and some private browser tabs open'. His lines: 'What if everything on the internet was "
+                "true?', 'There are way too many birds flying around in perfect formation', 'The psychopaths are in "
+                "charge. Get used to it.'\nSource: Rockstar Games (rockstargames.com/VI/cal), GamesRadar.",
+    hashtags=["#GTA6", "#GTA6Hindi", "#CalHampton"],
+)
+
+S["gta6-jimmy-door"] = dict(
+    # 3 Dec run: R10 jaw-drop secret, older GTA (the proven send winner, F41), told with the footage we have.
+    title="Michael's SON Is in GTA 6. You Can Turn Him AWAY",
+    thumb_text="JIMMY IS BACK",
+    hook_card="MICHAEL'S SON IS BACK",
+    cover_lines=["MICHAEL'S SON JIMMY", "TURN HIM AWAY?!", "AT YOUR CLUB DOOR"],
+    cover_frame={"image": "img3", "zone": "lower"},   # Jason and Lucia in a neon club (the scene of the story)
+    open="motion",
+    experiment="R10-jaw-drop-older-gta",
+    beats=[
+        ("In GTA 6, you can turn Michael's son away at the door.", "CLIP:extended_look_10132", None, "excited"),
+        ("Yes, Jimmy De Santa, Michael's son from GTA 5.", "FACT", "JIMMY DE SANTA|MICHAEL'S SON, GTA 5", "surprised"),
+        ("Michael was one of GTA 5's three playable heroes.", "OFFICIAL:v_9ca23774eb", None, None),
+        ("In chapter four, Jason and Lucia work security at a Vice City club.", "OFFICIAL:vi_Jason_and_Lucia_14",
+         None, None),
+        ("Then Jimmy walks up, hoping for a VIP spot.", "FACT", "JIMMY WANTS|A VIP SPOT", None),
+        ("He's a rich-kid influencer now, with a crypto-bro look.", "FACT", "RICH-KID INFLUENCER|CRYPTO-BRO LOOK",
+         "amused"),
+        ("And you decide: let him in, or turn him away.", "CLIP:extended_look_10510", "LET HIM IN?", None),
+        ("GameRant says either way, you won't see him again.", "OFFICIAL:vi_Boobie_Ike_02", None, None),
+        ("So, does Michael's son get in? Pick a side.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+    ],
+    facts=[
+        {"claim": "GTABase (Taimoor Zia, 25 Nov 2026): Jimmy De Santa, Michael's son from GTA 5, makes a small cameo in "
+                  "the Chapter 4 mission 'Headliners'; Jason and Lucia are working as security for a club and the player "
+                  "can choose to accept or reject Jimmy's entry; either choice has no effect; he has curly hair and a "
+                  "light mustache, a 'crypto bro' look.",
+         "sources": ["https://www.gtabase.com/gta-6/articles/all-returning-characters-from-past-games-in-gta-6"],
+         "main": True},
+        {"claim": "GameRant (Jake Fillery, 20 Nov 2026): Jimmy appears in the Chapter 4 main mission 'Headliners', where "
+                  "Jason and Lucia guard a club; he can be admitted or turned away, and you won't see him again either "
+                  "way.",
+         "sources": ["https://gamerant.com/gta-6-all-returning-characters/"], "main": True},
+        {"claim": "BoostBase (21 Nov 2026, updated 27 Nov): the club is the Jack of Hearts in Vice City; Jimmy plays a "
+                  "rich kid influencer who shows up in the crowd hoping for a VIP spot; it is his only scene.",
+         "sources": ["https://www.boostbasegg.com/gta-6/guides/jimmy-de-santa"], "main": False},
+        {"claim": "GTA V (2013) has three playable protagonists: Michael De Santa, Franklin Clinton and Trevor Philips "
+                  "(Wikipedia).",
+         "sources": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"], "main": False},
+    ],
+    description="Michael's son Jimmy De Santa from GTA 5 is in GTA 6. In the Chapter 4 mission 'Headliners', Jason and "
+                "Lucia work security at a Vice City club, Jimmy - now a rich-kid influencer - wants a VIP spot, and you "
+                "choose to let him in or turn him away (GTABase, GameRant). Either way, you won't see him again.\n"
+                "Sources: GTABase, GameRant, BoostBase.",
+    hashtags=["#GTA6", "#GTAV", "#JimmyDeSanta"],
+)
+
+S["gta6-downgrade"] = dict(
+    # 3 Dec run: R10 Rockstar vs fans, with a verdict (Kotaku on Digital Foundry, 2 Dec 2026).
+    title="GTA 6 Got DOWNGRADED? Digital Foundry Found the TRUTH",
+    thumb_text="DOWNGRADED?",
+    hook_card="DOWNGRADE?",
+    cover_lines=["FANS CRIED", "DOWNGRADE", "THE TRUTH IS WEIRDER"],
+    cover_frame={"shot": "trailer_2_01418", "f": 0.5, "x": 0.42},   # Jason on a motorbike, plane beside him, sunny (faces list; not a cover this week)
+    open="motion",
+    experiment="R10-rockstar-vs-fans",
+    beats=[
+        ("Fans said a GTA 6 patch made the game look worse. It didn't.", "CLIP:extended_look_11609", None, "curious"),
+        ("They posted before and after shots: worse shadows, textures, hair, even fewer people.",
+         "CLIP:extended_look_07446", "FEWER PEOPLE?", None),
+        ("So Digital Foundry tested launch footage against the patched game.", "FACT",
+         "DIGITAL FOUNDRY|BEFORE VS AFTER", None),
+        ("Their verdict: shadows are the same, image quality is the same.", "CLIP:extended_look_07501",
+         "SAME SHADOWS", "serious"),
+        ("So what really changed? The weather.", "CLIP:trailer_1_00499", None, "surprised"),
+        ("At launch, the weather got stuck. The patch fixed it.", "FACT", "WEATHER WAS STUCK|PATCH FIXED IT", None),
+        ("Clouds changed the shadows, colours and light.", "FACT", "CLOUDS CHANGED|LIGHT + SHADOWS", None),
+        ("When the sun came back, so did the launch look.", "CLIP:extended_look_10833", None, None),
+        ("So, real downgrade, or did fans forget it rains in Vice City? Pick a side.",
+         "OFFICIAL:vi_Jason_and_Lucia_09", None, "amused"),
+    ],
+    facts=[
+        {"claim": "Kotaku (John Walker, 2 Dec 2026): social media users alleged patches reduced textures, pop-in, shadows, "
+                  "hair, traffic and crowd density and image quality, comparing before/after screenshots and footage. "
+                  "Digital Foundry compared launch footage on PS5 Pro, PS5 and Xbox Series X with patched versions: "
+                  "'Shadows are the same, RTGI is the same, image quality is the same'; the one real difference was the "
+                  "weather - the launch build wasn't changing weather properly and the patch fixed it; cloudier "
+                  "conditions made shadows, colours and lighting look different, and the sun returning restored the "
+                  "original look. Patch note: 'Fixed an issue that resulted in the weather not changing for extended "
+                  "periods.'",
+         "sources": ["https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593"],
+         "main": True},
+        {"claim": "Vice City is GTA 6's Miami-inspired city in the state of Leonida, Rockstar's version of Florida "
+                  "(rockstargames.com/VI). 'Did fans forget it rains' is a joke question, not a claim.",
+         "sources": ["https://www.rockstargames.com/VI"], "main": False},
+    ],
+    description="Did a GTA 6 patch downgrade the graphics? Digital Foundry compared launch footage with the patched game "
+                "on PS5, PS5 Pro and Xbox Series X: 'Shadows are the same, RTGI is the same, image quality is the same.' "
+                "The real change was the weather: at launch it got stuck, the patch fixed it, and cloudy skies made the "
+                "game look different (Kotaku, 2 Dec 2026).\nSource: Kotaku (Digital Foundry).",
+    hashtags=["#GTA6", "#GTAVI", "#DigitalFoundry"],
+)
+
+S["gta6-settings-stop"] = dict(
+    # 3 Dec run: R10 "you're playing GTA 6 wrong" (Kotaku's settings list, 2 Dec 2026); each setting over footage of it.
+    title="STOP Playing GTA 6 Until You Change These SETTINGS",
+    thumb_text="CHANGE THESE",
+    hook_card="STOP PLAYING",
+    cover_lines=["STOP PLAYING AND", "CHANGE THESE", "6 SETTINGS FIRST"],
+    cover_frame={"shot": "trailer_2_00188", "f": 0.2, "x": 0.54},   # Jason shirtless at his stilt house (faces list; not a cover this week)
+    open="motion",
+    experiment="R10-playing-it-wrong",
+    beats=[
+        ("Stop. Change these GTA 6 settings before you play another minute.", "CLIP:launch_trailer_00119", None,
+         "serious"),
+        ("Kotaku says the aim settings are basically the game's difficulty slider.", "FACT",
+         "AIM SETTINGS =|DIFFICULTY SLIDER", None),
+        ("First, turn on auto equip helmet. Kotaku's reason: safety first.", "CLIP:launch_trailer_00469",
+         "AUTO HELMET: ON", None),
+        ("Then switch on the compass. Kotaku says it helps without babying you.", "CLIP:extended_look_07501",
+         "COMPASS: ON", None),
+        ("Make the minimap icons bigger, so you're not squinting all day.", "CLIP:extended_look_11192",
+         "BIGGER MAP ICONS", None),
+        ("Fishing hurting your thumb? Swap the stick spin for button taps.", "OFFICIAL:vi_Jason_Duval_03",
+         "FISHING: TAP, NOT SPIN", "amused"),
+        ("And fix the safe zone, so your TV doesn't cut off the edges.", "FACT", "SAFE ZONE|FIT YOUR TV", None),
+        ("Settings first, or straight into the chaos? Pick a side.", "OFFICIAL:vi_Jason_Duval_02", None, None),
+    ],
+    facts=[
+        {"claim": "Kotaku (2 Dec 2026), 'Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else': "
+                  "targeting and aim assist are 'essentially GTA VI's equivalent of a difficulty slider'; turn on auto "
+                  "equip helmet ('Safety first'); turn on the compass, ideally Dynamic ('super helpful in navigation "
+                  "without making it feel like the game's babying you'); make minimap icons bigger (no squinting); "
+                  "accessibility button presses can switch fishing from rotating the R stick to rapidly pressing a button "
+                  "(the default 'hurt my thumb'); adjust the safe zone so the edges aren't hidden beyond the TV's edges.",
+         "sources": ["https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685"],
+         "main": True},
+    ],
+    description="Kotaku's GTA 6 settings to change first: aim assist (basically the difficulty slider), auto equip helmet, "
+                "the compass, bigger minimap icons, button taps instead of stick spins for fishing, and the safe zone so "
+                "your TV doesn't cut off the edges.\nSource: Kotaku (2 Dec 2026).",
+    hashtags=["#GTA6", "#GTAVI", "#GTA6Tips"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

@@ -21930,6 +21930,1195 @@
      "open": "motion"
     }
    }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-lucia-using",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lucia-using-2026-12-04",
+   "day": "2026-12-04",
+   "topic_def": {
+    "id": "gta6-lucia-using",
+    "title": "Is Lucia USING Jason in GTA 6? Rockstar's Own Words",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Is Lucia USING Jason in GTA 6? Rockstar's Own Words",
+     "angle": "VERIFIED 3 Dec 2026. Publishes 4 Dec 12:00 UTC (R10 couple drama / debate, first run). Script in gta_scripts.py. Rockstar's Lucia page: 'The only thing that matters is who you know and what you got'; 'A life with Jason could be her way out'; committed to her plan 'no matter what it takes'. Jason page: 'If anything happens, I'm right behind you'; best or worst thing. CTA: true love or using him? FORMAT FOR THIS VIDEO (its own look and feel): Tone: juicy couple debate (R10 couple drama, 25-35 s). Shape: is she using him? -> her motto -> her way out -> no matter what it takes -> Jason's side -> best or worst -> love or using?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Is Lucia USING Jason in GTA 6? Rockstar's Own Words",
+      "thumb_text": "USING JASON?",
+      "hook_card": "IS LUCIA USING JASON?",
+      "hooks": [
+       "Is Lucia just using Jason? Rockstar's own words make you wonder."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_07899",
+       "img2": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img3": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_05",
+       "img5": "CLIP:extended_look_10330",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_13",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_01"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Is Lucia just using Jason? Rockstar's own words make you wonder.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Her own words: the only thing that matters is who you know and what you got.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "And Rockstar says a life with Jason could be her way out.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "HER WAY OUT?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "She's fresh out of prison, and committed to her plan, no matter what it takes.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "NO MATTER WHAT IT TAKES",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Now Jason's side. His words: if anything happens, I'm right behind you.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Rockstar says meeting her could be the best or worst thing to ever happen to him.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "BEST OR WORST?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "So, true love, or is Lucia using him? Pick a side.",
+        "image": "img7",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Rockstar's Lucia page (rockstargames.com/VI/lucia, read 3 Dec 2026): quote 'The only thing that matters is who you know and what you got.'; 'A life with Jason could be her way out.'; 'Fresh out of prison and ready to change the odds in her favor, Lucia's committed to her plan — no matter what it takes.'",
+        "sources": [
+         "https://www.rockstargames.com/VI/lucia"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Rockstar's Jason page (rockstargames.com/VI/jason, read 3 Dec 2026): quote 'If anything happens, I'm right behind you.'; 'Meeting Lucia could be the best or worst thing to ever happen to him.'",
+        "sources": [
+         "https://www.rockstargames.com/VI/jason"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Is Lucia using Jason? Rockstar's own pages: Lucia says 'The only thing that matters is who you know and what you got', 'a life with Jason could be her way out', and she's committed to her plan 'no matter what it takes'. Jason: 'If anything happens, I'm right behind you' - and meeting her 'could be the best or worst thing to ever happen to him'.\nSource: Rockstar Games (rockstargames.com/VI).",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#Lucia"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-couple-drama",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "IS LUCIA JUST",
+        "USING JASON?!",
+        "ROCKSTAR'S WORDS"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "launch_trailer_00670",
+        "f": 0.5,
+        "x": 0.6
+       }
+      }
+     },
+     "publish_at": "2026-12-04T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-cal-dost",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-cal-dost-2026-12-04",
+   "day": "2026-12-04",
+   "topic_def": {
+    "id": "gta6-cal-dost",
+    "title": "Har Group Mein Ek Aisa DOST Hota Hai: GTA 6 Ka CAL (Hindi)",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Har Group Mein Ek Aisa DOST Hota Hai: GTA 6 Ka CAL (Hindi)",
+     "angle": "VERIFIED 3 Dec 2026. Publishes 4 Dec 14:00 UTC (H1 Hinglish, voice Raunak; 'every friend group has one'). Script in gta_scripts.py. Rockstar's Cal page: 'What if everything on the internet was true?'; Jason's friend, Brian's associate; safest at home snooping on Coast Guard comms with beers and private browser tabs; birds in perfect formation; 'The psychopaths are in charge'; Jason has bigger plans. CTA: paagal ya samajhdaar + send to your group's Cal. FORMAT FOR THIS VIDEO (its own look and feel): Tone: a friend roasting the group's conspiracy guy, affectionate (H1 Hinglish, 25-35 s). Shape: Jason's friend asks 'what if the internet is true' -> Cal Hampton -> safest at home -> beers, tabs, Coast Guard radio -> birds -> psychopaths in charge -> Jason has bigger plans -> paagal ya samajhdaar + send to your Cal.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Har Group Mein Ek Aisa DOST Hota Hai: GTA 6 Ka CAL (Hindi)",
+      "thumb_text": "CAL HAMPTON",
+      "hook_card": "JASON KA DOST",
+      "hooks": [
+       "Bhai, Jason ka ek dost hai jo poochta hai: agar internet pe sab sach ho toh?"
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_03021",
+       "img2": "OFFICIAL:vi_Cal_Hampton_01",
+       "img3": "OFFICIAL:vi_Cal_Hampton_03",
+       "img4": "OFFICIAL:vi_Cal_Hampton_02",
+       "img5": "OFFICIAL:vi_Jason_Duval_08"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Bhai, Jason ka ek dost hai jo poochta hai: agar internet pe sab sach ho toh?",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "भाई, Jason का एक दोस्त है जो पूछता है: अगर internet पे सब सच हो तो?"
+       },
+       {
+        "id": "b2",
+        "narration": "Naam hai Cal Hampton, Jason ka dost aur Brian ka saathi.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "CAL HAMPTON",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "नाम है Cal Hampton, Jason का दोस्त और Brian का साथी।"
+       },
+       {
+        "id": "b3",
+        "narration": "Rockstar kehta hai, Cal ko sabse safe lagta hai ghar pe.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "Rockstar कहता है, Cal को सबसे safe लगता है घर पे।"
+       },
+       {
+        "id": "b4",
+        "narration": "Kuch beers, private browser tabs, aur Coast Guard ki radio pe jaasoosi.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "कुछ beers, private browser tabs, और Coast Guard की radio पे जासूसी।",
+        "fact": "BEERS + PRIVATE TABS|COAST GUARD JASOOSI"
+       },
+       {
+        "id": "b5",
+        "narration": "Uske hisaab se, aasmaan mein zaroorat se zyada birds perfect formation mein ud rahe hain.",
+        "image": "img3",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "उसके हिसाब से, आसमान में ज़रूरत से ज़्यादा birds perfect formation में उड़ रहे हैं।",
+        "fact": "BIRDS IN PERFECT|FORMATION?!"
+       },
+       {
+        "id": "b6",
+        "narration": "Aur uska gyaan: psychopaths hi charge mein hain, aadat daal lo.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "और उसका ज्ञान: psychopaths ही charge में हैं, आदत डाल लो।"
+       },
+       {
+        "id": "b7",
+        "narration": "Par Jason? Uske plans kaafi bade hain.",
+        "image": "img5",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "पर Jason? उसके plans काफ़ी बड़े हैं।"
+       },
+       {
+        "id": "b8",
+        "narration": "Cal paagal hai, ya sabse samajhdaar? Apne group ke Cal ko bhejo.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "say": "Cal पागल है, या सबसे समझदार? अपने group के Cal को भेजो।"
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Rockstar's Cal Hampton page (rockstargames.com/VI/cal, read 3 Dec 2026): 'What if everything on the internet was true?'; 'Jason's friend and a fellow associate of Brian's, Cal feels safest hanging at home, snooping on Coast Guard comms with a few beers and some private browser tabs open.'; 'There are way too many birds flying around in perfect formation.'; 'The psychopaths are in charge. Get used to it.'; 'Casual paranoia loves company, but his friend Jason has bigger plans.'",
+        "sources": [
+         "https://www.rockstargames.com/VI/cal",
+         "https://www.gamesradar.com/games/grand-theft-auto/rockstar-gives-us-our-best-look-at-the-gta-6-characters-yet-from-a-beer-loving-conspiracy-believing-hermit-to-a-rap-duo-with-a-relentless-social-media-presence"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Har group mein ek aisa dost hota hai - GTA 6 mein woh hai Cal (Hindi). Rockstar's own words: Cal Hampton, Jason's friend and an associate of Brian's, 'feels safest hanging at home, snooping on Coast Guard comms with a few beers and some private browser tabs open'. His lines: 'What if everything on the internet was true?', 'There are way too many birds flying around in perfect formation', 'The psychopaths are in charge. Get used to it.'\nSource: Rockstar Games (rockstargames.com/VI/cal), GamesRadar.",
+      "hashtags": [
+       "#GTA6",
+       "#GTA6Hindi",
+       "#CalHampton"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "H1-hinglish",
+      "open": "motion",
+      "voice": "raunak",
+      "lang": "hinglish",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON KA DOST CAL",
+        "CONSPIRACY KING",
+        "HAR GROUP MEIN EK?!"
+       ],
+       "why": "written in session",
+       "frame": {
+        "image": "img3",
+        "zone": "lower"
+       }
+      }
+     },
+     "publish_at": "2026-12-04T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jimmy-door",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jimmy-door-2026-12-04",
+   "day": "2026-12-04",
+   "topic_def": {
+    "id": "gta6-jimmy-door",
+    "title": "Michael's SON Is in GTA 6. You Can Turn Him AWAY",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Michael's SON Is in GTA 6. You Can Turn Him AWAY",
+     "angle": "VERIFIED 3 Dec 2026. Publishes 4 Dec 17:00 UTC (R10 jaw-drop secret, older GTA - the proven send winner). Script in gta_scripts.py. GTABase (25 Nov) + GameRant (20 Nov): Jimmy De Santa cameo in Chapter 4 'Headliners'; Jason and Lucia work club security; accept or reject his entry; no effect; never seen again. BoostBase: Jack of Hearts, rich-kid influencer, wants a VIP spot. CTA: let him in? FORMAT FOR THIS VIDEO (its own look and feel): Tone: wide-eyed 'you won't believe who's at the door' (R10 jaw-drop older GTA, 25-35 s). Shape: turn Michael's son away -> Jimmy -> Michael, GTA 5 hero -> chapter 4 club security -> VIP spot -> influencer now -> your choice -> never seen again -> let him in?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Michael's SON Is in GTA 6. You Can Turn Him AWAY",
+      "thumb_text": "JIMMY IS BACK",
+      "hook_card": "MICHAEL'S SON IS BACK",
+      "hooks": [
+       "In GTA 6, you can turn Michael's son away at the door."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10132",
+       "img2": "OFFICIAL:v_9ca23774eb",
+       "img3": "OFFICIAL:vi_Jason_and_Lucia_14",
+       "img4": "CLIP:extended_look_10510",
+       "img5": "OFFICIAL:vi_Boobie_Ike_02",
+       "img6": "OFFICIAL:vi_Lucia_Caminos_10"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "In GTA 6, you can turn Michael's son away at the door.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Yes, Jimmy De Santa, Michael's son from GTA 5.",
+        "image": "img1",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "JIMMY DE SANTA|MICHAEL'S SON, GTA 5"
+       },
+       {
+        "id": "b3",
+        "narration": "Michael was one of GTA 5's three playable heroes.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "In chapter four, Jason and Lucia work security at a Vice City club.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Then Jimmy walks up, hoping for a VIP spot.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "JIMMY WANTS|A VIP SPOT"
+       },
+       {
+        "id": "b6",
+        "narration": "He's a rich-kid influencer now, with a crypto-bro look.",
+        "image": "img3",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "RICH-KID INFLUENCER|CRYPTO-BRO LOOK"
+       },
+       {
+        "id": "b7",
+        "narration": "And you decide: let him in, or turn him away.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "LET HIM IN?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "GameRant says either way, you won't see him again.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "So, does Michael's son get in? Pick a side.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "GTABase (Taimoor Zia, 25 Nov 2026): Jimmy De Santa, Michael's son from GTA 5, makes a small cameo in the Chapter 4 mission 'Headliners'; Jason and Lucia are working as security for a club and the player can choose to accept or reject Jimmy's entry; either choice has no effect; he has curly hair and a light mustache, a 'crypto bro' look.",
+        "sources": [
+         "https://www.gtabase.com/gta-6/articles/all-returning-characters-from-past-games-in-gta-6"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GameRant (Jake Fillery, 20 Nov 2026): Jimmy appears in the Chapter 4 main mission 'Headliners', where Jason and Lucia guard a club; he can be admitted or turned away, and you won't see him again either way.",
+        "sources": [
+         "https://gamerant.com/gta-6-all-returning-characters/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "BoostBase (21 Nov 2026, updated 27 Nov): the club is the Jack of Hearts in Vice City; Jimmy plays a rich kid influencer who shows up in the crowd hoping for a VIP spot; it is his only scene.",
+        "sources": [
+         "https://www.boostbasegg.com/gta-6/guides/jimmy-de-santa"
+        ],
+        "main": false
+       },
+       {
+        "claim": "GTA V (2013) has three playable protagonists: Michael De Santa, Franklin Clinton and Trevor Philips (Wikipedia).",
+        "sources": [
+         "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
+        ],
+        "main": false
+       }
+      ],
+      "description": "Michael's son Jimmy De Santa from GTA 5 is in GTA 6. In the Chapter 4 mission 'Headliners', Jason and Lucia work security at a Vice City club, Jimmy - now a rich-kid influencer - wants a VIP spot, and you choose to let him in or turn him away (GTABase, GameRant). Either way, you won't see him again.\nSources: GTABase, GameRant, BoostBase.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAV",
+       "#JimmyDeSanta"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-jaw-drop-older-gta",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "MICHAEL'S SON JIMMY",
+        "TURN HIM AWAY?!",
+        "AT YOUR CLUB DOOR"
+       ],
+       "why": "written in session",
+       "frame": {
+        "image": "img3",
+        "zone": "lower"
+       }
+      }
+     },
+     "publish_at": "2026-12-04T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-downgrade",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-downgrade-2026-12-04",
+   "day": "2026-12-04",
+   "topic_def": {
+    "id": "gta6-downgrade",
+    "title": "GTA 6 Got DOWNGRADED? Digital Foundry Found the TRUTH",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 Got DOWNGRADED? Digital Foundry Found the TRUTH",
+     "angle": "VERIFIED 3 Dec 2026. Publishes 4 Dec 20:00 UTC (R10 Rockstar vs fans, with a verdict). Script in gta_scripts.py. Kotaku (2 Dec 2026) on Digital Foundry: no patch differences - 'Shadows are the same, RTGI is the same, image quality is the same'; the weather was stuck at launch, the patch fixed it; clouds changed the look. CTA: real downgrade or the weather? FORMAT FOR THIS VIDEO (its own look and feel): Tone: myth-busting detective (R10 Rockstar vs fans, 25-35 s). Shape: it didn't -> the claims -> the test -> same shadows -> the weather -> stuck then fixed -> clouds -> sun back -> downgrade or rain?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 Got DOWNGRADED? Digital Foundry Found the TRUTH",
+      "thumb_text": "DOWNGRADED?",
+      "hook_card": "DOWNGRADE?",
+      "hooks": [
+       "Fans said a GTA 6 patch made the game look worse. It didn't."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_11609",
+       "img2": "CLIP:extended_look_07446",
+       "img3": "CLIP:extended_look_07501",
+       "img4": "CLIP:trailer_1_00499",
+       "img5": "CLIP:extended_look_10833",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_09"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Fans said a GTA 6 patch made the game look worse. It didn't.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "They posted before and after shots: worse shadows, textures, hair, even fewer people.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "FEWER PEOPLE?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "So Digital Foundry tested launch footage against the patched game.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "DIGITAL FOUNDRY|BEFORE VS AFTER"
+       },
+       {
+        "id": "b4",
+        "narration": "Their verdict: shadows are the same, image quality is the same.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "SAME SHADOWS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "So what really changed? The weather.",
+        "image": "img4",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "At launch, the weather got stuck. The patch fixed it.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "WEATHER WAS STUCK|PATCH FIXED IT"
+       },
+       {
+        "id": "b7",
+        "narration": "Clouds changed the shadows, colours and light.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "CLOUDS CHANGED|LIGHT + SHADOWS"
+       },
+       {
+        "id": "b8",
+        "narration": "When the sun came back, so did the launch look.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "So, real downgrade, or did fans forget it rains in Vice City? Pick a side.",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Kotaku (John Walker, 2 Dec 2026): social media users alleged patches reduced textures, pop-in, shadows, hair, traffic and crowd density and image quality, comparing before/after screenshots and footage. Digital Foundry compared launch footage on PS5 Pro, PS5 and Xbox Series X with patched versions: 'Shadows are the same, RTGI is the same, image quality is the same'; the one real difference was the weather - the launch build wasn't changing weather properly and the patch fixed it; cloudier conditions made shadows, colours and lighting look different, and the sun returning restored the original look. Patch note: 'Fixed an issue that resulted in the weather not changing for extended periods.'",
+        "sources": [
+         "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Vice City is GTA 6's Miami-inspired city in the state of Leonida, Rockstar's version of Florida (rockstargames.com/VI). 'Did fans forget it rains' is a joke question, not a claim.",
+        "sources": [
+         "https://www.rockstargames.com/VI"
+        ],
+        "main": false
+       }
+      ],
+      "description": "Did a GTA 6 patch downgrade the graphics? Digital Foundry compared launch footage with the patched game on PS5, PS5 Pro and Xbox Series X: 'Shadows are the same, RTGI is the same, image quality is the same.' The real change was the weather: at launch it got stuck, the patch fixed it, and cloudy skies made the game look different (Kotaku, 2 Dec 2026).\nSource: Kotaku (Digital Foundry).",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#DigitalFoundry"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-rockstar-vs-fans",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "FANS CRIED",
+        "DOWNGRADE",
+        "THE TRUTH IS WEIRDER"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_01418",
+        "f": 0.5,
+        "x": 0.42
+       }
+      }
+     },
+     "publish_at": "2026-12-04T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-settings-stop",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-settings-stop-2026-12-04",
+   "day": "2026-12-04",
+   "topic_def": {
+    "id": "gta6-settings-stop",
+    "title": "STOP Playing GTA 6 Until You Change These SETTINGS",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "STOP Playing GTA 6 Until You Change These SETTINGS",
+     "angle": "VERIFIED 3 Dec 2026. Publishes 5 Dec 02:00 UTC (R10 you're playing it wrong). Script in gta_scripts.py. Kotaku (2 Dec 2026): aim assist = difficulty slider, auto helmet, compass, bigger minimap icons, fishing taps, safe zone. CTA: settings first or straight in? FORMAT FOR THIS VIDEO (its own look and feel): Tone: friend grabbing your controller (R10 playing it wrong, 25-35 s). Shape: stop -> aim = difficulty -> helmet -> compass -> icons -> fishing taps -> safe zone -> settings first or chaos?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      95
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "STOP Playing GTA 6 Until You Change These SETTINGS",
+      "thumb_text": "CHANGE THESE",
+      "hook_card": "STOP PLAYING",
+      "hooks": [
+       "Stop. Change these GTA 6 settings before you play another minute."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:launch_trailer_00119",
+       "img2": "CLIP:launch_trailer_00469",
+       "img3": "CLIP:extended_look_07501",
+       "img4": "CLIP:extended_look_11192",
+       "img5": "OFFICIAL:vi_Jason_Duval_03",
+       "img6": "OFFICIAL:vi_Jason_Duval_02"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Stop. Change these GTA 6 settings before you play another minute.",
+        "image": "img1",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Kotaku says the aim settings are basically the game's difficulty slider.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "AIM SETTINGS =|DIFFICULTY SLIDER"
+       },
+       {
+        "id": "b3",
+        "narration": "First, turn on auto equip helmet. Kotaku's reason: safety first.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "AUTO HELMET: ON",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Then switch on the compass. Kotaku says it helps without babying you.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "COMPASS: ON",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Make the minimap icons bigger, so you're not squinting all day.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BIGGER MAP ICONS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Fishing hurting your thumb? Swap the stick spin for button taps.",
+        "image": "img5",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "FISHING: TAP, NOT SPIN",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And fix the safe zone, so your TV doesn't cut off the edges.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "SAFE ZONE|FIT YOUR TV"
+       },
+       {
+        "id": "b8",
+        "narration": "Settings first, or straight into the chaos? Pick a side.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Kotaku (2 Dec 2026), 'Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else': targeting and aim assist are 'essentially GTA VI's equivalent of a difficulty slider'; turn on auto equip helmet ('Safety first'); turn on the compass, ideally Dynamic ('super helpful in navigation without making it feel like the game's babying you'); make minimap icons bigger (no squinting); accessibility button presses can switch fishing from rotating the R stick to rapidly pressing a button (the default 'hurt my thumb'); adjust the safe zone so the edges aren't hidden beyond the TV's edges.",
+        "sources": [
+         "https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Kotaku's GTA 6 settings to change first: aim assist (basically the difficulty slider), auto equip helmet, the compass, bigger minimap icons, button taps instead of stick spins for fishing, and the safe zone so your TV doesn't cut off the edges.\nSource: Kotaku (2 Dec 2026).",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GTA6Tips"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-playing-it-wrong",
+      "open": "motion",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "STOP PLAYING AND",
+        "CHANGE THESE",
+        "6 SETTINGS FIRST"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00188",
+        "f": 0.2,
+        "x": 0.54
+       }
+      }
+     },
+     "publish_at": "2026-12-05T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
   }
  ]
 }
