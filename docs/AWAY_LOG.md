@@ -488,3 +488,12 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - 22:30 Jason and Lucia Can Stay JUST FRIENDS in GTA 6 (two-part story, part 1)
   - 01:30 GTA 6's JASON Started as a Nameless BRO on TV (jaw-drop: Jason's actor)
   - 07:30 (6 Dec) Fans Named the WRONG Actress as GTA 6's Lucia (myth test)
+
+## 4 Dec 2026 (in session, after the owner's "pathetic ... be ruthless")
+- Diagnosis (F56): the narrated-explainer format is the ceiling; shares and likes are 10-20x below viral GTA 6 Shorts.
+- New: M1 memes (2 of 5 a day) and P1 packaging (headline box, small logo, 88 px captions) on every narrated Short.
+- H1 Hinglish stopped (a quarter to a half of English reach). arthur-dil dropped; wrong-actress moved to RESERVE.
+- 5 Dec plan (IST): 17:30 manni-decade, 19:30 MEME you-pick, 22:30 just-friends (E9 part 1), 01:30 dylan-bro,
+  07:30 (6 Dec) MEME date-lucia.
+- Checked on real footage (storyboard.yml render:<topic>, no paid calls): you-pick's box hid both faces -> moved
+  lower (text_y); name labels and FACT cards were hidden under the headline -> moved below it; headline made thinner.
