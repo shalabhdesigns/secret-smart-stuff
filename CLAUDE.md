@@ -59,7 +59,7 @@
 - **Story format + natural voice** (owner, 18 Nov 2026): the old scripts were "unnatural, badly built, confusing".
   GTA videos use `notes.style: "story"` (`shorts/prompts.py` STORY_*): a real person telling a friend a story, natural
   complete sentences clear on one listen, hook -> escalating reveals -> wow payoff -> comment question, 45-70 s
-  (110-170 words; E7 send-first shorts 65-95 words with `open="motion"`, no still title card, from 29 Nov), no loop lead-in, real Rockstar/Take-Two quotes word for word. Voice: "Mark - Natural
+  (110-170 words; `open="motion"` shorts (no still title card) 65-155 words, 120-150 best (R11, from 5 Dec)), no loop lead-in, real Rockstar/Take-Two quotes word for word. Voice: "Mark - Natural
   Conversations" (ElevenLabs Voice Library, eleven_v4) with up to 5 delivery tags per video.
 - **Scripts are written by Claude in session, not by the API** (owner, 18 Nov 2026: "$20 every 3-4 days is way too
   much ... create a video on the first try"). Claude researches, writes and fact-checks each day's scripts and picks
