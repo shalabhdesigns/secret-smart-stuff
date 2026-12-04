@@ -31,4 +31,4 @@ jobs:
           [[ "$WHICH" =~ ^[A-Za-z0-9_:,-]{3,600}$ ]] || { echo "bad input"; exit 1; }
           PYTHONPATH=. python3 scripts/storyboard.py "$RUNNER_TEMP/board" "$WHICH"
           gh release delete storyboard --yes 2>/dev/null || true
-          gh release create storyboard --draft --title "storyboards (private draft)" --notes "$WHICH" "$RUNNER_TEMP"/board/*.jpg
+          gh release create storyboard --draft --title "storyboards (private draft)" --notes "$WHICH" "$RUNNER_TEMP"/board/*.jpg $(ls "$RUNNER_TEMP"/board/*.mp4 2>/dev/null)

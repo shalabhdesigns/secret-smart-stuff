@@ -4041,6 +4041,7 @@ S["gta6-manni-decade"] = dict(
     hook_card="LUCIA'S ACTRESS",
     cover_lines=["LUCIA'S ACTRESS GAVE", "NEARLY A DECADE", "NOW VS JAMES BOND?!"],
     cover_frame={"image": "img2", "zone": "lower"},   # vi_Lucia_Caminos_02: Lucia at a rooftop pool, face big and lit (shotframes 4 Dec)
+    headline="Lucia's actress spent almost a decade on this role",
     open="motion",
     experiment="R10-hot-take",
     beats=[
@@ -4158,6 +4159,7 @@ S["gta6-just-friends"] = dict(
     hook_card="JUST FRIENDS?",
     cover_lines=["JASON AND LUCIA", "JUST FRIENDS?!", "ROCKSTAR EXPLAINS"],
     cover_frame={"shot": "extended_look_10081", "f": 0.2, "x": 0.55},   # Jason's face by the van, Lucia beside (shotframes 4 Dec)
+    headline='Jason and Lucia can stay just friends',
     open="motion",
     experiment="E9-part1",
     beats=[
@@ -4204,6 +4206,7 @@ S["gta6-dylan-bro"] = dict(
     hook_card="JASON'S ACTOR",
     cover_lines=["JASON'S ACTOR", "STARTED AS BRO 1", "NOW HE'S JASON?!"],
     cover_frame={"image": "img2", "zone": "lower"},   # vi_Jason_Duval_02: Jason leaning out of a car window, sunny (F31 preview)
+    headline='Jason\'s actor started out as "Bro 1"',
     open="motion",
     experiment="R10-jaw-drop-secret",
     beats=[
@@ -4251,6 +4254,7 @@ S["gta6-wrong-actress"] = dict(
     hook_card="FANS WERE SURE",
     cover_lines=["FANS WERE SURE", "WRONG ACTRESS", "BUT THE CLUES FIT?!"],
     cover_frame={"shot": "extended_look_09026", "f": 0.5, "x": 0.58},   # Lucia driving, face clear (shotframes 4 Dec)
+    headline='Fans named the wrong actress as Lucia',
     open="motion",
     experiment="R10-myth-test",
     beats=[
@@ -4292,6 +4296,46 @@ S["gta6-wrong-actress"] = dict(
     hashtags=["#GTA6", "#LuciaCaminos", "#MannILPerez"],
 )
 
+# ---- M1 memes (4 Dec 2026, owner: "pathetic ... be ruthless, aggressive"). Benchmark: launch week's second most-viewed
+# GTA 6 TikTok (15.9M views, 204k shares) was a 5 s clip with one relatable line on top; our 83 narrated explainers all
+# stopped at ~1,100 with 0.16 % shares. A meme is a joke, not a fact claim: the clip must show what the line says, no
+# claim about the game we cannot back, no sexual angle. Beat words are only for timing (equal word counts = equal time).
+S["gta6-meme-you-pick"] = dict(
+    title="Jason and Lucia Picking a Place to Eat in GTA 6",
+    thumb_text="YOU PICK",
+    hook_card="YOU PICK",
+    cover_lines=["\"I DON'T CARE,", "YOU PICK\"", "EVERY COUPLE EVER"],
+    cover_frame={"shot": "extended_look_07899", "f": 0.3, "x": 0.5},   # Lucia and Jason side by side in the parked car
+    open="motion",
+    experiment="M1-meme",
+    format="meme",
+    seconds=8,
+    meme_text="us after 45 minutes of \"i don't care, you pick\"",
+    beats=[("waiting in the car", "CLIP:extended_look_07899", None, None)],
+    facts=[],
+    description="Jason and Lucia after 45 minutes of \"I don't care, you pick.\" Send this to the one who never picks.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#GTA6Memes"],
+)
+
+S["gta6-meme-date-lucia"] = dict(
+    title="Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+    thumb_text="JUST PLAYING",
+    hook_card="JUST PLAYING",
+    cover_lines=["HE'S \"JUST PLAYING\"", "BUT IT'S ANOTHER", "DATE WITH LUCIA"],
+    cover_frame={"shot": "extended_look_10196", "f": 0.5, "x": 0.5},   # Lucia close-up, face clear (R3 faces list)
+    open="motion",
+    experiment="M1-meme",
+    format="meme",
+    seconds=8,
+    meme_text="your man says he's \"just playing GTA 6\" but this is his 4th date with Lucia this week",
+    beats=[("drinks at the bar", "CLIP:trailer_2_00795", None, None),
+           ("jet ski on waves", "CLIP:trailer_2_01400", None, None),
+           ("close up of Lucia", "CLIP:extended_look_10196", None, None)],
+    facts=[],
+    description="He's \"just playing GTA 6.\" Send this to him.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTA6Memes"],
+)
+
 
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
@@ -4322,6 +4366,8 @@ def build(topic: str, v: dict) -> dict:
             "affiliate_product": None, "written_by": "Claude in session (verified)",
             "experiment": v.get("experiment"),     # docs/GTA_LEARNINGS.md experiment id, e.g. "E1-short"
             "open": v.get("open"),                 # "motion" = no still title card (E7, 27 Nov 2026)
+            # P1 packaging (4 Dec 2026): one short line on screen for the whole video (white box, top), no big logo
+            **({"headline": v["headline"]} if v.get("headline") else {}),
             **({"voice": v["voice"]} if v.get("voice") else {}),   # a voice from channel.yaml voices (1 Dec: raunak)
             **({"lang": v["lang"]} if v.get("lang") else {}),       # "hinglish" (H1 test)
             # M1 meme format (4 Dec 2026): no narration; beats carry words only for timing; meme_text is the video
@@ -4360,6 +4406,12 @@ def check(topic: str, s: dict) -> list[str]:
     if s.get("format") == "meme":
         return check_meme(topic, s, shots, cat)
     errs = []
+    # 4 Dec 2026 (P1 packaging): every narrated Short carries one short headline on screen for the whole video.
+    _hl = (s.get("headline") or "").strip()
+    if not _hl:
+        errs.append(f"STRICT {topic}: needs headline= (one line on screen for the whole video, P1)")
+    elif not 3 <= len(_hl.split()) <= 10 or len(_hl) > 60:
+        errs.append(f"STRICT {topic}: headline must be 3-10 words, at most 60 characters ({_hl})")
     # 3 Dec 2026 (analysis of 83 GTA Shorts, F39-F43 in docs/GTA_LEARNINGS.md): titles with a number got a YouTube
     # median of 717 views vs 1,040, questions 694 vs 1,022; openings that start with a series label or a vague
     # "GTA 6 has a secret ..." had the worst skip rates (39-56 %). Binding for scripts not made yet.

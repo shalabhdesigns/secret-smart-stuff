@@ -1560,12 +1560,17 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
             overlays = [(_logo.frame_png(tnotes["badge"], d / "logo_big.png", 520, (540, 470)), 0.0, _show),
                         (_logo.frame_png(tnotes["badge"], d / "logo_small.png", 190, (150, 300)), _show, end + 1)]
         meme = script.get("format") == "meme"
-        if meme:      # M1: one big line of text for the whole loop, no word captions, logo only small in the corner
+        headline = (script.get("headline") or "").strip()
+        if meme or headline:
+            # M1 meme: one big line for the whole loop, no word captions. P1 packaging (4 Dec 2026, narrated Shorts): the
+            # same white box at the top holds a short headline for the whole video, so a viewer who lands mid-video or
+            # with the sound off knows at once what it is about (viral GTA 6 Shorts all carry one persistent line of
+            # text; ours had only 3-word captions and a big logo for the first 2 s). The logo is small, above the box.
             from .render.meme import text_png
             hook = None
-            overlays = [(text_png(script["meme_text"], d / "meme_text.png"), 0.0, end + 1)]
+            overlays = [(text_png(script["meme_text"] if meme else headline, d / "top_text.png", top=300), 0.0, end + 1)]
             if real_logo:
-                overlays.append((_logo.frame_png(tnotes["badge"], d / "logo_small.png", 170, (150, 1700)), 0.0, end + 1))
+                overlays.append((_logo.frame_png(tnotes["badge"], d / "logo_small.png", 180, (540, 195)), 0.0, end + 1))
         ass = write_ass([] if meme else words, d / "captions.ass", y_center=y_cap, hook=hook, hook_y=hook_y,
                         badge=tnotes.get("badge"), duration=end, hook_outro=not self._story,
                         # owner, 20 Nov 2026: never the old pink "GTA 6" text again; no logo file -> no badge

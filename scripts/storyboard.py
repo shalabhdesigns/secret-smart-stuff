@@ -4,6 +4,9 @@ PYTHONPATH=. python3 scripts/storyboard.py <out dir> gta6-topic-a,gta6-topic-b  
 PYTHONPATH=. python3 scripts/storyboard.py <out dir> long:<spec id>                (a long video, one sheet per chapter)
 PYTHONPATH=. python3 scripts/storyboard.py <out dir> library[:<from>-<to>]          (every clip shot: 3 frames of the piece
                                                                                      a beat really shows + its description)
+PYTHONPATH=. python3 scripts/storyboard.py <out dir> render:<topic>                (4 Dec 2026: a full DRY render, no paid
+                                                                                     calls: final.mp4 with a fake voice +
+                                                                                     a frame sheet, to check the layout)
 Needs the official clips and stills (the storyboard workflow restores them from the Actions cache).
 Look at every row: the picture must show what the words say (who, where, what happens). If not, pick another shot,
 use a FACT card, or drop the line.
@@ -20,7 +23,9 @@ from shorts.render import matchsheet  # noqa: E402
 def main(out: Path, which: str) -> None:
     out.mkdir(parents=True, exist_ok=True)
     for item in [x.strip() for x in which.split(",") if x.strip()]:
-        if item.startswith("library"):
+        if item.startswith("render:"):
+            render(out, item[7:])
+        elif item.startswith("library"):
             library(out, item)
         elif item.startswith("long:"):
             sid = item[5:]
@@ -43,6 +48,33 @@ def main(out: Path, which: str) -> None:
         else:
             s = json.loads((ROOT / "config" / "gta_scripts.json").read_text())[item]
             print(matchsheet.storyboard(s, out / f"{item}.jpg", out / "_work" / item))
+
+
+def render(out: Path, topic: str) -> None:
+    """Dry render of a queued Short (config/daily_queue.json): real clips and overlays, fake voice, no paid calls."""
+    import subprocess
+    import tempfile
+    from shorts.config import load
+    from shorts.pipeline import Pipeline
+    item = next(x for x in json.loads((ROOT / "config" / "daily_queue.json").read_text())["queue"] if x["topic"] == topic)
+    tmp = Path(tempfile.mkdtemp())
+    cfg = load(mode="dry_run")
+    cfg.pipeline["paths"] = {"state_db": str(tmp / "s.db"), "build_dir": str(tmp / "build")}
+    p = Pipeline(cfg)
+    td = item["topic_def"]
+    p.state.upsert_topic(topic, td["title"], notes=json.dumps(td["notes"]), status="queued")
+    job = p.produce(topic)
+    d = tmp / "build" / job
+    print(job, p.state.get_job(job)["status"])
+    if (d / "final.mp4").exists():
+        (out / f"{topic}_dry.mp4").write_bytes((d / "final.mp4").read_bytes())
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(d / "final.mp4"), "-vf",
+                        "fps=1,scale=270:-2,tile=6x2", "-frames:v", "1", str(out / f"{topic}_frames.jpg")])
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2.5", "-i", str(d / "final.mp4"), "-frames:v", "1",
+                        str(out / f"{topic}_full.jpg")])
+    for f in ("match.jpg", "cover.jpg"):
+        if (d / f).exists():
+            (out / f"{topic}_{f}").write_bytes((d / f).read_bytes())
 
 
 def library(out: Path, item: str, per: int = 12) -> None:

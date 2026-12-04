@@ -18578,6 +18578,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "R10-hot-take",
   "open": "motion",
+  "headline": "Lucia's actress spent almost a decade on this role",
   "cover": {
    "image": "img1",
    "lines": [
@@ -19010,6 +19011,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "E9-part1",
   "open": "motion",
+  "headline": "Jason and Lucia can stay just friends",
   "cover": {
    "image": "img1",
    "lines": [
@@ -19214,6 +19216,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "R10-jaw-drop-secret",
   "open": "motion",
+  "headline": "Jason's actor started out as \"Bro 1\"",
   "cover": {
    "image": "img1",
    "lines": [
@@ -19435,6 +19438,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "R10-myth-test",
   "open": "motion",
+  "headline": "Fans named the wrong actress as Lucia",
   "cover": {
    "image": "img1",
    "lines": [
@@ -19447,6 +19451,154 @@
     "shot": "extended_look_09026",
     "f": 0.5,
     "x": 0.58
+   }
+  }
+ },
+ "gta6-meme-you-pick": {
+  "viable": true,
+  "title": "Jason and Lucia Picking a Place to Eat in GTA 6",
+  "thumb_text": "YOU PICK",
+  "hook_card": "YOU PICK",
+  "hooks": [
+   "waiting in the car"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_07899"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "waiting in the car",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [],
+  "description": "Jason and Lucia after 45 minutes of \"I don't care, you pick.\" Send this to the one who never picks.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonAndLucia",
+   "#GTA6Memes"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "M1-meme",
+  "open": "motion",
+  "format": "meme",
+  "meme_text": "us after 45 minutes of \"i don't care, you pick\"",
+  "seconds": 8,
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "\"I DON'T CARE,",
+    "YOU PICK\"",
+    "EVERY COUPLE EVER"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "extended_look_07899",
+    "f": 0.3,
+    "x": 0.5
+   }
+  }
+ },
+ "gta6-meme-date-lucia": {
+  "viable": true,
+  "title": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+  "thumb_text": "JUST PLAYING",
+  "hook_card": "JUST PLAYING",
+  "hooks": [
+   "drinks at the bar"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:trailer_2_00795",
+   "img2": "CLIP:trailer_2_01400",
+   "img3": "CLIP:extended_look_10196"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "drinks at the bar",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "jet ski on waves",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "close up of Lucia",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [],
+  "description": "He's \"just playing GTA 6.\" Send this to him.",
+  "hashtags": [
+   "#GTA6",
+   "#LuciaCaminos",
+   "#GTA6Memes"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "M1-meme",
+  "open": "motion",
+  "format": "meme",
+  "meme_text": "your man says he's \"just playing GTA 6\" but this is his 4th date with Lucia this week",
+  "seconds": 8,
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "HE'S \"JUST PLAYING\"",
+    "BUT IT'S ANOTHER",
+    "DATE WITH LUCIA"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "extended_look_10196",
+    "f": 0.5,
+    "x": 0.5
    }
   }
  }

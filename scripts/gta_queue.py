@@ -307,6 +307,10 @@ V = {
   "VERIFIED 4 Dec 2026. Publishes 5 Dec 17:00 UTC (E9 part 1, series cliffhanger). Script in gta_scripts.py. Game Informer (18-19 Nov 2026): Howard 'amicable, if just platonic'; Humphries 'there if a player wants to engage in it'; Donkin 'there from very early in development'. Ends: why a couple? Part 2 tomorrow, same time."),
   "gta6-dylan-bro": ("GTA 6's JASON Started as a Nameless BRO on TV",
   "VERIFIED 4 Dec 2026. Publishes 5 Dec 20:00 UTC (R10 jaw-drop secret; real person behind Jason). Script in gta_scripts.py. LADbible: Shooter 2018 'Bro 1', Station 19 EMT (3 episodes), Modern Family, Grey's Anatomy, 10k -> 52k followers in 24 h, 'keep fighting for what you love, stay humble'; SCMP: Groundlings, Second City, UCB; ScreenRant: video game debut. CTA: did he nail it?"),
+  "gta6-meme-you-pick": ("Jason and Lucia Picking a Place to Eat in GTA 6",
+  "M1 meme (4 Dec 2026): 8 s, one line of text over Lucia and Jason in a parked car, music only. A joke, no fact claim."),
+  "gta6-meme-date-lucia": ("Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+  "M1 meme (4 Dec 2026): 8 s, one line of text over three Jason-and-Lucia date shots, music only. A joke, no fact claim."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
   "VERIFIED 4 Dec 2026. Publishes 6 Dec 02:00 UTC (R10 myth test; real people behind Lucia). Script in gta_scripts.py. Sportskeeda: Dec 2023 fans' Ana Esposito theory (look, New York, Law & Order, no social media, voice), unconfirmed; Dexerto/LADbible: Manni L. Perez named via the TGA nomination, from New York, Law & Order: SVU. CTA: were fans close?"),
   "gta6-trailer-songs": ("GTA 6's trailers brought two old songs back to life",
@@ -518,10 +522,10 @@ PLAN = [
  ("2026-12-04", "2026-12-04T20:00:00Z", "gta6-downgrade"),
  ("2026-12-04", "2026-12-05T02:00:00Z", "gta6-settings-stop"),
  ("2026-12-05", "2026-12-05T12:00:00Z", "gta6-manni-decade"),
- ("2026-12-05", "2026-12-05T14:00:00Z", "gta6-arthur-dil"),
+ ("2026-12-05", "2026-12-05T14:00:00Z", "gta6-meme-you-pick"),
  ("2026-12-05", "2026-12-05T17:00:00Z", "gta6-just-friends"),
  ("2026-12-05", "2026-12-05T20:00:00Z", "gta6-dylan-bro"),
- ("2026-12-05", "2026-12-06T02:00:00Z", "gta6-wrong-actress"),
+ ("2026-12-05", "2026-12-06T02:00:00Z", "gta6-meme-date-lucia"),
 ]
 
 
@@ -530,7 +534,7 @@ PLAN = [
 # this order and only once.
 # 1 Dec 2026: both reserves (gta6-trailer-songs, gta6-vice-city-1986) put 4-7 s lines on 1.5-2.6 s shots, which ran on
 # into other scenes; they fail the new picture-vs-words rules. The daily run writes new reserves that pass.
-RESERVE = []
+RESERVE = ["gta6-wrong-actress"]   # 4 Dec: moved off 6 Dec 02:00 for the M1 meme test; the daily run slots it
 
 
 def build():

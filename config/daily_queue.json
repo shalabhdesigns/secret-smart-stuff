@@ -23350,6 +23350,7 @@
       "written_by": "Claude in session (verified)",
       "experiment": "R10-hot-take",
       "open": "motion",
+      "headline": "Lucia's actress spent almost a decade on this role",
       "cover": {
        "image": "img1",
        "lines": [
@@ -23392,18 +23393,18 @@
   },
   {
    "action": "produce",
-   "topic": "gta6-arthur-dil",
+   "topic": "gta6-meme-you-pick",
    "fresh": true,
-   "nonce": "gta-footage-gta6-arthur-dil-2026-12-05",
+   "nonce": "gta-footage-gta6-meme-you-pick-2026-12-05",
    "day": "2026-12-05",
    "topic_def": {
-    "id": "gta6-arthur-dil",
-    "title": "GTA 6 Ke Jason-Lucia Mein ARTHUR Wala DIL (Hindi)",
+    "id": "gta6-meme-you-pick",
+    "title": "Jason and Lucia Picking a Place to Eat in GTA 6",
     "pillar": "gta6",
     "notes": {
      "object": "official GTA 6 footage",
-     "question": "GTA 6 Ke Jason-Lucia Mein ARTHUR Wala DIL (Hindi)",
-     "angle": "VERIFIED 4 Dec 2026. Publishes 5 Dec 14:00 UTC (H1 Hinglish, voice Raunak). Script in gta_scripts.py. GamesRadar (13 Sep 2026) on Rob Nelson (Rockstar North) to TroisCouleurs: RDR2's depth, the emotional connection people have with Arthur, multiple protagonists, 'the feeling of concern'. CTA: Jason-Lucia or Arthur? FORMAT FOR THIS VIDEO (its own look and feel): Tone: a friend who loved RDR2, emotional (H1 Hinglish, 40-50 s). Shape: Arthur jaisa connection -> RDR2's Arthur -> Rob Nelson -> RDR2 depth -> multiple heroes like GTA 5 -> the switch example -> no voice -> feeling of concern -> same as Arthur -> Jason-Lucia or Arthur?",
+     "question": "Jason and Lucia Picking a Place to Eat in GTA 6",
+     "angle": "M1 meme (4 Dec 2026): 8 s, one line of text over Lucia and Jason in a parked car, music only. A joke, no fact claim.",
      "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
      "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
      "official_images": "required",
@@ -23417,44 +23418,20 @@
      "badge": "GTA 6",
      "script": {
       "viable": true,
-      "title": "GTA 6 Ke Jason-Lucia Mein ARTHUR Wala DIL (Hindi)",
-      "thumb_text": "AGLA ARTHUR",
-      "hook_card": "ROCKSTAR KA PLAN",
+      "title": "Jason and Lucia Picking a Place to Eat in GTA 6",
+      "thumb_text": "YOU PICK",
+      "hook_card": "YOU PICK",
       "hooks": [
-       "Rockstar chahta hai tum Jason-Lucia se Arthur Morgan jaisa connection feel karo."
+       "waiting in the car"
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_10132",
-       "img2": "OFFICIAL:vi_Vice_City_10",
-       "img3": "OFFICIAL:vi_Jason_and_Lucia_01",
-       "img4": "OFFICIAL:v_9ca23774eb",
-       "img5": "OFFICIAL:vi_Jason_and_Lucia_07",
-       "img6": "OFFICIAL:vi_Jason_Duval_10",
-       "img7": "OFFICIAL:vi_Lucia_Caminos_10",
-       "img8": "OFFICIAL:vi_Jason_and_Lucia_13",
-       "img9": "OFFICIAL:vi_Jason_and_Lucia_09"
+       "img1": "CLIP:extended_look_07899"
       },
       "scenes": [
        {
         "id": "b1",
-        "narration": "Rockstar chahta hai tum Jason-Lucia se Arthur Morgan jaisa connection feel karo.",
-        "image": "img1",
-        "delivery": "excited",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "Rockstar चाहता है तुम Jason-Lucia से Arthur Morgan जैसा connection feel करो।"
-       },
-       {
-        "id": "b2",
-        "narration": "Haan, Red Dead Redemption 2 ka Arthur, jisse log dil se jud gaye the.",
+        "narration": "waiting in the car",
         "image": "img1",
         "delivery": null,
         "focus": null,
@@ -23465,178 +23442,34 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null,
-        "say": "हाँ, Red Dead Redemption 2 का Arthur, जिससे लोग दिल से जुड़ गए थे।",
-        "fact": "ARTHUR MORGAN|RED DEAD 2"
-       },
-       {
-        "id": "b3",
-        "narration": "Yeh kaha Rob Nelson ne, jo Rockstar North ke co-studio head hain.",
-        "image": "img2",
-        "delivery": null,
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": "ROB NELSON, ROCKSTAR",
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "यह कहा Rob Nelson ने, जो Rockstar North के co-studio head हैं।"
-       },
-       {
-        "id": "b4",
-        "narration": "Woh Red Dead 2 wali depth GTA 6 mein laana chahte the.",
-        "image": "img3",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "वो Red Dead 2 वाली depth GTA 6 में लाना चाहते थे।"
-       },
-       {
-        "id": "b5",
-        "narration": "Aur GTA 5 ki tarah, multiple heroes wala idea bhi wapas aaya.",
-        "image": "img4",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": "GTA 5: 3 HEROES",
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "और GTA 5 की तरह, multiple heroes वाला idea भी वापस आया।"
-       },
-       {
-        "id": "b6",
-        "narration": "Unka example suno: ek hero mushkil mein hai, aur tum switch karke doosre ko khelte ho.",
-        "image": "img5",
-        "delivery": "serious",
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "उनका example सुनो: एक hero मुश्किल में है, और तुम switch करके दूसरे को खेलते हो।"
-       },
-       {
-        "id": "b7",
-        "narration": "Ab tumhe uski awaaz bhi sunai nahi deti.",
-        "image": "img6",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "अब तुम्हें उसकी आवाज़ भी सुनाई नहीं देती।"
-       },
-       {
-        "id": "b8",
-        "narration": "Nelson ke words mein: it's the feeling of concern. Yaani, fikar.",
-        "image": "img7",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": "THE FEELING OF CONCERN",
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "Nelson के words में: it's the feeling of concern. यानी, फ़िक्र।"
-       },
-       {
-        "id": "b9",
-        "narration": "Yahi feeling Arthur ke saath thi, aur ab Rockstar ise Jason-Lucia mein chahta hai.",
-        "image": "img8",
-        "delivery": null,
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "यही feeling Arthur के साथ थी, और अब Rockstar इसे Jason-Lucia में चाहता है।"
-       },
-       {
-        "id": "b10",
-        "narration": "Toh bolo: Jason-Lucia Arthur ko beat karenge, ya Arthur hi king rahega? Comment karo.",
-        "image": "img9",
-        "delivery": "amused",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "say": "तो बोलो: Jason-Lucia Arthur को beat करेंगे, या Arthur ही king रहेगा? Comment करो।"
+        "markers": null
        }
       ],
-      "facts": [
-       {
-        "claim": "GamesRadar (Scott McCrae, 13 Sep 2026) on Rob Nelson, co-studio head of Rockstar North, interviewed by TroisCouleurs: 'We wanted to take the depth that we were able to add into the world of Red Dead Redemption 2'; 'this sort of emotional connection that people end up having with Arthur.'; 'We knew we wanted to come back and continue playing with the idea of multiple protagonists'; 'when you see her get thrown down the stairs and then you switch to him, and you can't hear her,' 'it's the feeling of concern.' (The article does not name who is thrown; the script says 'one hero'.)",
-        "sources": [
-         "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wants-gta-6s-jason-and-lucia-to-inspire-the-same-sort-of-emotional-connection-that-red-dead-redemption-2-fans-had-with-arthur/"
-        ],
-        "main": true
-       },
-       {
-        "claim": "GTA V (2013) has three playable protagonists: Michael, Franklin and Trevor (Wikipedia).",
-        "sources": [
-         "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
-        ],
-        "main": false
-       }
-      ],
-      "description": "Rockstar ka plan: Jason aur Lucia se Arthur Morgan jaisa connection. Rob Nelson (co-studio head, Rockstar North, to TroisCouleurs via GamesRadar): 'We wanted to take the depth that we were able to add into the world of Red Dead Redemption 2' and 'this sort of emotional connection that people end up having with Arthur.' On switching between the two heroes: 'it's the feeling of concern.'\nSource: GamesRadar.",
+      "facts": [],
+      "description": "Jason and Lucia after 45 minutes of \"I don't care, you pick.\" Send this to the one who never picks.",
       "hashtags": [
        "#GTA6",
-       "#GTA6Hindi",
-       "#ArthurMorgan"
+       "#JasonAndLucia",
+       "#GTA6Memes"
       ],
       "affiliate_product": null,
       "written_by": "Claude in session (verified)",
-      "experiment": "H1-hinglish",
+      "experiment": "M1-meme",
       "open": "motion",
-      "voice": "raunak",
-      "lang": "hinglish",
+      "format": "meme",
+      "meme_text": "us after 45 minutes of \"i don't care, you pick\"",
+      "seconds": 8,
       "cover": {
        "image": "img1",
        "lines": [
-        "ROCKSTAR KA PLAN",
-        "AGLA ARTHUR?!",
-        "JASON-LUCIA MEIN"
+        "\"I DON'T CARE,",
+        "YOU PICK\"",
+        "EVERY COUPLE EVER"
        ],
        "why": "written in session",
        "frame": {
-        "shot": "trailer_1_00084",
-        "f": 0.6,
+        "shot": "extended_look_07899",
+        "f": 0.3,
         "x": 0.5
        }
       }
@@ -23884,6 +23717,7 @@
       "written_by": "Claude in session (verified)",
       "experiment": "E9-part1",
       "open": "motion",
+      "headline": "Jason and Lucia can stay just friends",
       "cover": {
        "image": "img1",
        "lines": [
@@ -24139,6 +23973,7 @@
       "written_by": "Claude in session (verified)",
       "experiment": "R10-jaw-drop-secret",
       "open": "motion",
+      "headline": "Jason's actor started out as \"Bro 1\"",
       "cover": {
        "image": "img1",
        "lines": [
@@ -24181,10 +24016,150 @@
   },
   {
    "action": "produce",
+   "topic": "gta6-meme-date-lucia",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-meme-date-lucia-2026-12-05",
+   "day": "2026-12-05",
+   "topic_def": {
+    "id": "gta6-meme-date-lucia",
+    "title": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+     "angle": "M1 meme (4 Dec 2026): 8 s, one line of text over three Jason-and-Lucia date shots, music only. A joke, no fact claim.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+      "thumb_text": "JUST PLAYING",
+      "hook_card": "JUST PLAYING",
+      "hooks": [
+       "drinks at the bar"
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_2_00795",
+       "img2": "CLIP:trailer_2_01400",
+       "img3": "CLIP:extended_look_10196"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "drinks at the bar",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "jet ski on waves",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "close up of Lucia",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [],
+      "description": "He's \"just playing GTA 6.\" Send this to him.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#GTA6Memes"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "M1-meme",
+      "open": "motion",
+      "format": "meme",
+      "meme_text": "your man says he's \"just playing GTA 6\" but this is his 4th date with Lucia this week",
+      "seconds": 8,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "HE'S \"JUST PLAYING\"",
+        "BUT IT'S ANOTHER",
+        "DATE WITH LUCIA"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_10196",
+        "f": 0.5,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-06T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
    "topic": "gta6-wrong-actress",
    "fresh": true,
-   "nonce": "gta-footage-gta6-wrong-actress-2026-12-05",
-   "day": "2026-12-05",
+   "nonce": "gta-reserve-gta6-wrong-actress",
    "topic_def": {
     "id": "gta6-wrong-actress",
     "title": "Fans Named the WRONG Actress as GTA 6's Lucia",
@@ -24411,6 +24386,7 @@
       "written_by": "Claude in session (verified)",
       "experiment": "R10-myth-test",
       "open": "motion",
+      "headline": "Fans named the wrong actress as Lucia",
       "cover": {
        "image": "img1",
        "lines": [
@@ -24426,7 +24402,7 @@
        }
       }
      },
-     "publish_at": "2026-12-06T02:00:00Z",
+     "publish_at": null,
      "batch": "gta6-launch-footage",
      "seo": {
       "category_id": "20",
@@ -24450,7 +24426,8 @@
      },
      "open": "motion"
     }
-   }
+   },
+   "reserve": true
   }
  ]
 }
