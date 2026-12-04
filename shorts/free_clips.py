@@ -79,7 +79,10 @@ def _ytdlp_json(args: list[str], timeout: int = 300) -> list[dict]:
         j = json.loads(r.stdout)
     except json.JSONDecodeError:
         return []
-    return j.get("entries") or [j]
+    if not isinstance(j, dict):
+        print(f"  yt-dlp {' '.join(args)[:80]}: no data ({r.stderr[-200:].strip()})")
+        return []
+    return [e for e in (j.get("entries") or [j]) if isinstance(e, dict)]
 
 
 def discover(out: Path, per_query: int = 25) -> list[dict]:
