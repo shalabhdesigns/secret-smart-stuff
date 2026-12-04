@@ -1,0 +1,50 @@
+# Free-to-use GTA 6 gameplay (4 Dec 2026, owner: "use their videos for real clips"). shorts/free_clips.py.
+# discover: search YouTube for creators who publish GTA 6 gameplay free to use -> candidates.json (draft release).
+# fetch: download the approved sources in assets/free/sources.json (muted, first 8 min) into the official clips
+# Actions cache, detect shots, contact sheets -> draft release "free-clips". Nothing is committed but the shot list.
+name: freeclips
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "discover or fetch", required: true, default: "discover" }
+      ids: { description: "fetch only these video ids (comma separated); empty = all approved", required: false, default: "" }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env: { GH_TOKEN: "${{ github.token }}", MODE: "${{ github.event.inputs.mode }}", IDS: "${{ github.event.inputs.ids }}" }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt && pip install -q -U yt-dlp && scripts/install_ffmpeg.sh
+      - uses: actions/cache/restore@v4
+        with:
+          path: assets/official/clips
+          key: official-clips-v1-${{ github.run_id }}
+          restore-keys: official-clips-v1-
+      - run: |
+          [[ "$MODE" =~ ^(discover|fetch)$ ]] || { echo "bad mode"; exit 1; }
+          [[ "$IDS" =~ ^[A-Za-z0-9_,-]{0,600}$ ]] || { echo "bad ids"; exit 1; }
+          python -m shorts.free_clips "$MODE" "$RUNNER_TEMP/out" $IDS
+      - if: ${{ github.event.inputs.mode == 'fetch' }}
+        uses: actions/cache/save@v4
+        with:
+          path: assets/official/clips
+          key: official-clips-v1-${{ github.run_id }}
+      - if: ${{ github.event.inputs.mode == 'fetch' }}
+        name: Save the free shot list (cut points only; no footage is committed)
+        run: |
+          git config user.name "secret-smart-stuff bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/free/shots_raw_free.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Free gameplay: shot cut points"
+            for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          fi
+      - if: always()
+        run: |
+          ls "$RUNNER_TEMP/out" || true
+          gh release delete free-clips --yes 2>/dev/null || true
+          gh release create free-clips --draft --title "free gameplay (private draft)" --notes "$MODE $IDS" $(ls "$RUNNER_TEMP"/out/* 2>/dev/null)
