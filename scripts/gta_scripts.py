@@ -4324,9 +4324,32 @@ def build(topic: str, v: dict) -> dict:
             "open": v.get("open"),                 # "motion" = no still title card (E7, 27 Nov 2026)
             **({"voice": v["voice"]} if v.get("voice") else {}),   # a voice from channel.yaml voices (1 Dec: raunak)
             **({"lang": v["lang"]} if v.get("lang") else {}),       # "hinglish" (H1 test)
+            # M1 meme format (4 Dec 2026): no narration; beats carry words only for timing; meme_text is the video
+            **({"format": "meme", "meme_text": v["meme_text"], "seconds": v["seconds"]} if v.get("format") == "meme" else {}),
             # cover + opening card words, written here (no paid cover call); the picture is the first beat's shot
             "cover": {"image": "img1", "lines": v.get("cover_lines") or [v["hook_card"]], "why": "written in session",
                       **({"frame": v["cover_frame"]} if v.get("cover_frame") else {})}}
+
+
+def check_meme(topic: str, s: dict, shots: dict, cat: dict) -> list[str]:
+    """M1 meme (4 Dec 2026): 1-3 clean CLIP shots that show exactly what the line jokes about, 5-15 s, one line of
+    text (at most 110 characters), a title that is the joke's setup, never a fact claim we cannot back."""
+    errs = []
+    sec = float(s.get("seconds") or 0)
+    if not 5 <= sec <= 15:
+        errs.append(f"STRICT {topic}: meme must be 5-15 s (got {sec})")
+    if not s.get("meme_text") or len(s["meme_text"]) > 110:
+        errs.append(f"STRICT {topic}: meme_text must be 1-110 characters")
+    if not 1 <= len(s["scenes"]) <= 3:
+        errs.append(f"STRICT {topic}: meme has 1-3 beats")
+    per = sec / max(1, len(s["scenes"]))
+    for sc in s["scenes"]:
+        kind, _, sid = s["images"].get(sc["image"], "").partition(":")
+        if kind != "CLIP" or sid not in shots or shots[sid].get("avoid"):
+            errs.append(f"STRICT {topic} {sc['id']}: meme beats use clean CLIP shots only ({sid})")
+        elif (shots[sid]["end"] - shots[sid]["start"]) * 1.6 < per:
+            errs.append(f"STRICT {topic} {sc['id']}: shot {sid} too short for {per:.1f} s")
+    return errs
 
 
 def check(topic: str, s: dict) -> list[str]:
@@ -4334,6 +4357,8 @@ def check(topic: str, s: dict) -> list[str]:
     shots = shots.get("shots", shots)
     cat = json.loads((ROOT / "assets/official/catalogue.json").read_text())
     cat = cat.get("images", cat)
+    if s.get("format") == "meme":
+        return check_meme(topic, s, shots, cat)
     errs = []
     # 3 Dec 2026 (analysis of 83 GTA Shorts, F39-F43 in docs/GTA_LEARNINGS.md): titles with a number got a YouTube
     # median of 717 views vs 1,040, questions 694 vs 1,022; openings that start with a series label or a vague

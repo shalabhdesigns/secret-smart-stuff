@@ -509,6 +509,12 @@ class Pipeline:
 
     def _validate_script(self, s: dict) -> None:
         scenes = s.get("scenes") or []
+        if s.get("format") == "meme":
+            # 4 Dec 2026 (owner: "pathetic ... be ruthless"): M1 meme format = no narration, one big line of text over
+            # 1-3 official shots, music only, 5-15 s loop. Checked in scripts/gta_scripts.py instead.
+            if not (1 <= len(scenes) <= 3 and s.get("meme_text") and 4 <= float(s.get("seconds") or 0) <= 15):
+                raise StageFailed("meme script needs 1-3 beats, meme_text and 4-15 seconds")
+            return
         story = self._story
         # 29 Nov 2026: E7 send-first shorts (open="motion", 65-95 words) have 6-9 beats; the 8-beat minimum failed
         # the first one (lucia-flowers, 7 beats) before the voice.
@@ -809,6 +815,16 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
     # ---- D: voice
     def _stage_voice(self, job_id: str, topic: dict, d: Path) -> dict:
         script = json.loads((d / "script.json").read_text())
+        if script.get("format") == "meme":        # M1 (4 Dec 2026): no voice; music carries it
+            dur = float(script["seconds"])
+            silent = d / "narration.wav"
+            A.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+                   "-t", f"{dur:.3f}", str(silent)])
+            toks = " ".join(sc["narration"] for sc in script["scenes"]).split()
+            step = (dur - 0.2) / max(1, len(toks))
+            words = [{"text": t, "start": round(i * step, 3), "end": round((i + 1) * step, 3)} for i, t in enumerate(toks)]
+            (d / "words.json").write_text(json.dumps(words))
+            return {"audio": str(silent), "words": str(d / "words.json"), "duration": dur - 0.2}
         self._sync_hook(script)
         scenes = script["scenes"]
         TAGS = {"curious", "excited", "serious", "surprised", "laughs softly", "whispers", "short pause", "sarcastic"}
@@ -1543,7 +1559,14 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
             _show = 2.6 if len(_hl) >= 3 or sum(len(t) for t in _hl) > 24 else 1.8   # matches the opening card
             overlays = [(_logo.frame_png(tnotes["badge"], d / "logo_big.png", 520, (540, 470)), 0.0, _show),
                         (_logo.frame_png(tnotes["badge"], d / "logo_small.png", 190, (150, 300)), _show, end + 1)]
-        ass = write_ass(words, d / "captions.ass", y_center=y_cap, hook=hook, hook_y=hook_y,
+        meme = script.get("format") == "meme"
+        if meme:      # M1: one big line of text for the whole loop, no word captions, logo only small in the corner
+            from .render.meme import text_png
+            hook = None
+            overlays = [(text_png(script["meme_text"], d / "meme_text.png"), 0.0, end + 1)]
+            if real_logo:
+                overlays.append((_logo.frame_png(tnotes["badge"], d / "logo_small.png", 170, (150, 1700)), 0.0, end + 1))
+        ass = write_ass([] if meme else words, d / "captions.ass", y_center=y_cap, hook=hook, hook_y=hook_y,
                         badge=tnotes.get("badge"), duration=end, hook_outro=not self._story,
                         # owner, 20 Nov 2026: never the old pink "GTA 6" text again; no logo file -> no badge
                         badge_text=not (real_logo or str(tnotes.get("badge") or "").upper() in _logo.LOGOS),
@@ -1564,7 +1587,8 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
     def _stage_qa(self, job_id: str, topic: dict, d: Path) -> dict:
         r = self._art(job_id, "render")
         voice = self._art(job_id, "voice")
-        rep = check_video(Path(r["video"]), max_seconds=90.0 if self._story else 60.0, min_seconds=8.0,
+        _meme = json.loads((d / "script.json").read_text()).get("format") == "meme"
+        rep = check_video(Path(r["video"]), max_seconds=90.0 if self._story else 60.0, min_seconds=4.0 if _meme else 8.0,
                           expected_narration_s=voice["duration"])
         flags = self._art(job_id, "visuals").get("flags", [])
         out = rep.as_dict() | {"image_flags": flags}
@@ -1591,6 +1615,8 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
             from shorts.official import CREDIT
             if any(i.get("official_clip") for i in (vis.get("images") or {}).values()):
                 from shorts.official_clips import CREDIT
+            if (d / "script.json").exists() and json.loads((d / "script.json").read_text()).get("format") == "meme":
+                return f"{CREDIT} Fan-made meme, not affiliated with Rockstar Games.\n\n"
             return (f"{CREDIT} Narration is an AI voice; this is fan commentary, not affiliated with Rockstar Games. "
                     "Facts are checked against the sources above.\n\n")
         return ("Visuals are AI-generated illustrations; narration is an AI voice. "
