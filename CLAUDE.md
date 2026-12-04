@@ -126,6 +126,13 @@
   fact claims; clip must show the line) and P1 packaging on every narrated Short (`headline` = one line on screen the
   whole video; small logo; 88 px captions; checker requires it). Check real frames before approving with
   `storyboard.yml` `render:<topic>` (dry render, no paid calls: <topic>_full.jpg, _frames.jpg, _dry.mp4).
+- **Real gameplay from free-to-use creators** (owner, 4 Dec 2026: "use their videos for real clips. Don't ... tell me
+  this will not work"): F57 in docs/GTA_LEARNINGS.md. Sources only with the uploader's own free-to-use / no-copyright /
+  CC words, stored in `assets/free/sources.json`; credit them in every description (automatic); muted; short shots in
+  our own edits. `freeclips.yml` (`discover` | `fetch`); YouTube blocks GitHub's servers, so use a creator's direct
+  link or the owner's Mac (`scripts/mac_fetch_free.sh`, then stage ~/Movies/gta-free into the draft release
+  "free-src"). Describe new shots from the sheets into `assets/official/shots.json` (`free_<id>_<start*10>`, "x" for
+  the crop). Prefer gameplay shots over trailer shots whenever they show what is said.
 - **Daily cost check** (owner, 18 Nov 2026: "each day check how much we are spending on each video and find ways to
   further reduce it ... bring it down to bare minimum"). Every day run `scripts/cost_report.py` on the state db, report
   cost per video and the waste (spend on videos not published), find the biggest remaining cost and cut it.

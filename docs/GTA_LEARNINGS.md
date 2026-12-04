@@ -329,6 +329,15 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   438 YouTube; 3 Dec 263 / 243; same days' English 1,091-1,688 / 944-1,417). Not worth 1 of 5 slots for 5 more days.
   cal-dost (4 Dec) is the last one; arthur-dil is dropped.
 
+- F57 Real GTA 6 gameplay, free to use (4 Dec, owner: "use their videos for real clips"): YouTube creators publish
+  GTA 6 gameplay for reuse (Orbital, Fox, Ftug, "GTA 6 No Copyright Gameplay", PressStartPlay, Jason D PlayZ, Stoic GTA,
+  FusionRix; 19 vetted in assets/free/sources.json with their own words). YouTube refuses downloads from GitHub's
+  servers, so: (1) a creator's own direct link works on GitHub (Ftug: 8 min in, 88 shots, 23 catalogued as
+  free_95zY2c2IKxg_*); (2) the owner's Mac downloads the rest (scripts/mac_fetch_free.sh -> ~/Movies/gta-free), Claude
+  puts them in the draft release "free-src", freeclips.yml fetch ingests them. Every Short that uses one credits the
+  creator (shorts/free_clips.credit_line); never game audio; never a long stretch re-uploaded. First use: meme
+  five-minutes (Lucia trying on sunglasses), 6 Dec 02:00 UTC. Shots can set "x" (0-1) to centre the 9:16 crop.
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day
