@@ -279,7 +279,7 @@
   },
   "vi_Jason_Duval_04": {
    "game": "GTA VI",
-   "shows": "Jason standing on a neon-lit street at night, palm tree",
+   "shows": "Jason standing on a neon-lit street at night, palm tree (4 Dec shotframes: the 9:16 crop at focus 0.5 shows a stranger in a patterned shirt, not Jason)",
    "focus_x": 0.5
   },
   "vi_Jason_Duval_05": {
@@ -301,7 +301,8 @@
   },
   "vi_Jason_Duval_08": {
    "game": "GTA VI",
-   "shows": "Jason walking past a parked plane / hangar at dusk",
+   "shows": "Jason walking past a parked plane / hangar at dusk (4 Dec shotframes: the 9:16 crop shows Jason holding a pistol)",
+   "avoid": "gun in the 9:16 crop (4 Dec)",
    "focus_x": 0.5
   },
   "vi_Jason_Duval_09": {
@@ -469,7 +470,8 @@
   },
   "vi_Lucia_Caminos_14": {
    "game": "GTA VI",
-   "shows": "Lucia close-up at night with police lights behind her",
+   "shows": "Lucia at night with police lights behind her (4 Dec shotframes: the 9:16 crop shows the back of her head, not her face)",
+   "avoid": "9:16 crop shows her back, not her face (4 Dec)",
    "focus_x": 0.5
   },
   "vi_Mount_Kalaga_National_Park_01": {

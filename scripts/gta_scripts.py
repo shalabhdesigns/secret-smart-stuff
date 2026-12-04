@@ -4023,6 +4023,276 @@ S["gta6-settings-stop"] = dict(
 )
 
 
+# ---- 5 Dec 2026 batch (written in the 4 Dec run; R11: 4 of 5 about the real people behind Jason and Lucia or the
+# couple itself; R10: 5 different formats; E9 part 1 starts; 120-150 words for English, F41) ----
+VICE_MANNI = "https://www.vice.com/en/article/gta-6s-lucia-actress-breaks-her-silence-following-the-games-record-breaking-launch/"
+TGA26 = "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+LAD_CAST = "https://www.ladbible.com/entertainment/gaming/gta-6-370491-20261119"
+SCMP_CAST = ("https://www.scmp.com/magazines/style/people/icons-influencers/article/3375613/meet-voice-actors-behind-"
+             "jason-and-lucia-grand-theft-auto-vi-dylan-rourke-and-manni-l-perez")
+GI_ROMANCE = "https://gameinformer.com/exclusive-interview/2026/11/18/behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+GR_ARTHUR = ("https://www.gamesradar.com/games/grand-theft-auto/rockstar-wants-gta-6s-jason-and-lucia-to-inspire-the-same-"
+             "sort-of-emotional-connection-that-red-dead-redemption-2-fans-had-with-arthur/")
+
+S["gta6-manni-decade"] = dict(
+    # 4 Dec run: R10 hot take on the real person behind Lucia (F42: the actress videos are our best on YouTube).
+    title="Lucia's Actress Gave GTA 6 Nearly a DECADE. Now She May WIN",
+    thumb_text="NEARLY A DECADE",
+    hook_card="LUCIA'S ACTRESS",
+    cover_lines=["LUCIA'S ACTRESS GAVE", "NEARLY A DECADE", "NOW VS JAMES BOND?!"],
+    cover_frame={"image": "img2", "zone": "lower"},   # vi_Lucia_Caminos_02: Lucia at a rooftop pool, face big and lit (shotframes 4 Dec)
+    open="motion",
+    experiment="R10-hot-take",
+    beats=[
+        ("Lucia's actress, Manni Perez, says she spent almost a decade bringing Lucia to life.",
+         "CLIP:extended_look_10387", None, "surprised"),
+        ("She said it on Instagram on Thanksgiving, a week after GTA 6 came out.", "OFFICIAL:vi_Lucia_Caminos_02",
+         None, None),
+        ("She also said she's beyond grateful that Lucia is now part of fans' lives.", "OFFICIAL:vi_Lucia_Caminos_09",
+         "BEYOND GRATEFUL", "warm"),
+        ("That means she started years before the first trailer came out.", "CLIP:extended_look_09026",
+         "FIRST TRAILER: 2023", None),
+        ("And her very first credit? A tiny GTA 5 part called Clubber 2.", "OFFICIAL:v_c670974867",
+         "GTA 5: 'CLUBBER 2'", "amused"),
+        ("Now she's nominated for Best Performance at The Game Awards.", "OFFICIAL:vi_Lucia_Caminos_06",
+         "BEST PERFORMANCE", "excited"),
+        ("The show is on December 10, and one of her rivals is James Bond himself, from 007 First Light.", "FACT",
+         "VS JAMES BOND|007 FIRST LIGHT", None),
+        ("She's also up against the stars of Marvel's Wolverine, Resident Evil Requiem and Saros.", "FACT",
+         "VS WOLVERINE|RESIDENT EVIL|SAROS", None),
+        ("My hot take: she deserves it. Nearly ten years for one role is real dedication.",
+         "OFFICIAL:vi_Lucia_Caminos_07", "MY HOT TAKE", "serious"),
+        ("So, does Lucia beat James Bond on December 10? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
+    ],
+    facts=[
+        {"claim": "Vice (Brianne Garbutt, 30 Nov 2026): Manni L. Perez, who plays Lucia Caminos, posted an Instagram Story "
+                  "on Thanksgiving Day, a week after GTA 6 launched on November 19: 'I've dedicated almost a decade to "
+                  "bringing Lucia to life'; she said she was 'beyond grateful' that Lucia could now be part of GTA fans' "
+                  "lives. Her performance earned a Best Performance nomination at the 2026 Game Awards.",
+         "sources": [VICE_MANNI], "main": True},
+        {"claim": "Dexerto (17 Nov 2026): The Game Awards 2026 take place on December 10. Best Performance nominees: "
+                  "Angela Sant'Albano (Resident Evil Requiem), Liam McIntyre (Marvel's Wolverine), Manni L. Perez "
+                  "(Grand Theft Auto 6), Patrick Gibson (007 First Light), Rahul Kohli (Saros). Vice: Patrick Gibson "
+                  "plays James Bond in 007 First Light.",
+         "sources": [TGA26, VICE_MANNI], "main": True},
+        {"claim": "LADbible (19 Nov 2026): Manni L. Perez's first official credit on IMDb was 'Clubber 2' in GTA V.",
+         "sources": [LAD_CAST], "main": True},
+        {"claim": "GTA 6's first trailer was released in December 2023 (almost a decade before Nov 2026 = about 2017).",
+         "sources": ["https://www.videogameschronicle.com/news/the-gta-6-trailer-has-allegedly-leaked-online/"],
+         "main": False},
+        {"claim": "'She deserves it' and 'real dedication' are our opinion (hot take), said as opinion.",
+         "sources": [VICE_MANNI], "main": False},
+    ],
+    description="Lucia's actress Manni L. Perez says she dedicated almost a decade to bringing Lucia to life (Instagram, "
+                "Thanksgiving 2026, via Vice). Her first credit was 'Clubber 2' in GTA 5. Now she's nominated for Best "
+                "Performance at The Game Awards on December 10, against 007 First Light's James Bond (Patrick Gibson), "
+                "Marvel's Wolverine, Resident Evil Requiem and Saros.\nSources: Vice, Dexerto, LADbible.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#TheGameAwards"],
+)
+
+S["gta6-arthur-dil"] = dict(
+    # H1 Hinglish (4 Dec run): Rockstar wants Jason and Lucia to feel like Red Dead 2's Arthur (RDR2 is huge in India).
+    title="GTA 6 Ke Jason-Lucia Mein ARTHUR Wala DIL (Hindi)",
+    thumb_text="AGLA ARTHUR",
+    hook_card="ROCKSTAR KA PLAN",
+    cover_lines=["ROCKSTAR KA PLAN", "AGLA ARTHUR?!", "JASON-LUCIA MEIN"],
+    cover_frame={"shot": "trailer_1_00084", "f": 0.6, "x": 0.5},   # Lucia in prison orange, face clear at f 0.5-0.8 (shotframes 4 Dec)
+    open="motion",
+    voice="raunak",
+    lang="hinglish",
+    experiment="H1-hinglish",
+    beats=[
+        ("Rockstar chahta hai tum Jason-Lucia se Arthur Morgan jaisa connection feel karo.",
+         "CLIP:extended_look_10132", None, "excited",
+         "Rockstar चाहता है तुम Jason-Lucia से Arthur Morgan जैसा connection feel करो।"),
+        ("Haan, Red Dead Redemption 2 ka Arthur, jisse log dil se jud gaye the.", "FACT",
+         "ARTHUR MORGAN|RED DEAD 2", None,
+         "हाँ, Red Dead Redemption 2 का Arthur, जिससे लोग दिल से जुड़ गए थे।"),
+        ("Yeh kaha Rob Nelson ne, jo Rockstar North ke co-studio head hain.", "OFFICIAL:vi_Vice_City_10",
+         "ROB NELSON, ROCKSTAR", None,
+         "यह कहा Rob Nelson ने, जो Rockstar North के co-studio head हैं।"),
+        ("Woh Red Dead 2 wali depth GTA 6 mein laana chahte the.", "OFFICIAL:vi_Jason_and_Lucia_01", None, None,
+         "वो Red Dead 2 वाली depth GTA 6 में लाना चाहते थे।"),
+        ("Aur GTA 5 ki tarah, multiple heroes wala idea bhi wapas aaya.", "OFFICIAL:v_9ca23774eb",
+         "GTA 5: 3 HEROES", None,
+         "और GTA 5 की तरह, multiple heroes वाला idea भी वापस आया।"),
+        ("Unka example suno: ek hero mushkil mein hai, aur tum switch karke doosre ko khelte ho.",
+         "OFFICIAL:vi_Jason_and_Lucia_07", None, "serious",
+         "उनका example सुनो: एक hero मुश्किल में है, और तुम switch करके दूसरे को खेलते हो।"),
+        ("Ab tumhe uski awaaz bhi sunai nahi deti.", "OFFICIAL:vi_Jason_Duval_10", None, None,
+         "अब तुम्हें उसकी आवाज़ भी सुनाई नहीं देती।"),
+        ("Nelson ke words mein: it's the feeling of concern. Yaani, fikar.", "OFFICIAL:vi_Lucia_Caminos_10",
+         "THE FEELING OF CONCERN", None,
+         "Nelson के words में: it's the feeling of concern. यानी, फ़िक्र।"),
+        ("Yahi feeling Arthur ke saath thi, aur ab Rockstar ise Jason-Lucia mein chahta hai.",
+         "OFFICIAL:vi_Jason_and_Lucia_13", None, None,
+         "यही feeling Arthur के साथ थी, और अब Rockstar इसे Jason-Lucia में चाहता है।"),
+        ("Toh bolo: Jason-Lucia Arthur ko beat karenge, ya Arthur hi king rahega? Comment karo.",
+         "OFFICIAL:vi_Jason_and_Lucia_09", None, "amused",
+         "तो बोलो: Jason-Lucia Arthur को beat करेंगे, या Arthur ही king रहेगा? Comment करो।"),
+    ],
+    facts=[
+        {"claim": "GamesRadar (Scott McCrae, 13 Sep 2026) on Rob Nelson, co-studio head of Rockstar North, interviewed by "
+                  "TroisCouleurs: 'We wanted to take the depth that we were able to add into the world of Red Dead "
+                  "Redemption 2'; 'this sort of emotional connection that people end up having with Arthur.'; 'We knew we "
+                  "wanted to come back and continue playing with the idea of multiple protagonists'; 'when you see her get "
+                  "thrown down the stairs and then you switch to him, and you can't hear her,' 'it's the feeling of "
+                  "concern.' (The article does not name who is thrown; the script says 'one hero'.)",
+         "sources": [GR_ARTHUR], "main": True},
+        {"claim": "GTA V (2013) has three playable protagonists: Michael, Franklin and Trevor (Wikipedia).",
+         "sources": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"], "main": False},
+    ],
+    description="Rockstar ka plan: Jason aur Lucia se Arthur Morgan jaisa connection. Rob Nelson (co-studio head, Rockstar "
+                "North, to TroisCouleurs via GamesRadar): 'We wanted to take the depth that we were able to add into the "
+                "world of Red Dead Redemption 2' and 'this sort of emotional connection that people end up having with "
+                "Arthur.' On switching between the two heroes: 'it's the feeling of concern.'\nSource: GamesRadar.",
+    hashtags=["#GTA6", "#GTA6Hindi", "#ArthurMorgan"],
+)
+
+S["gta6-just-friends"] = dict(
+    # 4 Dec run: E9 "Part 2 tomorrow" PART 1 (series cliffhanger, R10). Part 2 (6 Dec, 17:00 UTC) opens on what this
+    # showed and pays it off with Rupert Humphries' answer (Game Informer): "people we could like, care about, and root
+    # for", the actors' "natural chemistry", "human connection is better than division".
+    title="Jason and Lucia Can Stay JUST FRIENDS in GTA 6",
+    thumb_text="JUST FRIENDS?",
+    hook_card="JUST FRIENDS?",
+    cover_lines=["JASON AND LUCIA", "JUST FRIENDS?!", "ROCKSTAR EXPLAINS"],
+    cover_frame={"shot": "extended_look_10081", "f": 0.2, "x": 0.55},   # Jason's face by the van, Lucia beside (shotframes 4 Dec)
+    open="motion",
+    experiment="E9-part1",
+    beats=[
+        ("Jason and Lucia can stay just friends, Rockstar says.", "CLIP:extended_look_03869", None, "curious"),
+        ("Game Informer asked four Rockstar leads about the couple.", "OFFICIAL:vi_Vice_City_11", None, None),
+        ("Senior design director Luke Howard said their baseline is amicable, if just platonic.",
+         "OFFICIAL:vi_Vice_City_10", "LUKE HOWARD, ROCKSTAR", None),
+        ("Narrative boss Rupert Humphries said the relationship side is there if a player wants to engage in it.",
+         "OFFICIAL:vi_Vice_City_15", "R. HUMPHRIES, ROCKSTAR", None),
+        ("So the love story is yours to build, or to skip.", "OFFICIAL:vi_Jason_and_Lucia_13", "BUILD IT OR SKIP IT",
+         "amused"),
+        ("But here's the strange part.", "CLIP:trailer_2_00795", None, "curious"),
+        ("Stephen Donkin, Rockstar's VP of design, said their relationship was there from very early in development.",
+         "OFFICIAL:vi_Jason_and_Lucia_01", "FROM VERY EARLY", None),
+        ("So if the romance is optional, why build the whole game around a couple?", "OFFICIAL:vi_Jason_and_Lucia_09",
+         "WHY A COUPLE?", "serious"),
+        ("Rockstar's narrative boss answered that in one line, and it's not what you'd guess.",
+         "OFFICIAL:vi_Vice_City_08", None, None),
+        ("Lovers or just partners, how will you play them? Part 2 tomorrow, same time.",
+         "OFFICIAL:vi_ULTIMATE_EDITION_02", None, None),
+    ],
+    facts=[
+        {"claim": "Game Informer (Matt Miller, 18-19 Nov 2026, 'Behind The Romance: Rockstar Talks GTA VI's Jason And "
+                  "Lucia') interviewed Stephen Donkin (VP of Design), Katie Pica (Design Director), Luke Howard (Senior "
+                  "Design Director: Missions & Visualization) and Rupert Humphries (SVP of Narrative). Howard: 'to tell "
+                  "the story of Jason and Lucia with a base line relationship where they are amicable, if just "
+                  "platonic'. Humphries: 'the relationship aspect of this story is there if a player wants to engage in "
+                  "it'. Donkin: 'The dual protagonists and the relationship between the two of them was there from very "
+                  "early in development'. Humphries (for part 2): 'We wanted them to be people we could like, care about, "
+                  "and root for.'; 'the message that human connection is better than division.'",
+         "sources": [GI_ROMANCE], "main": True},
+    ],
+    description="Can Jason and Lucia stay just friends in GTA 6? Rockstar told Game Informer their baseline relationship is "
+                "'amicable, if just platonic' (Luke Howard) and the relationship side 'is there if a player wants to "
+                "engage in it' (Rupert Humphries) - yet the pair was there 'from very early in development' (Stephen "
+                "Donkin). So why a couple at all? Part 2 tomorrow.\nSource: Game Informer.",
+    hashtags=["#GTA6", "#GTAVI", "#JasonAndLucia"],
+)
+
+S["gta6-dylan-bro"] = dict(
+    # 4 Dec run: R10 jaw-drop secret about the real person behind Jason (R11: the real people behind the characters).
+    title="GTA 6's JASON Started as a Nameless BRO on TV",
+    thumb_text="BRO 1",
+    hook_card="JASON'S ACTOR",
+    cover_lines=["JASON'S ACTOR", "STARTED AS BRO 1", "NOW HE'S JASON?!"],
+    cover_frame={"image": "img2", "zone": "lower"},   # vi_Jason_Duval_02: Jason leaning out of a car window, sunny (F31 preview)
+    open="motion",
+    experiment="R10-jaw-drop-secret",
+    beats=[
+        ("Jason's actor started out as Bro 1.", "CLIP:trailer_2_01418", None, "excited"),
+        ("His name is Dylan Rourke, and Bro 1 was his first screen role, on the TV show Shooter.",
+         "OFFICIAL:vi_Jason_Duval_02", "DYLAN ROURKE", "amused"),
+        ("Then came one-episode parts on Modern Family and Grey's Anatomy.", "FACT", "MODERN FAMILY|GREY'S ANATOMY",
+         None),
+        ("He also trained in comedy, at The Groundlings, Second City and the Upright Citizens Brigade.", "FACT",
+         "TRAINED IN COMEDY|GROUNDLINGS + UCB", None),
+        ("His main TV role: three episodes as an EMT on Station 19.", "CLIP:extended_look_10330",
+         "STATION 19: AN EMT", None),
+        ("Then he became Jason Duval, one of GTA 6's two leads, in his first ever video game.",
+         "OFFICIAL:vi_Jason_and_Lucia_01", "FIRST VIDEO GAME", "surprised"),
+        ("When he revealed the role on Instagram, his followers reportedly jumped from about 10,000 to over 52,000 "
+         "in a day.", "FACT", "10K TO 52K|IN ONE DAY", None),
+        ("His message to fans: keep fighting for what you love, stay humble.", "OFFICIAL:vi_Jason_Duval_15", None,
+         "serious"),
+        ("From Bro 1 to Jason Duval. Did he nail it? Pick a side.", "OFFICIAL:vi_Jason_Duval_01", None, None),
+    ],
+    facts=[
+        {"claim": "LADbible (Michael Slavin, 19 Nov 2026): Dylan Rourke plays Jason Duval; his first on-screen appearance "
+                  "was in the 2018 TV show Shooter as 'Bro 1'; his most significant previous role was a three-episode arc "
+                  "as an EMT on ABC's Station 19; one-episode appearances on Modern Family and Grey's Anatomy; his "
+                  "Instagram following reportedly rose from about 10,000 to over 52,000 in 24 hours; his statement: "
+                  "'So much learned and so much to learn, keep fighting for what you love, stay humble.'",
+         "sources": [LAD_CAST], "main": True},
+        {"claim": "SCMP (Nov 2026): Dylan Rourke trained in improvisational and sketch comedy with The Groundlings, Second "
+                  "City and Upright Citizens Brigade.",
+         "sources": [SCMP_CAST], "main": True},
+        {"claim": "ScreenRant (19 Nov 2026): GTA 6 is Dylan Rourke's video game debut. GTA 6 has two leads, Jason and Lucia.",
+         "sources": ["https://screenrant.com/gta-6-cast-voice-actors/"], "main": True},
+    ],
+    description="Jason's actor Dylan Rourke started on TV as 'Bro 1' in Shooter (2018), then had one-episode parts on "
+                "Modern Family and Grey's Anatomy and a three-episode arc as an EMT on Station 19. He trained in comedy "
+                "(The Groundlings, Second City, UCB). GTA 6 is his first video game; his Instagram reportedly went from "
+                "about 10,000 to over 52,000 followers in a day.\nSources: LADbible, SCMP, ScreenRant.",
+    hashtags=["#GTA6", "#JasonDuval", "#DylanRourke"],
+)
+
+S["gta6-wrong-actress"] = dict(
+    # 4 Dec run: R10 myth test with a verdict, about the real people behind Lucia (R11).
+    title="Fans Named the WRONG Actress as GTA 6's Lucia",
+    thumb_text="WRONG ACTRESS",
+    hook_card="FANS WERE SURE",
+    cover_lines=["FANS WERE SURE", "WRONG ACTRESS", "BUT THE CLUES FIT?!"],
+    cover_frame={"shot": "extended_look_09026", "f": 0.5, "x": 0.58},   # Lucia driving, face clear (shotframes 4 Dec)
+    open="motion",
+    experiment="R10-myth-test",
+    beats=[
+        ("Back in 2023, fans were sure they'd found Lucia's real actress.", "CLIP:extended_look_10196", None,
+         "curious"),
+        ("The name going around on X was Ana Esposito.", "FACT", "THE FAN PICK|ANA ESPOSITO", None),
+        ("Their clues: she looked like Lucia, she's based in New York, and she'd been on Law and Order.",
+         "OFFICIAL:vi_Lucia_Caminos_10", "THE CLUES", None),
+        ("Fans said she had no social media, maybe because of a strict NDA.", "OFFICIAL:vi_Lucia_Caminos_03",
+         "NO SOCIAL MEDIA = NDA?", None),
+        ("Some even compared her voice to Lucia's in the trailer.", "CLIP:extended_look_07899", None, None),
+        ("Then, in November 2026, The Game Awards named the real Lucia: Manni L. Perez.",
+         "OFFICIAL:vi_Lucia_Caminos_09", "LUCIA: MANNI L. PEREZ", "surprised"),
+        ("Verdict: myth busted. Ana Esposito was not Lucia.", "FACT", "VERDICT:|MYTH BUSTED", "serious"),
+        ("But here's the wild part: the fans' clues fit Manni too.", "OFFICIAL:vi_Lucia_Caminos_08", None, "amused"),
+        ("She's from New York, and she was on Law and Order: SVU.", "OFFICIAL:vi_Lucia_Caminos_05",
+         "NEW YORK + SVU", None),
+        ("Right clues, wrong actress. Were the fans close, or way off? Pick a side.",
+         "OFFICIAL:vi_ULTIMATE_EDITION_01", None, None),
+    ],
+    facts=[
+        {"claim": "Sportskeeda: from December 24, 2023, fans on X speculated that actress Ana Esposito plays Lucia, citing "
+                  "her resemblance to the trailer character, her New York base, having no social media (possibly due to "
+                  "a strict NDA), her Law & Order credits, and a voice comparison. Unconfirmed: she 'has not been "
+                  "confirmed to be involved in Grand Theft Auto 6.'",
+         "sources": ["https://www.sportskeeda.com/gta/news-gta-6-fans-believe-actress-ana-esposito-lucia-make-side-by-side-comparisons-1"],
+         "main": True},
+        {"claim": "Dexerto (17 Nov 2026): The Game Awards 2026 Best Performance nominees include Manni L. Perez for Grand "
+                  "Theft Auto 6 (Lucia). LADbible (19 Nov 2026): Perez was revealed as Lucia that week through the "
+                  "nomination; she is from New York City and played a young survivor and boxer on Law & Order: SVU.",
+         "sources": [TGA26, LAD_CAST], "main": True},
+        {"claim": "Verdict: Lucia is played by Manni L. Perez, so the Ana Esposito theory was wrong (Vice, 30 Nov 2026).",
+         "sources": [VICE_MANNI], "main": False},
+    ],
+    description="In December 2023, fans were sure GTA 6's Lucia was played by Ana Esposito: the look, New York, Law & "
+                "Order, no social media (Sportskeeda). Myth busted: The Game Awards nomination named the real Lucia, "
+                "Manni L. Perez - who is also from New York and was on Law & Order: SVU.\nSources: Sportskeeda, Dexerto, "
+                "LADbible, Vice.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#MannILPerez"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):
@@ -4112,7 +4382,7 @@ def check(topic: str, s: dict) -> list[str]:
             if "[" in say:
                 errs.append(f"{topic} {sc['id']}: no audio tags inside 'say' (use the delivery field)")
     words = sum(len(sc["narration"].split()) for sc in s["scenes"])
-    lo, hi = (65, 95) if s.get("open") == "motion" else (95, 175)   # E7 send-first videos: 25-35 s
+    lo, hi = (65, 155) if s.get("open") == "motion" else (95, 175)   # E7 25-35 s; 4 Dec (R11, F41): 120-150 words best
     if not lo <= words <= hi:
         errs.append(f"{topic}: {words} words (want {lo}-{hi})")
     # 29 Nov 2026: an E7 video (no title card) opens on beat 1's footage, so that shot must be one clean CLIP of a

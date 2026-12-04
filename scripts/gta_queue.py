@@ -299,6 +299,16 @@ V = {
   "VERIFIED 3 Dec 2026. Publishes 4 Dec 20:00 UTC (R10 Rockstar vs fans, with a verdict). Script in gta_scripts.py. Kotaku (2 Dec 2026) on Digital Foundry: no patch differences - 'Shadows are the same, RTGI is the same, image quality is the same'; the weather was stuck at launch, the patch fixed it; clouds changed the look. CTA: real downgrade or the weather?"),
   "gta6-settings-stop": ("STOP Playing GTA 6 Until You Change These SETTINGS",
   "VERIFIED 3 Dec 2026. Publishes 5 Dec 02:00 UTC (R10 you're playing it wrong). Script in gta_scripts.py. Kotaku (2 Dec 2026): aim assist = difficulty slider, auto helmet, compass, bigger minimap icons, fishing taps, safe zone. CTA: settings first or straight in?"),
+  "gta6-manni-decade": ("Lucia's Actress Gave GTA 6 Nearly a DECADE. Now She May WIN",
+  "VERIFIED 4 Dec 2026. Publishes 5 Dec 12:00 UTC (R10 hot take; real person behind Lucia, R11). Script in gta_scripts.py. Vice (30 Nov): 'I've dedicated almost a decade to bringing Lucia to life', 'beyond grateful'; Dexerto: Best Performance nominees, show 10 Dec; LADbible: first credit 'Clubber 2' in GTA V. CTA: Lucia vs James Bond?"),
+  "gta6-arthur-dil": ("GTA 6 Ke Jason-Lucia Mein ARTHUR Wala DIL (Hindi)",
+  "VERIFIED 4 Dec 2026. Publishes 5 Dec 14:00 UTC (H1 Hinglish, voice Raunak). Script in gta_scripts.py. GamesRadar (13 Sep 2026) on Rob Nelson (Rockstar North) to TroisCouleurs: RDR2's depth, the emotional connection people have with Arthur, multiple protagonists, 'the feeling of concern'. CTA: Jason-Lucia or Arthur?"),
+  "gta6-just-friends": ("Jason and Lucia Can Stay JUST FRIENDS in GTA 6",
+  "VERIFIED 4 Dec 2026. Publishes 5 Dec 17:00 UTC (E9 part 1, series cliffhanger). Script in gta_scripts.py. Game Informer (18-19 Nov 2026): Howard 'amicable, if just platonic'; Humphries 'there if a player wants to engage in it'; Donkin 'there from very early in development'. Ends: why a couple? Part 2 tomorrow, same time."),
+  "gta6-dylan-bro": ("GTA 6's JASON Started as a Nameless BRO on TV",
+  "VERIFIED 4 Dec 2026. Publishes 5 Dec 20:00 UTC (R10 jaw-drop secret; real person behind Jason). Script in gta_scripts.py. LADbible: Shooter 2018 'Bro 1', Station 19 EMT (3 episodes), Modern Family, Grey's Anatomy, 10k -> 52k followers in 24 h, 'keep fighting for what you love, stay humble'; SCMP: Groundlings, Second City, UCB; ScreenRant: video game debut. CTA: did he nail it?"),
+  "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
+  "VERIFIED 4 Dec 2026. Publishes 6 Dec 02:00 UTC (R10 myth test; real people behind Lucia). Script in gta_scripts.py. Sportskeeda: Dec 2023 fans' Ana Esposito theory (look, New York, Law & Order, no social media, voice), unconfirmed; Dexerto/LADbible: Manni L. Perez named via the TGA nomination, from New York, Law & Order: SVU. CTA: were fans close?"),
   "gta6-trailer-songs": ("GTA 6's trailers brought two old songs back to life",
   "RESERVE (evergreen), VERIFIED 20 Nov 2026. Script in gta_scripts.py. Tom Petty 'Love Is A Long Road' (1989) +36,979% Spotify after trailer 1 (IGN/GameSpot); The Pointer Sisters 'Hot Together' (1986) +182,000% in two hours after trailer 2 (TechRadar). CTA: which song on GTA 6's radio?"),
   "gta6-vice-city-1986": ("GTA 6 isn't our first trip to Vice City",
@@ -402,6 +412,11 @@ FORMATS = {
  "gta6-jimmy-door": "Tone: wide-eyed 'you won't believe who's at the door' (R10 jaw-drop older GTA, 25-35 s). Shape: turn Michael's son away -> Jimmy -> Michael, GTA 5 hero -> chapter 4 club security -> VIP spot -> influencer now -> your choice -> never seen again -> let him in?",
  "gta6-downgrade": "Tone: myth-busting detective (R10 Rockstar vs fans, 25-35 s). Shape: it didn't -> the claims -> the test -> same shadows -> the weather -> stuck then fixed -> clouds -> sun back -> downgrade or rain?",
  "gta6-settings-stop": "Tone: friend grabbing your controller (R10 playing it wrong, 25-35 s). Shape: stop -> aim = difficulty -> helmet -> compass -> icons -> fishing taps -> safe zone -> settings first or chaos?",
+ "gta6-manni-decade": "Tone: a friend making a passionate case (R10 hot take, 45-50 s). Shape: almost a decade -> Thanksgiving post -> grateful -> before trailer 1 -> GTA 5 Clubber 2 -> nominated -> vs James Bond -> the others -> my take -> Lucia or Bond?",
+ "gta6-arthur-dil": "Tone: a friend who loved RDR2, emotional (H1 Hinglish, 40-50 s). Shape: Arthur jaisa connection -> RDR2's Arthur -> Rob Nelson -> RDR2 depth -> multiple heroes like GTA 5 -> the switch example -> no voice -> feeling of concern -> same as Arthur -> Jason-Lucia or Arthur?",
+ "gta6-just-friends": "Tone: curious, insider (E9 part 1, 45-50 s). Shape: can stay just friends -> Game Informer -> platonic baseline -> optional romance -> build or skip -> strange part -> there from very early -> why a couple? -> one-line answer -> lovers or partners + Part 2 tomorrow.",
+ "gta6-dylan-bro": "Tone: wide-eyed career glow-up (R10 jaw-drop, 45-50 s). Shape: started as Bro 1 -> Dylan Rourke, Shooter -> Modern Family, Grey's -> Station 19 -> comedy training -> Jason, first game -> followers 10k to 52k -> his message -> did he nail it?",
+ "gta6-wrong-actress": "Tone: detective myth-buster with a twist (R10 myth test, 45-50 s). Shape: fans were sure -> Ana Esposito -> the clues -> no social media -> voice -> TGA names Manni -> busted -> twist: clues fit Manni -> New York + SVU -> close or way off?",
  "gta6-trailer-songs": "Tone: music nerd, delighted. Shape: the claim -> song one + number -> Florida link -> song two, bigger -> comparison.",
  "gta6-vice-city-1986": "Tone: nostalgic friend. Shape: not the first trip -> 2002 game facts -> the hit -> the new Vice City -> the new leads.",
 }
@@ -502,6 +517,11 @@ PLAN = [
  ("2026-12-04", "2026-12-04T17:00:00Z", "gta6-jimmy-door"),
  ("2026-12-04", "2026-12-04T20:00:00Z", "gta6-downgrade"),
  ("2026-12-04", "2026-12-05T02:00:00Z", "gta6-settings-stop"),
+ ("2026-12-05", "2026-12-05T12:00:00Z", "gta6-manni-decade"),
+ ("2026-12-05", "2026-12-05T14:00:00Z", "gta6-arthur-dil"),
+ ("2026-12-05", "2026-12-05T17:00:00Z", "gta6-just-friends"),
+ ("2026-12-05", "2026-12-05T20:00:00Z", "gta6-dylan-bro"),
+ ("2026-12-05", "2026-12-06T02:00:00Z", "gta6-wrong-actress"),
 ]
 
 
@@ -533,7 +553,7 @@ def build():
                          "tags": ["GTA 6", "GTA VI", "Grand Theft Auto 6", "Grand Theft Auto VI", "GTA 6 news",
                                   "GTA 6 trailer", "Rockstar Games", "Vice City", "Jason and Lucia", "Leonida"]}}
         if (SCRIPTS.get(tid) or {}).get("open") == "motion":   # E7 (27 Nov 2026): 25-35 s, no still title card
-            notes.update(words=[65, 95], open="motion")
+            notes.update(words=[65, 155], open="motion")   # 4 Dec (R11): 120-150 words
         # 20 Nov 2026: a remake of a topic on a later day needs its own nonce (the daily run skips used nonces)
         nonce = f"gta-footage-{tid}" if (day or "") <= "2026-11-20" else f"gta-footage-{tid}-{day}"
         q.append({"action": "produce", "topic": tid, "fresh": True, "nonce": nonce, "day": day,
