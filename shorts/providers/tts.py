@@ -100,7 +100,8 @@ class FakeTTS:
 
     def speak(self, text: str, out: Path) -> Speech:
         words, t = [], 0.12
-        for w in text.split():
+        import re as _re
+        for w in _re.sub(r"\[[^\]]*\]", " ", text).split():   # like ElevenLabs' alignment: tags are not words
             d = 0.16 + 0.045 * len(w)
             words.append(Word(w, t, t + d))
             t += d + 0.06 + (0.22 if w[-1:] in ".?!," else 0)

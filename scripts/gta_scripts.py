@@ -4310,6 +4310,7 @@ S["gta6-meme-you-pick"] = dict(
     experiment="M1-meme",
     format="meme",
     seconds=8,
+    text_y=1020,   # 4 Dec real render: at the top the box hid both faces (they sit high in this clip)
     meme_text="us after 45 minutes of \"i don't care, you pick\"",
     beats=[("waiting in the car", "CLIP:extended_look_07899", None, None)],
     facts=[],
@@ -4371,7 +4372,8 @@ def build(topic: str, v: dict) -> dict:
             **({"voice": v["voice"]} if v.get("voice") else {}),   # a voice from channel.yaml voices (1 Dec: raunak)
             **({"lang": v["lang"]} if v.get("lang") else {}),       # "hinglish" (H1 test)
             # M1 meme format (4 Dec 2026): no narration; beats carry words only for timing; meme_text is the video
-            **({"format": "meme", "meme_text": v["meme_text"], "seconds": v["seconds"]} if v.get("format") == "meme" else {}),
+            **({"format": "meme", "meme_text": v["meme_text"], "seconds": v["seconds"],
+                **({"text_y": v["text_y"]} if v.get("text_y") else {})} if v.get("format") == "meme" else {}),
             # cover + opening card words, written here (no paid cover call); the picture is the first beat's shot
             "cover": {"image": "img1", "lines": v.get("cover_lines") or [v["hook_card"]], "why": "written in session",
                       **({"frame": v["cover_frame"]} if v.get("cover_frame") else {})}}
@@ -4388,6 +4390,8 @@ def check_meme(topic: str, s: dict, shots: dict, cat: dict) -> list[str]:
         errs.append(f"STRICT {topic}: meme_text must be 1-110 characters")
     if not 1 <= len(s["scenes"]) <= 3:
         errs.append(f"STRICT {topic}: meme has 1-3 beats")
+    if s.get("text_y") and not 250 <= int(s["text_y"]) <= 1150:
+        errs.append(f"STRICT {topic}: text_y must be 250-1150 (the bottom of the frame is under the app's buttons)")
     per = sec / max(1, len(s["scenes"]))
     for sc in s["scenes"]:
         kind, _, sid = s["images"].get(sc["image"], "").partition(":")

@@ -1568,7 +1568,10 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
             # text; ours had only 3-word captions and a big logo for the first 2 s). The logo is small, above the box.
             from .render.meme import text_png
             hook = None
-            overlays = [(text_png(script["meme_text"] if meme else headline, d / "top_text.png", top=300), 0.0, end + 1)]
+            # 4 Dec real render: a meme box can sit lower (text_y) when the faces are at the top of the clip; the narrated
+            # headline is smaller (64 px) so it stays a thin band over the picture
+            overlays = [(text_png(script["meme_text"] if meme else headline, d / "top_text.png",
+                                  top=int(script.get("text_y") or 300), size=76 if meme else 64), 0.0, end + 1)]
             if real_logo:
                 overlays.append((_logo.frame_png(tnotes["badge"], d / "logo_small.png", 180, (540, 195)), 0.0, end + 1))
         ass = write_ass([] if meme else words, d / "captions.ass", y_center=y_cap, hook=hook, hook_y=hook_y,

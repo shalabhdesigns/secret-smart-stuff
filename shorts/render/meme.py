@@ -33,11 +33,10 @@ def _wrap(d: ImageDraw.ImageDraw, text: str, font, width: int) -> list[str]:
     return [x for x in lines if x]
 
 
-def text_png(text: str, out: Path, top: int = 250) -> Path:
+def text_png(text: str, out: Path, top: int = 250, size: int = 76) -> Path:
     """Full-frame transparent PNG: the meme line in black on a white box, top third, inside every feed's safe area."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    size = 76
     while size >= 50:
         f = _font(size, "Black")
         lines = _wrap(d, text, f, 880)
