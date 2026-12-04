@@ -23142,9 +23142,9 @@
        "img1": "CLIP:extended_look_10387",
        "img2": "OFFICIAL:vi_Lucia_Caminos_02",
        "img3": "OFFICIAL:vi_Lucia_Caminos_09",
-       "img4": "CLIP:extended_look_09026",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_05",
        "img5": "OFFICIAL:v_c670974867",
-       "img6": "OFFICIAL:vi_Lucia_Caminos_06",
+       "img6": "OFFICIAL:vi_ULTIMATE_EDITION_GOODTIME_GEAR_01",
        "img7": "OFFICIAL:vi_Lucia_Caminos_07",
        "img8": "OFFICIAL:vi_Jason_and_Lucia_03"
       },
@@ -23964,8 +23964,7 @@
        "img2": "OFFICIAL:vi_Jason_Duval_02",
        "img3": "CLIP:extended_look_10330",
        "img4": "OFFICIAL:vi_Jason_and_Lucia_01",
-       "img5": "OFFICIAL:vi_Jason_Duval_15",
-       "img6": "OFFICIAL:vi_Jason_Duval_01"
+       "img5": "OFFICIAL:vi_Jason_Duval_15"
       },
       "scenes": [
        {
@@ -24094,7 +24093,7 @@
        {
         "id": "b9",
         "narration": "From Bro 1 to Jason Duval. Did he nail it? Pick a side.",
-        "image": "img6",
+        "image": "img2",
         "delivery": null,
         "focus": null,
         "motion": "drift",
@@ -24211,23 +24210,22 @@
       "thumb_text": "WRONG ACTRESS",
       "hook_card": "FANS WERE SURE",
       "hooks": [
-       "Back in 2023, fans were sure they'd found Lucia's real actress."
+       "Fans were sure they'd found Lucia's real actress. They were wrong."
       ],
       "chosen_hook": 0,
       "images": {
        "img1": "CLIP:extended_look_10196",
        "img2": "OFFICIAL:vi_Lucia_Caminos_10",
-       "img3": "OFFICIAL:vi_Lucia_Caminos_03",
-       "img4": "CLIP:extended_look_07899",
-       "img5": "OFFICIAL:vi_Lucia_Caminos_09",
-       "img6": "OFFICIAL:vi_Lucia_Caminos_08",
-       "img7": "OFFICIAL:vi_Lucia_Caminos_05",
-       "img8": "OFFICIAL:vi_ULTIMATE_EDITION_01"
+       "img3": "CLIP:extended_look_07899",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_09",
+       "img5": "OFFICIAL:vi_Lucia_Caminos_08",
+       "img6": "OFFICIAL:vi_Lucia_Caminos_05",
+       "img7": "OFFICIAL:vi_ULTIMATE_EDITION_01"
       },
       "scenes": [
        {
         "id": "b1",
-        "narration": "Back in 2023, fans were sure they'd found Lucia's real actress.",
+        "narration": "Fans were sure they'd found Lucia's real actress. They were wrong.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -24242,7 +24240,7 @@
        },
        {
         "id": "b2",
-        "narration": "The name going around on X was Ana Esposito.",
+        "narration": "Back in 2023, the name going around on X was Ana Esposito.",
         "image": "img1",
         "delivery": null,
         "focus": null,
@@ -24274,22 +24272,23 @@
        {
         "id": "b4",
         "narration": "Fans said she had no social media, maybe because of a strict NDA.",
-        "image": "img3",
+        "image": "img2",
         "delivery": null,
         "focus": null,
         "motion": "push",
         "transition": "cut",
-        "callout": "NO SOCIAL MEDIA = NDA?",
+        "callout": null,
         "pop": null,
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "fact": "NO SOCIAL MEDIA|A STRICT NDA?"
        },
        {
         "id": "b5",
         "narration": "Some even compared her voice to Lucia's in the trailer.",
-        "image": "img4",
+        "image": "img3",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -24304,7 +24303,7 @@
        {
         "id": "b6",
         "narration": "Then, in November 2026, The Game Awards named the real Lucia: Manni L. Perez.",
-        "image": "img5",
+        "image": "img4",
         "delivery": "surprised",
         "focus": null,
         "motion": "drift",
@@ -24319,7 +24318,7 @@
        {
         "id": "b7",
         "narration": "Verdict: myth busted. Ana Esposito was not Lucia.",
-        "image": "img5",
+        "image": "img4",
         "delivery": "serious",
         "focus": null,
         "motion": "push",
@@ -24335,7 +24334,7 @@
        {
         "id": "b8",
         "narration": "But here's the wild part: the fans' clues fit Manni too.",
-        "image": "img6",
+        "image": "img5",
         "delivery": "amused",
         "focus": null,
         "motion": "push",
@@ -24350,7 +24349,7 @@
        {
         "id": "b9",
         "narration": "She's from New York, and she was on Law and Order: SVU.",
-        "image": "img7",
+        "image": "img6",
         "delivery": null,
         "focus": null,
         "motion": "drift",
@@ -24365,7 +24364,7 @@
        {
         "id": "b10",
         "narration": "Right clues, wrong actress. Were the fans close, or way off? Pick a side.",
-        "image": "img8",
+        "image": "img7",
         "delivery": null,
         "focus": null,
         "motion": "push",

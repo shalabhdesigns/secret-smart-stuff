@@ -4050,12 +4050,12 @@ S["gta6-manni-decade"] = dict(
          None, None),
         ("She also said she's beyond grateful that Lucia is now part of fans' lives.", "OFFICIAL:vi_Lucia_Caminos_09",
          "BEYOND GRATEFUL", "warm"),
-        ("That means she started years before the first trailer came out.", "CLIP:extended_look_09026",
+        ("That means she started years before the first trailer came out.", "OFFICIAL:vi_Lucia_Caminos_05",
          "FIRST TRAILER: 2023", None),
         ("And her very first credit? A tiny GTA 5 part called Clubber 2.", "OFFICIAL:v_c670974867",
          "GTA 5: 'CLUBBER 2'", "amused"),
-        ("Now she's nominated for Best Performance at The Game Awards.", "OFFICIAL:vi_Lucia_Caminos_06",
-         "BEST PERFORMANCE", "excited"),
+        ("Now she's nominated for Best Performance at The Game Awards.", "OFFICIAL:vi_ULTIMATE_EDITION_GOODTIME_GEAR_01",
+         "BEST PERFORMANCE", "excited"),   # 4 Dec storyboard: 09026 dark at b4; party shot (Caminos_06) swapped out
         ("The show is on December 10, and one of her rivals is James Bond himself, from 007 First Light.", "FACT",
          "VS JAMES BOND|007 FIRST LIGHT", None),
         ("She's also up against the stars of Marvel's Wolverine, Resident Evil Requiem and Saros.", "FACT",
@@ -4222,7 +4222,7 @@ S["gta6-dylan-bro"] = dict(
          "in a day.", "FACT", "10K TO 52K|IN ONE DAY", None),
         ("His message to fans: keep fighting for what you love, stay humble.", "OFFICIAL:vi_Jason_Duval_15", None,
          "serious"),
-        ("From Bro 1 to Jason Duval. Did he nail it? Pick a side.", "OFFICIAL:vi_Jason_Duval_01", None, None),
+        ("From Bro 1 to Jason Duval. Did he nail it? Pick a side.", "OFFICIAL:vi_Jason_Duval_02", None, None),   # 4 Dec storyboard: Duval_01 shows a pistol
     ],
     facts=[
         {"claim": "LADbible (Michael Slavin, 19 Nov 2026): Dylan Rourke plays Jason Duval; his first on-screen appearance "
@@ -4254,13 +4254,13 @@ S["gta6-wrong-actress"] = dict(
     open="motion",
     experiment="R10-myth-test",
     beats=[
-        ("Back in 2023, fans were sure they'd found Lucia's real actress.", "CLIP:extended_look_10196", None,
+        ("Fans were sure they'd found Lucia's real actress. They were wrong.", "CLIP:extended_look_10196", None,
          "curious"),
-        ("The name going around on X was Ana Esposito.", "FACT", "THE FAN PICK|ANA ESPOSITO", None),
+        ("Back in 2023, the name going around on X was Ana Esposito.", "FACT", "THE FAN PICK|ANA ESPOSITO", None),
         ("Their clues: she looked like Lucia, she's based in New York, and she'd been on Law and Order.",
          "OFFICIAL:vi_Lucia_Caminos_10", "THE CLUES", None),
-        ("Fans said she had no social media, maybe because of a strict NDA.", "OFFICIAL:vi_Lucia_Caminos_03",
-         "NO SOCIAL MEDIA = NDA?", None),
+        ("Fans said she had no social media, maybe because of a strict NDA.", "FACT",
+         "NO SOCIAL MEDIA|A STRICT NDA?", None),   # 4 Dec storyboard: a line about Ana must not sit on Lucia alone
         ("Some even compared her voice to Lucia's in the trailer.", "CLIP:extended_look_07899", None, None),
         ("Then, in November 2026, The Game Awards named the real Lucia: Manni L. Perez.",
          "OFFICIAL:vi_Lucia_Caminos_09", "LUCIA: MANNI L. PEREZ", "surprised"),
