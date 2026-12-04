@@ -448,3 +448,43 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - 01:30 GTA 6 Got DOWNGRADED? Digital Foundry Found the TRUTH (Rockstar vs fans, with a verdict)
   - 07:30 (5 Dec) STOP Playing GTA 6 Until You Change These SETTINGS (playing it wrong)
 - **Long video:** none today (Thursday). "Old GTA secrets" v2 stays scheduled for Sat 6 Dec 21:00 IST.
+
+## 4 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made on time (the dispatch-token fix worked), checked frame by frame (match.jpg + covers), approved
+  with their slots.** No remakes needed.
+  - Hinglish Cal video checked: Raunak's voice (job log), Roman Hinglish captions, no caption warning, bright Cal cover.
+  - Small flaws left in (no remake, to keep YouTube quota): downgrade opens on Lucia in a gym over "fans said a patch made
+    the game look worse" (game footage, not the patch); the settings cover says "6 settings" and the video counts aim
+    as the sixth.
+  - IST: 17:30 Lucia Might Be USING Jason in GTA 6. Rockstar's Own Words · 19:30 Har Group Mein Ek Aisa DOST Hota Hai:
+    GTA 6 Ka CAL (Hindi) · 22:30 Michael's SON Is in GTA 6. You Can Turn Him AWAY · 01:30 GTA 6's 'DOWNGRADE' Was Just the
+    Weather. Digital Foundry Checked · 07:30 (5 Dec) STOP Playing GTA 6 Until You Change These SETTINGS
+- **Found and fixed:** the numbers had not refreshed for 23 h (GitHub skipped the 6-hourly analytics runs). Ran it by hand;
+  the daily run now starts it first (F54).
+- **Winners and losers:**
+  - Winner: the real outlaw couple behind Jason and Lucia (Bonnie and Clyde): 1,688 people reached in 14 h, the best of
+    bold mode. Lucia myth test: 1,417 YouTube views, the best of bold mode on YouTube.
+  - Billboard No. 1 (brain-breaking number) at 24 h: 4.2 sends and 35.9 likes per 1,000 reached (normal ~0.8 and ~15).
+  - Losers: playing it wrong (skip meals) and Rockstar vs fans (first person): 0 sends at 24 h.
+  - Warning: the music hot take reached only 141 people in 11 h with 0 likes. Instagram held it back; cause unknown. Club
+    crowd shots are left out until its 24 h read.
+  - Still 0 breakouts. YouTube 82 subscribers, Instagram 14 followers.
+  - Doubled down: tomorrow 4 of 5 are about the real people behind Jason and Lucia or Rockstar's own words on the couple.
+  - First keep/kill decisions per format tomorrow (3 runs each).
+- **Hinglish vs English:** Hinglish reached 624 (2 Dec) and 263 (3 Dec) people; English Shorts of the same days 1,091-1,688.
+  YouTube 438 and 243 vs 944-1,417. About a quarter to a half. Decision on 9 Dec; heading for "stop".
+- **E9 (two-part story):** part 1 goes out tomorrow 22:30 IST ("Jason and Lucia can stay just friends"), part 2 on 6 Dec,
+  same time. Baseline: 82 YouTube subscribers, 14 Instagram followers.
+- **Picture-match fixes before commit (storyboards):** a dark Lucia clip and a party shot swapped; a line about another
+  actress no longer on Lucia's face (now a FACT card); a still with a pistol swapped. 3 catalogue stills found to show
+  something else in the vertical crop (a stranger, a pistol, the back of Lucia's head): fixed and blocked.
+- **Cost:** last 24 h $0.32 ($0.04 a Short, voice only). Waste $0. Tomorrow's longer scripts (120-150 words) cost ~$0.05.
+- **Long video:** "Who Is Lucia?" has 252 views in 4.7 days, 37 % watched, 0 subscribers; the Shorts cuts did not lift it.
+  Next long videos: people topics, a stronger first 30 s, the link in Shorts descriptions. "Old GTA secrets" v2 is
+  scheduled for Sat 6 Dec 21:00 IST (https://youtu.be/VcBEC-8DgnM).
+- **Tomorrow (5 Dec), IST - 5 different formats, storyboards checked twice:**
+  - 17:30 Lucia's Actress Gave GTA 6 Nearly a DECADE. Now She May WIN (hot take)
+  - 19:30 GTA 6 Ke Jason-Lucia Mein ARTHUR Wala DIL (Hindi) (Hinglish)
+  - 22:30 Jason and Lucia Can Stay JUST FRIENDS in GTA 6 (two-part story, part 1)
+  - 01:30 GTA 6's JASON Started as a Nameless BRO on TV (jaw-drop: Jason's actor)
+  - 07:30 (6 Dec) Fans Named the WRONG Actress as GTA 6's Lucia (myth test)
