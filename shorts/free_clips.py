@@ -141,7 +141,17 @@ def fetch(out: Path, only: list[str] | None = None) -> dict:
         # (scripts/mac_fetch_free.sh) and Claude puts them in the draft release "free-src"; the workflow restores
         # that release into clips/_src/ first. yt-dlp here is the fallback.
         pre = sorted((CLIPS / "_src").glob(f"{vid}.*")) if (CLIPS / "_src").exists() else []
-        if pre:
+        if not pre and src[vid].get("direct_url"):      # the creator's own download link (no YouTube needed)
+            r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-user_agent", "Mozilla/5.0", "-t", str(MAX_SECONDS),
+                                "-i", src[vid]["direct_url"], "-an", "-c:v", "copy", str(tmp / "src.mp4")],
+                               capture_output=True, text=True, timeout=1500)
+            if r.returncode == 0 and (tmp / "src.mp4").exists():
+                pre = [tmp / "src.mp4"]
+            else:
+                print(f"  {vid}: direct link FAILED {r.stderr[-300:]}")
+        if pre and pre[0].parent == tmp:
+            r = subprocess.CompletedProcess([], 0, "", "")
+        elif pre:
             pre[0].rename(tmp / f"src{pre[0].suffix}")
             r = subprocess.CompletedProcess([], 0, "", "")
         else:
