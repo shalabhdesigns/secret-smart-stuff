@@ -112,6 +112,7 @@
   Lucia/Jason people stories (above all the real actress/people behind them) are the only ones that broke 2,000 on
   YouTube; business/price/records news does worst; almost nobody follows (0.6 subs per 1,000 views). R11 governs topic
   mix, first sentence, titles (no numbers/questions; checker) and slot; E9 tests two-part stories for follows.
+- **Hinglish test H1: STOPPED 4 Dec 2026** (reach a quarter to a half of English; F56). Details below kept for history.
 - **Hinglish test H1** (owner, 1 Dec 2026: "experiment with Hindi commentary"; same channel, no duplicate videos;
   he picked the voice "Raunak M - Viral & Relatable Reel Voice" after samples): 2-8 Dec, 1 of the 5 daily Shorts (the
   14:00 UTC = 19:30 IST slot) is Hinglish. Script: `voice="raunak"`, `lang="hinglish"`, `experiment="H1-hinglish"`,
@@ -119,6 +120,12 @@
   Roman-letter caption text with the SAME number of words (the checker enforces it; the pipeline maps captions word for
   word). Title in Roman Hinglish ending "(Hindi)", cover lines in Roman Hinglish, hashtag #GTA6Hindi. Judge on 9 Dec vs
   the English Shorts of the same days (views, IG reach, sends per 1k, YT stayed %); double down or stop.
+- **Ruthless reset** (owner, 4 Dec 2026: "pathetic ... we seem to have gotten worse ... be ruthless, aggressive"): F56 in
+  docs/GTA_LEARNINGS.md. The narrated-explainer format itself is the ceiling (~1,100 per video, shares 10-20x below
+  viral GTA 6 Shorts). From 5 Dec: M1 memes (`format="meme"`, `meme_text`, `seconds` 5-15; 2 of 5 a day; jokes, no
+  fact claims; clip must show the line) and P1 packaging on every narrated Short (`headline` = one line on screen the
+  whole video; small logo; 88 px captions; checker requires it). Check real frames before approving with
+  `storyboard.yml` `render:<topic>` (dry render, no paid calls: <topic>_full.jpg, _frames.jpg, _dry.mp4).
 - **Daily cost check** (owner, 18 Nov 2026: "each day check how much we are spending on each video and find ways to
   further reduce it ... bring it down to bare minimum"). Every day run `scripts/cost_report.py` on the state db, report
   cost per video and the waste (spend on videos not published), find the biggest remaining cost and cut it.

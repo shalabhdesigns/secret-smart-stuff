@@ -307,6 +307,27 @@ the next videos; identifying patterns and improving is Claude's job, not the own
 - F55 Three catalogue stills show something else in the 9:16 crop (shotframes, 4 Dec): vi_Jason_Duval_04 = a stranger,
   vi_Jason_Duval_08 = Jason with a pistol, vi_Lucia_Caminos_14 = the back of Lucia's head. Descriptions fixed; 08 and 14
   marked avoid. Also extended_look_09026 renders dark in the storyboard (fine as a cover frame at f 0.5).
+- F56 The real ceiling is the format, not the topic (4 Dec, owner: "pathetic ... we seem to have gotten worse ... be
+  ruthless"). F39-F55 compared videos inside one narrow band (1,000-1,500) and changed topics and titles; nothing
+  broke out (0 of 88 past 3,000 reach). The gap to viral GTA 6 Shorts is 10-20x on engagement, not 20 %: viral ones get
+  likes of 10-17 % of views and shares of 1-3 %; ours ~1.5 % likes per reach and ~0.16 % shares. What went viral at
+  launch: gameplay moments, POV/comedy sketches (top Shorts 26-28M), relatable text memes (a 5 s clip + one line: 15.9M
+  views, 204k shares), face-cam reactions. What we make: an AI voice explaining facts over trailer clips every GTA fan
+  has already seen. Watching our own videos: captions small, the big logo covers the first 2 s, no line on screen that
+  says what the video is about, FACT cards dark, cuts slow. Changes (all from 5 Dec): M1 memes and P1 packaging (below);
+  H1 Hinglish stopped; owner asked about a gameplay source (the one thing viral GTA 6 Shorts have that we cannot make).
+- M1 meme test (from 5 Dec): 2 of 5 daily Shorts are 7-9 s memes: one relatable line (black on a white box, top) over
+  1-3 official clips that show it, music only, a loop; no fact claims. Test 5 Dec: meme-you-pick (14:00 UTC),
+  meme-date-lucia (02:00 UTC). Control: the 3 narrated Shorts of the same days. Win = sends per 1,000 reached >= 5
+  (narrated median ~1) OR Instagram reach >= 3,000 OR YouTube views >= 2x the day's narrated median, on 2 of the first
+  4. Then memes go to 3-4 a day. Kill = all 4 below the narrated median on reach AND sends.
+- P1 packaging (from 5 Dec, every narrated Short): `headline` = one short line (3-10 words) in a white box at the top
+  for the whole video; the GTA VI logo small above it (no big logo for the first 1.8-2.6 s); captions 88 px (were 72).
+  Control: the narrated Shorts 28 Nov - 4 Dec (YouTube median ~1,000, IG reach ~1,100-1,200, skip ~25-30 %). Win = skip
+  rate down 5 points or YouTube 10 s hold up 5 points over 6 videos. Kill = worse on both.
+- H1 STOPPED (4 Dec): Hinglish reached a quarter to a half of the English Shorts on both platforms (2 Dec 624 reach /
+  438 YouTube; 3 Dec 263 / 243; same days' English 1,091-1,688 / 944-1,417). Not worth 1 of 5 slots for 5 more days.
+  cal-dost (4 Dec) is the last one; arthur-dil is dropped.
 
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
@@ -688,6 +709,7 @@ Videos with 24 h numbers: 83 of 88.
 - 5 Dec: gta6-arthur-dil (Rockstar wants Jason and Lucia to feel like Red Dead 2's Arthur; RDR2 is big with Indian
   players).
 - Decide on 9 Dec with numbers: views, IG reach, sends per 1,000 reached, YT stayed %, subscribers gained.
+- STOPPED 4 Dec (F56): the numbers already said "stop"; arthur-dil dropped, the 14:00 slot goes to M1 memes.
 
 
 ## F38 - pictures that don't show the words (1 Dec 2026, owner complaint)
