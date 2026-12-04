@@ -20,6 +20,9 @@ from .compose import (CAPTION_BAND, FONTS, FPS, H, SAFE_BOTTOM, SAFE_RIGHT, SAFE
                       _blueprint_card, _font, _label_box, ease)
 
 
+LABEL_Y = 1040     # name/number labels on footage (4 Dec 2026: below the P1 headline box)
+
+
 @dataclass
 class Pop:
     text: str
@@ -86,7 +89,7 @@ def fact_layer(size: tuple[int, int], text: str, pal: Palette, q: float = 1.0) -
     gap = int(size_ * 0.32)
     hs = [size_ + 30 for _ in lines]
     total = sum(hs) + gap * (len(lines) - 1)
-    y = (560 if fh > fw else fh * 0.45) - total / 2 + (1 - q) * 60
+    y = (820 if fh > fw else fh * 0.45) - total / 2 + (1 - q) * 60
     for i, ln in enumerate(lines):
         tw = d.textlength(ln, font=f)
         x = (fw - tw) / 2
@@ -168,7 +171,7 @@ def _pop(frame: Image.Image, pop: Pop, t: float, pal: Palette) -> None:
     if tw > W - 120:
         f = _font(max(10, int(size * (W - 120) / tw)), "Black")
         tw = d.textlength(text, font=f)
-    x, y = (W - tw) / 2, 560 - size / 2
+    x, y = (W - tw) / 2, 820 - size / 2
     a = int(255 * max(0.0, min(1.0, alpha)))
     col = (pal.hi if pop.accent else pal.paper) + (a,)
     outline = pal.ink + (a,)
@@ -430,8 +433,9 @@ def render(beats: list[Beat], total: float, out: Path, pal: Palette, caption_y: 
             if b.focus and b.callout_label is not None:
                 frame = _callout(frame, b, to_out, t, pal)
             elif b.tag_label and t - b.start > 0.15:
-                # 18 Nov 2026: footage beats had no way to show a name or number; a label slides in near the top
-                _label_box(ImageDraw.Draw(frame, "RGBA"), b.tag_label[:34], (W / 2, 372), pal,
+                # 18 Nov 2026: footage beats had no way to show a name or number; a label slides in. 4 Dec 2026 (P1):
+                # at 1040 px, below the headline box (at 372 it was hidden under it) and above the captions
+                _label_box(ImageDraw.Draw(frame, "RGBA"), b.tag_label[:34], (W / 2, LABEL_Y), pal,
                            ease(min(1.0, (t - b.start - 0.15) / 0.25)))
             if b.arrow:
                 _arrow(frame, b.arrow, to_out, t, pal)
