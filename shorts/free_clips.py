@@ -89,21 +89,25 @@ def discover(out: Path, per_query: int = 25) -> list[dict]:
     """Search results and channel uploads, each with its description and licence."""
     out.mkdir(parents=True, exist_ok=True)
     ids: dict[str, str] = {}
+    flat: dict[str, dict] = {}
     for q in QUERIES:
         for e in _ytdlp_json(["--flat-playlist", f"ytsearch{per_query}:{q}"]):
             if e and e.get("id"):
                 ids.setdefault(e["id"], q)
+                flat.setdefault(e["id"], e)
     for ch in CHANNELS:
         for e in _ytdlp_json(["--flat-playlist", "--playlist-end", "60", ch]):
             if e and e.get("id"):
                 ids.setdefault(e["id"], ch)
+                flat.setdefault(e["id"], e)
     print(f"{len(ids)} candidate videos")
     rows = []
+    fails = 0
     for vid, why in ids.items():
-        got = _ytdlp_json(["--skip-download", f"https://www.youtube.com/watch?v={vid}"], timeout=120)
-        if not got:
-            continue
-        j = got[0]
+        # 4 Dec 2026: YouTube often refuses GitHub's servers; after 5 refusals in a row keep the search data only
+        got = [] if fails >= 5 else _ytdlp_json(["--skip-download", f"https://www.youtube.com/watch?v={vid}"], timeout=60)
+        fails = 0 if got else fails + 1
+        j = got[0] if got else flat[vid]
         desc = j.get("description") or ""
         rows.append({"id": vid, "found_by": why, "title": j.get("title"), "channel": j.get("channel"),
                      "channel_url": j.get("channel_url"), "duration": j.get("duration"),
@@ -133,10 +137,18 @@ def fetch(out: Path, only: list[str] | None = None) -> dict:
             continue
         for f in tmp.glob("*"):
             f.unlink()
-        r = subprocess.run(["yt-dlp", "--no-warnings", "-f", "bv*[height<=1920][vcodec!=none]/bv*/b",
-                            "--download-sections", f"*0-{MAX_SECONDS}", "--force-keyframes-at-cuts",
-                            "-o", str(tmp / "src.%(ext)s"), f"https://www.youtube.com/watch?v={vid}"],
-                           capture_output=True, text=True, timeout=1500)
+        # 4 Dec 2026: YouTube refuses downloads from GitHub's servers, so the owner's Mac downloads them
+        # (scripts/mac_fetch_free.sh) and Claude puts them in the draft release "free-src"; the workflow restores
+        # that release into clips/_src/ first. yt-dlp here is the fallback.
+        pre = sorted((CLIPS / "_src").glob(f"{vid}.*")) if (CLIPS / "_src").exists() else []
+        if pre:
+            pre[0].rename(tmp / f"src{pre[0].suffix}")
+            r = subprocess.CompletedProcess([], 0, "", "")
+        else:
+            r = subprocess.run(["yt-dlp", "--no-warnings", "-f", "bv*[height<=1920][vcodec!=none]/bv*/b",
+                                "--download-sections", f"*0-{MAX_SECONDS}", "--force-keyframes-at-cuts",
+                                "-o", str(tmp / "src.%(ext)s"), f"https://www.youtube.com/watch?v={vid}"],
+                               capture_output=True, text=True, timeout=1500)
         got = sorted(tmp.glob("src.*"))
         if r.returncode != 0 or not got:
             print(f"  {vid}: download FAILED {r.stderr[-400:]}")

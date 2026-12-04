@@ -24,6 +24,9 @@ jobs:
           path: assets/official/clips
           key: official-clips-v1-${{ github.run_id }}
           restore-keys: official-clips-v1-
+      - if: ${{ github.event.inputs.mode == 'fetch' }}
+        name: Source files the owner's Mac downloaded (YouTube refuses GitHub's servers)
+        run: gh release download free-src -D assets/official/clips/_src --clobber 2>/dev/null || echo "no free-src release"
       - run: |
           [[ "$MODE" =~ ^(discover|fetch)$ ]] || { echo "bad mode"; exit 1; }
           [[ "$IDS" =~ ^[A-Za-z0-9_,-]{0,600}$ ]] || { echo "bad ids"; exit 1; }
