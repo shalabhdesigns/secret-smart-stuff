@@ -365,6 +365,11 @@ def segment(shot_id: str, out: Path, seconds: float, offset: float = 0.0) -> Pat
         start = start + off if start + off + length <= end else start
     avail = max(0.5, end - start - 0.05)
     vf = f"{_letterbox(src, start)}scale=-2:1080"
+    if src.stem.startswith("free_"):      # 4 Dec 2026: free gameplay can be vertical; keep it full 1080x1920
+        pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                             "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip().split(",")
+        if len(pr) >= 2 and int(pr[1]) > int(pr[0]):
+            vf = "scale=1080:-2"
     take = min(avail, length)
     if avail < length:
         slow = min(length / avail, 1.6)

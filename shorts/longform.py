@@ -316,7 +316,13 @@ def description(spec: dict, chapters: list[tuple[float, str]]) -> str:
     lines += [f"{ts(0 if i == 0 else t)} {name}" for i, (t, name) in enumerate(chapters)]
     if spec.get("sources"):
         lines += ["", "Sources:"] + [f"- {u}" for u in spec["sources"]]
-    lines += ["", oc.CREDIT,
+    try:      # 4 Dec 2026: creators' free-to-use gameplay, credited as they ask
+        from shorts.free_clips import credit_line
+        _free = credit_line({str(b[1]).replace("CLIP:", "").rsplit("_", 1)[0] for ch in spec.get("chapters", [])
+                             for b in ch.get("beats", []) if "free_" in str(b[1])})
+    except Exception:  # noqa: BLE001
+        _free = ""
+    lines += ["", oc.CREDIT + (" " + _free if _free else ""),
               "Fan commentary. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.",
               "Narration voice is AI-generated (ElevenLabs); research and script checked by hand."]
     return "\n".join(lines)

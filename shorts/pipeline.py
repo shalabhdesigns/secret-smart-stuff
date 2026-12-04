@@ -1623,6 +1623,16 @@ Return JSON only: {{"ok": true/false, "swaps": [{{"beat": "b3", "shot": "<shot i
             from shorts.official import CREDIT
             if any(i.get("official_clip") for i in (vis.get("images") or {}).values()):
                 from shorts.official_clips import CREDIT
+            # 4 Dec 2026: creators' free-to-use gameplay is credited as they ask (shorts/free_clips.py)
+            try:
+                from shorts.free_clips import credit_line
+                _imgs = json.loads((d / "script.json").read_text()).get("images") or {}
+                _free = credit_line({str(v).split(":", 1)[1].rsplit("_", 1)[0] for v in _imgs.values()
+                                     if str(v).startswith("CLIP:free_")})
+                if _free:
+                    CREDIT = f"{CREDIT} {_free}"
+            except Exception:  # noqa: BLE001
+                pass
             if (d / "script.json").exists() and json.loads((d / "script.json").read_text()).get("format") == "meme":
                 return f"{CREDIT} Fan-made meme, not affiliated with Rockstar Games.\n\n"
             return (f"{CREDIT} Narration is an AI voice; this is fan commentary, not affiliated with Rockstar Games. "
