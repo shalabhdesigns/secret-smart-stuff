@@ -4,7 +4,7 @@ Owner, 20 Nov 2026: learn only from our GTA videos; no generic, repeated observa
 the next videos; identifying patterns and improving is Claude's job, not the owner's.
 
 ## How this file works (Claude's daily run follows it)
-1. Refresh the numbers: `git show origin/state:state/live.db > /tmp/live.db && python3 scripts/gta_learn.py /tmp/live.db`
+1. Refresh the numbers (4 Dec, F54: first dispatch `analytics.yml` and wait ~2 min for it, the schedule skips runs): `git show origin/state:state/live.db > /tmp/live.db && python3 scripts/gta_learn.py /tmp/live.db`
    (fills "Numbers" below; GTA videos only; no API cost).
 2. Judge every **running experiment** whose videos have 24 h numbers: compare its videos with the control
    (same days, other videos) on IG views 24h first, then YT views 24h, IG avg watch seconds and IG skip rate.
