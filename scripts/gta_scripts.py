@@ -4337,6 +4337,28 @@ S["gta6-meme-date-lucia"] = dict(
     hashtags=["#GTA6", "#LuciaCaminos", "#GTA6Memes"],
 )
 
+S["gta6-meme-five-minutes"] = dict(
+    # 4 Dec 2026: the first Short on REAL GAMEPLAY (owner: "use their videos for real clips"): Ftug's free-to-use
+    # footage of Lucia trying on sunglasses in a Vice City clothing store (assets/free/sources.json; credited).
+    title="Lucia Picking Sunglasses in GTA 6 Is Literally Me",
+    thumb_text="5 MINUTES",
+    hook_card="5 MINUTES",
+    cover_lines=["\"JUST 5 MINUTES\"", "SUNGLASSES", "SHOPPING WITH LUCIA"],
+    cover_frame={"shot": "free_95zY2c2IKxg_04229", "f": 0.5, "x": 0.68},   # Lucia in pink sunglasses, face big
+    open="motion",
+    experiment="M1-meme-gameplay",
+    format="meme",
+    seconds=9,
+    text_y=250,
+    meme_text="me: \"i'll be 5 minutes\"\nalso me, trying on every pair of sunglasses in GTA 6:",
+    beats=[("white pair here", "CLIP:free_95zY2c2IKxg_04169", None, None),
+           ("pink pair here", "CLIP:free_95zY2c2IKxg_04229", None, None),
+           ("tiger pair here", "CLIP:free_95zY2c2IKxg_04289", None, None)],
+    facts=[],
+    description="\"I'll be 5 minutes.\" Lucia, in the sunglasses aisle in GTA 6. Send this to the friend who shops like this.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTA6Memes"],
+)
+
 
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []

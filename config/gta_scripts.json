@@ -19602,5 +19602,96 @@
     "x": 0.5
    }
   }
+ },
+ "gta6-meme-five-minutes": {
+  "viable": true,
+  "title": "Lucia Picking Sunglasses in GTA 6 Is Literally Me",
+  "thumb_text": "5 MINUTES",
+  "hook_card": "5 MINUTES",
+  "hooks": [
+   "white pair here"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_95zY2c2IKxg_04169",
+   "img2": "CLIP:free_95zY2c2IKxg_04229",
+   "img3": "CLIP:free_95zY2c2IKxg_04289"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "white pair here",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "pink pair here",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "tiger pair here",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [],
+  "description": "\"I'll be 5 minutes.\" Lucia, in the sunglasses aisle in GTA 6. Send this to the friend who shops like this.",
+  "hashtags": [
+   "#GTA6",
+   "#LuciaCaminos",
+   "#GTA6Memes"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "M1-meme-gameplay",
+  "open": "motion",
+  "format": "meme",
+  "meme_text": "me: \"i'll be 5 minutes\"\nalso me, trying on every pair of sunglasses in GTA 6:",
+  "seconds": 9,
+  "text_y": 250,
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "\"JUST 5 MINUTES\"",
+    "SUNGLASSES",
+    "SHOPPING WITH LUCIA"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_95zY2c2IKxg_04229",
+    "f": 0.5,
+    "x": 0.68
+   }
+  }
  }
 }

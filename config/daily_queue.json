@@ -24017,18 +24017,18 @@
   },
   {
    "action": "produce",
-   "topic": "gta6-meme-date-lucia",
+   "topic": "gta6-meme-five-minutes",
    "fresh": true,
-   "nonce": "gta-footage-gta6-meme-date-lucia-2026-12-05",
+   "nonce": "gta-footage-gta6-meme-five-minutes-2026-12-05",
    "day": "2026-12-05",
    "topic_def": {
-    "id": "gta6-meme-date-lucia",
-    "title": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+    "id": "gta6-meme-five-minutes",
+    "title": "Lucia Picking Sunglasses in GTA 6 Is Literally Me",
     "pillar": "gta6",
     "notes": {
      "object": "official GTA 6 footage",
-     "question": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
-     "angle": "M1 meme (4 Dec 2026): 8 s, one line of text over three Jason-and-Lucia date shots, music only. A joke, no fact claim.",
+     "question": "Lucia Picking Sunglasses in GTA 6 Is Literally Me",
+     "angle": "M1 meme on REAL GAMEPLAY (4 Dec 2026): 9 s, Lucia tries on 3 pairs of sunglasses (Ftug's free-to-use footage, credited). A joke, no fact claim.",
      "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
      "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
      "official_images": "required",
@@ -24042,22 +24042,22 @@
      "badge": "GTA 6",
      "script": {
       "viable": true,
-      "title": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
-      "thumb_text": "JUST PLAYING",
-      "hook_card": "JUST PLAYING",
+      "title": "Lucia Picking Sunglasses in GTA 6 Is Literally Me",
+      "thumb_text": "5 MINUTES",
+      "hook_card": "5 MINUTES",
       "hooks": [
-       "drinks at the bar"
+       "white pair here"
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:trailer_2_00795",
-       "img2": "CLIP:trailer_2_01400",
-       "img3": "CLIP:extended_look_10196"
+       "img1": "CLIP:free_95zY2c2IKxg_04169",
+       "img2": "CLIP:free_95zY2c2IKxg_04229",
+       "img3": "CLIP:free_95zY2c2IKxg_04289"
       },
       "scenes": [
        {
         "id": "b1",
-        "narration": "drinks at the bar",
+        "narration": "white pair here",
         "image": "img1",
         "delivery": null,
         "focus": null,
@@ -24072,7 +24072,7 @@
        },
        {
         "id": "b2",
-        "narration": "jet ski on waves",
+        "narration": "pink pair here",
         "image": "img2",
         "delivery": null,
         "focus": null,
@@ -24087,7 +24087,7 @@
        },
        {
         "id": "b3",
-        "narration": "close up of Lucia",
+        "narration": "tiger pair here",
         "image": "img3",
         "delivery": null,
         "focus": null,
@@ -24102,7 +24102,7 @@
        }
       ],
       "facts": [],
-      "description": "He's \"just playing GTA 6.\" Send this to him.",
+      "description": "\"I'll be 5 minutes.\" Lucia, in the sunglasses aisle in GTA 6. Send this to the friend who shops like this.",
       "hashtags": [
        "#GTA6",
        "#LuciaCaminos",
@@ -24110,23 +24110,24 @@
       ],
       "affiliate_product": null,
       "written_by": "Claude in session (verified)",
-      "experiment": "M1-meme",
+      "experiment": "M1-meme-gameplay",
       "open": "motion",
       "format": "meme",
-      "meme_text": "your man says he's \"just playing GTA 6\" but this is his 4th date with Lucia this week",
-      "seconds": 8,
+      "meme_text": "me: \"i'll be 5 minutes\"\nalso me, trying on every pair of sunglasses in GTA 6:",
+      "seconds": 9,
+      "text_y": 250,
       "cover": {
        "image": "img1",
        "lines": [
-        "HE'S \"JUST PLAYING\"",
-        "BUT IT'S ANOTHER",
-        "DATE WITH LUCIA"
+        "\"JUST 5 MINUTES\"",
+        "SUNGLASSES",
+        "SHOPPING WITH LUCIA"
        ],
        "why": "written in session",
        "frame": {
-        "shot": "extended_look_10196",
+        "shot": "free_95zY2c2IKxg_04229",
         "f": 0.5,
-        "x": 0.5
+        "x": 0.68
        }
       }
      },
@@ -24400,6 +24401,147 @@
         "shot": "extended_look_09026",
         "f": 0.5,
         "x": 0.58
+       }
+      }
+     },
+     "publish_at": null,
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   },
+   "reserve": true
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-meme-date-lucia",
+   "fresh": true,
+   "nonce": "gta-reserve-gta6-meme-date-lucia",
+   "topic_def": {
+    "id": "gta6-meme-date-lucia",
+    "title": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+     "angle": "M1 meme (4 Dec 2026): 8 s, one line of text over three Jason-and-Lucia date shots, music only. A joke, no fact claim.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
+      "thumb_text": "JUST PLAYING",
+      "hook_card": "JUST PLAYING",
+      "hooks": [
+       "drinks at the bar"
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_2_00795",
+       "img2": "CLIP:trailer_2_01400",
+       "img3": "CLIP:extended_look_10196"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "drinks at the bar",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "jet ski on waves",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "close up of Lucia",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [],
+      "description": "He's \"just playing GTA 6.\" Send this to him.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#GTA6Memes"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "M1-meme",
+      "open": "motion",
+      "format": "meme",
+      "meme_text": "your man says he's \"just playing GTA 6\" but this is his 4th date with Lucia this week",
+      "seconds": 8,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "HE'S \"JUST PLAYING\"",
+        "BUT IT'S ANOTHER",
+        "DATE WITH LUCIA"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_10196",
+        "f": 0.5,
+        "x": 0.5
        }
       }
      },

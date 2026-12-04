@@ -365,6 +365,10 @@ def segment(shot_id: str, out: Path, seconds: float, offset: float = 0.0) -> Pat
         start = start + off if start + off + length <= end else start
     avail = max(0.5, end - start - 0.05)
     vf = f"{_letterbox(src, start)}scale=-2:1080"
+    if sh.get("x") is not None:           # 4 Dec 2026: the 9:16 crop centres on x (0-1), e.g. a face right of centre
+        X = float(sh["x"])
+        vf = (f"{_letterbox(src, start)}crop=ih*9/16:ih:max(0\\,min(iw-ih*9/16\\,iw*{X:.3f}-ih*9/32)):0,"
+              "scale=1080:1920")
     if src.stem.startswith("free_"):      # 4 Dec 2026: free gameplay can be vertical; keep it full 1080x1920
         pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                              "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip().split(",")
@@ -389,6 +393,8 @@ def still(shot_id: str, out: Path) -> Path:
     src = CLIPS / f"{sh['clip']}.mp4"
     t = (sh["start"] + sh["end"]) / 2
     crop = _letterbox(src, sh["start"] + 0.05)
+    if sh.get("x") is not None:
+        crop += f"crop=ih*9/16:ih:max(0\\,min(iw-ih*9/16\\,iw*{float(sh['x']):.3f}-ih*9/32)):0,"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(src), "-frames:v", "1",
                     "-vf", f"{crop}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920", str(out)],
                    check=True)
