@@ -315,6 +315,12 @@ V = {
   "M1 meme (4 Dec 2026): 8 s, one line of text over three Jason-and-Lucia date shots, music only. A joke, no fact claim."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
   "VERIFIED 4 Dec 2026. Publishes 6 Dec 02:00 UTC (R10 myth test; real people behind Lucia). Script in gta_scripts.py. Sportskeeda: Dec 2023 fans' Ana Esposito theory (look, New York, Law & Order, no social media, voice), unconfirmed; Dexerto/LADbible: Manni L. Perez named via the TGA nomination, from New York, Law & Order: SVU. CTA: were fans close?"),
+  "gta6-why-couple": ("The REAL Reason GTA 6 Is Built Around Jason and Lucia",
+  "VERIFIED 5 Dec 2026. Publishes 6 Dec 17:00 UTC (E9 part 2, pays off just-friends). Script in gta_scripts.py. GamesRadar (3 Dec) on Rob Nelson to Slate: three protagonists again -> one -> 'What if we had a couple? And that was the a-ha moment.' Game Informer: Humphries 'people we could like, care about, and root for', 'natural chemistry', 'human connection is better than division'. CTA: ride or die or just friends?"),
+  "gta6-movie-couples": ("Rockstar Named the MOVIES Behind GTA 6's Jason and Lucia",
+  "VERIFIED 5 Dec 2026. Publishes 6 Dec 20:00 UTC (R10 real crime / real people behind Jason and Lucia). Script in gta_scripts.py. Game Informer: Humphries - couple on the run movies (Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise, Out of Sight) + buddy movies (Riggs and Murtaugh, Butch and Sundance, Mike Lowry and Marcus Burnett); Rotten Tomatoes: Bad Boys = Miami-Dade detectives; WJLA: Vice City Miami-inspired. CTA: Bonnie and Clyde or Bad Boys?"),
+  "gta6-meme-one-more": ("Nobody Stops at Just One More Mission in GTA 6",
+  "M1 meme on REAL GAMEPLAY (5 Dec 2026): 8 s, a night ride + gas station + parking the bike (Ftug's free-to-use footage, credited), line: me at 3am after 'just one more mission'. A joke, no fact claim."),
   "gta6-trailer-songs": ("GTA 6's trailers brought two old songs back to life",
   "RESERVE (evergreen), VERIFIED 20 Nov 2026. Script in gta_scripts.py. Tom Petty 'Love Is A Long Road' (1989) +36,979% Spotify after trailer 1 (IGN/GameSpot); The Pointer Sisters 'Hot Together' (1986) +182,000% in two hours after trailer 2 (TechRadar). CTA: which song on GTA 6's radio?"),
   "gta6-vice-city-1986": ("GTA 6 isn't our first trip to Vice City",
@@ -423,6 +429,8 @@ FORMATS = {
  "gta6-just-friends": "Tone: curious, insider (E9 part 1, 45-50 s). Shape: can stay just friends -> Game Informer -> platonic baseline -> optional romance -> build or skip -> strange part -> there from very early -> why a couple? -> one-line answer -> lovers or partners + Part 2 tomorrow.",
  "gta6-dylan-bro": "Tone: wide-eyed career glow-up (R10 jaw-drop, 45-50 s). Shape: started as Bro 1 -> Dylan Rourke, Shooter -> Modern Family, Grey's -> Station 19 -> comedy training -> Jason, first game -> followers 10k to 52k -> his message -> did he nail it?",
  "gta6-wrong-actress": "Tone: detective myth-buster with a twist (R10 myth test, 45-50 s). Shape: fans were sure -> Ana Esposito -> the clues -> no social media -> voice -> TGA names Manni -> busted -> twist: clues fit Manni -> New York + SVU -> close or way off?",
+ "gta6-why-couple": "Tone: insider paying off yesterday's cliffhanger (E9 part 2, 50-55 s). Shape: yesterday: just friends, so why a couple? -> three heroes again like GTA 5 -> one -> a couple = a-ha moment -> Humphries -> crime is wild, needs to feel real -> like, care about, root for -> like each other -> natural chemistry -> the one line: connection over division -> ride or die or friends?",
+ "gta6-movie-couples": "Tone: movie-nerd friend, delighted (R10 real crime, 40-45 s). Shape: the movies + one is Miami -> Humphries -> Bonnie and Clyde -> their store robbery -> Getaway + True Romance -> buddy movies -> Bad Boys, Miami detectives -> Vice City = Miami -> lovers + buddies -> Bonnie and Clyde or Bad Boys?",
  "gta6-trailer-songs": "Tone: music nerd, delighted. Shape: the claim -> song one + number -> Florida link -> song two, bigger -> comparison.",
  "gta6-vice-city-1986": "Tone: nostalgic friend. Shape: not the first trip -> 2002 game facts -> the hit -> the new Vice City -> the new leads.",
 }
@@ -528,6 +536,11 @@ PLAN = [
  ("2026-12-05", "2026-12-05T17:00:00Z", "gta6-just-friends"),
  ("2026-12-05", "2026-12-05T20:00:00Z", "gta6-dylan-bro"),
  ("2026-12-05", "2026-12-06T02:00:00Z", "gta6-meme-five-minutes"),
+ ("2026-12-06", "2026-12-06T12:00:00Z", "gta6-wrong-actress"),     # from RESERVE: real people behind Lucia (R11)
+ ("2026-12-06", "2026-12-06T14:00:00Z", "gta6-meme-date-lucia"),   # from RESERVE: M1 meme #3
+ ("2026-12-06", "2026-12-06T17:00:00Z", "gta6-why-couple"),        # E9 part 2 (same slot as part 1)
+ ("2026-12-06", "2026-12-06T20:00:00Z", "gta6-movie-couples"),
+ ("2026-12-06", "2026-12-07T02:00:00Z", "gta6-meme-one-more"),     # M1 meme #4, gameplay
 ]
 
 
@@ -536,7 +549,7 @@ PLAN = [
 # this order and only once.
 # 1 Dec 2026: both reserves (gta6-trailer-songs, gta6-vice-city-1986) put 4-7 s lines on 1.5-2.6 s shots, which ran on
 # into other scenes; they fail the new picture-vs-words rules. The daily run writes new reserves that pass.
-RESERVE = ["gta6-wrong-actress", "gta6-meme-date-lucia"]   # 4 Dec: moved off 6 Dec 02:00 for the M1 meme test; the daily run slots it
+RESERVE = []   # 5 Dec: both reserves (wrong-actress, meme-date-lucia) slotted into 6 Dec
 
 
 def build():

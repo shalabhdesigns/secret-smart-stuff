@@ -4360,6 +4360,139 @@ S["gta6-meme-five-minutes"] = dict(
 )
 
 
+# ---- 6 Dec 2026 batch (written in the 5 Dec run). Mix until M1 is judged: 2 memes (14:00, 02:00) + 3 narrated
+# (12:00 wrong-actress from RESERVE, 17:00 E9 part 2, 20:00 the movies behind Jason and Lucia). ----
+GR_AHA = ("https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-"
+          "nelson-but-jason-and-lucia-was-the-a-ha-moment/")
+WJLA_VC = ("https://wjla.com/news/offbeat/rockstar-games-grand-theft-auto-vi-brings-series-back-florida-inspired-vice-"
+           "city-leonida-everglades-miami-florida-keys-wetland-video-game-xbox-playstation-jason-duval-lucia-caminos")
+RT_BADBOYS = "https://www.rottentomatoes.com/m/1062483_bad_boys"
+
+S["gta6-why-couple"] = dict(
+    # 5 Dec run: E9 "Part 2 tomorrow" PART 2 (same slot as part 1, 17:00 UTC). Opens on what part 1 showed, then pays
+    # off its promise ("Rockstar's narrative boss answered that in one line") with Humphries' line (Game Informer).
+    title="The REAL Reason GTA 6 Is Built Around Jason and Lucia",
+    thumb_text="THE REAL REASON",
+    hook_card="WHY A COUPLE?",
+    cover_lines=["JASON AND LUCIA", "THE REAL REASON", "ROCKSTAR SAID IT?!"],
+    cover_frame={"shot": "trailer_2_00882", "f": 0.5, "x": 0.39},   # Lucia's face in the kitchen, Jason beside (checked 23 Nov)
+    headline="Why GTA 6 is built around a couple",
+    open="motion",
+    experiment="E9-part2",
+    beats=[
+        ("Yesterday: Jason and Lucia can stay just friends. So why is GTA 6 built around a couple?",
+         "CLIP:extended_look_07899", None, "curious"),
+        ("Rockstar North's Rob Nelson told Slate they first thought about three heroes again, like GTA 5.",
+         "OFFICIAL:v_c670974867", "THREE HEROES AGAIN?", None),
+        ("Then maybe just one. Then, in his words: what if we had a couple? And that was the a-ha moment.",
+         "OFFICIAL:vi_Jason_and_Lucia_01", "THE A-HA MOMENT", "excited"),
+        ("But why? Narrative boss Rupert Humphries gave Game Informer the answer.", "OFFICIAL:vi_Vice_City_17",
+         "R. HUMPHRIES, ROCKSTAR", None),
+        ("The crime around them is wild, so their relationship needed to feel real.", "OFFICIAL:vi_Lucia_Caminos_07",
+         None, None),
+        ("We wanted them to be people we could like, care about, and root for.", "OFFICIAL:vi_Vice_City_08",
+         "QUOTE: R. HUMPHRIES", "warm"),
+        ("And they needed to like each other.", "CLIP:launch_trailer_00670", None, None),
+        ("He said the actors who play them were so good, they had a natural chemistry.",
+         "OFFICIAL:vi_Jason_and_Lucia_03", "NATURAL CHEMISTRY", None),
+        ("And the one line? They wanted something positive at its core: human connection is better than division.",
+         "OFFICIAL:vi_Jason_and_Lucia_14", "HUMAN CONNECTION", "serious"),
+        ("Ride or die, or just friends? How are you playing them?", "OFFICIAL:vi_Jason_and_Lucia_06", None, None),
+    ],
+    facts=[
+        {"claim": "GamesRadar (Jordan Gerblick, 3 Dec 2026) on Rob Nelson, Rockstar North co-studio head, to Slate: 'We "
+                  "started thinking of doing three protagonists again, who lived connected but separate lives.' / "
+                  "'Okay, but what if we went back to only one protagonist?' / 'What if we had a couple? And that was "
+                  "the a-ha moment.' GTA 5 had three protagonists (Michael, Franklin, Trevor).",
+         "sources": [GR_AHA], "main": True},
+        {"claim": "Game Informer (18-19 Nov 2026), Rupert Humphries, SVP of Narrative: the relationship 'needed to feel "
+                  "real to sit alongside all of that' (the crime); 'We wanted them to be people we could like, care "
+                  "about, and root for.'; 'they needed to like each other'; 'The actors who play Jason and Lucia were "
+                  "so good' ... 'they had a natural chemistry'; 'we wanted the story we were going to tell to have "
+                  "something positive at its core and the message that human connection is better than division.'",
+         "sources": [GI_ROMANCE], "main": True},
+    ],
+    description="Part 2: if Jason and Lucia can stay just friends, why is GTA 6 built around a couple? Rob Nelson "
+                "(Rockstar North) told Slate they first thought about three protagonists again, then one, then 'What if "
+                "we had a couple? And that was the a-ha moment.' Rupert Humphries told Game Informer they wanted "
+                "'people we could like, care about, and root for' and 'the message that human connection is better than "
+                "division.'\nSources: GamesRadar (Slate interview), Game Informer.",
+    hashtags=["#GTA6", "#GTAVI", "#JasonAndLucia"],
+)
+
+S["gta6-movie-couples"] = dict(
+    # 5 Dec run: R10 real crime / real people behind Jason and Lucia (bonnie-clyde, 3 Dec, was the best bold-mode reach).
+    # Each movie line shows the GTA 6 moment it matches (robbery, a couple on the run, Vice City police); names go in
+    # FACT cards only where no shot shows them.
+    title="Rockstar Named the MOVIES Behind GTA 6's Jason and Lucia",
+    thumb_text="THE MOVIES",
+    hook_card="THE MOVIES",
+    cover_lines=["JASON AND LUCIA", "CAME FROM MOVIES", "AND ONE IS MIAMI?!"],
+    cover_frame={"shot": "trailer_2_00976", "f": 0.2, "x": 0.46},   # Jason close-up in a car, Lucia beside (checked 24 Nov)
+    headline="The movies behind Jason and Lucia",
+    open="motion",
+    experiment="R10-real-crime",
+    beats=[
+        ("Rockstar just named the movies behind Jason and Lucia, and one of them is set in Miami.",
+         "CLIP:extended_look_03021", None, "excited"),
+        ("Narrative boss Rupert Humphries told Game Informer they started with all the couple on the run movies.",
+         "OFFICIAL:vi_Vice_City_03", "R. HUMPHRIES, ROCKSTAR", None),
+        ("First, Bonnie and Clyde, the outlaw couple.", "FACT", "BONNIE AND CLYDE|OUTLAW COUPLE", "amused"),
+        ("Like Jason and Lucia's store robbery.", "CLIP:trailer_1_00686", None, None),
+        ("Then The Getaway and True Romance, more lovers on the run.", "OFFICIAL:vi_Jason_and_Lucia_09",
+         "GETAWAY + TRUE ROMANCE", None),
+        ("Then he added buddy movies: Riggs and Murtaugh, and Butch and Sundance.", "FACT",
+         "RIGGS + MURTAUGH|BUTCH + SUNDANCE", None),
+        ("And Mike Lowrey and Marcus Burnett. That's Bad Boys: two Miami detectives.", "OFFICIAL:vi_Vice_City_06",
+         "BAD BOYS: MIAMI", "surprised"),
+        ("And GTA 6 is set in Vice City, Rockstar's Miami-inspired city.", "OFFICIAL:vi_Vice_City_01", None, None),
+        ("So Jason and Lucia are part lovers on the run, and part buddy movie.", "OFFICIAL:vi_Jason_and_Lucia_07", None,
+         None),
+        ("Which are they closer to: Bonnie and Clyde, or Bad Boys? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_13",
+         None, None),
+    ],
+    facts=[
+        {"claim": "Game Informer (18-19 Nov 2026), Rupert Humphries, SVP of Narrative: 'We definitely started by looking "
+                  "at all the \"couple on the run\" movies' - Bonnie and Clyde, The Getaway, True Romance, Thelma and "
+                  "Louise, Out of Sight; and 'a lot of buddy movies actually - Riggs and Murtaugh, Butch and Sundance, "
+                  "Mike Lowry and Marcus Burnett.'",
+         "sources": [GI_ROMANCE], "main": True},
+        {"claim": "Rotten Tomatoes, Bad Boys (1995): 'Miami-Dade detectives Mike Lowrey (Will Smith) and Marcus Burnett "
+                  "(Martin Lawrence)'.",
+         "sources": [RT_BADBOYS], "main": True},
+        {"claim": "WJLA (19 Jun 2026): GTA 6 returns players to Vice City, 'the neon-soaked, Miami-inspired metropolis'.",
+         "sources": [WJLA_VC], "main": True},
+    ],
+    description="Rockstar's Rupert Humphries told Game Informer that Jason and Lucia started with 'couple on the run' "
+                "movies - Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise, Out of Sight - and buddy movies: "
+                "Riggs and Murtaugh, Butch and Sundance, and Bad Boys' Mike Lowrey and Marcus Burnett, two Miami "
+                "detectives. GTA 6's Vice City is Miami-inspired.\nSources: Game Informer, Rotten Tomatoes, WJLA.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#BonnieAndClyde"],
+)
+
+S["gta6-meme-one-more"] = dict(
+    # 5 Dec run: M1 meme #4, gamer-life joke (different from couples / shopping) on REAL GAMEPLAY (Ftug, credited):
+    # a night ride on an empty highway, then a gas station at night = "3 am, one more mission".
+    title="Nobody Stops at Just One More Mission in GTA 6",
+    thumb_text="ONE MORE MISSION",
+    hook_card="ONE MORE MISSION",
+    cover_lines=["\"JUST ONE MORE", "MISSION\"", "IT'S 3 AM AGAIN"],
+    cover_frame={"shot": "free_95zY2c2IKxg_00180", "f": 0.5, "x": 0.5},   # Lucia parks her bike at night (preview in dry render)
+    open="motion",
+    experiment="M1-meme-gameplay",
+    format="meme",
+    seconds=8,
+    text_y=250,
+    meme_text="me at 3am after saying \"ok just one more mission\" in GTA 6",
+    beats=[("riding the highway", "CLIP:free_95zY2c2IKxg_00060", None, None),
+           ("pulling into gas", "CLIP:free_95zY2c2IKxg_00120", None, None),
+           ("parking the bike", "CLIP:free_95zY2c2IKxg_00180", None, None)],
+    facts=[],
+    description="\"Ok, just one more mission.\" It's 3 AM. Send this to the friend who's still online.",
+    hashtags=["#GTA6", "#GTAVI", "#GTA6Memes"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

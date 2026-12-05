@@ -24161,7 +24161,8 @@
    "action": "produce",
    "topic": "gta6-wrong-actress",
    "fresh": true,
-   "nonce": "gta-reserve-gta6-wrong-actress",
+   "nonce": "gta-footage-gta6-wrong-actress-2026-12-06",
+   "day": "2026-12-06",
    "topic_def": {
     "id": "gta6-wrong-actress",
     "title": "Fans Named the WRONG Actress as GTA 6's Lucia",
@@ -24404,7 +24405,7 @@
        }
       }
      },
-     "publish_at": null,
+     "publish_at": "2026-12-06T12:00:00Z",
      "batch": "gta6-launch-footage",
      "seo": {
       "category_id": "20",
@@ -24428,14 +24429,14 @@
      },
      "open": "motion"
     }
-   },
-   "reserve": true
+   }
   },
   {
    "action": "produce",
    "topic": "gta6-meme-date-lucia",
    "fresh": true,
-   "nonce": "gta-reserve-gta6-meme-date-lucia",
+   "nonce": "gta-footage-gta6-meme-date-lucia-2026-12-06",
+   "day": "2026-12-06",
    "topic_def": {
     "id": "gta6-meme-date-lucia",
     "title": "Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
@@ -24545,7 +24546,7 @@
        }
       }
      },
-     "publish_at": null,
+     "publish_at": "2026-12-06T14:00:00Z",
      "batch": "gta6-launch-footage",
      "seo": {
       "category_id": "20",
@@ -24569,8 +24570,688 @@
      },
      "open": "motion"
     }
-   },
-   "reserve": true
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-why-couple",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-why-couple-2026-12-06",
+   "day": "2026-12-06",
+   "topic_def": {
+    "id": "gta6-why-couple",
+    "title": "The REAL Reason GTA 6 Is Built Around Jason and Lucia",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "The REAL Reason GTA 6 Is Built Around Jason and Lucia",
+     "angle": "VERIFIED 5 Dec 2026. Publishes 6 Dec 17:00 UTC (E9 part 2, pays off just-friends). Script in gta_scripts.py. GamesRadar (3 Dec) on Rob Nelson to Slate: three protagonists again -> one -> 'What if we had a couple? And that was the a-ha moment.' Game Informer: Humphries 'people we could like, care about, and root for', 'natural chemistry', 'human connection is better than division'. CTA: ride or die or just friends? FORMAT FOR THIS VIDEO (its own look and feel): Tone: insider paying off yesterday's cliffhanger (E9 part 2, 50-55 s). Shape: yesterday: just friends, so why a couple? -> three heroes again like GTA 5 -> one -> a couple = a-ha moment -> Humphries -> crime is wild, needs to feel real -> like, care about, root for -> like each other -> natural chemistry -> the one line: connection over division -> ride or die or friends?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "The REAL Reason GTA 6 Is Built Around Jason and Lucia",
+      "thumb_text": "THE REAL REASON",
+      "hook_card": "WHY A COUPLE?",
+      "hooks": [
+       "Yesterday: Jason and Lucia can stay just friends. So why is GTA 6 built around a couple?"
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_07899",
+       "img2": "OFFICIAL:v_c670974867",
+       "img3": "OFFICIAL:vi_Jason_and_Lucia_01",
+       "img4": "OFFICIAL:vi_Vice_City_17",
+       "img5": "OFFICIAL:vi_Lucia_Caminos_07",
+       "img6": "OFFICIAL:vi_Vice_City_08",
+       "img7": "CLIP:launch_trailer_00670",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_14",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_06"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Yesterday: Jason and Lucia can stay just friends. So why is GTA 6 built around a couple?",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Rockstar North's Rob Nelson told Slate they first thought about three heroes again, like GTA 5.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "THREE HEROES AGAIN?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Then maybe just one. Then, in his words: what if we had a couple? And that was the a-ha moment.",
+        "image": "img3",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "THE A-HA MOMENT",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "But why? Narrative boss Rupert Humphries gave Game Informer the answer.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "R. HUMPHRIES, ROCKSTAR",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "The crime around them is wild, so their relationship needed to feel real.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "We wanted them to be people we could like, care about, and root for.",
+        "image": "img6",
+        "delivery": "warm",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "QUOTE: R. HUMPHRIES",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And they needed to like each other.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "He said the actors who play them were so good, they had a natural chemistry.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "NATURAL CHEMISTRY",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "And the one line? They wanted something positive at its core: human connection is better than division.",
+        "image": "img9",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "HUMAN CONNECTION",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Ride or die, or just friends? How are you playing them?",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "GamesRadar (Jordan Gerblick, 3 Dec 2026) on Rob Nelson, Rockstar North co-studio head, to Slate: 'We started thinking of doing three protagonists again, who lived connected but separate lives.' / 'Okay, but what if we went back to only one protagonist?' / 'What if we had a couple? And that was the a-ha moment.' GTA 5 had three protagonists (Michael, Franklin, Trevor).",
+        "sources": [
+         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Game Informer (18-19 Nov 2026), Rupert Humphries, SVP of Narrative: the relationship 'needed to feel real to sit alongside all of that' (the crime); 'We wanted them to be people we could like, care about, and root for.'; 'they needed to like each other'; 'The actors who play Jason and Lucia were so good' ... 'they had a natural chemistry'; 'we wanted the story we were going to tell to have something positive at its core and the message that human connection is better than division.'",
+        "sources": [
+         "https://gameinformer.com/exclusive-interview/2026/11/18/behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Part 2: if Jason and Lucia can stay just friends, why is GTA 6 built around a couple? Rob Nelson (Rockstar North) told Slate they first thought about three protagonists again, then one, then 'What if we had a couple? And that was the a-ha moment.' Rupert Humphries told Game Informer they wanted 'people we could like, care about, and root for' and 'the message that human connection is better than division.'\nSources: GamesRadar (Slate interview), Game Informer.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#JasonAndLucia"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "E9-part2",
+      "open": "motion",
+      "headline": "Why GTA 6 is built around a couple",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON AND LUCIA",
+        "THE REAL REASON",
+        "ROCKSTAR SAID IT?!"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00882",
+        "f": 0.5,
+        "x": 0.39
+       }
+      }
+     },
+     "publish_at": "2026-12-06T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-movie-couples",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-movie-couples-2026-12-06",
+   "day": "2026-12-06",
+   "topic_def": {
+    "id": "gta6-movie-couples",
+    "title": "Rockstar Named the MOVIES Behind GTA 6's Jason and Lucia",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Rockstar Named the MOVIES Behind GTA 6's Jason and Lucia",
+     "angle": "VERIFIED 5 Dec 2026. Publishes 6 Dec 20:00 UTC (R10 real crime / real people behind Jason and Lucia). Script in gta_scripts.py. Game Informer: Humphries - couple on the run movies (Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise, Out of Sight) + buddy movies (Riggs and Murtaugh, Butch and Sundance, Mike Lowry and Marcus Burnett); Rotten Tomatoes: Bad Boys = Miami-Dade detectives; WJLA: Vice City Miami-inspired. CTA: Bonnie and Clyde or Bad Boys? FORMAT FOR THIS VIDEO (its own look and feel): Tone: movie-nerd friend, delighted (R10 real crime, 40-45 s). Shape: the movies + one is Miami -> Humphries -> Bonnie and Clyde -> their store robbery -> Getaway + True Romance -> buddy movies -> Bad Boys, Miami detectives -> Vice City = Miami -> lovers + buddies -> Bonnie and Clyde or Bad Boys?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Rockstar Named the MOVIES Behind GTA 6's Jason and Lucia",
+      "thumb_text": "THE MOVIES",
+      "hook_card": "THE MOVIES",
+      "hooks": [
+       "Rockstar just named the movies behind Jason and Lucia, and one of them is set in Miami."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_03021",
+       "img2": "OFFICIAL:vi_Vice_City_03",
+       "img3": "CLIP:trailer_1_00686",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img5": "OFFICIAL:vi_Vice_City_06",
+       "img6": "OFFICIAL:vi_Vice_City_01",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_07",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_13"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Rockstar just named the movies behind Jason and Lucia, and one of them is set in Miami.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Narrative boss Rupert Humphries told Game Informer they started with all the couple on the run movies.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "R. HUMPHRIES, ROCKSTAR",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "First, Bonnie and Clyde, the outlaw couple.",
+        "image": "img2",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "BONNIE AND CLYDE|OUTLAW COUPLE"
+       },
+       {
+        "id": "b4",
+        "narration": "Like Jason and Lucia's store robbery.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Then The Getaway and True Romance, more lovers on the run.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "GETAWAY + TRUE ROMANCE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Then he added buddy movies: Riggs and Murtaugh, and Butch and Sundance.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "RIGGS + MURTAUGH|BUTCH + SUNDANCE"
+       },
+       {
+        "id": "b7",
+        "narration": "And Mike Lowrey and Marcus Burnett. That's Bad Boys: two Miami detectives.",
+        "image": "img5",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BAD BOYS: MIAMI",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "And GTA 6 is set in Vice City, Rockstar's Miami-inspired city.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "So Jason and Lucia are part lovers on the run, and part buddy movie.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Which are they closer to: Bonnie and Clyde, or Bad Boys? Pick a side.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Game Informer (18-19 Nov 2026), Rupert Humphries, SVP of Narrative: 'We definitely started by looking at all the \"couple on the run\" movies' - Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise, Out of Sight; and 'a lot of buddy movies actually - Riggs and Murtaugh, Butch and Sundance, Mike Lowry and Marcus Burnett.'",
+        "sources": [
+         "https://gameinformer.com/exclusive-interview/2026/11/18/behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Rotten Tomatoes, Bad Boys (1995): 'Miami-Dade detectives Mike Lowrey (Will Smith) and Marcus Burnett (Martin Lawrence)'.",
+        "sources": [
+         "https://www.rottentomatoes.com/m/1062483_bad_boys"
+        ],
+        "main": true
+       },
+       {
+        "claim": "WJLA (19 Jun 2026): GTA 6 returns players to Vice City, 'the neon-soaked, Miami-inspired metropolis'.",
+        "sources": [
+         "https://wjla.com/news/offbeat/rockstar-games-grand-theft-auto-vi-brings-series-back-florida-inspired-vice-city-leonida-everglades-miami-florida-keys-wetland-video-game-xbox-playstation-jason-duval-lucia-caminos"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Rockstar's Rupert Humphries told Game Informer that Jason and Lucia started with 'couple on the run' movies - Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise, Out of Sight - and buddy movies: Riggs and Murtaugh, Butch and Sundance, and Bad Boys' Mike Lowrey and Marcus Burnett, two Miami detectives. GTA 6's Vice City is Miami-inspired.\nSources: Game Informer, Rotten Tomatoes, WJLA.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonAndLucia",
+       "#BonnieAndClyde"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-real-crime",
+      "open": "motion",
+      "headline": "The movies behind Jason and Lucia",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON AND LUCIA",
+        "CAME FROM MOVIES",
+        "AND ONE IS MIAMI?!"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00976",
+        "f": 0.2,
+        "x": 0.46
+       }
+      }
+     },
+     "publish_at": "2026-12-06T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-meme-one-more",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-meme-one-more-2026-12-06",
+   "day": "2026-12-06",
+   "topic_def": {
+    "id": "gta6-meme-one-more",
+    "title": "Nobody Stops at Just One More Mission in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Nobody Stops at Just One More Mission in GTA 6",
+     "angle": "M1 meme on REAL GAMEPLAY (5 Dec 2026): 8 s, a night ride + gas station + parking the bike (Ftug's free-to-use footage, credited), line: me at 3am after 'just one more mission'. A joke, no fact claim.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Nobody Stops at Just One More Mission in GTA 6",
+      "thumb_text": "ONE MORE MISSION",
+      "hook_card": "ONE MORE MISSION",
+      "hooks": [
+       "riding the highway"
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_95zY2c2IKxg_00060",
+       "img2": "CLIP:free_95zY2c2IKxg_00120",
+       "img3": "CLIP:free_95zY2c2IKxg_00180"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "riding the highway",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "pulling into gas",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "parking the bike",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [],
+      "description": "\"Ok, just one more mission.\" It's 3 AM. Send this to the friend who's still online.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GTA6Memes"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "M1-meme-gameplay",
+      "open": "motion",
+      "format": "meme",
+      "meme_text": "me at 3am after saying \"ok just one more mission\" in GTA 6",
+      "seconds": 8,
+      "text_y": 250,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "\"JUST ONE MORE",
+        "MISSION\"",
+        "IT'S 3 AM AGAIN"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_95zY2c2IKxg_00180",
+        "f": 0.5,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-07T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
   }
  ]
 }

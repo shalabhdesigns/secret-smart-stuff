@@ -19693,5 +19693,533 @@
     "x": 0.35
    }
   }
+ },
+ "gta6-why-couple": {
+  "viable": true,
+  "title": "The REAL Reason GTA 6 Is Built Around Jason and Lucia",
+  "thumb_text": "THE REAL REASON",
+  "hook_card": "WHY A COUPLE?",
+  "hooks": [
+   "Yesterday: Jason and Lucia can stay just friends. So why is GTA 6 built around a couple?"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_07899",
+   "img2": "OFFICIAL:v_c670974867",
+   "img3": "OFFICIAL:vi_Jason_and_Lucia_01",
+   "img4": "OFFICIAL:vi_Vice_City_17",
+   "img5": "OFFICIAL:vi_Lucia_Caminos_07",
+   "img6": "OFFICIAL:vi_Vice_City_08",
+   "img7": "CLIP:launch_trailer_00670",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_03",
+   "img9": "OFFICIAL:vi_Jason_and_Lucia_14",
+   "img10": "OFFICIAL:vi_Jason_and_Lucia_06"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Yesterday: Jason and Lucia can stay just friends. So why is GTA 6 built around a couple?",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Rockstar North's Rob Nelson told Slate they first thought about three heroes again, like GTA 5.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "THREE HEROES AGAIN?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Then maybe just one. Then, in his words: what if we had a couple? And that was the a-ha moment.",
+    "image": "img3",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "THE A-HA MOMENT",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "But why? Narrative boss Rupert Humphries gave Game Informer the answer.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "R. HUMPHRIES, ROCKSTAR",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "The crime around them is wild, so their relationship needed to feel real.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "We wanted them to be people we could like, care about, and root for.",
+    "image": "img6",
+    "delivery": "warm",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "QUOTE: R. HUMPHRIES",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "And they needed to like each other.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "He said the actors who play them were so good, they had a natural chemistry.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "NATURAL CHEMISTRY",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "And the one line? They wanted something positive at its core: human connection is better than division.",
+    "image": "img9",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "HUMAN CONNECTION",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "Ride or die, or just friends? How are you playing them?",
+    "image": "img10",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "GamesRadar (Jordan Gerblick, 3 Dec 2026) on Rob Nelson, Rockstar North co-studio head, to Slate: 'We started thinking of doing three protagonists again, who lived connected but separate lives.' / 'Okay, but what if we went back to only one protagonist?' / 'What if we had a couple? And that was the a-ha moment.' GTA 5 had three protagonists (Michael, Franklin, Trevor).",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Game Informer (18-19 Nov 2026), Rupert Humphries, SVP of Narrative: the relationship 'needed to feel real to sit alongside all of that' (the crime); 'We wanted them to be people we could like, care about, and root for.'; 'they needed to like each other'; 'The actors who play Jason and Lucia were so good' ... 'they had a natural chemistry'; 'we wanted the story we were going to tell to have something positive at its core and the message that human connection is better than division.'",
+    "sources": [
+     "https://gameinformer.com/exclusive-interview/2026/11/18/behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Part 2: if Jason and Lucia can stay just friends, why is GTA 6 built around a couple? Rob Nelson (Rockstar North) told Slate they first thought about three protagonists again, then one, then 'What if we had a couple? And that was the a-ha moment.' Rupert Humphries told Game Informer they wanted 'people we could like, care about, and root for' and 'the message that human connection is better than division.'\nSources: GamesRadar (Slate interview), Game Informer.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#JasonAndLucia"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "E9-part2",
+  "open": "motion",
+  "headline": "Why GTA 6 is built around a couple",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON AND LUCIA",
+    "THE REAL REASON",
+    "ROCKSTAR SAID IT?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_00882",
+    "f": 0.5,
+    "x": 0.39
+   }
+  }
+ },
+ "gta6-movie-couples": {
+  "viable": true,
+  "title": "Rockstar Named the MOVIES Behind GTA 6's Jason and Lucia",
+  "thumb_text": "THE MOVIES",
+  "hook_card": "THE MOVIES",
+  "hooks": [
+   "Rockstar just named the movies behind Jason and Lucia, and one of them is set in Miami."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_03021",
+   "img2": "OFFICIAL:vi_Vice_City_03",
+   "img3": "CLIP:trailer_1_00686",
+   "img4": "OFFICIAL:vi_Jason_and_Lucia_09",
+   "img5": "OFFICIAL:vi_Vice_City_06",
+   "img6": "OFFICIAL:vi_Vice_City_01",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_07",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_13"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Rockstar just named the movies behind Jason and Lucia, and one of them is set in Miami.",
+    "image": "img1",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Narrative boss Rupert Humphries told Game Informer they started with all the couple on the run movies.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "R. HUMPHRIES, ROCKSTAR",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "First, Bonnie and Clyde, the outlaw couple.",
+    "image": "img2",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "BONNIE AND CLYDE|OUTLAW COUPLE"
+   },
+   {
+    "id": "b4",
+    "narration": "Like Jason and Lucia's store robbery.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Then The Getaway and True Romance, more lovers on the run.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "GETAWAY + TRUE ROMANCE",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Then he added buddy movies: Riggs and Murtaugh, and Butch and Sundance.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "RIGGS + MURTAUGH|BUTCH + SUNDANCE"
+   },
+   {
+    "id": "b7",
+    "narration": "And Mike Lowrey and Marcus Burnett. That's Bad Boys: two Miami detectives.",
+    "image": "img5",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "BAD BOYS: MIAMI",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "And GTA 6 is set in Vice City, Rockstar's Miami-inspired city.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "So Jason and Lucia are part lovers on the run, and part buddy movie.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "Which are they closer to: Bonnie and Clyde, or Bad Boys? Pick a side.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Game Informer (18-19 Nov 2026), Rupert Humphries, SVP of Narrative: 'We definitely started by looking at all the \"couple on the run\" movies' - Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise, Out of Sight; and 'a lot of buddy movies actually - Riggs and Murtaugh, Butch and Sundance, Mike Lowry and Marcus Burnett.'",
+    "sources": [
+     "https://gameinformer.com/exclusive-interview/2026/11/18/behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Rotten Tomatoes, Bad Boys (1995): 'Miami-Dade detectives Mike Lowrey (Will Smith) and Marcus Burnett (Martin Lawrence)'.",
+    "sources": [
+     "https://www.rottentomatoes.com/m/1062483_bad_boys"
+    ],
+    "main": true
+   },
+   {
+    "claim": "WJLA (19 Jun 2026): GTA 6 returns players to Vice City, 'the neon-soaked, Miami-inspired metropolis'.",
+    "sources": [
+     "https://wjla.com/news/offbeat/rockstar-games-grand-theft-auto-vi-brings-series-back-florida-inspired-vice-city-leonida-everglades-miami-florida-keys-wetland-video-game-xbox-playstation-jason-duval-lucia-caminos"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Rockstar's Rupert Humphries told Game Informer that Jason and Lucia started with 'couple on the run' movies - Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise, Out of Sight - and buddy movies: Riggs and Murtaugh, Butch and Sundance, and Bad Boys' Mike Lowrey and Marcus Burnett, two Miami detectives. GTA 6's Vice City is Miami-inspired.\nSources: Game Informer, Rotten Tomatoes, WJLA.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonAndLucia",
+   "#BonnieAndClyde"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-real-crime",
+  "open": "motion",
+  "headline": "The movies behind Jason and Lucia",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON AND LUCIA",
+    "CAME FROM MOVIES",
+    "AND ONE IS MIAMI?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_00976",
+    "f": 0.2,
+    "x": 0.46
+   }
+  }
+ },
+ "gta6-meme-one-more": {
+  "viable": true,
+  "title": "Nobody Stops at Just One More Mission in GTA 6",
+  "thumb_text": "ONE MORE MISSION",
+  "hook_card": "ONE MORE MISSION",
+  "hooks": [
+   "riding the highway"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_95zY2c2IKxg_00060",
+   "img2": "CLIP:free_95zY2c2IKxg_00120",
+   "img3": "CLIP:free_95zY2c2IKxg_00180"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "riding the highway",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "pulling into gas",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "parking the bike",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [],
+  "description": "\"Ok, just one more mission.\" It's 3 AM. Send this to the friend who's still online.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#GTA6Memes"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "M1-meme-gameplay",
+  "open": "motion",
+  "format": "meme",
+  "meme_text": "me at 3am after saying \"ok just one more mission\" in GTA 6",
+  "seconds": 8,
+  "text_y": 250,
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "\"JUST ONE MORE",
+    "MISSION\"",
+    "IT'S 3 AM AGAIN"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_95zY2c2IKxg_00180",
+    "f": 0.5,
+    "x": 0.5
+   }
+  }
  }
 }
