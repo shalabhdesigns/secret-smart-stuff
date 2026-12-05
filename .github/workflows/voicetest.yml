@@ -1,9 +1,13 @@
 # Free voice engines vs ElevenLabs Mark (5 Dec 2026). scripts/voice_test.py. Results: draft release "voicetest".
 name: voicetest
-on: { workflow_dispatch: {} }
-permissions: { contents: write }
+on:
+  workflow_dispatch:
+    inputs:
+      from_run: { description: "only publish the samples of this earlier run id", required: false, default: "" }
+permissions: { contents: write, actions: read }
 jobs:
   engine:
+    if: ${{ github.event.inputs.from_run == '' }}
     strategy: { fail-fast: false, matrix: { engine: [kokoro, chatterbox] } }
     runs-on: ubuntu-24.04
     timeout-minutes: 90
@@ -23,15 +27,19 @@ jobs:
         with: { name: "voice-${{ matrix.engine }}", path: out }
   publish:
     needs: engine
-    if: always()
+    if: ${{ always() }}
     runs-on: ubuntu-24.04
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v5
       - uses: actions/download-artifact@v4
-        with: { path: got, merge-multiple: true }
+        with:
+          path: got
+          merge-multiple: true
+          run-id: ${{ github.event.inputs.from_run || github.run_id }}
+          github-token: ${{ github.token }}
       - run: |
-          sudo apt-get install -y -q ffmpeg >/dev/null
+          sudo apt-get update -q >/dev/null && sudo apt-get install -y -q ffmpeg >/dev/null
           # Mark (ElevenLabs) on the same script, from today's real video (music underneath)
           gh release download review-gta6-manni-decade-v1 -p final.mp4 -D mark || true
           [ -f mark/final.mp4 ] && ffmpeg -y -loglevel error -i mark/final.mp4 -vn -ac 1 -b:a 128k got/elevenlabs_mark_from_video.mp3
