@@ -32,6 +32,8 @@ jobs:
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
       - uses: actions/download-artifact@v4
         with:
           path: got
@@ -44,5 +46,6 @@ jobs:
           gh release download review-gta6-manni-decade-v1 -p final.mp4 -D mark || true
           [ -f mark/final.mp4 ] && ffmpeg -y -loglevel error -i mark/final.mp4 -vn -ac 1 -b:a 128k got/elevenlabs_mark_from_video.mp3
           ls -la got
+          pip install -q faster-whisper && python scripts/voice_asr.py got || true
           gh release delete voicetest --yes 2>/dev/null || true
           gh release create voicetest --draft --title "voice test (private draft)" --notes "free engines vs Mark" got/*
