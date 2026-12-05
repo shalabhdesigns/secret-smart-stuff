@@ -497,3 +497,43 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   07:30 (6 Dec) MEME date-lucia.
 - Checked on real footage (storyboard.yml render:<topic>, no paid calls): you-pick's box hid both faces -> moved
   lower (text_y); name labels and FACT cards were hidden under the headline -> moved below it; headline made thinner.
+
+## 5 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made on time, checked frame by frame (match.jpg + covers + meme frames), approved with their
+  slots.** One fix: the just-friends cover showed only Jason (Lucia cut off); now Lucia's lit face at the bar
+  (trailer_2_00795). The two memes: line box readable, no word captions, the clip is the joke; five-minutes credits
+  Ftug in its description.
+  - IST: 17:30 Lucia's Actress Gave GTA 6 Nearly a DECADE (first P1 headline Short) · 19:30 MEME Jason and Lucia
+    Picking a Place to Eat · 22:30 Jason and Lucia Can Stay JUST FRIENDS (E9 part 1) · 01:30 GTA 6's JASON Started as a
+    Nameless BRO on TV · 07:30 (6 Dec) MEME Lucia Picking Sunglasses (first Short on real gameplay).
+- **Memes vs narrated:** no numbers yet. The first meme goes out today 19:30 IST; first read on the 6 Dec run.
+- **P1 packaging:** no numbers yet (first P1 Short today 17:30 IST); read after 6 videos.
+- **Formats vs the viral benchmark (F58):** viral GTA 6 Shorts get 100-170 likes and 10-30 shares per 1,000 views.
+  Our best narrated ever: 36 likes, 4.2 sends. 4 Dec: couple drama 1,243 reached / 1,228 YouTube / 0.8 sends;
+  Rockstar vs fans 1,177 / 1,000 / 0; Michael's son 130 reached (Instagram held it back) / 1,230 / 0; settings
+  1,251 / 977 / 1.6 (42 % skip).
+  - Killed for a week: Rockstar vs fans, playing it wrong, older-GTA jaw-drop, music hot take.
+  - Doubled: the real people / real crime behind Jason and Lucia (Bonnie and Clyde video: 1,700 reached, best of
+    bold mode).
+  - Instagram held back 3 Reels in 4 days with YouTube normal (F59); cause unknown. No club/party crowd shots until
+    the cause is clear.
+- **Hinglish final (cal-dost):** 110 reached, 46 % skip, 76 YouTube views. Test stopped (4 Dec).
+- **E9 (two-part story):** part 1 out today 22:30 IST, part 2 tomorrow same time. Baseline: 87 YouTube subscribers
+  (82 yesterday), 14 Instagram followers.
+- **Gameplay vs trailer:** no gameplay Short is public yet (the first goes out 6 Dec 07:30 IST).
+- **Gameplay library:** 7 new free-to-use sources. Fox #20 has the creator's own download link: fetched, 16 shots
+  described (diving with sharks, boats, a dive shop). 39 gameplay shots now. Ftug's shots are all one shopping trip;
+  the other sources need the owner's Mac script.
+- **Cost:** last 24 h $0.18 (3 narrated Shorts, voice only; memes $0). Waste $0.
+- **Long video:** "Old GTA secrets" v2 confirmed scheduled for Sat 6 Dec 21:00 IST (https://youtu.be/VcBEC-8DgnM).
+- **Tomorrow (6 Dec), IST - 3 narrated (P1 headline) + 2 memes, all checked on real dry renders:**
+  - 17:30 Fans Named the WRONG Actress as GTA 6's Lucia (myth test, run 2)
+  - 19:30 MEME Your Man Is Just Playing GTA 6. Meanwhile, Lucia (couples joke; last shot is gameplay)
+  - 22:30 The REAL Reason GTA 6 Is Built Around Jason and Lucia (E9 part 2: Rob Nelson's "a-ha moment" + Game
+    Informer's "human connection is better than division")
+  - 01:30 Rockstar Named the MOVIES Behind GTA 6's Jason and Lucia (Bonnie and Clyde ... Bad Boys, Miami; doubled
+    format)
+  - 07:30 (7 Dec) MEME Vacation Mode in GTA 6 Until Your Bank Account Shows Up (shark next to a diver; gameplay)
+  - Fixed after the renders: 3 dark opening shots swapped, a club shot with bikinis removed (F59), a meme line box
+    moved off Lucia's face, a line that broke on one word shortened, a faceless cover replaced. Reserve: "just one more
+    mission" gameplay meme.
