@@ -1,5 +1,5 @@
 {
-  "videos_considered": 38,
+  "videos_considered": 39,
   "enough_data": true,
   "pillars": {
     "by_country": {
@@ -45,10 +45,10 @@
       "subs_per_1k_views": 0.0
     },
     "gta6": {
-      "n": 24,
-      "median_views_vs_channel": 0.97,
-      "avg_view_pct": 70.4,
-      "subs_per_1k_views": 0.6
+      "n": 25,
+      "median_views_vs_channel": 0.96,
+      "avg_view_pct": 69.9,
+      "subs_per_1k_views": 0.58
     }
   }
 }
