@@ -43,8 +43,10 @@ echo "$LIST" | while read -r id secs h mode; do
   [ -z "$id" ] && continue
   if ls "$id".mp4 >/dev/null 2>&1; then echo "have $id"; continue; fi
   echo "Downloading $id ..."
-  if [ "$mode" = a ]; then F="bv*[height<=$h][ext=mp4]+ba[ext=m4a]/b[height<=$h]"; else F="bv*[height<=$h][ext=mp4]/bv*[height<=$h]/bv*"; fi
-  "$VENV/bin/yt-dlp" --no-warnings --ffmpeg-location "$FF" -f "$F" --download-sections "*0-$secs" --force-keyframes-at-cuts \
+  # 6 Dec 2026: H.264 (avc1) first and NO --force-keyframes-at-cuts, so the clip is copied, not re-encoded on the Mac
+  # (re-encoding AV1 ran at 0.5x real time: ~15 min per source). The cut starts at 0, so no keyframe is needed.
+  if [ "$mode" = a ]; then F="bv*[vcodec^=avc1][height<=$h]+ba[ext=m4a]/bv*[height<=$h]+ba/b[height<=$h]"; else F="bv*[vcodec^=avc1][height<=$h]/bv*[height<=$h]/bv*"; fi
+  "$VENV/bin/yt-dlp" --no-warnings --ffmpeg-location "$FF" -f "$F" --download-sections "*0-$secs" \
     --merge-output-format mp4 --remux-video mp4 -o "%(id)s.%(ext)s" "https://www.youtube.com/watch?v=$id" </dev/null || echo "  failed: $id"
 done
 echo
