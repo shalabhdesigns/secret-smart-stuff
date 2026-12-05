@@ -4,6 +4,7 @@
 # First 8 minutes of each, video only; story playthroughs 20 minutes at 720p WITH the game's voices, into ~/Movies/gta-free. Claude picks the files up from there.
 # Run:  curl -fsSL https://raw.githubusercontent.com/shalabhdesigns/secret-smart-stuff/main/scripts/mac_fetch_free.sh | GTA_FREE_DIR="/Volumes/Phone SSD/gta-free" bash
 set -euo pipefail
+trap "echo; echo Stopped.; exit 130" INT   # Control+C stops the whole run, not just one video
 # Videos go to GTA_FREE_DIR (6 Dec 2026: the owner's external "Phone SSD"; default ~/Movies/gta-free).
 DIR="${GTA_FREE_DIR:-$HOME/Movies/gta-free}"
 case "$DIR" in /Volumes/*)
