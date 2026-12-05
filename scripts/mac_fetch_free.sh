@@ -11,14 +11,18 @@ case "$DIR" in /Volumes/*)
   if [ ! -d "$VOL" ]; then echo "Drive not found: $VOL"; echo "Connected drives:"; ls /Volumes; exit 1; fi ;;
 esac
 mkdir -p "$DIR"
+exec > >(tee "$DIR/run.log") 2>&1      # a log Claude can read on the drive
+echo "run $(date)"
 # The downloader itself stays on the Mac (~100 MB): external drives (exFAT) cannot hold a Python environment.
 VENV="$HOME/.gta-free-venv"
-if [ ! -x "$VENV/bin/yt-dlp" ]; then
+if [ ! -x "$VENV/bin/python" ]; then
   echo "Setting up the downloader (once, about 1 minute)..."
   python3 -m venv "$VENV"
-  "$VENV/bin/pip" install -q -U pip yt-dlp imageio-ffmpeg
 fi
-"$VENV/bin/pip" install -q -U yt-dlp >/dev/null 2>&1 || true
+# 6 Dec 2026: YouTube now needs a JavaScript runtime to download (yt-dlp "EJS"); deno comes as a Python package.
+"$VENV/bin/pip" install -q -U pip "yt-dlp[default]" imageio-ffmpeg deno
+export PATH="$VENV/bin:$PATH"
+echo "yt-dlp $("$VENV/bin/yt-dlp" --version), deno $(deno --version 2>/dev/null | head -1)"
 cd "$DIR"
 FF=$("$VENV/bin/python" -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())")
 # one line per source: id, seconds, max height, a = keep the game's voices (story playthroughs)
