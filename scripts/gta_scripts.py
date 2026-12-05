@@ -4331,7 +4331,7 @@ S["gta6-meme-date-lucia"] = dict(
     meme_text="your man says he's \"just playing GTA 6\" but this is his 4th date with Lucia this week",
     beats=[("drinks at the bar", "CLIP:trailer_2_00795", None, None),
            ("jet ski on waves", "CLIP:trailer_2_01400", None, None),
-           ("close up of Lucia", "CLIP:extended_look_10196", None, None)],
+           ("close up of Lucia", "CLIP:free_95zY2c2IKxg_04469", None, None)],   # 5 Dec: gameplay (unimpressed look); 10196 opens wrong-actress the same day
     facts=[],
     description="He's \"just playing GTA 6.\" Send this to him.",
     hashtags=["#GTA6", "#LuciaCaminos", "#GTA6Memes"],
@@ -4380,8 +4380,8 @@ S["gta6-why-couple"] = dict(
     open="motion",
     experiment="E9-part2",
     beats=[
-        ("Yesterday: Jason and Lucia can stay just friends. So why is GTA 6 built around a couple?",
-         "CLIP:extended_look_07899", None, "curious"),
+        ("Yesterday: Jason and Lucia can stay just friends.", "CLIP:extended_look_10132", None, "curious"),
+        ("So why is GTA 6 built around a couple?", "OFFICIAL:vi_Jason_and_Lucia_07", None, None),   # 5 Dec storyboard: 07899 was dark here
         ("Rockstar North's Rob Nelson told Slate they first thought about three heroes again, like GTA 5.",
          "OFFICIAL:v_c670974867", "THREE HEROES AGAIN?", None),
         ("Then maybe just one. Then, in his words: what if we had a couple? And that was the a-ha moment.",
@@ -4397,7 +4397,7 @@ S["gta6-why-couple"] = dict(
          "OFFICIAL:vi_Jason_and_Lucia_03", "NATURAL CHEMISTRY", None),
         ("And the one line? They wanted something positive at its core: human connection is better than division.",
          "OFFICIAL:vi_Jason_and_Lucia_14", "HUMAN CONNECTION", "serious"),
-        ("Ride or die, or just friends? How are you playing them?", "OFFICIAL:vi_Jason_and_Lucia_06", None, None),
+        ("Ride or die, or just friends? How are you playing them?", "OFFICIAL:vi_Jason_and_Lucia_13", None, None),   # 06 rendered dark
     ],
     facts=[
         {"claim": "GamesRadar (Jordan Gerblick, 3 Dec 2026) on Rob Nelson, Rockstar North co-studio head, to Slate: 'We "
@@ -4433,22 +4433,22 @@ S["gta6-movie-couples"] = dict(
     open="motion",
     experiment="R10-real-crime",
     beats=[
-        ("Rockstar just named the movies behind Jason and Lucia, and one of them is set in Miami.",
-         "CLIP:extended_look_03021", None, "excited"),
+        ("Rockstar just named the movies behind Jason and Lucia.", "CLIP:free_95zY2c2IKxg_00951", None, "excited"),   # 03021 was dim; gameplay close-up
+        ("And one of them is set in Miami.", "OFFICIAL:vi_Vice_City_03", None, None),
         ("Narrative boss Rupert Humphries told Game Informer they started with all the couple on the run movies.",
-         "OFFICIAL:vi_Vice_City_03", "R. HUMPHRIES, ROCKSTAR", None),
+         "OFFICIAL:vi_Vice_City_10", "R. HUMPHRIES, ROCKSTAR", None),
         ("First, Bonnie and Clyde, the outlaw couple.", "FACT", "BONNIE AND CLYDE|OUTLAW COUPLE", "amused"),
         ("Like Jason and Lucia's store robbery.", "CLIP:trailer_1_00686", None, None),
         ("Then The Getaway and True Romance, more lovers on the run.", "OFFICIAL:vi_Jason_and_Lucia_09",
          "GETAWAY + TRUE ROMANCE", None),
         ("Then he added buddy movies: Riggs and Murtaugh, and Butch and Sundance.", "FACT",
          "RIGGS + MURTAUGH|BUTCH + SUNDANCE", None),
-        ("And Mike Lowrey and Marcus Burnett. That's Bad Boys: two Miami detectives.", "OFFICIAL:vi_Vice_City_06",
-         "BAD BOYS: MIAMI", "surprised"),
+        ("And Mike Lowrey and Marcus Burnett. That's Bad Boys: two Miami detectives.", "CLIP:extended_look_09432",
+         "BAD BOYS: MIAMI", "surprised"),   # vi_Vice_City_06 = club + bikinis (F59)
         ("And GTA 6 is set in Vice City, Rockstar's Miami-inspired city.", "OFFICIAL:vi_Vice_City_01", None, None),
         ("So Jason and Lucia are part lovers on the run, and part buddy movie.", "OFFICIAL:vi_Jason_and_Lucia_07", None,
          None),
-        ("Which are they closer to: Bonnie and Clyde, or Bad Boys? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_13",
+        ("Which are they closer to: Bonnie and Clyde, or Bad Boys? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_01",
          None, None),
     ],
     facts=[
@@ -4477,13 +4477,13 @@ S["gta6-meme-one-more"] = dict(
     thumb_text="ONE MORE MISSION",
     hook_card="ONE MORE MISSION",
     cover_lines=["\"JUST ONE MORE", "MISSION\"", "IT'S 3 AM AGAIN"],
-    cover_frame={"shot": "free_95zY2c2IKxg_00180", "f": 0.5, "x": 0.5},   # Lucia parks her bike at night (preview in dry render)
+    cover_frame={"shot": "free_95zY2c2IKxg_02831", "f": 0.5, "x": 0.63},   # Lucia close-up (5 Dec: the bike shot had no face)
     open="motion",
     experiment="M1-meme-gameplay",
     format="meme",
     seconds=8,
     text_y=250,
-    meme_text="me at 3am after saying \"ok just one more mission\" in GTA 6",
+    meme_text="me at 3am after saying\n\"ok just one more mission\"",
     beats=[("riding the highway", "CLIP:free_95zY2c2IKxg_00060", None, None),
            ("pulling into gas", "CLIP:free_95zY2c2IKxg_00120", None, None),
            ("parking the bike", "CLIP:free_95zY2c2IKxg_00180", None, None)],

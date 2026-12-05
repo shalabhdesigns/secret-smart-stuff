@@ -24468,7 +24468,7 @@
       "images": {
        "img1": "CLIP:trailer_2_00795",
        "img2": "CLIP:trailer_2_01400",
-       "img3": "CLIP:extended_look_10196"
+       "img3": "CLIP:free_95zY2c2IKxg_04469"
       },
       "scenes": [
        {
@@ -24603,25 +24603,26 @@
       "thumb_text": "THE REAL REASON",
       "hook_card": "WHY A COUPLE?",
       "hooks": [
-       "Yesterday: Jason and Lucia can stay just friends. So why is GTA 6 built around a couple?"
+       "Yesterday: Jason and Lucia can stay just friends."
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_07899",
-       "img2": "OFFICIAL:v_c670974867",
-       "img3": "OFFICIAL:vi_Jason_and_Lucia_01",
-       "img4": "OFFICIAL:vi_Vice_City_17",
-       "img5": "OFFICIAL:vi_Lucia_Caminos_07",
-       "img6": "OFFICIAL:vi_Vice_City_08",
-       "img7": "CLIP:launch_trailer_00670",
-       "img8": "OFFICIAL:vi_Jason_and_Lucia_03",
-       "img9": "OFFICIAL:vi_Jason_and_Lucia_14",
-       "img10": "OFFICIAL:vi_Jason_and_Lucia_06"
+       "img1": "CLIP:extended_look_10132",
+       "img2": "OFFICIAL:vi_Jason_and_Lucia_07",
+       "img3": "OFFICIAL:v_c670974867",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_01",
+       "img5": "OFFICIAL:vi_Vice_City_17",
+       "img6": "OFFICIAL:vi_Lucia_Caminos_07",
+       "img7": "OFFICIAL:vi_Vice_City_08",
+       "img8": "CLIP:launch_trailer_00670",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_14",
+       "img11": "OFFICIAL:vi_Jason_and_Lucia_13"
       },
       "scenes": [
        {
         "id": "b1",
-        "narration": "Yesterday: Jason and Lucia can stay just friends. So why is GTA 6 built around a couple?",
+        "narration": "Yesterday: Jason and Lucia can stay just friends.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -24636,11 +24637,26 @@
        },
        {
         "id": "b2",
-        "narration": "Rockstar North's Rob Nelson told Slate they first thought about three heroes again, like GTA 5.",
+        "narration": "So why is GTA 6 built around a couple?",
         "image": "img2",
         "delivery": null,
         "focus": null,
         "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Rockstar North's Rob Nelson told Slate they first thought about three heroes again, like GTA 5.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
         "transition": "cut",
         "callout": "THREE HEROES AGAIN?",
         "pop": null,
@@ -24650,12 +24666,12 @@
         "markers": null
        },
        {
-        "id": "b3",
+        "id": "b4",
         "narration": "Then maybe just one. Then, in his words: what if we had a couple? And that was the a-ha moment.",
-        "image": "img3",
+        "image": "img4",
         "delivery": "excited",
         "focus": null,
-        "motion": "drift",
+        "motion": "push",
         "transition": "cut",
         "callout": "THE A-HA MOMENT",
         "pop": null,
@@ -24665,9 +24681,9 @@
         "markers": null
        },
        {
-        "id": "b4",
+        "id": "b5",
         "narration": "But why? Narrative boss Rupert Humphries gave Game Informer the answer.",
-        "image": "img4",
+        "image": "img5",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -24680,12 +24696,12 @@
         "markers": null
        },
        {
-        "id": "b5",
+        "id": "b6",
         "narration": "The crime around them is wild, so their relationship needed to feel real.",
-        "image": "img5",
+        "image": "img6",
         "delivery": null,
         "focus": null,
-        "motion": "push",
+        "motion": "drift",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -24695,12 +24711,12 @@
         "markers": null
        },
        {
-        "id": "b6",
+        "id": "b7",
         "narration": "We wanted them to be people we could like, care about, and root for.",
-        "image": "img6",
+        "image": "img7",
         "delivery": "warm",
         "focus": null,
-        "motion": "drift",
+        "motion": "push",
         "transition": "cut",
         "callout": "QUOTE: R. HUMPHRIES",
         "pop": null,
@@ -24710,9 +24726,9 @@
         "markers": null
        },
        {
-        "id": "b7",
+        "id": "b8",
         "narration": "And they needed to like each other.",
-        "image": "img7",
+        "image": "img8",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -24725,12 +24741,12 @@
         "markers": null
        },
        {
-        "id": "b8",
+        "id": "b9",
         "narration": "He said the actors who play them were so good, they had a natural chemistry.",
-        "image": "img8",
+        "image": "img9",
         "delivery": null,
         "focus": null,
-        "motion": "push",
+        "motion": "drift",
         "transition": "cut",
         "callout": "NATURAL CHEMISTRY",
         "pop": null,
@@ -24740,12 +24756,12 @@
         "markers": null
        },
        {
-        "id": "b9",
+        "id": "b10",
         "narration": "And the one line? They wanted something positive at its core: human connection is better than division.",
-        "image": "img9",
+        "image": "img10",
         "delivery": "serious",
         "focus": null,
-        "motion": "drift",
+        "motion": "push",
         "transition": "cut",
         "callout": "HUMAN CONNECTION",
         "pop": null,
@@ -24755,9 +24771,9 @@
         "markers": null
        },
        {
-        "id": "b10",
+        "id": "b11",
         "narration": "Ride or die, or just friends? How are you playing them?",
-        "image": "img10",
+        "image": "img11",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -24869,23 +24885,24 @@
       "thumb_text": "THE MOVIES",
       "hook_card": "THE MOVIES",
       "hooks": [
-       "Rockstar just named the movies behind Jason and Lucia, and one of them is set in Miami."
+       "Rockstar just named the movies behind Jason and Lucia."
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_03021",
+       "img1": "CLIP:free_95zY2c2IKxg_00951",
        "img2": "OFFICIAL:vi_Vice_City_03",
-       "img3": "CLIP:trailer_1_00686",
-       "img4": "OFFICIAL:vi_Jason_and_Lucia_09",
-       "img5": "OFFICIAL:vi_Vice_City_06",
-       "img6": "OFFICIAL:vi_Vice_City_01",
-       "img7": "OFFICIAL:vi_Jason_and_Lucia_07",
-       "img8": "OFFICIAL:vi_Jason_and_Lucia_13"
+       "img3": "OFFICIAL:vi_Vice_City_10",
+       "img4": "CLIP:trailer_1_00686",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img6": "CLIP:extended_look_09432",
+       "img7": "OFFICIAL:vi_Vice_City_01",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_07",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_01"
       },
       "scenes": [
        {
         "id": "b1",
-        "narration": "Rockstar just named the movies behind Jason and Lucia, and one of them is set in Miami.",
+        "narration": "Rockstar just named the movies behind Jason and Lucia.",
         "image": "img1",
         "delivery": "excited",
         "focus": null,
@@ -24900,11 +24917,26 @@
        },
        {
         "id": "b2",
-        "narration": "Narrative boss Rupert Humphries told Game Informer they started with all the couple on the run movies.",
+        "narration": "And one of them is set in Miami.",
         "image": "img2",
         "delivery": null,
         "focus": null,
         "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Narrative boss Rupert Humphries told Game Informer they started with all the couple on the run movies.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
         "transition": "cut",
         "callout": "R. HUMPHRIES, ROCKSTAR",
         "pop": null,
@@ -24914,12 +24946,12 @@
         "markers": null
        },
        {
-        "id": "b3",
+        "id": "b4",
         "narration": "First, Bonnie and Clyde, the outlaw couple.",
-        "image": "img2",
+        "image": "img3",
         "delivery": "amused",
         "focus": null,
-        "motion": "drift",
+        "motion": "push",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -24930,9 +24962,9 @@
         "fact": "BONNIE AND CLYDE|OUTLAW COUPLE"
        },
        {
-        "id": "b4",
+        "id": "b5",
         "narration": "Like Jason and Lucia's store robbery.",
-        "image": "img3",
+        "image": "img4",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -24945,12 +24977,12 @@
         "markers": null
        },
        {
-        "id": "b5",
+        "id": "b6",
         "narration": "Then The Getaway and True Romance, more lovers on the run.",
-        "image": "img4",
+        "image": "img5",
         "delivery": null,
         "focus": null,
-        "motion": "push",
+        "motion": "drift",
         "transition": "cut",
         "callout": "GETAWAY + TRUE ROMANCE",
         "pop": null,
@@ -24960,12 +24992,12 @@
         "markers": null
        },
        {
-        "id": "b6",
+        "id": "b7",
         "narration": "Then he added buddy movies: Riggs and Murtaugh, and Butch and Sundance.",
-        "image": "img4",
+        "image": "img5",
         "delivery": null,
         "focus": null,
-        "motion": "drift",
+        "motion": "push",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -24976,9 +25008,9 @@
         "fact": "RIGGS + MURTAUGH|BUTCH + SUNDANCE"
        },
        {
-        "id": "b7",
+        "id": "b8",
         "narration": "And Mike Lowrey and Marcus Burnett. That's Bad Boys: two Miami detectives.",
-        "image": "img5",
+        "image": "img6",
         "delivery": "surprised",
         "focus": null,
         "motion": "push",
@@ -24991,23 +25023,8 @@
         "markers": null
        },
        {
-        "id": "b8",
-        "narration": "And GTA 6 is set in Vice City, Rockstar's Miami-inspired city.",
-        "image": "img6",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
         "id": "b9",
-        "narration": "So Jason and Lucia are part lovers on the run, and part buddy movie.",
+        "narration": "And GTA 6 is set in Vice City, Rockstar's Miami-inspired city.",
         "image": "img7",
         "delivery": null,
         "focus": null,
@@ -25022,8 +25039,23 @@
        },
        {
         "id": "b10",
-        "narration": "Which are they closer to: Bonnie and Clyde, or Bad Boys? Pick a side.",
+        "narration": "So Jason and Lucia are part lovers on the run, and part buddy movie.",
         "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Which are they closer to: Bonnie and Clyde, or Bad Boys? Pick a side.",
+        "image": "img9",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -25209,7 +25241,7 @@
       "experiment": "M1-meme-gameplay",
       "open": "motion",
       "format": "meme",
-      "meme_text": "me at 3am after saying \"ok just one more mission\" in GTA 6",
+      "meme_text": "me at 3am after saying\n\"ok just one more mission\"",
       "seconds": 8,
       "text_y": 250,
       "cover": {
@@ -25221,9 +25253,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "free_95zY2c2IKxg_00180",
+        "shot": "free_95zY2c2IKxg_02831",
         "f": 0.5,
-        "x": 0.5
+        "x": 0.63
        }
       }
      },

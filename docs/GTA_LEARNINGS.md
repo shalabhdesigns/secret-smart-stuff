@@ -338,6 +338,34 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   creator (shorts/free_clips.credit_line); never game audio; never a long stretch re-uploaded. First use: meme
   five-minutes (Lucia trying on sunglasses), 6 Dec 02:00 UTC. Shots can set "x" (0-1) to centre the 9:16 crop.
 
+- F58 Formats vs the viral benchmark (5 Dec, 88 of 93 with 24 h numbers; IG reach / YouTube / sends per 1,000 /
+  likes per 1,000). Viral GTA 6 Shorts: likes 100-170 per 1,000, shares 10-30 per 1,000. Our best narrated ever:
+  billboard-no1 36 likes, 4.2 sends (3-7x below). 4 Dec batch: couple drama (lucia-using) 1,243 / 1,228 / 0.8 / 11.3;
+  Rockstar vs fans (downgrade) 1,177 / 1,000 / 0.0; older-GTA jaw-drop (jimmy-door) 130 at 14 h (Instagram held it back)
+  / 1,230 / 0.0; playing it wrong (settings-stop, 5 h) 1,251 / 977 / 1.6, 42.5 % skip (the worst skip of the week, but
+  26 saves per 1,000). Hinglish final (cal-dost): 110 reach, 9.9 s watch, 46 % skip, 76 YouTube.
+  KILLED for a week (R10 rule + ruthless reset): Rockstar vs fans (2 runs, 0 sends both), playing it wrong (0 and 1.6
+  sends, 35-42 % skip), older-GTA jaw-drop (0.8 and 0.0 sends, one held back by Instagram), hot take on music (146
+  reach). DOUBLED: real people / real crime behind Jason and Lucia (bonnie-clyde 1,700 reach, the best of bold mode) ->
+  6 Dec movie-couples; myth test keeps a 2nd run (lucia-first 1,439 YouTube, the best bold-mode YouTube) ->
+  wrong-actress. Narrated slots now hold only: people behind Jason/Lucia, real crime behind them, couple series (E9),
+  myth test. Memes and P1 have no numbers yet (first meme 5 Dec 14:00 UTC, first P1 Short 5 Dec 12:00 UTC).
+- F59 Instagram held back 3 Reels in 4 days while YouTube treated them normally: music-best 146 reach (YouTube 1,075),
+  cal-dost 110 (76), jimmy-door 130 at 14 h (1,230). Earlier: lucia-files-1 (3). Cause unknown (no shared topic or
+  word; 2 of 3 used club/party shots, jimmy-door is set at a club door). Change: no club or party crowd shots in Shorts
+  until a 4th case shows the cause; the 6 Dec scripts have none.
+- F60 What players and viral Shorts do now (web, 5 Dec): top GTA 6 Shorts this week are "dumb NPCs" gameplay clips and
+  relatable text memes ("When GTA 6 is more important than your job", "everyone is playing GTA 6 except me"): one line
+  over 5-15 s of gameplay. No reliable view or share counts were found for them. News: Rob Nelson told Slate GTA 6
+  nearly had three heroes again, then one, then "What if we had a couple? And that was the a-ha moment" (GamesRadar,
+  3 Dec); older 2022-leak versions of Jason and Lucia appear as car thieves (BroBible, 30 Nov; NOT used: no footage);
+  fans think the two actors are dating (NOT used: private lives). Change: 6 Dec E9 part 2 uses Nelson + Game
+  Informer; the 2nd 6 Dec meme is a gamer-life line ("me at 3am after 'just one more mission'") on gameplay.
+- F61 Free gameplay library (5 Dec): discover found 140 GTA 6 candidates; 7 new sources added with the uploader's own
+  free-to-use words; Fox #20 (Ri94O2FlMGw) has the creator's own direct download link, so GitHub can fetch it (the
+  first source since Ftug). The rest need the owner's Mac (scripts/mac_fetch_free.sh). Ftug's shots so far are all one
+  shopping trip: the library needs chases, driving, NPC moments and Jason.
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day
