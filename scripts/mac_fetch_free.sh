@@ -19,10 +19,19 @@ if [ ! -x "$VENV/bin/python" ]; then
   echo "Setting up the downloader (once, about 1 minute)..."
   python3 -m venv "$VENV"
 fi
-# 6 Dec 2026: YouTube now needs a JavaScript runtime to download (yt-dlp "EJS"); deno comes as a Python package.
-"$VENV/bin/pip" install -q -U pip "yt-dlp[default]" imageio-ffmpeg deno
+"$VENV/bin/pip" install -q -U pip imageio-ffmpeg
+# 6 Dec 2026: macOS's own Python is 3.9, which only gets an OLD yt-dlp that YouTube rejects ("The page needs to be
+# reloaded"). So: yt-dlp's standalone Mac app (carries its own Python) + deno (YouTube's JavaScript check).
+mkdir -p "$VENV/bin"
+curl -fsSL -o "$VENV/bin/yt-dlp" https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos
+chmod +x "$VENV/bin/yt-dlp"
+if [ ! -x "$VENV/bin/deno" ]; then
+  ARCH=$(uname -m); [ "$ARCH" = arm64 ] && DA=aarch64 || DA=x86_64
+  curl -fsSL -o "$VENV/deno.zip" "https://github.com/denoland/deno/releases/latest/download/deno-$DA-apple-darwin.zip"
+  unzip -oq "$VENV/deno.zip" -d "$VENV/bin" && rm -f "$VENV/deno.zip"
+fi
 export PATH="$VENV/bin:$PATH"
-echo "yt-dlp $("$VENV/bin/yt-dlp" --version), deno $(deno --version 2>/dev/null | head -1)"
+echo "yt-dlp $("$VENV/bin/yt-dlp" --version), $(deno --version 2>/dev/null | head -1)"
 cd "$DIR"
 FF=$("$VENV/bin/python" -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())")
 # one line per source: id, seconds, max height, a = keep the game's voices (story playthroughs)
