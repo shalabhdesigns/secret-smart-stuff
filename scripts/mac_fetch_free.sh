@@ -45,8 +45,11 @@ echo "$LIST" | while read -r id secs h mode; do
   echo "Downloading $id ..."
   # 6 Dec 2026: H.264 (avc1) first and NO --force-keyframes-at-cuts, so the clip is copied, not re-encoded on the Mac
   # (re-encoding AV1 ran at 0.5x real time: ~15 min per source). The cut starts at 0, so no keyframe is needed.
-  if [ "$mode" = a ]; then F="bv*[vcodec^=avc1][height<=$h]+ba[ext=m4a]/bv*[height<=$h]+ba/b[height<=$h]"; else F="bv*[vcodec^=avc1][height<=$h]/bv*[height<=$h]/bv*"; fi
-  "$VENV/bin/yt-dlp" --no-warnings --ffmpeg-location "$FF" -f "$F" --download-sections "*0-$secs" \
+  # -S: prefer H.264 (copied, never re-encoded on the Mac) and at most 1080 on the short side (vertical 1080x1920 or
+  # landscape 1920x1080; 1440p made 577 MB files). The story playthroughs keep the game's voices.
+  if [ "$mode" = a ]; then F="bv*+ba/b"; else F="bv*"; fi
+  SORT="vcodec:h264,res:$( [ "$h" -lt 1080 ] && echo "$h" || echo 1080 ),acodec:m4a"
+  "$VENV/bin/yt-dlp" --no-warnings --ffmpeg-location "$FF" -f "$F" -S "$SORT" --download-sections "*0-$secs" \
     --merge-output-format mp4 --remux-video mp4 -o "%(id)s.%(ext)s" "https://www.youtube.com/watch?v=$id" </dev/null || echo "  failed: $id"
 done
 echo
