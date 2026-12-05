@@ -24531,6 +24531,7 @@
       "format": "meme",
       "meme_text": "your man says he's \"just playing GTA 6\" but this is his 4th date with Lucia this week",
       "seconds": 8,
+      "text_y": 1150,
       "cover": {
        "image": "img1",
        "lines": [
@@ -24889,7 +24890,7 @@
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:free_95zY2c2IKxg_00951",
+       "img1": "CLIP:extended_look_10196",
        "img2": "OFFICIAL:vi_Vice_City_03",
        "img3": "OFFICIAL:vi_Vice_City_10",
        "img4": "CLIP:trailer_1_00686",

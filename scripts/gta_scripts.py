@@ -4328,6 +4328,7 @@ S["gta6-meme-date-lucia"] = dict(
     experiment="M1-meme",
     format="meme",
     seconds=8,
+    text_y=1150,   # 5 Dec dry render: at the top the box hid Lucia's face at the bar
     meme_text="your man says he's \"just playing GTA 6\" but this is his 4th date with Lucia this week",
     beats=[("drinks at the bar", "CLIP:trailer_2_00795", None, None),
            ("jet ski on waves", "CLIP:trailer_2_01400", None, None),
@@ -4433,7 +4434,7 @@ S["gta6-movie-couples"] = dict(
     open="motion",
     experiment="R10-real-crime",
     beats=[
-        ("Rockstar just named the movies behind Jason and Lucia.", "CLIP:free_95zY2c2IKxg_00951", None, "excited"),   # 03021 was dim; gameplay close-up
+        ("Rockstar just named the movies behind Jason and Lucia.", "CLIP:extended_look_10196", None, "excited"),   # 5 Dec: 03021 was dim; gameplay 00951 put her face under the headline
         ("And one of them is set in Miami.", "OFFICIAL:vi_Vice_City_03", None, None),
         ("Narrative boss Rupert Humphries told Game Informer they started with all the couple on the run movies.",
          "OFFICIAL:vi_Vice_City_10", "R. HUMPHRIES, ROCKSTAR", None),
