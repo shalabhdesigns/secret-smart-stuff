@@ -1,0 +1,40 @@
+# Free voice engines vs ElevenLabs Mark (5 Dec 2026). scripts/voice_test.py. Results: draft release "voicetest".
+name: voicetest
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  engine:
+    strategy: { fail-fast: false, matrix: { engine: [kokoro, chatterbox] } }
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
+      - if: matrix.engine == 'kokoro'
+        run: pip install -q "kokoro>=0.9.4" soundfile
+      - if: matrix.engine == 'chatterbox'
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts
+      - run: python scripts/voice_test.py out ${{ matrix.engine }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "voice-${{ matrix.engine }}", path: out }
+  publish:
+    needs: engine
+    if: always()
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with: { path: got, merge-multiple: true }
+      - run: |
+          sudo apt-get install -y -q ffmpeg >/dev/null
+          # Mark (ElevenLabs) on the same script, from today's real video (music underneath)
+          gh release download review-gta6-manni-decade-v1 -p final.mp4 -D mark || true
+          [ -f mark/final.mp4 ] && ffmpeg -y -loglevel error -i mark/final.mp4 -vn -ac 1 -b:a 128k got/elevenlabs_mark_from_video.mp3
+          ls -la got
+          gh release delete voicetest --yes 2>/dev/null || true
+          gh release create voicetest --draft --title "voice test (private draft)" --notes "free engines vs Mark" got/*
