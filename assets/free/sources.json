@@ -84,7 +84,10 @@
    "channel": "Fox - No Copyright Gameplay",
    "channel_url": "https://www.youtube.com/watch?v=qQ4Q_90iyVI",
    "terms": "Description: 'This gameplay footage is under Creative Commons - you're free to repost or use' it.",
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "max_seconds": 1200,
+   "max_height": 720,
+   "audio": true
   },
   "ehUAju_x8CQ": {
    "url": "https://www.youtube.com/watch?v=ehUAju_x8CQ",
@@ -109,7 +112,10 @@
    "channel": "GTA 6 No Copyright Gameplay",
    "channel_url": "https://www.youtube.com/watch?v=c7OofyYL3Mo",
    "terms": "Channel 'GTA 6 No Copyright Gameplay': titles say 'No Copyright Gameplay' / 'Free to Use'.",
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "max_seconds": 1200,
+   "max_height": 720,
+   "audio": true
   },
   "OeD5o14j6sw": {
    "url": "https://www.youtube.com/watch?v=OeD5o14j6sw",
@@ -149,7 +155,10 @@
    "channel": "PressStartPlay",
    "channel_url": "https://www.youtube.com/watch?v=cmbyetOax5k",
    "terms": "Playlist: 'Grand Theft Auto 6 No Copyright Gameplay | Full Game Walkthrough (No Commentary) | Free to Use'.",
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "max_seconds": 1200,
+   "max_height": 720,
+   "audio": true
   },
   "Urq36FCEvqA": {
    "url": "https://www.youtube.com/watch?v=Urq36FCEvqA",
