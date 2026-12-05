@@ -4484,7 +4484,7 @@ S["gta6-meme-shark"] = dict(
     format="meme",
     seconds=8,
     text_y=250,
-    meme_text="me finally relaxing on vacation\nmy bank account:",
+    meme_text="me relaxing on vacation\nmy bank account:",
     beats=[("shark beside the diver", "CLIP:free_Ri94O2FlMGw_00180", None, None),
            ("shark passing behind him", "CLIP:free_Ri94O2FlMGw_00240", None, None)],
     facts=[],
