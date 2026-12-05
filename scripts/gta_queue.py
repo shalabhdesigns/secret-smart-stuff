@@ -319,6 +319,8 @@ V = {
   "VERIFIED 5 Dec 2026. Publishes 6 Dec 17:00 UTC (E9 part 2, pays off just-friends). Script in gta_scripts.py. GamesRadar (3 Dec) on Rob Nelson to Slate: three protagonists again -> one -> 'What if we had a couple? And that was the a-ha moment.' Game Informer: Humphries 'people we could like, care about, and root for', 'natural chemistry', 'human connection is better than division'. CTA: ride or die or just friends?"),
   "gta6-movie-couples": ("Rockstar Named the MOVIES Behind GTA 6's Jason and Lucia",
   "VERIFIED 5 Dec 2026. Publishes 6 Dec 20:00 UTC (R10 real crime / real people behind Jason and Lucia). Script in gta_scripts.py. Game Informer: Humphries - couple on the run movies (Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise, Out of Sight) + buddy movies (Riggs and Murtaugh, Butch and Sundance, Mike Lowry and Marcus Burnett); Rotten Tomatoes: Bad Boys = Miami-Dade detectives; WJLA: Vice City Miami-inspired. CTA: Bonnie and Clyde or Bad Boys?"),
+  "gta6-meme-shark": ("Vacation Mode in GTA 6 Until Your Bank Account Shows Up",
+  "M1 meme on REAL GAMEPLAY (5 Dec 2026): 8 s, a diver relaxing underwater with a shark right beside him (Fox's free-to-use footage, credited), line: me on vacation / my bank account. A joke, no fact claim."),
   "gta6-meme-one-more": ("Nobody Stops at Just One More Mission in GTA 6",
   "M1 meme on REAL GAMEPLAY (5 Dec 2026): 8 s, a night ride + gas station + parking the bike (Ftug's free-to-use footage, credited), line: me at 3am after 'just one more mission'. A joke, no fact claim."),
   "gta6-trailer-songs": ("GTA 6's trailers brought two old songs back to life",
@@ -540,7 +542,7 @@ PLAN = [
  ("2026-12-06", "2026-12-06T14:00:00Z", "gta6-meme-date-lucia"),   # from RESERVE: M1 meme #3
  ("2026-12-06", "2026-12-06T17:00:00Z", "gta6-why-couple"),        # E9 part 2 (same slot as part 1)
  ("2026-12-06", "2026-12-06T20:00:00Z", "gta6-movie-couples"),
- ("2026-12-06", "2026-12-07T02:00:00Z", "gta6-meme-one-more"),     # M1 meme #4, gameplay
+ ("2026-12-06", "2026-12-07T02:00:00Z", "gta6-meme-shark"),        # M1 meme #4, gameplay (Fox #20)
 ]
 
 
@@ -549,7 +551,7 @@ PLAN = [
 # this order and only once.
 # 1 Dec 2026: both reserves (gta6-trailer-songs, gta6-vice-city-1986) put 4-7 s lines on 1.5-2.6 s shots, which ran on
 # into other scenes; they fail the new picture-vs-words rules. The daily run writes new reserves that pass.
-RESERVE = []   # 5 Dec: both reserves (wrong-actress, meme-date-lucia) slotted into 6 Dec
+RESERVE = ["gta6-meme-one-more"]   # 5 Dec: wrong-actress + meme-date-lucia slotted into 6 Dec; one-more (gameplay meme) checked on a dry render
 
 
 def build():

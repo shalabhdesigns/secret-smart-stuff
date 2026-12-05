@@ -4470,6 +4470,27 @@ S["gta6-movie-couples"] = dict(
     hashtags=["#GTA6", "#JasonAndLucia", "#BonnieAndClyde"],
 )
 
+S["gta6-meme-shark"] = dict(
+    # 5 Dec run: M1 meme #4, "me vs" two-part joke (money), on REAL GAMEPLAY (Fox #20, credited): a diver relaxing
+    # underwater with a shark right beside him. The shark is the hook in the first second.
+    title="Vacation Mode in GTA 6 Until Your Bank Account Shows Up",
+    thumb_text="MY BANK ACCOUNT",
+    hook_card="MY BANK ACCOUNT",
+    cover_lines=["ME ON VACATION", "MY BANK ACCOUNT:", "RIGHT BEHIND ME"],
+    cover_frame={"shot": "free_Ri94O2FlMGw_00180", "f": 0.5, "x": 0.6},   # the diver with the shark beside him
+    open="motion",
+    experiment="M1-meme-gameplay",
+    format="meme",
+    seconds=8,
+    text_y=250,
+    meme_text="me finally relaxing on vacation\nmy bank account:",
+    beats=[("shark beside the diver", "CLIP:free_Ri94O2FlMGw_00180", None, None),
+           ("shark passing behind him", "CLIP:free_Ri94O2FlMGw_00240", None, None)],
+    facts=[],
+    description="Me on vacation. My bank account: right behind me. Send this to the friend who just booked a trip.",
+    hashtags=["#GTA6", "#GTAVI", "#GTA6Memes"],
+)
+
 S["gta6-meme-one-more"] = dict(
     # 5 Dec run: M1 meme #4, gamer-life joke (different from couples / shopping) on REAL GAMEPLAY (Ftug, credited):
     # a night ride on an empty highway, then a gas station at night = "3 am, one more mission".

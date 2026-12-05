@@ -20163,6 +20163,81 @@
    }
   }
  },
+ "gta6-meme-shark": {
+  "viable": true,
+  "title": "Vacation Mode in GTA 6 Until Your Bank Account Shows Up",
+  "thumb_text": "MY BANK ACCOUNT",
+  "hook_card": "MY BANK ACCOUNT",
+  "hooks": [
+   "shark beside the diver"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_Ri94O2FlMGw_00180",
+   "img2": "CLIP:free_Ri94O2FlMGw_00240"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "shark beside the diver",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "shark passing behind him",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [],
+  "description": "Me on vacation. My bank account: right behind me. Send this to the friend who just booked a trip.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#GTA6Memes"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "M1-meme-gameplay",
+  "open": "motion",
+  "format": "meme",
+  "meme_text": "me finally relaxing on vacation\nmy bank account:",
+  "seconds": 8,
+  "text_y": 250,
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "ME ON VACATION",
+    "MY BANK ACCOUNT:",
+    "RIGHT BEHIND ME"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_Ri94O2FlMGw_00180",
+    "f": 0.5,
+    "x": 0.6
+   }
+  }
+ },
  "gta6-meme-one-more": {
   "viable": true,
   "title": "Nobody Stops at Just One More Mission in GTA 6",

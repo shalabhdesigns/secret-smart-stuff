@@ -2027,6 +2027,134 @@
    "shows": "Gameplay (Ftug, free to use): Lucia in sunglasses poses with a hand on her head by the eyewear stand",
    "source": "free",
    "x": 0.35
+  },
+  "free_Ri94O2FlMGw_00000": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 0.0,
+   "end": 6.0,
+   "shows": "Gameplay (Fox, free to use): a diver in red shorts on a small white boat at sea, a wrecked boat burning with black smoke behind",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_00180": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 18.0,
+   "end": 24.0,
+   "shows": "Gameplay (Fox, free to use): underwater: a scuba diver (yellow tank, red shorts) with a shark swimming right beside him",
+   "source": "free",
+   "x": 0.6
+  },
+  "free_Ri94O2FlMGw_00240": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 24.0,
+   "end": 30.0,
+   "shows": "Gameplay (Fox, free to use): underwater: a scuba diver swims while a shark passes behind him",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_Ri94O2FlMGw_00337": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 33.7,
+   "end": 39.7,
+   "shows": "Gameplay (Fox, free to use): a diver surfaces among floating wreck debris next to a broken boat",
+   "source": "free",
+   "x": 0.55
+  },
+  "free_Ri94O2FlMGw_00540": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 54.0,
+   "end": 60.0,
+   "shows": "Gameplay (Fox, free to use): underwater: a diver swims on his back under floating debris, looking up at the surface",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_00660": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 66.0,
+   "end": 72.0,
+   "shows": "Gameplay (Fox, free to use): a diver swims past a boat on fire, black smoke, debris in the water",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_01213": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 121.3,
+   "end": 127.3,
+   "shows": "Gameplay (Fox, free to use): a man drives a small white boat away across turquoise water, seen from behind",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_01513": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 151.3,
+   "end": 157.3,
+   "shows": "Gameplay (Fox, free to use): a man cruises a small white boat across the sea, side view, sunny",
+   "source": "free",
+   "x": 0.55
+  },
+  "free_Ri94O2FlMGw_02413": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 241.3,
+   "end": 247.3,
+   "shows": "Gameplay (Fox, free to use): a small boat heads toward an island village with palm trees, sunny",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_02593": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 259.3,
+   "end": 265.3,
+   "shows": "Gameplay (Fox, free to use): a small boat pulls into a wooden dock at a sunny island marina",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_Ri94O2FlMGw_02653": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 265.3,
+   "end": 273.4,
+   "shows": "Gameplay (Fox, free to use): a man in a cap walks along a wooden dock carrying dive gear",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_Ri94O2FlMGw_03713": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 371.3,
+   "end": 378.7,
+   "shows": "Gameplay (Fox, free to use): cutscene: dive-shop owner in a yellow beanie and tank top talking, gesturing (subtitles on screen)",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_03848": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 384.8,
+   "end": 387.1,
+   "shows": "Gameplay (Fox, free to use): cutscene: a man in a teal tank top and yellow glasses smirks (subtitle: 'You guys are so screwed')",
+   "source": "free",
+   "x": 0.55
+  },
+  "free_Ri94O2FlMGw_03871": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 387.1,
+   "end": 388.9,
+   "shows": "Gameplay (Fox, free to use): cutscene: a shirtless long-haired man in a cap and sunglasses, deadpan (subtitle: 'I don't like threats, man')",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_Ri94O2FlMGw_03932": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 393.2,
+   "end": 399.2,
+   "shows": "Gameplay (Fox, free to use): cutscene: an older man in a floral shirt looks up dramatically inside a dive shop",
+   "source": "free",
+   "x": 0.3
+  },
+  "free_Ri94O2FlMGw_04067": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 406.7,
+   "end": 408.3,
+   "shows": "Gameplay (Fox, free to use): cutscene: the long-haired man in sunglasses, deadpan close-up (subtitle: 'I find everything')",
+   "source": "free",
+   "x": 0.45
   }
  }
 }
