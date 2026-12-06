@@ -227,6 +227,27 @@ def shots_catalogue() -> dict:
     return json.loads(f.read_text()).get("shots", {}) if f.exists() else {}
 
 
+_MEDIA_DONE = False
+
+
+def ensure_media(clip: str | None = None) -> None:
+    """6 Dec 2026: free-to-use gameplay cuts (owner's Mac downloads) live on the orphan branch `media` (free/*.mp4),
+    because this session cannot upload release assets. Pull them into CLIPS once per run when a free_ clip is missing."""
+    global _MEDIA_DONE
+    if _MEDIA_DONE or (clip and (CLIPS / f"{clip}.mp4").exists()):
+        return
+    _MEDIA_DONE = True
+    CLIPS.mkdir(parents=True, exist_ok=True)
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "media"], cwd=ROOT, check=True, timeout=600)
+        arc = subprocess.run(["git", "archive", "FETCH_HEAD", "free"], cwd=ROOT, check=True, capture_output=True,
+                             timeout=600).stdout
+        subprocess.run(["tar", "-x", "--strip-components=1", "-C", str(CLIPS)], input=arc, check=True)
+        print(f"media: {len(list(CLIPS.glob('free_*_r*.mp4')))} free gameplay cuts ready")
+    except Exception as e:  # noqa: BLE001
+        print(f"media: could not fetch the media branch ({e})")
+
+
 def shots_text() -> str:
     """One line per usable shot, for the writer: `id | seconds | what it shows`."""
     return "\n".join(f"{k} | {v['end'] - v['start']:.1f}s | {v['shows']}"
@@ -330,6 +351,8 @@ def segment(shot_id: str, out: Path, seconds: float, offset: float = 0.0) -> Pat
     Black bars are cropped off so the vertical frame is all picture."""
     sh = shots_catalogue()[shot_id]
     src = CLIPS / f"{sh['clip']}.mp4"
+    if not src.exists() and sh["clip"].startswith("free_"):
+        ensure_media(sh["clip"])
     if not src.exists():
         raise FileNotFoundError(f"official clip {sh['clip']} is not on this runner (run the official sync)")
     length = max(seconds + 0.3, 1.0)
@@ -391,6 +414,8 @@ def still(shot_id: str, out: Path) -> Path:
     """A frame from the middle of the shot (for the cover, focus finding and the loop)."""
     sh = shots_catalogue()[shot_id]
     src = CLIPS / f"{sh['clip']}.mp4"
+    if not src.exists() and sh["clip"].startswith("free_"):
+        ensure_media(sh["clip"])
     t = (sh["start"] + sh["end"]) / 2
     crop = _letterbox(src, sh["start"] + 0.05)
     if sh.get("x") is not None:

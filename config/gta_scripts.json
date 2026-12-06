@@ -21218,5 +21218,453 @@
     "x": 0.5
    }
   }
+ },
+ "gta6-tank-army": {
+  "viable": true,
+  "title": "Jason Stole a TANK From the Army in GTA 6 💀",
+  "thumb_text": "ARMY TANK",
+  "hook_card": "JASON STOLE A TANK",
+  "hooks": [
+   "Jason was just standing outside a store, scrolling his phone."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_Rg-AzVZzfOs_r0000_00000",
+   "img2": "CLIP:free_Rg-AzVZzfOs_r0028_00155",
+   "img3": "CLIP:free_Rg-AzVZzfOs_r0125_00000",
+   "img4": "CLIP:free_Rg-AzVZzfOs_r0125_00060",
+   "img5": "CLIP:free_Rg-AzVZzfOs_r0125_00120",
+   "img6": "CLIP:free_Rg-AzVZzfOs_r0125_00240",
+   "img7": "CLIP:free_Rg-AzVZzfOs_r0125_00840",
+   "img8": "CLIP:free_Rg-AzVZzfOs_r0125_00750",
+   "img9": "CLIP:free_Rg-AzVZzfOs_r0125_01290",
+   "img10": "CLIP:free_Rg-AzVZzfOs_r0125_01375",
+   "img11": "CLIP:free_Rg-AzVZzfOs_r0125_00990"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason was just standing outside a store, scrolling his phone.",
+    "image": "img1",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Then he jumped in his truck and started doing donuts in the middle of the road.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "And then he drove straight into a military base.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "A base full of army tanks.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "So he did the only reasonable thing. He took one.",
+    "image": "img5",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Minutes later, the whole base was on fire.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Tanks were exploding everywhere, and his wanted level was maxed out.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Then the army sent a helicopter.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "Jason jumped out and ran for his life.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "He did not make it.",
+    "image": "img10",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "How long would you last with a tank in GTA 6? Be honest.",
+    "image": "img11",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Gameplay video 'GTA 6 No Copyright Gameplay - GTA 6 Max Wanted Level 6 Star Police Chase' (channel GTA 6 No Copyright Gameplay) shows Jason at a store, doing donuts in a pickup, driving into a military base, taking a tank, explosions, a helicopter, Jason running and the 'Wasted' screen. Title: max wanted level.",
+    "sources": [
+     "https://www.youtube.com/watch?v=Rg-AzVZzfOs"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Jason stops for snacks, does donuts, drives into a military base and takes a tank. It does not end well. Real GTA 6 gameplay.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonDuval",
+   "#GTA6Gameplay"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "G1-gameplay-story",
+  "open": "motion",
+  "headline": "Jason stole a tank from the army",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON STOLE",
+    "AN ARMY TANK",
+    "IT WENT WRONG"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_Rg-AzVZzfOs_r0000_00000",
+    "f": 0.3,
+    "x": 0.58
+   }
+  }
+ },
+ "gta6-lucia-robbery": {
+  "viable": true,
+  "title": "Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
+  "thumb_text": "ROBBERY",
+  "hook_card": "LUCIA'S ROBBERY",
+  "hooks": [
+   "In GTA 6, you meet Lucia in an orange prison jumpsuit."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_9FL_IE9FJnM_r0000_00540",
+   "img2": "CLIP:free_9FL_IE9FJnM_r0000_00200",
+   "img3": "CLIP:free_9FL_IE9FJnM_r0115_00000",
+   "img4": "CLIP:free_9FL_IE9FJnM_r0115_00160",
+   "img5": "CLIP:free_9FL_IE9FJnM_r0115_00240",
+   "img6": "CLIP:free_9FL_IE9FJnM_r0115_00400",
+   "img7": "CLIP:free_9FL_IE9FJnM_r0210_00000",
+   "img8": "CLIP:free_9FL_IE9FJnM_r0210_00140",
+   "img9": "CLIP:free_9FL_IE9FJnM_r0210_00220",
+   "img10": "CLIP:free_9FL_IE9FJnM_r0210_00280",
+   "img11": "CLIP:free_9FL_IE9FJnM_r0278_00400"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "In GTA 6, you meet Lucia in an orange prison jumpsuit.",
+    "image": "img1",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Across the desk, a counselor reads her file.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Then you play a robbery. Lucia, in a grey hoodie, walks into a check-cashing store.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "Straight to the cashier window.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Then a man grabs her, and it turns into a fight.",
+    "image": "img5",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "She gets out, sunglasses on, like nothing happened.",
+    "image": "img6",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "But the police are already coming.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "An officer tackles her to the ground.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "Cuffed.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "And into the back of a Vice-Dale police car.",
+    "image": "img10",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "Was that robbery worth it for Lucia? Pick a side.",
+    "image": "img11",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Gameplay video 'GTA 6 Free to use gameplay' (channel FusionRix) shows Lucia in an orange prison jumpsuit with a counselor reading a file, Lucia in a grey hoodie in a check-cashing store (cashier window 'CAJERO'), a fight with a man, Lucia outside in sunglasses, a police chase, an officer tackling her, her arrest and a Vice-Dale Police car.",
+    "sources": [
+     "https://www.youtube.com/watch?v=9FL_IE9FJnM"
+    ],
+    "main": true
+   }
+  ],
+  "description": "GTA 6 introduces Lucia in a prison jumpsuit. Then you play the robbery, and it goes wrong fast. Real GTA 6 gameplay.",
+  "hashtags": [
+   "#GTA6",
+   "#LuciaCaminos",
+   "#GTA6Gameplay"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "G1-gameplay-story",
+  "open": "motion",
+  "headline": "Lucia's robbery went horribly wrong",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "LUCIA'S ROBBERY",
+    "WENT WRONG",
+    "WATCH HOW FAST"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_9FL_IE9FJnM_r0000_00540",
+    "f": 0.5,
+    "x": 0.55
+   }
+  }
  }
 }

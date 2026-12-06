@@ -4739,6 +4739,82 @@ S["gta6-meme-dads-boat"] = dict(
     description="\"I'll bring your boat back in an hour, Dad.\" Send this to the friend who borrows everything.",
     hashtags=["#GTA6", "#GTAVI", "#GTA6Memes"],
 )
+# ---- GAMEPLAY STORIES (6 Dec 2026, owner: memes "clearly not working"; "why are videos like these [Kuza's Moves:
+# 'GTA 6 Gym Bro Is NOT Giving Up', 4.5M views] gaining so much"). The breakout GTA 6 Shorts are tiny stories told on
+# REAL GAMEPLAY: Jason or Lucia does something, it escalates, it ends badly or absurdly. Footage: creators' free-to-use
+# gameplay (assets/free/sources.json; credited automatically). Every line says only what the clip shows.
+RG = "https://www.youtube.com/watch?v=Rg-AzVZzfOs"
+FX = "https://www.youtube.com/watch?v=9FL_IE9FJnM"
+S["gta6-tank-army"] = dict(
+    title="Jason Stole a TANK From the Army in GTA 6 💀",
+    thumb_text="ARMY TANK",
+    hook_card="JASON STOLE A TANK",
+    cover_lines=["JASON STOLE", "AN ARMY TANK", "IT WENT WRONG"],
+    cover_frame={"shot": "free_Rg-AzVZzfOs_r0000_00000", "f": 0.3, "x": 0.58},   # Jason outside the store, face lit
+    headline="Jason stole a tank from the army",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Jason was just standing outside a store, scrolling his phone.", "CLIP:free_Rg-AzVZzfOs_r0000_00000", None, "amused"),
+        ("Then he jumped in his truck and started doing donuts in the middle of the road.",
+         "CLIP:free_Rg-AzVZzfOs_r0028_00155", None, None),
+        ("And then he drove straight into a military base.", "CLIP:free_Rg-AzVZzfOs_r0125_00000", None, None),
+        ("A base full of army tanks.", "CLIP:free_Rg-AzVZzfOs_r0125_00060", None, None),
+        ("So he did the only reasonable thing. He took one.", "CLIP:free_Rg-AzVZzfOs_r0125_00120", None, "excited"),
+        ("Minutes later, the whole base was on fire.", "CLIP:free_Rg-AzVZzfOs_r0125_00240", None, None),
+        ("Tanks were exploding everywhere, and his wanted level was maxed out.", "CLIP:free_Rg-AzVZzfOs_r0125_00840",
+         None, None),
+        ("Then the army sent a helicopter.", "CLIP:free_Rg-AzVZzfOs_r0125_00750", None, None),
+        ("Jason jumped out and ran for his life.", "CLIP:free_Rg-AzVZzfOs_r0125_01290", None, None),
+        ("He did not make it.", "CLIP:free_Rg-AzVZzfOs_r0125_01375", None, "serious"),
+        ("How long would you last with a tank in GTA 6? Be honest.", "CLIP:free_Rg-AzVZzfOs_r0125_00990", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'GTA 6 No Copyright Gameplay - GTA 6 Max Wanted Level 6 Star Police Chase' (channel GTA 6 "
+                  "No Copyright Gameplay) shows Jason at a store, doing donuts in a pickup, driving into a military base, "
+                  "taking a tank, explosions, a helicopter, Jason running and the 'Wasted' screen. Title: max wanted level.",
+         "sources": [RG], "main": True},
+    ],
+    description="Jason stops for snacks, does donuts, drives into a military base and takes a tank. It does not end well. "
+                "Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+S["gta6-lucia-robbery"] = dict(
+    title="Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
+    thumb_text="ROBBERY",
+    hook_card="LUCIA'S ROBBERY",
+    cover_lines=["LUCIA'S ROBBERY", "WENT WRONG", "WATCH HOW FAST"],
+    cover_frame={"shot": "free_9FL_IE9FJnM_r0000_00540", "f": 0.5, "x": 0.55},   # Lucia close-up, orange jumpsuit
+    headline="Lucia's robbery went horribly wrong",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("In GTA 6, you meet Lucia in an orange prison jumpsuit.", "CLIP:free_9FL_IE9FJnM_r0000_00540", None, "serious"),
+        ("Across the desk, a counselor reads her file.", "CLIP:free_9FL_IE9FJnM_r0000_00200", None, None),
+        ("Then you play a robbery. Lucia, in a grey hoodie, walks into a check-cashing store.",
+         "CLIP:free_9FL_IE9FJnM_r0115_00000", None, None),
+        ("Straight to the cashier window.", "CLIP:free_9FL_IE9FJnM_r0115_00160", None, None),
+        ("Then a man grabs her, and it turns into a fight.", "CLIP:free_9FL_IE9FJnM_r0115_00240", None, "excited"),
+        ("She gets out, sunglasses on, like nothing happened.", "CLIP:free_9FL_IE9FJnM_r0115_00400", None, "amused"),
+        ("But the police are already coming.", "CLIP:free_9FL_IE9FJnM_r0210_00000", None, None),
+        ("An officer tackles her to the ground.", "CLIP:free_9FL_IE9FJnM_r0210_00140", None, None),
+        ("Cuffed.", "CLIP:free_9FL_IE9FJnM_r0210_00220", None, None),
+        ("And into the back of a Vice-Dale police car.", "CLIP:free_9FL_IE9FJnM_r0210_00280", None, None),
+        ("Was that robbery worth it for Lucia? Pick a side.", "CLIP:free_9FL_IE9FJnM_r0278_00400", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'GTA 6 Free to use gameplay' (channel FusionRix) shows Lucia in an orange prison jumpsuit "
+                  "with a counselor reading a file, Lucia in a grey hoodie in a check-cashing store (cashier window "
+                  "'CAJERO'), a fight with a man, Lucia outside in sunglasses, a police chase, an officer tackling her, "
+                  "her arrest and a Vice-Dale Police car.",
+         "sources": [FX], "main": True},
+    ],
+    description="GTA 6 introduces Lucia in a prison jumpsuit. Then you play the robbery, and it goes wrong fast. "
+                "Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTA6Gameplay"],
+)
+
 
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []

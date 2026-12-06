@@ -89,6 +89,8 @@ def storyboard(script: dict, out: Path, work: Path, title: str = "") -> Path:
         if kind == "CLIP" and sid in cat:
             sh = cat[sid]
             src = oc.CLIPS / f"{sh['clip']}.mp4"
+            if not src.exists() and sh["clip"].startswith("free_"):
+                oc.ensure_media(sh["clip"])
             try:
                 a, b = oc._shot_piece(src, sh["start"], sh["end"])
             except Exception:  # noqa: BLE001

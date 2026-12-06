@@ -313,6 +313,10 @@ V = {
   "M1 meme on REAL GAMEPLAY (4 Dec 2026): 9 s, Lucia tries on 3 pairs of sunglasses (Ftug's free-to-use footage, credited). A joke, no fact claim."),
   "gta6-meme-date-lucia": ("Your Man Is Just Playing GTA 6. Meanwhile, Lucia",
   "M1 meme (4 Dec 2026): 8 s, one line of text over three Jason-and-Lucia date shots, music only. A joke, no fact claim."),
+  "gta6-tank-army": ("Jason Stole a TANK From the Army in GTA 6 💀",
+  "G1 gameplay story (6 Dec 2026): real free-to-use gameplay, Jason takes an army tank, ends Wasted. Every line = what the clip shows."),
+  "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
+  "G1 gameplay story (6 Dec 2026): real free-to-use story gameplay, Lucia's check-cashing robbery ends in arrest."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
   "VERIFIED 4 Dec 2026. Publishes 6 Dec 02:00 UTC (R10 myth test; real people behind Lucia). Script in gta_scripts.py. Sportskeeda: Dec 2023 fans' Ana Esposito theory (look, New York, Law & Order, no social media, voice), unconfirmed; Dexerto/LADbible: Manni L. Perez named via the TGA nomination, from New York, Law & Order: SVU. CTA: were fans close?"),
   "gta6-why-couple": ("The REAL Reason GTA 6 Is Built Around Jason and Lucia",
@@ -555,9 +559,9 @@ PLAN = [
  ("2026-12-06", "2026-12-06T14:00:00Z", "gta6-meme-date-lucia"),   # from RESERVE: M1 meme #3
  ("2026-12-06", "2026-12-06T17:00:00Z", "gta6-why-couple"),        # E9 part 2 (same slot as part 1)
  ("2026-12-06", "2026-12-06T20:00:00Z", "gta6-movie-couples"),
- ("2026-12-06", "2026-12-07T02:00:00Z", "gta6-meme-shark"),        # M1 meme #4, gameplay (Fox #20)
+ ("2026-12-06", "2026-12-07T02:00:00Z", "gta6-tank-army"),         # 6 Dec: G1 gameplay story (memes stopped)
  ("2026-12-07", "2026-12-07T12:00:00Z", "gta6-stunt-double"),      # R11 real person behind Lucia
- ("2026-12-07", "2026-12-07T14:00:00Z", "gta6-meme-cop"),          # M1 meme #5, "me vs"
+ ("2026-12-07", "2026-12-07T14:00:00Z", "gta6-lucia-robbery"),     # 6 Dec: G1 gameplay story (memes stopped)
  ("2026-12-07", "2026-12-07T17:00:00Z", "gta6-love-score"),        # E9 part 1 (part 2 8 Dec 17:00)
  ("2026-12-07", "2026-12-07T20:00:00Z", "gta6-jason-house-michael"),  # cut of the 6 Dec long video
  ("2026-12-07", "2026-12-08T02:00:00Z", "gta6-meme-one-more"),     # from RESERVE: M1 meme #6, gameplay (Ftug)

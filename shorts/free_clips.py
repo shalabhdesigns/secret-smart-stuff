@@ -60,7 +60,7 @@ def credit_line(clip_ids: set[str]) -> str:
     src = sources()
     used = []
     for c in sorted(clip_ids):
-        vid = c[5:] if c.startswith("free_") else None
+        vid = re.sub(r"_r\d{4}$", "", c[5:]) if c.startswith("free_") else None     # free_<vid> or free_<vid>_r0125
         s = src.get(vid or "")
         if s and s["channel"] not in [u[0] for u in used]:
             used.append((s["channel"], s.get("channel_url") or s["url"]))
