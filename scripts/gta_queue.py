@@ -561,7 +561,7 @@ PLAN = [
  ("2026-12-06", "2026-12-06T20:00:00Z", "gta6-movie-couples"),
  ("2026-12-06", "2026-12-07T02:00:00Z", "gta6-tank-army"),         # 6 Dec: G1 gameplay story (memes stopped)
  ("2026-12-07", "2026-12-07T12:00:00Z", "gta6-stunt-double"),      # R11 real person behind Lucia
- ("2026-12-07", "2026-12-07T14:00:00Z", "gta6-lucia-robbery"),     # 6 Dec: G1 gameplay story (memes stopped)
+ ("2026-12-06", "2026-12-06T15:00:00Z", "gta6-lucia-robbery"),     # 6 Dec: G1 gameplay story, made in session for TODAY 20:30 IST (owner: "from today itself"); 7 Dec 14:00 slot left empty for the YouTube upload quota
  ("2026-12-07", "2026-12-07T17:00:00Z", "gta6-love-score"),        # E9 part 1 (part 2 8 Dec 17:00)
  ("2026-12-07", "2026-12-07T20:00:00Z", "gta6-jason-house-michael"),  # cut of the 6 Dec long video
  ("2026-12-07", "2026-12-08T02:00:00Z", "gta6-meme-one-more"),     # from RESERVE: M1 meme #6, gameplay (Ftug)

@@ -25712,8 +25712,8 @@
    "action": "produce",
    "topic": "gta6-lucia-robbery",
    "fresh": true,
-   "nonce": "gta-footage-gta6-lucia-robbery-2026-12-07",
-   "day": "2026-12-07",
+   "nonce": "gta-footage-gta6-lucia-robbery-2026-12-06",
+   "day": "2026-12-06",
    "topic_def": {
     "id": "gta6-lucia-robbery",
     "title": "Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
@@ -25957,7 +25957,7 @@
        }
       }
      },
-     "publish_at": "2026-12-07T14:00:00Z",
+     "publish_at": "2026-12-06T15:00:00Z",
      "batch": "gta6-launch-footage",
      "seo": {
       "category_id": "20",
