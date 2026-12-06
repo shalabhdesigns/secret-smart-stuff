@@ -414,7 +414,14 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   reach >= 3,000; then G1 takes most slots. Footage path: owner's Mac (scripts/mac_fetch_free.sh -> "Phone SSD/gta-free")
   -> Claude stages it -> cuts ranges -> orphan branch `media` (free/free_<vid>_r<start>.mp4; owner approved, 6 Dec) ->
   official_clips.ensure_media() pulls it on any runner. YouTube blocked the Mac after 16 downloads ("confirm you're not a
-  bot"); rerun the Mac command after some hours for the other 10.
+  bot"); rerun the Mac command after some hours for the others (6 Dec: the script now pauses between videos and stops
+  cleanly on that message; story missions download first).
+  G1 queue (made in session 6 Dec): tank-army (7 Dec 02:00 UTC), lucia-robbery (moved to 6 Dec 15:00 UTC, YouTube
+  18GX9NELcMU), jason-beach-trip (8 Dec 02:00), jason-prison-run (8 Dec 12:00). Staged but not cut yet: NvAj (Jason
+  swims a swamp, takes a military truck), c7Oo (Jason & Lucia seaplane mission, with voices), qQ4Q (Lucia rescue),
+  ehUA (2-star police chase), 95zY/rlluM/Orbital vertical free roam. Lessons from the 6 Dec dry renders: some sources
+  burn the game's subtitles in, with swearing (OeD5 steal scenes) - never use those frames on a cover; check the
+  cover crop on a real frame (`x`), the first frames are often a pole or half a face.
 
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
