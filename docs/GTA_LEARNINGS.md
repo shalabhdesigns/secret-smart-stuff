@@ -402,6 +402,20 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   39 gameplay shots (all Ftug shopping + Fox diving). The fastest way to real Jason/Lucia gameplay is the owner's Mac
   script on the 5 "GTA 6 No Copyright Gameplay" videos.
 
+- F58 What actually breaks out (6 Dec, owner: memes "clearly not working"; "why are videos like these gaining so much
+  view"): Kuza's Moves (75k subs, new) - "GTA 6 Gym Bro Is NOT Giving Up" 4.5M views / 94k likes / 1,758 comments in 4
+  days; 5 of its last 20 Shorts passed 1M ("Jason Took the Invitation Too Seriously" 4M, "Jason Tried to Cheat on Lucia
+  and Got Humbled" 3.8M, "What If Lucia Robs the SAME Bank Again" 2.3M), its weakest 15-30k. Pattern: REAL GAMEPLAY of a
+  tiny story (Jason/Lucia does something -> it escalates -> absurd or bad ending), the game's own moments, emoji titles
+  (skull/crying), no facts. Ours: meme you-pick 638 views in 6 h vs narrated 1.2k in 8 h - no breakout -> M1 STOPPED.
+- G1 gameplay stories (from 7 Dec): narrated (Mark) tiny stories cut from creators' free-to-use gameplay; every line
+  says only what the clip shows; headline; 90-110 words; title "<Jason/Lucia> <did X> ... <CAPS word> 💀". First:
+  tank-army (7 Dec 07:30 IST), lucia-robbery (7 Dec 19:30 IST). Win = YouTube >= 3x the narrated median in 48 h or IG
+  reach >= 3,000; then G1 takes most slots. Footage path: owner's Mac (scripts/mac_fetch_free.sh -> "Phone SSD/gta-free")
+  -> Claude stages it -> cuts ranges -> orphan branch `media` (free/free_<vid>_r<start>.mp4; owner approved, 6 Dec) ->
+  official_clips.ensure_media() pulls it on any runner. YouTube blocked the Mac after 16 downloads ("confirm you're not a
+  bot"); rerun the Mac command after some hours for the other 10.
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day

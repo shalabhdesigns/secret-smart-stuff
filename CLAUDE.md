@@ -133,6 +133,11 @@
   link or the owner's Mac (`scripts/mac_fetch_free.sh`, then stage ~/Movies/gta-free into the draft release
   "free-src"). Describe new shots from the sheets into `assets/official/shots.json` (`free_<id>_<start*10>`, "x" for
   the crop). Prefer gameplay shots over trailer shots whenever they show what is said.
+- **Gameplay stories, memes stopped** (owner, 6 Dec 2026: memes "clearly not working"; F58, G1 in
+  docs/GTA_LEARNINGS.md): the format that breaks out is a tiny story on REAL gameplay (Kuza's Moves: 4.5M, 4M, 3.8M).
+  G1 scripts (copy S["gta6-tank-army"]) use free-to-use gameplay cuts on the orphan branch `media` (owner approved
+  6 Dec; `official_clips.ensure_media`). New footage: owner runs scripts/mac_fetch_free.sh (videos on his "Phone SSD"),
+  Claude stages, cuts ranges, pushes to `media`, catalogues shots. No release uploads from Claude sessions (blocked).
 - **Daily cost check** (owner, 18 Nov 2026: "each day check how much we are spending on each video and find ways to
   further reduce it ... bring it down to bare minimum"). Every day run `scripts/cost_report.py` on the state db, report
   cost per video and the waste (spend on videos not published), find the biggest remaining cost and cut it.
