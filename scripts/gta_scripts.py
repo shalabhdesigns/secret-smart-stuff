@@ -4775,8 +4775,8 @@ S["gta6-tank-army"] = dict(
                   "taking a tank, explosions, a helicopter, Jason running and the 'Wasted' screen. Title: max wanted level.",
          "sources": [RG], "main": True},
     ],
-    description="Jason stops for snacks, does donuts, drives into a military base and takes a tank. It does not end well. "
-                "Real GTA 6 gameplay.",
+    description="Jason is outside a store on his phone. Then he does donuts, drives into a military base and takes a tank. "
+                "It does not end well. Real GTA 6 gameplay.",
     hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
 )
 
