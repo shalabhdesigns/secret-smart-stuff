@@ -20329,5 +20329,894 @@
     "x": 0.63
    }
   }
+ },
+ "gta6-stunt-double": {
+  "viable": true,
+  "title": "Lucia's SECRET Stunt Double in GTA 6 Finally Spoke Out",
+  "thumb_text": "LUCIA'S STUNTS",
+  "hook_card": "LUCIA'S STUNTS",
+  "hooks": [
+   "Lucia's toughest moments came from a woman you've never seen."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:trailer_1_00084",
+   "img2": "OFFICIAL:vi_Vice_City_03",
+   "img3": "OFFICIAL:vi_Vice_City_27",
+   "img4": "OFFICIAL:vi_Lucia_Caminos_07",
+   "img5": "OFFICIAL:vi_Jason_Duval_13",
+   "img6": "OFFICIAL:vi_Vice_City_08",
+   "img7": "CLIP:launch_trailer_00685",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_09",
+   "img9": "OFFICIAL:vi_Lucia_Caminos_09"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Lucia's toughest moments came from a woman you've never seen.",
+    "image": "img1",
+    "delivery": "intrigued",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "On launch day, a stuntwoman posted on Instagram: the secret's finally out.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "QUOTE: VICTORIA LEE",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Her name is Victoria Lee, and she was Lucia's main stunt double.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "VICTORIA LEE|LUCIA'S STUNT DOUBLE"
+   },
+   {
+    "id": "b4",
+    "narration": "After keeping my mouth shut for years, she wrote, I can finally share it.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "SILENT FOR YEARS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "So when Lucia races away from the cops, a real stuntwoman helped bring her to life.",
+    "image": "img4",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "And not just Lucia. She did stunts for a whole bunch of other characters too.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "OTHER CHARACTERS TOO",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "She talks about thousands of hours and countless memories.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "THOUSANDS OF HOURS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "The amount of blood, sweat, tears, and impact that went into bringing this world to life is unreal.",
+    "image": "img7",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "BLOOD, SWEAT, TEARS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "And she joked that the impact was very real.",
+    "image": "img8",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "Her movie credits include Spike Lee's Highest 2 Lowest, and The Drama with Zendaya.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "HIGHEST 2 LOWEST|THE DRAMA"
+   },
+   {
+    "id": "b11",
+    "narration": "So who deserves more credit for Lucia: the actress, or the stuntwoman? Pick one.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Complex (Trace William Cowen, 19 Nov 2026): Victoria Lee revealed on Instagram on 19 Nov that she was Lucia's main stunt double in GTA VI: 'the secret's finally out'; 'After keeping my mouth shut for years (and what feels like forever), I can finally share that I've been lucky enough to help bring Lucia to life as her main stunt double in Grand Theft Auto VI, along with a whole bunch of other characters' stunts along the way!'; 'thousands of hours' and 'countless memories'; 'The amount of blood, sweat, tears, and impact that went into bringing this world to life is unreal!'; 'Oh, and did I mention the impact? Yeah, that [...]'s real!'. Her past credits include The Drama and Highest 2 Lowest.",
+    "sources": [
+     "https://www.complex.com/pop-culture/a/tracewilliamcowen/grand-theft-auto-vi-lucia-stunt-double"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Hypebeast (Aug 2025): Spike Lee's Highest 2 Lowest (A24) starring Denzel Washington.",
+    "sources": [
+     "https://hypebeast.com/2025/8/spike-lee-a24-highest-2-lowest-official-trailer-stream"
+    ],
+    "main": true
+   },
+   {
+    "claim": "The Playlist: A24 dated Kristoffer Borgli's The Drama, with Zendaya and Robert Pattinson, for 3 Apr 2026.",
+    "sources": [
+     "https://theplaylist.net/?p=480651"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Lucia's main stunt double in GTA 6 is Victoria Lee. On launch day she posted: 'the secret's finally out ... After keeping my mouth shut for years ... I can finally share that I've been lucky enough to help bring Lucia to life as her main stunt double in Grand Theft Auto VI, along with a whole bunch of other characters' stunts.' Her film credits include Highest 2 Lowest and The Drama.\nSources: Complex, Hypebeast, The Playlist.",
+  "hashtags": [
+   "#GTA6",
+   "#LuciaCaminos",
+   "#GTAVI"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R11-real-person",
+  "open": "motion",
+  "headline": "The real woman behind Lucia's stunts",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "LUCIA'S STUNTS",
+    "A SECRET WOMAN",
+    "KEPT QUIET FOR YEARS"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_1_00084",
+    "f": 0.6,
+    "x": 0.5
+   }
+  }
+ },
+ "gta6-love-score": {
+  "viable": true,
+  "title": "GTA 6 Keeps SCORE of Jason and Lucia's Love",
+  "thumb_text": "LOVE SCORE",
+  "hook_card": "LOVE SCORE",
+  "hooks": [
+   "Jason and Lucia start GTA 6 as a couple. Keeping them that way is on you."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_07899",
+   "img2": "OFFICIAL:vi_Vice_City_11",
+   "img3": "OFFICIAL:vi_Vice_City_02",
+   "img4": "OFFICIAL:vi_Vice_City_15",
+   "img5": "OFFICIAL:vi_Jason_and_Lucia_03",
+   "img6": "OFFICIAL:vi_Jason_and_Lucia_09",
+   "img7": "CLIP:trailer_2_00795",
+   "img8": "CLIP:trailer_2_00976",
+   "img9": "CLIP:trailer_1_00604",
+   "img10": "OFFICIAL:vi_Jason_and_Lucia_01",
+   "img11": "OFFICIAL:vi_Jason_and_Lucia_16",
+   "img12": "OFFICIAL:vi_Jason_and_Lucia_06"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason and Lucia start GTA 6 as a couple. Keeping them that way is on you.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Rockstar's animation boss, Mark Tennant, told TechRadar what they were going for.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "M. TENNANT, ROCKSTAR",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "We needed to allow players to interact with the partner in a natural, loving way.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "QUOTE: M. TENNANT",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "With a believable progression based on their overall investment in the relationship.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "QUOTE: M. TENNANT",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "In plain words: the game keeps score.",
+    "image": "img5",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "GTABase lists four levels, from Running on Empty up to Hot Together.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "RUNNING ON EMPTY|UP TO HOT TOGETHER"
+   },
+   {
+    "id": "b7",
+    "narration": "Spend time together, pay attention, and show affection, and it climbs.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Buy your partner a drink.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "Hold hands.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "Ignore their calls, or leave them behind, and it drops.",
+    "image": "img9",
+    "delivery": "warning",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "And GTABase says you need the top level for the best ending.",
+    "image": "img10",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "TOP LEVEL = BEST ENDING",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b12",
+    "narration": "But players found one strange move that, Gfinity says, heavily boosts it. It starts at a giant old tree.",
+    "image": "img11",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "A GIANT OLD TREE?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b13",
+    "narration": "Would you put in the work, or let it drop? Part 2 tomorrow, same time.",
+    "image": "img12",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "TechRadar (Rob Dwiar, 1 Dec 2026), Mark Tennant, VP of Animation at Rockstar Games: 'We needed to allow players to interact with the partner in a natural, loving way' 'with a believable progression based on their overall investment in the relationship'.",
+    "sources": [
+     "https://www.techradar.com/gaming/gta-6-dev-says-rockstar-needed-players-to-believe-in-jason-and-lucias-physical-relationship-which-required-us-to-create-animation-performances-that-found-a-realistic-balance-between-player-agency-and-partner-response"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GTABase (Obaid ur Rehman, updated 24 Nov 2026): 'Jason and Lucia are a couple from the very start of GTA 6, and the game tracks their relationship as you play.' Levels: Hot Together (4/4), Crazy in Love (3/4), Not So Hot (2/4), Running on Empty (1/4). Raised by spending time together, paying attention and showing affection (greeting, buying a drink, holding hands, answering calls and messages); lowered by ignoring calls and messages, time apart, abandoning your partner while travelling. 'you need the top level, Hot Together, for the best ending.'",
+    "sources": [
+     "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Gfinity Esports (Andres Aquino, 3 Dec 2026): carving the initials into the Old Goliath tree in Ambrosia 'will heavily increase your relationship status'.",
+    "sources": [
+     "https://www.gfinityesports.com/article/gta-6-how-to-find-the-giant-tree-and-carve-jason-and-lucias-initials"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Part 1: GTA 6 keeps score of Jason and Lucia's relationship. Rockstar's VP of Animation Mark Tennant told TechRadar they wanted players to interact with the partner 'in a natural, loving way' with 'a believable progression based on their overall investment in the relationship.' GTABase lists four levels, from Running on Empty to Hot Together. Part 2 tomorrow: the giant tree.\nSources: TechRadar, GTABase, Gfinity Esports.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonAndLucia",
+   "#GTAVI"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "E9-part1",
+  "open": "motion",
+  "headline": "GTA 6 keeps score of their love",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON AND LUCIA",
+    "LOVE HAS A SCORE",
+    "IS YOURS DROPPING?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_1_00728",
+    "f": 0.5,
+    "x": 0.3
+   }
+  }
+ },
+ "gta6-jason-house-michael": {
+  "viable": true,
+  "title": "Jason's House in GTA 6 Is Full of MICHAEL's Secrets",
+  "thumb_text": "MICHAEL'S STUFF",
+  "hook_card": "MICHAEL'S STUFF",
+  "hooks": [
+   "Jason's house hides Michael's stuff from GTA 5."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:trailer_2_00114",
+   "img2": "CLIP:trailer_2_00188",
+   "img3": "OFFICIAL:v_c670974867",
+   "img4": "OFFICIAL:v_3360902d78",
+   "img5": "CLIP:extended_look_02226",
+   "img6": "CLIP:extended_look_10330",
+   "img7": "OFFICIAL:v_9ca23774eb",
+   "img8": "OFFICIAL:vi_Jason_Duval_03"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason's house hides Michael's stuff from GTA 5.",
+    "image": "img1",
+    "delivery": "intrigued",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Fans spotted it in GTA 6's second trailer: a white sailboat beside his stilt house.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "KeenGamer says it's a Marquis, the same model Michael De Santa owned in GTA 5.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "SAME BOAT AS MICHAEL?",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "In GTA 5, his son Jimmy tried to sell it behind his back, and it got stolen.",
+    "image": "img3",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "JIMMY SOLD IT|THEN IT WAS STOLEN"
+   },
+   {
+    "id": "b5",
+    "narration": "Now climb aboard in GTA 6. Its GPS shows the map of Los Santos, not Leonida.",
+    "image": "img4",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "GPS: LOS SANTOS",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Next, open your phone settings.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "One ringtone is Wind Chimes, the same one Michael used in GTA 5.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "WIND CHIMES|MICHAEL'S RINGTONE"
+   },
+   {
+    "id": "b8",
+    "narration": "An issue of Body Copy magazine shows Fabien LaRouche, Michael's annoying yoga teacher.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "BODY COPY|MICHAEL'S YOGA GURU"
+   },
+   {
+    "id": "b9",
+    "narration": "And by Jason's back door sits a Liberty City Mafioso's memoir.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "LIBERTY CITY = GTA 4",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "We found twenty old GTA secrets like these.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "Boat, ringtone, or magazine: which callback is the best? The full story is on our channel.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "KeenGamer (21 Nov 2026): 'The white sailboat with blue stripes beside his stilt house is a Marquis', the model Michael owned; parked outside Jason's house in Key Lento; 'the GPS screen on its dashboard shows the map of Los Santos instead of Leonida'; in the GTA 5 mission Father/Son, Jimmy secretly tries to sell Michael's Marquis (and it is stolen).",
+    "sources": [
+     "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Red Bull (23 Nov 2026): 'You'll also find the \"Wind Chimes\" ringtone in your phone settings - the same ringtone Michael used in GTA 5.' 'An issue of Body Copy magazine provides another familiar face: Fabien LaRouche, Michael's irritating yoga instructor.' 'you'll find an autobiography on a side table by the back door of Jason's house' - 'the memoir of a former Mafioso from Liberty City'.",
+    "sources": [
+     "https://www.redbull.com/ca-en/gta-6-easter-eggs"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Jason's house in GTA 6 is full of Michael's GTA 5 life: a Marquis sailboat like Michael's with a GPS that shows Los Santos (KeenGamer), Michael's Wind Chimes ringtone, Fabien LaRouche in Body Copy magazine and a Liberty City Mafioso's memoir by the back door (Red Bull). All 20 old GTA secrets: https://youtu.be/VcBEC-8DgnM\nSources: KeenGamer, Red Bull.",
+  "hashtags": [
+   "#GTA6",
+   "#GTA5",
+   "#GTAVI"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "cut-long",
+  "open": "motion",
+  "headline": "Michael's GTA 5 life is in Jason's house",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON'S HOUSE",
+    "MICHAEL'S STUFF",
+    "FROM GTA 5?!"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_00232",
+    "f": 0.5,
+    "x": 0.6
+   }
+  }
+ },
+ "gta6-meme-cop": {
+  "viable": true,
+  "title": "Me Passing a Cop in Real Life vs Me in GTA 6",
+  "thumb_text": "ME VS ME",
+  "hook_card": "ME VS ME",
+  "hooks": [
+   "driving past police"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:trailer_2_00452",
+   "img2": "CLIP:extended_look_09166"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "driving past police",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "wanted stars chase",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [],
+  "description": "Me driving past a cop in real life vs me in GTA 6. Send this to the friend who drives like this.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#GTA6Memes"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "M1-meme",
+  "open": "motion",
+  "format": "meme",
+  "meme_text": "me driving past a cop in real life:\nvs me in GTA 6:",
+  "seconds": 8,
+  "text_y": 250,
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "ME NEAR A COP",
+    "IN REAL LIFE VS",
+    "ME IN GTA 6"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_1_00065",
+    "f": 0.5,
+    "x": 0.33
+   }
+  }
+ },
+ "gta6-meme-dads-boat": {
+  "viable": true,
+  "title": "Borrowing My Dad's Boat for One Hour in GTA 6",
+  "thumb_text": "DAD'S BOAT",
+  "hook_card": "DAD'S BOAT",
+  "hooks": [
+   "boat on fire"
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_Ri94O2FlMGw_00660",
+   "img2": "CLIP:free_Ri94O2FlMGw_00337"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "boat on fire",
+    "image": "img1",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "wreck in the water",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [],
+  "description": "\"I'll bring your boat back in an hour, Dad.\" Send this to the friend who borrows everything.",
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#GTA6Memes"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "M1-meme-gameplay",
+  "open": "motion",
+  "format": "meme",
+  "meme_text": "me: \"i'll bring your boat back in an hour, dad\"\nthe boat, one hour later:",
+  "seconds": 8,
+  "text_y": 250,
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "\"JUST FOR AN HOUR\"",
+    "MY DAD'S BOAT",
+    "AFTER THAT HOUR"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_Ri94O2FlMGw_00660",
+    "f": 0.5,
+    "x": 0.5
+   }
+  }
  }
 }

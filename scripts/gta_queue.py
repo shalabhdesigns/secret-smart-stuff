@@ -323,6 +323,16 @@ V = {
   "M1 meme on REAL GAMEPLAY (5 Dec 2026): 8 s, a diver relaxing underwater with a shark right beside him (Fox's free-to-use footage, credited), line: me on vacation / my bank account. A joke, no fact claim."),
   "gta6-meme-one-more": ("Nobody Stops at Just One More Mission in GTA 6",
   "M1 meme on REAL GAMEPLAY (5 Dec 2026): 8 s, a night ride + gas station + parking the bike (Ftug's free-to-use footage, credited), line: me at 3am after 'just one more mission'. A joke, no fact claim."),
+  "gta6-stunt-double": ("Lucia's SECRET Stunt Double in GTA 6 Finally Spoke Out",
+  "VERIFIED 6 Dec 2026. Publishes 7 Dec 12:00 UTC (R11: real person behind Lucia). Script in gta_scripts.py. Complex (19 Nov): Victoria Lee revealed on Instagram she was Lucia's main stunt double ('the secret's finally out', 'keeping my mouth shut for years', other characters' stunts too, 'thousands of hours', 'blood, sweat, tears, and impact'); credits The Drama, Highest 2 Lowest (Hypebeast: Spike Lee; The Playlist: Zendaya). CTA: actress or stuntwoman?"),
+  "gta6-love-score": ("GTA 6 Keeps SCORE of Jason and Lucia's Love",
+  "VERIFIED 6 Dec 2026. Publishes 7 Dec 17:00 UTC (E9 part 1; part 2 on 8 Dec pays off the Old Goliath tree). Script in gta_scripts.py. TechRadar (1 Dec): Mark Tennant, VP Animation, 'natural, loving way', 'believable progression based on their overall investment in the relationship'; GTABase: 4 levels, what raises/lowers it, top level for the best ending; Gfinity (3 Dec): carving J+L 'will heavily increase your relationship status'."),
+  "gta6-jason-house-michael": ("Jason's House in GTA 6 Is Full of MICHAEL's Secrets",
+  "VERIFIED 6 Dec 2026. Publishes 7 Dec 20:00 UTC (cut of the long video 'Rockstar HID 20 Old GTA Secrets', public 6 Dec). Script in gta_scripts.py. KeenGamer: Marquis like Michael's, GPS shows Los Santos, Father/Son; Red Bull: Wind Chimes ringtone, Body Copy with Fabien LaRouche, Liberty City Mafioso memoir by the back door. Ends: the full story is on our channel."),
+  "gta6-meme-cop": ("Me Passing a Cop in Real Life vs Me in GTA 6",
+  "M1 meme (6 Dec 2026): 8 s 'me vs' two-clip joke: driving past police cars, then a wanted-stars chase. A joke, no fact claim."),
+  "gta6-meme-dads-boat": ("Borrowing My Dad's Boat for One Hour in GTA 6",
+  "M1 meme on REAL GAMEPLAY (6 Dec 2026, RESERVE): 8 s, a boat on fire then the wreck (Fox's free-to-use footage, credited), line: 'I'll bring your boat back in an hour, dad'. A joke, no fact claim."),
   "gta6-trailer-songs": ("GTA 6's trailers brought two old songs back to life",
   "RESERVE (evergreen), VERIFIED 20 Nov 2026. Script in gta_scripts.py. Tom Petty 'Love Is A Long Road' (1989) +36,979% Spotify after trailer 1 (IGN/GameSpot); The Pointer Sisters 'Hot Together' (1986) +182,000% in two hours after trailer 2 (TechRadar). CTA: which song on GTA 6's radio?"),
   "gta6-vice-city-1986": ("GTA 6 isn't our first trip to Vice City",
@@ -433,6 +443,9 @@ FORMATS = {
  "gta6-wrong-actress": "Tone: detective myth-buster with a twist (R10 myth test, 45-50 s). Shape: fans were sure -> Ana Esposito -> the clues -> no social media -> voice -> TGA names Manni -> busted -> twist: clues fit Manni -> New York + SVU -> close or way off?",
  "gta6-why-couple": "Tone: insider paying off yesterday's cliffhanger (E9 part 2, 50-55 s). Shape: yesterday: just friends, so why a couple? -> three heroes again like GTA 5 -> one -> a couple = a-ha moment -> Humphries -> crime is wild, needs to feel real -> like, care about, root for -> like each other -> natural chemistry -> the one line: connection over division -> ride or die or friends?",
  "gta6-movie-couples": "Tone: movie-nerd friend, delighted (R10 real crime, 40-45 s). Shape: the movies + one is Miami -> Humphries -> Bonnie and Clyde -> their store robbery -> Getaway + True Romance -> buddy movies -> Bad Boys, Miami detectives -> Vice City = Miami -> lovers + buddies -> Bonnie and Clyde or Bad Boys?",
+  "gta6-stunt-double": "Tone: wide-eyed reveal of a hidden person (R11 real person, 45-50 s). Shape: a woman you've never seen -> Victoria Lee, main stunt double -> secret's out -> silent for years -> Lucia's action -> other characters -> thousands of hours -> blood, sweat, tears -> impact joke -> film credits -> actress or stuntwoman?",
+  "gta6-love-score": "Tone: playful couple insider (E9 part 1, 45-50 s). Shape: couple from the start, keeping it is on you -> Tennant -> natural, loving way -> progression -> the game keeps score -> 4 levels -> what raises it -> drink -> hands -> what drops it -> best ending -> a giant tree? -> Part 2 tomorrow.",
+  "gta6-jason-house-michael": "Tone: delighted detective (cut of the long video, 40-45 s). Shape: Michael's stuff at Jason's -> the sailboat -> a Marquis -> Jimmy sold it -> GPS Los Santos -> phone -> Wind Chimes -> Body Copy -> Liberty City memoir -> twenty secrets -> which callback + full story on the channel.",
  "gta6-trailer-songs": "Tone: music nerd, delighted. Shape: the claim -> song one + number -> Florida link -> song two, bigger -> comparison.",
  "gta6-vice-city-1986": "Tone: nostalgic friend. Shape: not the first trip -> 2002 game facts -> the hit -> the new Vice City -> the new leads.",
 }
@@ -543,6 +556,11 @@ PLAN = [
  ("2026-12-06", "2026-12-06T17:00:00Z", "gta6-why-couple"),        # E9 part 2 (same slot as part 1)
  ("2026-12-06", "2026-12-06T20:00:00Z", "gta6-movie-couples"),
  ("2026-12-06", "2026-12-07T02:00:00Z", "gta6-meme-shark"),        # M1 meme #4, gameplay (Fox #20)
+ ("2026-12-07", "2026-12-07T12:00:00Z", "gta6-stunt-double"),      # R11 real person behind Lucia
+ ("2026-12-07", "2026-12-07T14:00:00Z", "gta6-meme-cop"),          # M1 meme #5, "me vs"
+ ("2026-12-07", "2026-12-07T17:00:00Z", "gta6-love-score"),        # E9 part 1 (part 2 8 Dec 17:00)
+ ("2026-12-07", "2026-12-07T20:00:00Z", "gta6-jason-house-michael"),  # cut of the 6 Dec long video
+ ("2026-12-07", "2026-12-08T02:00:00Z", "gta6-meme-one-more"),     # from RESERVE: M1 meme #6, gameplay (Ftug)
 ]
 
 
@@ -551,7 +569,8 @@ PLAN = [
 # this order and only once.
 # 1 Dec 2026: both reserves (gta6-trailer-songs, gta6-vice-city-1986) put 4-7 s lines on 1.5-2.6 s shots, which ran on
 # into other scenes; they fail the new picture-vs-words rules. The daily run writes new reserves that pass.
-RESERVE = ["gta6-meme-one-more"]   # 5 Dec: wrong-actress + meme-date-lucia slotted into 6 Dec; one-more (gameplay meme) checked on a dry render
+RESERVE = ["gta6-meme-dads-boat"]  # 6 Dec: one-more slotted into 7 Dec 02:00; dads-boat (gameplay meme) is the new reserve
+_OLD_RESERVE_5DEC = ["gta6-meme-one-more"]   # 5 Dec: wrong-actress + meme-date-lucia slotted into 6 Dec; one-more (gameplay meme) checked on a dry render
 
 
 def build():

@@ -4515,6 +4515,232 @@ S["gta6-meme-one-more"] = dict(
 )
 
 
+
+# ---- 7 Dec 2026 batch (written in the 6 Dec run). M1 not judged yet (2 of the first 4 memes have numbers, both
+# young): 2 memes (14:00, 02:00) + 3 narrated (12:00 the real person behind Lucia's stunts, 17:00 E9 part 1, 20:00 a
+# cut of the long video "Rockstar HID 20 Old GTA Secrets" that went public 6 Dec 15:30 UTC). ----
+CX_STUNT = "https://www.complex.com/pop-culture/a/tracewilliamcowen/grand-theft-auto-vi-lucia-stunt-double"
+HB_H2L = "https://hypebeast.com/2025/8/spike-lee-a24-highest-2-lowest-official-trailer-stream"
+PL_DRAMA = "https://theplaylist.net/?p=480651"
+TR_TENNANT = ("https://www.techradar.com/gaming/gta-6-dev-says-rockstar-needed-players-to-believe-in-jason-and-lucias-"
+              "physical-relationship-which-required-us-to-create-animation-performances-that-found-a-realistic-balance-"
+              "between-player-agency-and-partner-response")
+GB_REL = "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained"
+GF_TREE = "https://www.gfinityesports.com/article/gta-6-how-to-find-the-giant-tree-and-carve-jason-and-lucias-initials"
+KG_EGGS = ("https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-"
+           "vice-city/")
+RB_EGGS = "https://www.redbull.com/ca-en/gta-6-easter-eggs"
+LONG_SECRETS = "https://youtu.be/VcBEC-8DgnM"
+
+S["gta6-stunt-double"] = dict(
+    # 6 Dec run: R11 real person behind Lucia (the actress videos are our best: YouTube median 2,367). Victoria Lee
+    # revealed on Instagram (19 Nov) that she was Lucia's main stunt double. Lines that name her sit on places or FACT
+    # cards, never on an in-game face (F46); lines about Lucia's action show Lucia.
+    title="Lucia's SECRET Stunt Double in GTA 6 Finally Spoke Out",
+    thumb_text="LUCIA'S STUNTS",
+    hook_card="LUCIA'S STUNTS",
+    cover_lines=["LUCIA'S STUNTS", "A SECRET WOMAN", "KEPT QUIET FOR YEARS"],
+    cover_frame={"shot": "trailer_1_00084", "f": 0.6, "x": 0.5},   # Lucia's face, prison jumpsuit (faces list; f 0.5-0.8)
+    headline="The real woman behind Lucia's stunts",
+    open="motion",
+    experiment="R11-real-person",
+    beats=[
+        ("Lucia's toughest moments came from a woman you've never seen.", "CLIP:trailer_1_00084", None, "intrigued"),
+        ("On launch day, a stuntwoman posted on Instagram: the secret's finally out.", "OFFICIAL:vi_Vice_City_03",
+         "QUOTE: VICTORIA LEE", None),
+        ("Her name is Victoria Lee, and she was Lucia's main stunt double.", "FACT",
+         "VICTORIA LEE|LUCIA'S STUNT DOUBLE", None),
+        ("After keeping my mouth shut for years, she wrote, I can finally share it.", "OFFICIAL:vi_Vice_City_27",
+         "SILENT FOR YEARS", None),
+        ("So when Lucia races away from the cops, a real stuntwoman helped bring her to life.",
+         "OFFICIAL:vi_Lucia_Caminos_07", None, "excited"),
+        ("And not just Lucia. She did stunts for a whole bunch of other characters too.",
+         "OFFICIAL:vi_Jason_Duval_13", "OTHER CHARACTERS TOO", None),
+        ("She talks about thousands of hours and countless memories.", "OFFICIAL:vi_Vice_City_08",
+         "THOUSANDS OF HOURS", None),
+        ("The amount of blood, sweat, tears, and impact that went into bringing this world to life is unreal.",
+         "CLIP:launch_trailer_00685", "BLOOD, SWEAT, TEARS", "serious"),
+        ("And she joked that the impact was very real.", "OFFICIAL:vi_Jason_and_Lucia_09", None, "amused"),
+        ("Her movie credits include Spike Lee's Highest 2 Lowest, and The Drama with Zendaya.", "FACT",
+         "HIGHEST 2 LOWEST|THE DRAMA", None),
+        ("So who deserves more credit for Lucia: the actress, or the stuntwoman? Pick one.",
+         "OFFICIAL:vi_Lucia_Caminos_09", None, None),
+    ],
+    facts=[
+        {"claim": "Complex (Trace William Cowen, 19 Nov 2026): Victoria Lee revealed on Instagram on 19 Nov that she was "
+                  "Lucia's main stunt double in GTA VI: 'the secret's finally out'; 'After keeping my mouth shut for "
+                  "years (and what feels like forever), I can finally share that I've been lucky enough to help bring "
+                  "Lucia to life as her main stunt double in Grand Theft Auto VI, along with a whole bunch of other "
+                  "characters' stunts along the way!'; 'thousands of hours' and 'countless memories'; 'The amount of "
+                  "blood, sweat, tears, and impact that went into bringing this world to life is unreal!'; 'Oh, and did "
+                  "I mention the impact? Yeah, that [...]'s real!'. Her past credits include The Drama and Highest 2 "
+                  "Lowest.",
+         "sources": [CX_STUNT], "main": True},
+        {"claim": "Hypebeast (Aug 2025): Spike Lee's Highest 2 Lowest (A24) starring Denzel Washington.",
+         "sources": [HB_H2L], "main": True},
+        {"claim": "The Playlist: A24 dated Kristoffer Borgli's The Drama, with Zendaya and Robert Pattinson, for 3 Apr 2026.",
+         "sources": [PL_DRAMA], "main": True},
+    ],
+    description="Lucia's main stunt double in GTA 6 is Victoria Lee. On launch day she posted: 'the secret's finally "
+                "out ... After keeping my mouth shut for years ... I can finally share that I've been lucky enough to "
+                "help bring Lucia to life as her main stunt double in Grand Theft Auto VI, along with a whole bunch of "
+                "other characters' stunts.' Her film credits include Highest 2 Lowest and The Drama.\n"
+                "Sources: Complex, Hypebeast, The Playlist.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTAVI"],
+)
+
+S["gta6-love-score"] = dict(
+    # 6 Dec run: E9 PART 1 (17:00 UTC; part 2 = 8 Dec 17:00, pays off the tree: Gfinity 3 Dec - carve J+L into the
+    # Old Goliath tree in Ambrosia with a knife, "heavily increase your relationship status", a cutscene).
+    # No 'physical'/'passionate' words (F37: Instagram does not recommend suggestive Reels).
+    title="GTA 6 Keeps SCORE of Jason and Lucia's Love",
+    thumb_text="LOVE SCORE",
+    hook_card="LOVE SCORE",
+    cover_lines=["JASON AND LUCIA", "LOVE HAS A SCORE", "IS YOURS DROPPING?!"],
+    cover_frame={"shot": "trailer_1_00728", "f": 0.5, "x": 0.3},   # Lucia leaning over Jason (faces list; last 30 Nov)
+    headline="GTA 6 keeps score of their love",
+    open="motion",
+    experiment="E9-part1",
+    beats=[
+        ("Jason and Lucia start GTA 6 as a couple. Keeping them that way is on you.",
+         "CLIP:extended_look_07899", None, "curious"),
+        ("Rockstar's animation boss, Mark Tennant, told TechRadar what they were going for.",
+         "OFFICIAL:vi_Vice_City_11", "M. TENNANT, ROCKSTAR", None),
+        ("We needed to allow players to interact with the partner in a natural, loving way.",
+         "OFFICIAL:vi_Vice_City_02", "QUOTE: M. TENNANT", None),
+        ("With a believable progression based on their overall investment in the relationship.",
+         "OFFICIAL:vi_Vice_City_15", "QUOTE: M. TENNANT", None),
+        ("In plain words: the game keeps score.", "OFFICIAL:vi_Jason_and_Lucia_03", None, "amused"),
+        ("GTABase lists four levels, from Running on Empty up to Hot Together.", "FACT",
+         "RUNNING ON EMPTY|UP TO HOT TOGETHER", None),
+        ("Spend time together, pay attention, and show affection, and it climbs.", "OFFICIAL:vi_Jason_and_Lucia_09",
+         None, None),
+        ("Buy your partner a drink.", "CLIP:trailer_2_00795", None, None),
+        ("Hold hands.", "CLIP:trailer_2_00976", None, None),
+        ("Ignore their calls, or leave them behind, and it drops.", "CLIP:trailer_1_00604", None, "warning"),
+        ("And GTABase says you need the top level for the best ending.", "OFFICIAL:vi_Jason_and_Lucia_01",
+         "TOP LEVEL = BEST ENDING", None),
+        ("But players found one strange move that, Gfinity says, heavily boosts it. It starts at a giant old tree.",
+         "OFFICIAL:vi_Jason_and_Lucia_16", "A GIANT OLD TREE?", None),
+        ("Would you put in the work, or let it drop? Part 2 tomorrow, same time.", "OFFICIAL:vi_Jason_and_Lucia_06",
+         None, None),
+    ],
+    facts=[
+        {"claim": "TechRadar (Rob Dwiar, 1 Dec 2026), Mark Tennant, VP of Animation at Rockstar Games: 'We needed to "
+                  "allow players to interact with the partner in a natural, loving way' 'with a believable progression "
+                  "based on their overall investment in the relationship'.",
+         "sources": [TR_TENNANT], "main": True},
+        {"claim": "GTABase (Obaid ur Rehman, updated 24 Nov 2026): 'Jason and Lucia are a couple from the very start of "
+                  "GTA 6, and the game tracks their relationship as you play.' Levels: Hot Together (4/4), Crazy in Love "
+                  "(3/4), Not So Hot (2/4), Running on Empty (1/4). Raised by spending time together, paying attention "
+                  "and showing affection (greeting, buying a drink, holding hands, answering calls and messages); lowered "
+                  "by ignoring calls and messages, time apart, abandoning your partner while travelling. 'you need the "
+                  "top level, Hot Together, for the best ending.'",
+         "sources": [GB_REL], "main": True},
+        {"claim": "Gfinity Esports (Andres Aquino, 3 Dec 2026): carving the initials into the Old Goliath tree in "
+                  "Ambrosia 'will heavily increase your relationship status'.",
+         "sources": [GF_TREE], "main": True},
+    ],
+    description="Part 1: GTA 6 keeps score of Jason and Lucia's relationship. Rockstar's VP of Animation Mark Tennant "
+                "told TechRadar they wanted players to interact with the partner 'in a natural, loving way' with 'a "
+                "believable progression based on their overall investment in the relationship.' GTABase lists four "
+                "levels, from Running on Empty to Hot Together. Part 2 tomorrow: the giant tree.\n"
+                "Sources: TechRadar, GTABase, Gfinity Esports.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#GTAVI"],
+)
+
+S["gta6-jason-house-michael"] = dict(
+    # 6 Dec run: CUT of the long video "Rockstar HID 20 Old GTA Secrets Inside GTA 6" (public 6 Dec 15:30 UTC), its
+    # most share-worthy chapter (Michael's boat got 13.3 sends per 1,000 on 30 Nov, our best). Ends on the long video.
+    title="Jason's House in GTA 6 Is Full of MICHAEL's Secrets",
+    thumb_text="MICHAEL'S STUFF",
+    hook_card="MICHAEL'S STUFF",
+    cover_lines=["JASON'S HOUSE", "MICHAEL'S STUFF", "FROM GTA 5?!"],
+    cover_frame={"shot": "trailer_2_00232", "f": 0.5, "x": 0.6},   # Jason (faces list); not a cover since 21-23 Nov
+    headline="Michael's GTA 5 life is in Jason's house",
+    open="motion",
+    experiment="cut-long",
+    beats=[
+        ("Jason's house hides Michael's stuff from GTA 5.", "CLIP:trailer_2_00114", None, "intrigued"),
+        ("Fans spotted it in GTA 6's second trailer: a white sailboat beside his stilt house.",
+         "CLIP:trailer_2_00188", None, None),
+        ("KeenGamer says it's a Marquis, the same model Michael De Santa owned in GTA 5.",
+         "OFFICIAL:v_c670974867", "SAME BOAT AS MICHAEL?", None),
+        ("In GTA 5, his son Jimmy tried to sell it behind his back, and it got stolen.", "FACT",
+         "JIMMY SOLD IT|THEN IT WAS STOLEN", "amused"),
+        ("Now climb aboard in GTA 6. Its GPS shows the map of Los Santos, not Leonida.", "OFFICIAL:v_3360902d78",
+         "GPS: LOS SANTOS", "surprised"),
+        ("Next, open your phone settings.", "CLIP:extended_look_02226", None, None),
+        ("One ringtone is Wind Chimes, the same one Michael used in GTA 5.", "FACT",
+         "WIND CHIMES|MICHAEL'S RINGTONE", None),
+        ("An issue of Body Copy magazine shows Fabien LaRouche, Michael's annoying yoga teacher.", "FACT",
+         "BODY COPY|MICHAEL'S YOGA GURU", None),
+        ("And by Jason's back door sits a Liberty City Mafioso's memoir.", "CLIP:extended_look_10330",
+         "LIBERTY CITY = GTA 4", None),
+        ("We found twenty old GTA secrets like these.", "OFFICIAL:v_9ca23774eb", None, None),
+        ("Boat, ringtone, or magazine: which callback is the best? The full story is on our channel.",
+         "OFFICIAL:vi_Jason_Duval_03", None, None),
+    ],
+    facts=[
+        {"claim": "KeenGamer (21 Nov 2026): 'The white sailboat with blue stripes beside his stilt house is a Marquis', "
+                  "the model Michael owned; parked outside Jason's house in Key Lento; 'the GPS screen on its dashboard "
+                  "shows the map of Los Santos instead of Leonida'; in the GTA 5 mission Father/Son, Jimmy secretly tries "
+                  "to sell Michael's Marquis (and it is stolen).",
+         "sources": [KG_EGGS], "main": True},
+        {"claim": "Red Bull (23 Nov 2026): 'You'll also find the \"Wind Chimes\" ringtone in your phone settings - the "
+                  "same ringtone Michael used in GTA 5.' 'An issue of Body Copy magazine provides another familiar face: "
+                  "Fabien LaRouche, Michael's irritating yoga instructor.' 'you'll find an autobiography on a side table "
+                  "by the back door of Jason's house' - 'the memoir of a former Mafioso from Liberty City'.",
+         "sources": [RB_EGGS], "main": True},
+    ],
+    description="Jason's house in GTA 6 is full of Michael's GTA 5 life: a Marquis sailboat like Michael's with a GPS "
+                "that shows Los Santos (KeenGamer), Michael's Wind Chimes ringtone, Fabien LaRouche in Body Copy "
+                "magazine and a Liberty City Mafioso's memoir by the back door (Red Bull). All 20 old GTA secrets: "
+                + LONG_SECRETS + "\nSources: KeenGamer, Red Bull.",
+    hashtags=["#GTA6", "#GTA5", "#GTAVI"],
+)
+
+S["gta6-meme-cop"] = dict(
+    # 6 Dec run: M1 meme, "me vs" two-clip joke (police; a new joke type after couples, shopping, money, gamer life).
+    title="Me Passing a Cop in Real Life vs Me in GTA 6",
+    thumb_text="ME VS ME",
+    hook_card="ME VS ME",
+    cover_lines=["ME NEAR A COP", "IN REAL LIFE VS", "ME IN GTA 6"],
+    cover_frame={"shot": "trailer_1_00065", "f": 0.5, "x": 0.33},   # Lucia behind bars (faces list; not used since 21-23 Nov)
+    open="motion",
+    experiment="M1-meme",
+    format="meme",
+    seconds=8,
+    text_y=250,
+    meme_text="me driving past a cop in real life:\nvs me in GTA 6:",
+    beats=[("driving past police", "CLIP:trailer_2_00452", None, None),
+           ("wanted stars chase", "CLIP:extended_look_09166", None, None)],
+    facts=[],
+    description="Me driving past a cop in real life vs me in GTA 6. Send this to the friend who drives like this.",
+    hashtags=["#GTA6", "#GTAVI", "#GTA6Memes"],
+)
+
+S["gta6-meme-dads-boat"] = dict(
+    # 6 Dec run: RESERVE meme on REAL GAMEPLAY (Fox #20, credited): a diver swims past a boat on fire, then surfaces
+    # among the wreck. Family joke (borrowing a parent's boat).
+    title="Borrowing My Dad's Boat for One Hour in GTA 6",
+    thumb_text="DAD'S BOAT",
+    hook_card="DAD'S BOAT",
+    cover_lines=["\"JUST FOR AN HOUR\"", "MY DAD'S BOAT", "AFTER THAT HOUR"],
+    cover_frame={"shot": "free_Ri94O2FlMGw_00660", "f": 0.5, "x": 0.5},
+    open="motion",
+    experiment="M1-meme-gameplay",
+    format="meme",
+    seconds=8,
+    text_y=250,
+    meme_text="me: \"i'll bring your boat back in an hour, dad\"\nthe boat, one hour later:",
+    beats=[("boat on fire", "CLIP:free_Ri94O2FlMGw_00660", None, None),
+           ("wreck in the water", "CLIP:free_Ri94O2FlMGw_00337", None, None)],
+    facts=[],
+    description="\"I'll bring your boat back in an hour, Dad.\" Send this to the friend who borrows everything.",
+    hashtags=["#GTA6", "#GTAVI", "#GTA6Memes"],
+)
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

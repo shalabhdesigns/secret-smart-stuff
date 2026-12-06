@@ -25272,9 +25272,1028 @@
   },
   {
    "action": "produce",
+   "topic": "gta6-stunt-double",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-stunt-double-2026-12-07",
+   "day": "2026-12-07",
+   "topic_def": {
+    "id": "gta6-stunt-double",
+    "title": "Lucia's SECRET Stunt Double in GTA 6 Finally Spoke Out",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Lucia's SECRET Stunt Double in GTA 6 Finally Spoke Out",
+     "angle": "VERIFIED 6 Dec 2026. Publishes 7 Dec 12:00 UTC (R11: real person behind Lucia). Script in gta_scripts.py. Complex (19 Nov): Victoria Lee revealed on Instagram she was Lucia's main stunt double ('the secret's finally out', 'keeping my mouth shut for years', other characters' stunts too, 'thousands of hours', 'blood, sweat, tears, and impact'); credits The Drama, Highest 2 Lowest (Hypebeast: Spike Lee; The Playlist: Zendaya). CTA: actress or stuntwoman? FORMAT FOR THIS VIDEO (its own look and feel): Tone: wide-eyed reveal of a hidden person (R11 real person, 45-50 s). Shape: a woman you've never seen -> Victoria Lee, main stunt double -> secret's out -> silent for years -> Lucia's action -> other characters -> thousands of hours -> blood, sweat, tears -> impact joke -> film credits -> actress or stuntwoman?",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Lucia's SECRET Stunt Double in GTA 6 Finally Spoke Out",
+      "thumb_text": "LUCIA'S STUNTS",
+      "hook_card": "LUCIA'S STUNTS",
+      "hooks": [
+       "Lucia's toughest moments came from a woman you've never seen."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_1_00084",
+       "img2": "OFFICIAL:vi_Vice_City_03",
+       "img3": "OFFICIAL:vi_Vice_City_27",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_07",
+       "img5": "OFFICIAL:vi_Jason_Duval_13",
+       "img6": "OFFICIAL:vi_Vice_City_08",
+       "img7": "CLIP:launch_trailer_00685",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img9": "OFFICIAL:vi_Lucia_Caminos_09"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia's toughest moments came from a woman you've never seen.",
+        "image": "img1",
+        "delivery": "intrigued",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "On launch day, a stuntwoman posted on Instagram: the secret's finally out.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "QUOTE: VICTORIA LEE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Her name is Victoria Lee, and she was Lucia's main stunt double.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "VICTORIA LEE|LUCIA'S STUNT DOUBLE"
+       },
+       {
+        "id": "b4",
+        "narration": "After keeping my mouth shut for years, she wrote, I can finally share it.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "SILENT FOR YEARS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "So when Lucia races away from the cops, a real stuntwoman helped bring her to life.",
+        "image": "img4",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "And not just Lucia. She did stunts for a whole bunch of other characters too.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "OTHER CHARACTERS TOO",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "She talks about thousands of hours and countless memories.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "THOUSANDS OF HOURS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "The amount of blood, sweat, tears, and impact that went into bringing this world to life is unreal.",
+        "image": "img7",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BLOOD, SWEAT, TEARS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "And she joked that the impact was very real.",
+        "image": "img8",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Her movie credits include Spike Lee's Highest 2 Lowest, and The Drama with Zendaya.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "HIGHEST 2 LOWEST|THE DRAMA"
+       },
+       {
+        "id": "b11",
+        "narration": "So who deserves more credit for Lucia: the actress, or the stuntwoman? Pick one.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Complex (Trace William Cowen, 19 Nov 2026): Victoria Lee revealed on Instagram on 19 Nov that she was Lucia's main stunt double in GTA VI: 'the secret's finally out'; 'After keeping my mouth shut for years (and what feels like forever), I can finally share that I've been lucky enough to help bring Lucia to life as her main stunt double in Grand Theft Auto VI, along with a whole bunch of other characters' stunts along the way!'; 'thousands of hours' and 'countless memories'; 'The amount of blood, sweat, tears, and impact that went into bringing this world to life is unreal!'; 'Oh, and did I mention the impact? Yeah, that [...]'s real!'. Her past credits include The Drama and Highest 2 Lowest.",
+        "sources": [
+         "https://www.complex.com/pop-culture/a/tracewilliamcowen/grand-theft-auto-vi-lucia-stunt-double"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Hypebeast (Aug 2025): Spike Lee's Highest 2 Lowest (A24) starring Denzel Washington.",
+        "sources": [
+         "https://hypebeast.com/2025/8/spike-lee-a24-highest-2-lowest-official-trailer-stream"
+        ],
+        "main": true
+       },
+       {
+        "claim": "The Playlist: A24 dated Kristoffer Borgli's The Drama, with Zendaya and Robert Pattinson, for 3 Apr 2026.",
+        "sources": [
+         "https://theplaylist.net/?p=480651"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Lucia's main stunt double in GTA 6 is Victoria Lee. On launch day she posted: 'the secret's finally out ... After keeping my mouth shut for years ... I can finally share that I've been lucky enough to help bring Lucia to life as her main stunt double in Grand Theft Auto VI, along with a whole bunch of other characters' stunts.' Her film credits include Highest 2 Lowest and The Drama.\nSources: Complex, Hypebeast, The Playlist.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-person",
+      "open": "motion",
+      "headline": "The real woman behind Lucia's stunts",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA'S STUNTS",
+        "A SECRET WOMAN",
+        "KEPT QUIET FOR YEARS"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00084",
+        "f": 0.6,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-07T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-meme-cop",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-meme-cop-2026-12-07",
+   "day": "2026-12-07",
+   "topic_def": {
+    "id": "gta6-meme-cop",
+    "title": "Me Passing a Cop in Real Life vs Me in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Me Passing a Cop in Real Life vs Me in GTA 6",
+     "angle": "M1 meme (6 Dec 2026): 8 s 'me vs' two-clip joke: driving past police cars, then a wanted-stars chase. A joke, no fact claim.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Me Passing a Cop in Real Life vs Me in GTA 6",
+      "thumb_text": "ME VS ME",
+      "hook_card": "ME VS ME",
+      "hooks": [
+       "driving past police"
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_2_00452",
+       "img2": "CLIP:extended_look_09166"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "driving past police",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "wanted stars chase",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [],
+      "description": "Me driving past a cop in real life vs me in GTA 6. Send this to the friend who drives like this.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GTA6Memes"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "M1-meme",
+      "open": "motion",
+      "format": "meme",
+      "meme_text": "me driving past a cop in real life:\nvs me in GTA 6:",
+      "seconds": 8,
+      "text_y": 250,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "ME NEAR A COP",
+        "IN REAL LIFE VS",
+        "ME IN GTA 6"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00065",
+        "f": 0.5,
+        "x": 0.33
+       }
+      }
+     },
+     "publish_at": "2026-12-07T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-love-score",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-love-score-2026-12-07",
+   "day": "2026-12-07",
+   "topic_def": {
+    "id": "gta6-love-score",
+    "title": "GTA 6 Keeps SCORE of Jason and Lucia's Love",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6 Keeps SCORE of Jason and Lucia's Love",
+     "angle": "VERIFIED 6 Dec 2026. Publishes 7 Dec 17:00 UTC (E9 part 1; part 2 on 8 Dec pays off the Old Goliath tree). Script in gta_scripts.py. TechRadar (1 Dec): Mark Tennant, VP Animation, 'natural, loving way', 'believable progression based on their overall investment in the relationship'; GTABase: 4 levels, what raises/lowers it, top level for the best ending; Gfinity (3 Dec): carving J+L 'will heavily increase your relationship status'. FORMAT FOR THIS VIDEO (its own look and feel): Tone: playful couple insider (E9 part 1, 45-50 s). Shape: couple from the start, keeping it is on you -> Tennant -> natural, loving way -> progression -> the game keeps score -> 4 levels -> what raises it -> drink -> hands -> what drops it -> best ending -> a giant tree? -> Part 2 tomorrow.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6 Keeps SCORE of Jason and Lucia's Love",
+      "thumb_text": "LOVE SCORE",
+      "hook_card": "LOVE SCORE",
+      "hooks": [
+       "Jason and Lucia start GTA 6 as a couple. Keeping them that way is on you."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_07899",
+       "img2": "OFFICIAL:vi_Vice_City_11",
+       "img3": "OFFICIAL:vi_Vice_City_02",
+       "img4": "OFFICIAL:vi_Vice_City_15",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img7": "CLIP:trailer_2_00795",
+       "img8": "CLIP:trailer_2_00976",
+       "img9": "CLIP:trailer_1_00604",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_01",
+       "img11": "OFFICIAL:vi_Jason_and_Lucia_16",
+       "img12": "OFFICIAL:vi_Jason_and_Lucia_06"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason and Lucia start GTA 6 as a couple. Keeping them that way is on you.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Rockstar's animation boss, Mark Tennant, told TechRadar what they were going for.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "M. TENNANT, ROCKSTAR",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "We needed to allow players to interact with the partner in a natural, loving way.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "QUOTE: M. TENNANT",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "With a believable progression based on their overall investment in the relationship.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "QUOTE: M. TENNANT",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "In plain words: the game keeps score.",
+        "image": "img5",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "GTABase lists four levels, from Running on Empty up to Hot Together.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "RUNNING ON EMPTY|UP TO HOT TOGETHER"
+       },
+       {
+        "id": "b7",
+        "narration": "Spend time together, pay attention, and show affection, and it climbs.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Buy your partner a drink.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Hold hands.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Ignore their calls, or leave them behind, and it drops.",
+        "image": "img9",
+        "delivery": "warning",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "And GTABase says you need the top level for the best ending.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "TOP LEVEL = BEST ENDING",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "But players found one strange move that, Gfinity says, heavily boosts it. It starts at a giant old tree.",
+        "image": "img11",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "A GIANT OLD TREE?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b13",
+        "narration": "Would you put in the work, or let it drop? Part 2 tomorrow, same time.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "TechRadar (Rob Dwiar, 1 Dec 2026), Mark Tennant, VP of Animation at Rockstar Games: 'We needed to allow players to interact with the partner in a natural, loving way' 'with a believable progression based on their overall investment in the relationship'.",
+        "sources": [
+         "https://www.techradar.com/gaming/gta-6-dev-says-rockstar-needed-players-to-believe-in-jason-and-lucias-physical-relationship-which-required-us-to-create-animation-performances-that-found-a-realistic-balance-between-player-agency-and-partner-response"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GTABase (Obaid ur Rehman, updated 24 Nov 2026): 'Jason and Lucia are a couple from the very start of GTA 6, and the game tracks their relationship as you play.' Levels: Hot Together (4/4), Crazy in Love (3/4), Not So Hot (2/4), Running on Empty (1/4). Raised by spending time together, paying attention and showing affection (greeting, buying a drink, holding hands, answering calls and messages); lowered by ignoring calls and messages, time apart, abandoning your partner while travelling. 'you need the top level, Hot Together, for the best ending.'",
+        "sources": [
+         "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Gfinity Esports (Andres Aquino, 3 Dec 2026): carving the initials into the Old Goliath tree in Ambrosia 'will heavily increase your relationship status'.",
+        "sources": [
+         "https://www.gfinityesports.com/article/gta-6-how-to-find-the-giant-tree-and-carve-jason-and-lucias-initials"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Part 1: GTA 6 keeps score of Jason and Lucia's relationship. Rockstar's VP of Animation Mark Tennant told TechRadar they wanted players to interact with the partner 'in a natural, loving way' with 'a believable progression based on their overall investment in the relationship.' GTABase lists four levels, from Running on Empty to Hot Together. Part 2 tomorrow: the giant tree.\nSources: TechRadar, GTABase, Gfinity Esports.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonAndLucia",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "E9-part1",
+      "open": "motion",
+      "headline": "GTA 6 keeps score of their love",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON AND LUCIA",
+        "LOVE HAS A SCORE",
+        "IS YOURS DROPPING?!"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00728",
+        "f": 0.5,
+        "x": 0.3
+       }
+      }
+     },
+     "publish_at": "2026-12-07T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-house-michael",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-house-michael-2026-12-07",
+   "day": "2026-12-07",
+   "topic_def": {
+    "id": "gta6-jason-house-michael",
+    "title": "Jason's House in GTA 6 Is Full of MICHAEL's Secrets",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason's House in GTA 6 Is Full of MICHAEL's Secrets",
+     "angle": "VERIFIED 6 Dec 2026. Publishes 7 Dec 20:00 UTC (cut of the long video 'Rockstar HID 20 Old GTA Secrets', public 6 Dec). Script in gta_scripts.py. KeenGamer: Marquis like Michael's, GPS shows Los Santos, Father/Son; Red Bull: Wind Chimes ringtone, Body Copy with Fabien LaRouche, Liberty City Mafioso memoir by the back door. Ends: the full story is on our channel. FORMAT FOR THIS VIDEO (its own look and feel): Tone: delighted detective (cut of the long video, 40-45 s). Shape: Michael's stuff at Jason's -> the sailboat -> a Marquis -> Jimmy sold it -> GPS Los Santos -> phone -> Wind Chimes -> Body Copy -> Liberty City memoir -> twenty secrets -> which callback + full story on the channel.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason's House in GTA 6 Is Full of MICHAEL's Secrets",
+      "thumb_text": "MICHAEL'S STUFF",
+      "hook_card": "MICHAEL'S STUFF",
+      "hooks": [
+       "Jason's house hides Michael's stuff from GTA 5."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_2_00114",
+       "img2": "CLIP:trailer_2_00188",
+       "img3": "OFFICIAL:v_c670974867",
+       "img4": "OFFICIAL:v_3360902d78",
+       "img5": "CLIP:extended_look_02226",
+       "img6": "CLIP:extended_look_10330",
+       "img7": "OFFICIAL:v_9ca23774eb",
+       "img8": "OFFICIAL:vi_Jason_Duval_03"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason's house hides Michael's stuff from GTA 5.",
+        "image": "img1",
+        "delivery": "intrigued",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Fans spotted it in GTA 6's second trailer: a white sailboat beside his stilt house.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "KeenGamer says it's a Marquis, the same model Michael De Santa owned in GTA 5.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "SAME BOAT AS MICHAEL?",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "In GTA 5, his son Jimmy tried to sell it behind his back, and it got stolen.",
+        "image": "img3",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "JIMMY SOLD IT|THEN IT WAS STOLEN"
+       },
+       {
+        "id": "b5",
+        "narration": "Now climb aboard in GTA 6. Its GPS shows the map of Los Santos, not Leonida.",
+        "image": "img4",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "GPS: LOS SANTOS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Next, open your phone settings.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "One ringtone is Wind Chimes, the same one Michael used in GTA 5.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "WIND CHIMES|MICHAEL'S RINGTONE"
+       },
+       {
+        "id": "b8",
+        "narration": "An issue of Body Copy magazine shows Fabien LaRouche, Michael's annoying yoga teacher.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "BODY COPY|MICHAEL'S YOGA GURU"
+       },
+       {
+        "id": "b9",
+        "narration": "And by Jason's back door sits a Liberty City Mafioso's memoir.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "LIBERTY CITY = GTA 4",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "We found twenty old GTA secrets like these.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Boat, ringtone, or magazine: which callback is the best? The full story is on our channel.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "KeenGamer (21 Nov 2026): 'The white sailboat with blue stripes beside his stilt house is a Marquis', the model Michael owned; parked outside Jason's house in Key Lento; 'the GPS screen on its dashboard shows the map of Los Santos instead of Leonida'; in the GTA 5 mission Father/Son, Jimmy secretly tries to sell Michael's Marquis (and it is stolen).",
+        "sources": [
+         "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Red Bull (23 Nov 2026): 'You'll also find the \"Wind Chimes\" ringtone in your phone settings - the same ringtone Michael used in GTA 5.' 'An issue of Body Copy magazine provides another familiar face: Fabien LaRouche, Michael's irritating yoga instructor.' 'you'll find an autobiography on a side table by the back door of Jason's house' - 'the memoir of a former Mafioso from Liberty City'.",
+        "sources": [
+         "https://www.redbull.com/ca-en/gta-6-easter-eggs"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Jason's house in GTA 6 is full of Michael's GTA 5 life: a Marquis sailboat like Michael's with a GPS that shows Los Santos (KeenGamer), Michael's Wind Chimes ringtone, Fabien LaRouche in Body Copy magazine and a Liberty City Mafioso's memoir by the back door (Red Bull). All 20 old GTA secrets: https://youtu.be/VcBEC-8DgnM\nSources: KeenGamer, Red Bull.",
+      "hashtags": [
+       "#GTA6",
+       "#GTA5",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "cut-long",
+      "open": "motion",
+      "headline": "Michael's GTA 5 life is in Jason's house",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON'S HOUSE",
+        "MICHAEL'S STUFF",
+        "FROM GTA 5?!"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00232",
+        "f": 0.5,
+        "x": 0.6
+       }
+      }
+     },
+     "publish_at": "2026-12-07T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
    "topic": "gta6-meme-one-more",
    "fresh": true,
-   "nonce": "gta-reserve-gta6-meme-one-more",
+   "nonce": "gta-footage-gta6-meme-one-more-2026-12-07",
+   "day": "2026-12-07",
    "topic_def": {
     "id": "gta6-meme-one-more",
     "title": "Nobody Stops at Just One More Mission in GTA 6",
@@ -25382,6 +26401,131 @@
         "shot": "free_95zY2c2IKxg_02831",
         "f": 0.5,
         "x": 0.63
+       }
+      }
+     },
+     "publish_at": "2026-12-08T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-meme-dads-boat",
+   "fresh": true,
+   "nonce": "gta-reserve-gta6-meme-dads-boat",
+   "topic_def": {
+    "id": "gta6-meme-dads-boat",
+    "title": "Borrowing My Dad's Boat for One Hour in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Borrowing My Dad's Boat for One Hour in GTA 6",
+     "angle": "M1 meme on REAL GAMEPLAY (6 Dec 2026, RESERVE): 8 s, a boat on fire then the wreck (Fox's free-to-use footage, credited), line: 'I'll bring your boat back in an hour, dad'. A joke, no fact claim.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Borrowing My Dad's Boat for One Hour in GTA 6",
+      "thumb_text": "DAD'S BOAT",
+      "hook_card": "DAD'S BOAT",
+      "hooks": [
+       "boat on fire"
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_Ri94O2FlMGw_00660",
+       "img2": "CLIP:free_Ri94O2FlMGw_00337"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "boat on fire",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "wreck in the water",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [],
+      "description": "\"I'll bring your boat back in an hour, Dad.\" Send this to the friend who borrows everything.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GTA6Memes"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "M1-meme-gameplay",
+      "open": "motion",
+      "format": "meme",
+      "meme_text": "me: \"i'll bring your boat back in an hour, dad\"\nthe boat, one hour later:",
+      "seconds": 8,
+      "text_y": 250,
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "\"JUST FOR AN HOUR\"",
+        "MY DAD'S BOAT",
+        "AFTER THAT HOUR"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_Ri94O2FlMGw_00660",
+        "f": 0.5,
+        "x": 0.5
        }
       }
      },
