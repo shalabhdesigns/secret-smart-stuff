@@ -4478,7 +4478,7 @@ S["gta6-meme-shark"] = dict(
     thumb_text="MY BANK ACCOUNT",
     hook_card="MY BANK ACCOUNT",
     cover_lines=["ME ON VACATION", "MY BANK ACCOUNT:", "RIGHT BEHIND ME"],
-    cover_frame={"shot": "free_Ri94O2FlMGw_00180", "f": 0.5, "x": 0.6},   # the diver with the shark beside him
+    cover_frame={"shot": "free_Ri94O2FlMGw_00180", "f": 0.5, "x": 0.42},   # 6 Dec set_cover: x 0.6 put the shark under the logo; 0.42 shows diver + shark
     open="motion",
     experiment="M1-meme-gameplay",
     format="meme",
@@ -4560,7 +4560,7 @@ S["gta6-stunt-double"] = dict(
          "THOUSANDS OF HOURS", None),
         ("The amount of blood, sweat, tears, and impact that went into bringing this world to life is unreal.",
          "CLIP:launch_trailer_00685", "BLOOD, SWEAT, TEARS", "serious"),
-        ("And she joked that the impact was very real.", "OFFICIAL:vi_Jason_and_Lucia_09", None, "amused"),
+        ("She joked the impact was very real.", "OFFICIAL:vi_Jason_Duval_11", None, "amused"),   # 6 Dec storyboard: a Lucia still read as if Lucia were "she"; a police chase on a bike (impact), no Lucia
         ("Her movie credits include Spike Lee's Highest 2 Lowest, and The Drama with Zendaya.", "FACT",
          "HIGHEST 2 LOWEST|THE DRAMA", None),
         ("So who deserves more credit for Lucia: the actress, or the stuntwoman? Pick one.",
@@ -4618,8 +4618,8 @@ S["gta6-love-score"] = dict(
         ("Buy your partner a drink.", "CLIP:trailer_2_00795", None, None),
         ("Hold hands.", "CLIP:trailer_2_00976", None, None),
         ("Ignore their calls, or leave them behind, and it drops.", "CLIP:trailer_1_00604", None, "warning"),
-        ("And GTABase says you need the top level for the best ending.", "OFFICIAL:vi_Jason_and_Lucia_01",
-         "TOP LEVEL = BEST ENDING", None),
+        ("The top level gets the best ending.", "CLIP:launch_trailer_00670",
+         "TOP LEVEL = BEST ENDING", None),   # 6 Dec storyboard: vi_Jason_and_Lucia_01 shows Jason's pistol
         ("But players found one strange move that, Gfinity says, heavily boosts it. It starts at a giant old tree.",
          "OFFICIAL:vi_Jason_and_Lucia_16", "A GIANT OLD TREE?", None),
         ("Would you put in the work, or let it drop? Part 2 tomorrow, same time.", "OFFICIAL:vi_Jason_and_Lucia_06",
@@ -4662,9 +4662,8 @@ S["gta6-jason-house-michael"] = dict(
     experiment="cut-long",
     beats=[
         ("Jason's house hides Michael's stuff from GTA 5.", "CLIP:trailer_2_00114", None, "intrigued"),
-        ("Fans spotted it in GTA 6's second trailer: a white sailboat beside his stilt house.",
-         "CLIP:trailer_2_00188", None, None),
-        ("KeenGamer says it's a Marquis, the same model Michael De Santa owned in GTA 5.",
+        ("Look beside his stilt house in GTA 6.", "CLIP:trailer_2_00081", None, None),   # 6 Dec storyboard: 00188 showed a street, not the boat
+        ("KeenGamer says the white sailboat parked there is a Marquis, the model Michael De Santa owned in GTA 5.",
          "OFFICIAL:v_c670974867", "SAME BOAT AS MICHAEL?", None),
         ("In GTA 5, his son Jimmy tried to sell it behind his back, and it got stolen.", "FACT",
          "JIMMY SOLD IT|THEN IT WAS STOLEN", "amused"),
@@ -4706,7 +4705,7 @@ S["gta6-meme-cop"] = dict(
     thumb_text="ME VS ME",
     hook_card="ME VS ME",
     cover_lines=["ME NEAR A COP", "IN REAL LIFE VS", "ME IN GTA 6"],
-    cover_frame={"shot": "trailer_1_00065", "f": 0.5, "x": 0.33},   # Lucia behind bars (faces list; not used since 21-23 Nov)
+    cover_frame={"shot": "extended_look_09432", "f": 0.3, "x": 0.5},   # the chase itself (6 Dec render: trailer_1_00065 put Lucia's dark profile under the logo)
     open="motion",
     experiment="M1-meme",
     format="meme",
@@ -4714,7 +4713,7 @@ S["gta6-meme-cop"] = dict(
     text_y=250,
     meme_text="me driving past a cop in real life:\nvs me in GTA 6:",
     beats=[("driving past police", "CLIP:trailer_2_00452", None, None),
-           ("wanted stars chase", "CLIP:extended_look_09166", None, None)],
+           ("police chopper chase", "CLIP:extended_look_09432", None, None)],   # 6 Dec dry render: 09166 = masked men aiming guns out of the car
     facts=[],
     description="Me driving past a cop in real life vs me in GTA 6. Send this to the friend who drives like this.",
     hashtags=["#GTA6", "#GTAVI", "#GTA6Memes"],

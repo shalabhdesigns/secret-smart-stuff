@@ -25240,7 +25240,7 @@
        "frame": {
         "shot": "free_Ri94O2FlMGw_00180",
         "f": 0.5,
-        "x": 0.6
+        "x": 0.42
        }
       }
      },
@@ -25312,7 +25312,7 @@
        "img5": "OFFICIAL:vi_Jason_Duval_13",
        "img6": "OFFICIAL:vi_Vice_City_08",
        "img7": "CLIP:launch_trailer_00685",
-       "img8": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img8": "OFFICIAL:vi_Jason_Duval_11",
        "img9": "OFFICIAL:vi_Lucia_Caminos_09"
       },
       "scenes": [
@@ -25439,7 +25439,7 @@
        },
        {
         "id": "b9",
-        "narration": "And she joked that the impact was very real.",
+        "narration": "She joked the impact was very real.",
         "image": "img8",
         "delivery": "amused",
         "focus": null,
@@ -25595,7 +25595,7 @@
       "chosen_hook": 0,
       "images": {
        "img1": "CLIP:trailer_2_00452",
-       "img2": "CLIP:extended_look_09166"
+       "img2": "CLIP:extended_look_09432"
       },
       "scenes": [
        {
@@ -25615,7 +25615,7 @@
        },
        {
         "id": "b2",
-        "narration": "wanted stars chase",
+        "narration": "police chopper chase",
         "image": "img2",
         "delivery": null,
         "focus": null,
@@ -25653,9 +25653,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "trailer_1_00065",
-        "f": 0.5,
-        "x": 0.33
+        "shot": "extended_look_09432",
+        "f": 0.3,
+        "x": 0.5
        }
       }
      },
@@ -25729,7 +25729,7 @@
        "img7": "CLIP:trailer_2_00795",
        "img8": "CLIP:trailer_2_00976",
        "img9": "CLIP:trailer_1_00604",
-       "img10": "OFFICIAL:vi_Jason_and_Lucia_01",
+       "img10": "CLIP:launch_trailer_00670",
        "img11": "OFFICIAL:vi_Jason_and_Lucia_16",
        "img12": "OFFICIAL:vi_Jason_and_Lucia_06"
       },
@@ -25887,7 +25887,7 @@
        },
        {
         "id": "b11",
-        "narration": "And GTABase says you need the top level for the best ending.",
+        "narration": "The top level gets the best ending.",
         "image": "img10",
         "delivery": null,
         "focus": null,
@@ -26042,7 +26042,7 @@
       "chosen_hook": 0,
       "images": {
        "img1": "CLIP:trailer_2_00114",
-       "img2": "CLIP:trailer_2_00188",
+       "img2": "CLIP:trailer_2_00081",
        "img3": "OFFICIAL:v_c670974867",
        "img4": "OFFICIAL:v_3360902d78",
        "img5": "CLIP:extended_look_02226",
@@ -26068,7 +26068,7 @@
        },
        {
         "id": "b2",
-        "narration": "Fans spotted it in GTA 6's second trailer: a white sailboat beside his stilt house.",
+        "narration": "Look beside his stilt house in GTA 6.",
         "image": "img2",
         "delivery": null,
         "focus": null,
@@ -26083,7 +26083,7 @@
        },
        {
         "id": "b3",
-        "narration": "KeenGamer says it's a Marquis, the same model Michael De Santa owned in GTA 5.",
+        "narration": "KeenGamer says the white sailboat parked there is a Marquis, the model Michael De Santa owned in GTA 5.",
         "image": "img3",
         "delivery": null,
         "focus": null,
