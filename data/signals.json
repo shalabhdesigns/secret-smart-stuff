@@ -1,9 +1,13 @@
 {
- "collected_at": "2026-12-05T07:59:36Z",
+ "collected_at": "2026-12-06T07:46:28Z",
  "errors": [
   "@simplethingshistories: ERROR: [youtube:tab] @simplethingshistories: This channel does not have a shorts tab"
  ],
  "all_titles": [
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Some Batteries Use Salt Instead of Lithium?"
+  },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Some Buildings Are Wrapped in Giant Metal Screens?"
@@ -1201,10 +1205,6 @@
    "title": "Did You Know the Handshake Started to Show You Weren’t Armed?"
   },
   {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know the Side of the Road You Drive on Was Because of Battles?"
-  },
-  {
    "channel": "@nameexplain",
    "title": "How Did Gen Alphas Get Their Name?"
   },
@@ -1893,13 +1893,6 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know the Side of the Road You Drive on Was Because of Battles?",
-   "views": 8400,
-   "url": "https://www.youtube.com/shorts/LIDbRE6CXpk",
-   "multiple": 2.9
-  },
-  {
-   "channel": "@historyofsimplethings",
    "title": "Did You Know Cheese Came From Animal Stomachs?",
    "views": 8200,
    "url": "https://www.youtube.com/shorts/eE3K1cOYKDI",
@@ -1949,16 +1942,16 @@
   },
   {
    "channel": "@nameexplain",
-   "title": "How Did Brunei Get Its Name? #Shorts",
-   "views": 20000,
-   "url": "https://www.youtube.com/shorts/4LarInTV84I",
-   "multiple": 2.5
+   "title": "How Did Azerbaijan Get Its Name? #Shorts",
+   "views": 21000,
+   "url": "https://www.youtube.com/shorts/5fSMfBDQxB8",
+   "multiple": 2.6
   },
   {
    "channel": "@nameexplain",
-   "title": "How Did Azerbaijan Get Its Name? #Shorts",
+   "title": "How Did Brunei Get Its Name? #Shorts",
    "views": 20000,
-   "url": "https://www.youtube.com/shorts/5fSMfBDQxB8",
+   "url": "https://www.youtube.com/shorts/4LarInTV84I",
    "multiple": 2.5
   },
   {
@@ -2092,6 +2085,13 @@
    "title": "Did You Know Oil Was Once Worthless?",
    "views": 5900,
    "url": "https://www.youtube.com/shorts/PmvCo8pIUSQ",
+   "multiple": 2.0
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Steering Wheels Were Inspired by Horse Carriages?",
+   "views": 5900,
+   "url": "https://www.youtube.com/shorts/IFhuINek5Pg",
    "multiple": 2.0
   }
  ]
