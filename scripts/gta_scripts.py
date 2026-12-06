@@ -4858,6 +4858,48 @@ S["gta6-jason-beach-trip"] = dict(
 )
 
 
+FY = "https://www.youtube.com/watch?v=fIyXySnqDi8"
+S["gta6-jason-prison-run"] = dict(
+    title="Jason Ran Straight at a PRISON in GTA 6 💀",
+    thumb_text="PRISON RUN",
+    hook_card="JASON VS THE PRISON",
+    cover_lines=["JASON RAN STRAIGHT", "AT A PRISON", "THEN POLICE SHOWED UP"],
+    cover_frame={"shot": "free_fIyXySnqDi8_r0196_00360", "f": 0.5, "x": 0.38},   # Jason running at the prison buildings (dry render: 00440 showed a pole)
+    headline="Jason ran straight at a prison",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Jason ran straight at a prison in GTA 6. It went exactly how you'd think.",
+         "CLIP:free_fIyXySnqDi8_r0196_00360", None, "amused"),
+        ("It started on a bridge, in a red car.", "CLIP:free_fIyXySnqDi8_r0088_00000", None, None),
+        ("Then Jason bailed out of it.", "CLIP:free_fIyXySnqDi8_r0088_00085", None, None),
+        ("He pulled a driver out of a black sports car", "CLIP:free_fIyXySnqDi8_r0088_00190", None, "excited"),
+        ("and drove off in it.", "CLIP:free_fIyXySnqDi8_r0088_00270", None, None),
+        ("Straight towards the prison.", "CLIP:free_fIyXySnqDi8_r0196_00000", None, None),
+        ("He crashed it off the road.", "CLIP:free_fIyXySnqDi8_r0196_00120", None, None),
+        ("So he got out and ran.", "CLIP:free_fIyXySnqDi8_r0196_00170", None, None),
+        ("Then the police showed up.", "CLIP:free_fIyXySnqDi8_r0196_00580", None, None),
+        ("And Jason decided to fight them.", "CLIP:free_fIyXySnqDi8_r0196_00640", None, "excited"),
+        ("His screen went red.", "CLIP:free_fIyXySnqDi8_r0336_00000", None, None),
+        ("Then the helicopter came.", "CLIP:free_fIyXySnqDi8_r0388_00120", None, None),
+        ("Wasted. Obviously.", "CLIP:free_fIyXySnqDi8_r0412_00025", None, "amused"),
+        ("And then he's back, hands on his hips, like nothing happened.", "CLIP:free_fIyXySnqDi8_r0412_00220", None, None),
+        ("Would you have tried that? Be honest.", "CLIP:free_fIyXySnqDi8_r0088_00140", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'GTA 6 No Copyright Gameplay - GTA 6 Police Chase Gone Wild' (channel GTA 6 No Copyright "
+                  "Gameplay) shows Jason driving a red sedan on a bridge, getting out, pulling a driver out of a black sports "
+                  "car, driving towards a prison, crashing off the road, running at the prison, a Department of Corrections police "
+                  "car, Jason fighting the police with a gun, a red-edged screen, a helicopter, the 'Wasted' screen and Jason "
+                  "standing with his hands on his hips afterwards.",
+         "sources": [FY], "main": True},
+    ],
+    description="Jason takes a sports car, drives it at a prison and takes on the police. Then he is back like nothing "
+                "happened. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

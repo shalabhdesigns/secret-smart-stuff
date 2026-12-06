@@ -21954,5 +21954,293 @@
     "x": 0.5
    }
   }
+ },
+ "gta6-jason-prison-run": {
+  "viable": true,
+  "title": "Jason Ran Straight at a PRISON in GTA 6 💀",
+  "thumb_text": "PRISON RUN",
+  "hook_card": "JASON VS THE PRISON",
+  "hooks": [
+   "Jason ran straight at a prison in GTA 6. It went exactly how you'd think."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_fIyXySnqDi8_r0196_00360",
+   "img2": "CLIP:free_fIyXySnqDi8_r0088_00000",
+   "img3": "CLIP:free_fIyXySnqDi8_r0088_00085",
+   "img4": "CLIP:free_fIyXySnqDi8_r0088_00190",
+   "img5": "CLIP:free_fIyXySnqDi8_r0088_00270",
+   "img6": "CLIP:free_fIyXySnqDi8_r0196_00000",
+   "img7": "CLIP:free_fIyXySnqDi8_r0196_00120",
+   "img8": "CLIP:free_fIyXySnqDi8_r0196_00170",
+   "img9": "CLIP:free_fIyXySnqDi8_r0196_00580",
+   "img10": "CLIP:free_fIyXySnqDi8_r0196_00640",
+   "img11": "CLIP:free_fIyXySnqDi8_r0336_00000",
+   "img12": "CLIP:free_fIyXySnqDi8_r0388_00120",
+   "img13": "CLIP:free_fIyXySnqDi8_r0412_00025",
+   "img14": "CLIP:free_fIyXySnqDi8_r0412_00220",
+   "img15": "CLIP:free_fIyXySnqDi8_r0088_00140"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason ran straight at a prison in GTA 6. It went exactly how you'd think.",
+    "image": "img1",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "It started on a bridge, in a red car.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Then Jason bailed out of it.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "He pulled a driver out of a black sports car",
+    "image": "img4",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "and drove off in it.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Straight towards the prison.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "He crashed it off the road.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "So he got out and ran.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "Then the police showed up.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "And Jason decided to fight them.",
+    "image": "img10",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "His screen went red.",
+    "image": "img11",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b12",
+    "narration": "Then the helicopter came.",
+    "image": "img12",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b13",
+    "narration": "Wasted. Obviously.",
+    "image": "img13",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b14",
+    "narration": "And then he's back, hands on his hips, like nothing happened.",
+    "image": "img14",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b15",
+    "narration": "Would you have tried that? Be honest.",
+    "image": "img15",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Gameplay video 'GTA 6 No Copyright Gameplay - GTA 6 Police Chase Gone Wild' (channel GTA 6 No Copyright Gameplay) shows Jason driving a red sedan on a bridge, getting out, pulling a driver out of a black sports car, driving towards a prison, crashing off the road, running at the prison, a Department of Corrections police car, Jason fighting the police with a gun, a red-edged screen, a helicopter, the 'Wasted' screen and Jason standing with his hands on his hips afterwards.",
+    "sources": [
+     "https://www.youtube.com/watch?v=fIyXySnqDi8"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Jason takes a sports car, drives it at a prison and takes on the police. Then he is back like nothing happened. Real GTA 6 gameplay.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonDuval",
+   "#GTA6Gameplay"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "G1-gameplay-story",
+  "open": "motion",
+  "headline": "Jason ran straight at a prison",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON RAN STRAIGHT",
+    "AT A PRISON",
+    "THEN POLICE SHOWED UP"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_fIyXySnqDi8_r0196_00360",
+    "f": 0.5,
+    "x": 0.38
+   }
+  }
  }
 }

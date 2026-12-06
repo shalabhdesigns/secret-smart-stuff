@@ -317,6 +317,8 @@ V = {
   "G1 gameplay story (6 Dec 2026): real free-to-use gameplay, Jason takes an army tank, ends Wasted. Every line = what the clip shows."),
   "gta6-jason-beach-trip": ("Jason's Beach Trip in GTA 6 Was a Total DISASTER 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use gameplay, Jason steals two cars on the way to the beach, ends Wasted. Every line = what the clip shows."),
+  "gta6-jason-prison-run": ("Jason Ran Straight at a PRISON in GTA 6 💀",
+  "G1 gameplay story (6 Dec 2026): real free-to-use gameplay, Jason steals a sports car, drives at a prison, fights the police, Wasted, back on his feet. Every line = what the clip shows."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use story gameplay, Lucia's check-cashing robbery ends in arrest."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
@@ -566,7 +568,8 @@ PLAN = [
  ("2026-12-06", "2026-12-06T15:00:00Z", "gta6-lucia-robbery"),     # 6 Dec: G1 gameplay story, made in session for TODAY 20:30 IST (owner: "from today itself"); 7 Dec 14:00 slot left empty for the YouTube upload quota
  ("2026-12-07", "2026-12-07T17:00:00Z", "gta6-love-score"),        # E9 part 1 (part 2 8 Dec 17:00)
  ("2026-12-07", "2026-12-07T20:00:00Z", "gta6-jason-house-michael"),  # cut of the 6 Dec long video
- ("2026-12-07", "2026-12-08T02:00:00Z", "gta6-jason-beach-trip"),  # 6 Dec: G1 gameplay story (memes stopped; replaced meme-one-more)
+ ("2026-12-07", "2026-12-08T02:00:00Z", "gta6-jason-beach-trip"),
+ ("2026-12-08", "2026-12-08T12:00:00Z", "gta6-jason-prison-run"),  # 6 Dec: G1 gameplay story made in session (fIyX footage)  # 6 Dec: G1 gameplay story (memes stopped; replaced meme-one-more)
 ]
 
 
