@@ -38,11 +38,18 @@ FF=$("$VENV/bin/python" -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmp
 # one line per source: id, seconds, max height, a = keep the game's voices (story playthroughs)
 LIST=$(curl -fsSL https://raw.githubusercontent.com/shalabhdesigns/secret-smart-stuff/main/assets/free/sources.json \
       | "$VENV/bin/python" -c "import json,sys
-for k,v in json.load(sys.stdin)['sources'].items():
+src=json.load(sys.stdin)['sources']
+for k,v in sorted(src.items(), key=lambda kv: kv[1].get('priority',9)):   # story/mission footage first
     print(k, v.get('max_seconds',480), v.get('max_height',1920), 'a' if v.get('audio') else 'v')")
-echo "$LIST" | while read -r id secs h mode; do
+# 6 Dec 2026: after 16 videos in a row YouTube said "Sign in to confirm you're not a bot" and refused the other 20.
+# So: pauses between requests and videos, and on that message one 15-minute wait, then stop cleanly (run it again
+# later; files already downloaded are skipped). Never cookies or a login (that would put the owner's account at risk).
+BLOCKS=0; N=0
+while read -r id secs h mode; do
   [ -z "$id" ] && continue
   if ls "$id".mp4 >/dev/null 2>&1; then echo "have $id"; continue; fi
+  if [ "$N" -gt 0 ]; then echo "  (pause 30 s)"; sleep 30; fi
+  N=$((N+1))
   echo "Downloading $id ..."
   # 6 Dec 2026: H.264 (avc1) first and NO --force-keyframes-at-cuts, so the clip is copied, not re-encoded on the Mac
   # (re-encoding AV1 ran at 0.5x real time: ~15 min per source). The cut starts at 0, so no keyframe is needed.
@@ -50,9 +57,22 @@ echo "$LIST" | while read -r id secs h mode; do
   # landscape 1920x1080; 1440p made 577 MB files). The story playthroughs keep the game's voices.
   if [ "$mode" = a ]; then F="bv*+ba/b"; else F="bv*"; fi
   SORT="vcodec:h264,res:$( [ "$h" -lt 1080 ] && echo "$h" || echo 1080 ),acodec:m4a"
-  "$VENV/bin/yt-dlp" --no-warnings --ffmpeg-location "$FF" -f "$F" -S "$SORT" --download-sections "*0-$secs" \
-    --merge-output-format mp4 --remux-video mp4 -o "%(id)s.%(ext)s" "https://www.youtube.com/watch?v=$id" </dev/null || echo "  failed: $id"
-done
+  for try in 1 2; do
+    "$VENV/bin/yt-dlp" --no-warnings --ffmpeg-location "$FF" -f "$F" -S "$SORT" --download-sections "*0-$secs" \
+      --sleep-requests 1 --sleep-interval 5 --max-sleep-interval 15 \
+      --merge-output-format mp4 --remux-video mp4 -o "%(id)s.%(ext)s" "https://www.youtube.com/watch?v=$id" \
+      </dev/null 2>&1 | tee "$DIR/.last.log" || true
+    if ls "$id".mp4 >/dev/null 2>&1; then BLOCKS=0; break; fi
+    if grep -q "not a bot" "$DIR/.last.log"; then
+      BLOCKS=$((BLOCKS+1))
+      if [ "$BLOCKS" -ge 2 ]; then echo; echo "YouTube wants a break. Stopped here; run the same command again in 1-2 hours."; break 2; fi
+      echo "  YouTube asked to slow down. Waiting 15 minutes, then trying again..."; sleep 900
+    else
+      echo "  failed: $id"; break
+    fi
+  done
+done <<< "$LIST"
+rm -f "$DIR/.last.log"
 echo
 echo "Done. Files in $DIR:"
 ls -lh "$DIR"/*.mp4 2>/dev/null || echo "(none)"

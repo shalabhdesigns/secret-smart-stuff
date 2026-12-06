@@ -158,7 +158,8 @@
    "checked": "2026-12-04",
    "max_seconds": 1200,
    "max_height": 720,
-   "audio": true
+   "audio": true,
+   "priority": 2
   },
   "Urq36FCEvqA": {
    "url": "https://www.youtube.com/watch?v=Urq36FCEvqA",
@@ -183,7 +184,8 @@
    "channel": "Ftug - No Copyright Gameplay",
    "channel_url": "https://www.youtube.com/channel/UC7eqKk3ydpWsXUn7kC7gHXQ",
    "terms": "Title/description (YouTube search, read 5 Dec 2026): 'Gta 6 My First Robbery (Grand Theft Auto 6) Free To Use Gameplay No Copyright No Commentary' / '1️⃣ Free to Use – No Strings Attached This gameplay footage is under Creative Commons feel free to repost it or use it in your ...'",
-   "checked": "2026-12-05"
+   "checked": "2026-12-05",
+   "priority": 1
   },
   "yQkb6x6IavY": {
    "url": "https://www.youtube.com/watch?v=yQkb6x6IavY",
@@ -255,7 +257,8 @@
    "channel": "GTA 6 No Copyright Gameplay",
    "channel_url": "https://www.youtube.com/channel/UCVvXmKa-gHRZhF6mT34zTpA",
    "terms": "Title/description (YouTube search, read 6 Dec 2026): 'GTA 6 No Copyright Gameplay 4K 60FPS | Jason & Lucia Reunite – Emotional Reunion Scene (PS5 Pro)' / 'Title: GTA 6 No Copyright Gameplay 4K 60FPS | Jason & Lucia Reunite – Emotional Reunion Scene (PS5 Pro) Welcome to GTA 6 ...'",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "priority": 1
   },
   "8HmNyGA5noA": {
    "url": "https://www.youtube.com/watch?v=8HmNyGA5noA",
@@ -263,7 +266,8 @@
    "channel": "GTA 6 No Copyright Gameplay",
    "channel_url": "https://www.youtube.com/channel/UCVvXmKa-gHRZhF6mT34zTpA",
    "terms": "Title/description (YouTube search, read 6 Dec 2026): 'GTA 6 No Copyright Gameplay 4K 60FPS | Kingfishers Robbery Operation Mission (PS5 Pro)' / 'Title: GTA 6 No Copyright Gameplay 4K 60FPS | Kingfishers Robbery Operation Mission (PS5 Pro) Welcome to GTA 6 No ...'",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "priority": 1
   },
   "JP1hFy04VGk": {
    "url": "https://www.youtube.com/watch?v=JP1hFy04VGk",
@@ -303,6 +307,50 @@
    "channel": "Gift Entertainment ",
    "channel_url": "https://www.youtube.com/channel/UCECilgJ-fc8FPeINCWejWpg",
    "terms": "Title/description (YouTube search, read 6 Dec 2026): 'GTA 6 Gameplay (no copyrights) FREE TO USE' / 'GTA 6 gameplay is INSANE!   PART 2 DROPS SOON - Subscribe so you don't miss it! Like if you want Part 2 FASTER ...'",
+   "checked": "2026-12-06"
+  },
+  "UUAHtTzBoug": {
+   "url": "https://www.youtube.com/watch?v=UUAHtTzBoug",
+   "title": "GTA 6 No Copyright Gameplay 4K 60FPS | Clear Skies Mission – Airport Shootout (PS5 Pro)",
+   "channel": "GTA 6 No Copyright Gameplay",
+   "channel_url": "https://www.youtube.com/@Gta6nocopyrightgameplays",
+   "terms": "Uploader's own title (YouTube search + oEmbed, read 6 Dec 2026): 'GTA 6 No Copyright Gameplay 4K 60FPS | Clear Skies Mission – Airport Shootout (PS5 Pro)'",
+   "checked": "2026-12-06",
+   "priority": 1
+  },
+  "BrUkfMb7pj4": {
+   "url": "https://www.youtube.com/watch?v=BrUkfMb7pj4",
+   "title": "GTA 6 No Copyright Gameplay 4K 60FPS | Lucia's Grocery Shopping in Vice City (PS5 Pro)",
+   "channel": "GTA 6 No Copyright Gameplay",
+   "channel_url": "https://www.youtube.com/@Gta6nocopyrightgameplays",
+   "terms": "Uploader's own title (YouTube search + oEmbed, read 6 Dec 2026): 'GTA 6 No Copyright Gameplay 4K 60FPS | Lucia's Grocery Shopping in Vice City (PS5 Pro)'",
+   "checked": "2026-12-06",
+   "priority": 1
+  },
+  "e6inqQmm4t8": {
+   "url": "https://www.youtube.com/watch?v=e6inqQmm4t8",
+   "title": "GTA 6 No Copyright Gameplay 4K 60FPS | Search the impound for the Phoenix (Unwanted Attention)",
+   "channel": "GTA 6 No Copyright Gameplay",
+   "channel_url": "https://www.youtube.com/@Gta6nocopyrightgameplays",
+   "terms": "Uploader's own title (YouTube search + oEmbed, read 6 Dec 2026): 'GTA 6 No Copyright Gameplay 4K 60FPS | Search the impound for the Phoenix (Unwanted Attention)'",
+   "checked": "2026-12-06",
+   "priority": 1
+  },
+  "9vjXfry3M8g": {
+   "url": "https://www.youtube.com/watch?v=9vjXfry3M8g",
+   "title": "GTA 6 – First Mission: Jason in Leonida 🎮 No Copyright",
+   "channel": "NX90s",
+   "channel_url": "https://www.youtube.com/channel/UC7fY0RBCb48L4wWVwJ-qDVQ",
+   "terms": "Uploader's own title (YouTube search + oEmbed, read 6 Dec 2026): 'GTA 6 – First Mission: Jason in Leonida 🎮 No Copyright'",
+   "checked": "2026-12-06",
+   "priority": 1
+  },
+  "auPNlLEV9gA": {
+   "url": "https://www.youtube.com/watch?v=auPNlLEV9gA",
+   "title": "GTA 6 Gameplay No Copyright (Vertical)",
+   "channel": "Orbital - No Copyright Gameplay",
+   "channel_url": "https://www.youtube.com/channel/UC0KcdakmljclXQINg5QJ6jQ",
+   "terms": "Uploader's own title (YouTube search + oEmbed, read 6 Dec 2026): 'GTA 6 Gameplay No Copyright (Vertical)'",
    "checked": "2026-12-06"
   }
  }
