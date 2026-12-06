@@ -537,3 +537,43 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - Fixed after the renders: 3 dark opening shots swapped, a club shot with bikinis removed (F59), a meme line box
     moved off Lucia's face, a line that broke on one word shortened, a faceless cover replaced. Reserve: "just one more
     mission" gameplay meme.
+
+## 6 Dec 2026 (daily run, 12:41 IST)
+- **One thing only you can check (Instagram):** 6 of our last 12 Reels stopped at 114-146 reach while YouTube treated
+  the same videos normally (~850-1,350 views). Before 3 Dec this happened 2 times in ~70 Reels. Music, slot, voice and
+  the new headline are ruled out. Instagram app -> Settings -> Account Status -> "Content that can't be recommended"
+  shows the reason. If it lists Reels, tell me which reason it gives.
+- **Today's 5 videos: all made, checked frame by frame (match.jpg + covers), uploaded and scheduled.** One fix: the
+  shark meme's cover hid the shark under the logo; now the diver + shark (set on YouTube and for the Reel).
+  - IST: 17:30 Fans Named the WRONG Actress as GTA 6's Lucia · 19:30 MEME Your Man Is Just Playing GTA 6 · 22:30 The
+    REAL Reason GTA 6 Is Built Around Jason and Lucia (E9 part 2) · 01:30 Rockstar Named the MOVIES Behind Jason and
+    Lucia · 07:30 (7 Dec) MEME Vacation Mode Until Your Bank Account Shows Up (gameplay, Fox credited).
+- **Memes vs narrated (first 2 of 4 memes, not judged yet):**
+  - you-pick: Instagram 118 reached, 0 sends; YouTube 900 at 17 h.
+  - five-minutes (gameplay): Instagram 116 at 5 h; YouTube 851 at 5 h - the fastest YouTube start this week.
+  - Narrated same day: YouTube 1,025-1,322 (median 1,247), Instagram 1,141-1,331 (one held at 139).
+  - So far: memes are fine on YouTube, get no Instagram push. Judge after date-lucia + shark have 24 h numbers.
+- **Viral benchmark:** no format is close (viral: 100-170 likes, 10-30 shares per 1,000). Best this week: manni-decade
+  25.5 likes per 1,000, 0 sends.
+- **Gameplay vs trailer footage:** one gameplay Short with numbers (five-minutes, 5 h old): YouTube pace ~2x the
+  trailer Shorts; Instagram held. Too early.
+- **P1 headline packaging (3 of 6 videos):** Instagram skip 17-26 % vs ~25-30 % before. Looks good; judge at 6.
+- **E9 two-part story:** YouTube subscribers 87 -> 89, Instagram followers 14 -> 17 in a day. Part 1 (just-friends)
+  1,141 reached / 1,025 YouTube at 14 h. Part 2 goes out today.
+- **Formats:** nothing new killed or doubled today (no new 24 h reads beyond the above).
+- **Gameplay library:** 10 new free-to-use sources (incl. a Jason and Lucia reunion and a robbery mission from "GTA 6
+  No Copyright Gameplay"). None can be downloaded by GitHub (no direct link; YouTube blocks it). 5 new Fox shots
+  described (boats, yacht, island, dive-shop cutscenes): 44 gameplay shots. To get real Jason/Lucia gameplay, run the
+  Mac script on the "GTA 6 No Copyright Gameplay" videos.
+- **Cost:** last 24 h $0.17 (3 narrated Shorts, voice only; memes $0). Waste $0.
+- **Long video:** "Rockstar HID 20 Old GTA Secrets" scheduled for today 21:00 IST with its thumbnail
+  (https://youtu.be/VcBEC-8DgnM). Tomorrow's 20:00 UTC Short is a cut of it with the link in its description.
+- **Tomorrow (7 Dec), IST - 3 narrated + 2 memes, all checked on storyboards / dry renders:**
+  - 17:30 Lucia's SECRET Stunt Double in GTA 6 Finally Spoke Out (Victoria Lee, Lucia's main stunt double)
+  - 19:30 MEME Me Passing a Cop in Real Life vs Me in GTA 6
+  - 22:30 GTA 6 Keeps SCORE of Jason and Lucia's Love (E9 part 1; part 2 = the J+L tree)
+  - 01:30 Jason's House in GTA 6 Is Full of MICHAEL's Secrets (cut of the long video)
+  - 07:30 (8 Dec) MEME Nobody Stops at Just One More Mission in GTA 6 (gameplay, Ftug credited)
+  - Fixed after the renders: a cop-chase clip turned out to show masked men aiming guns (swapped for a police
+    chopper chase; clip flagged); a boat line was over a street shot (re-cut); a Lucia picture under a line about the
+    stuntwoman (swapped); a dark, faceless meme cover (replaced). Reserve: "dad's boat" gameplay meme.

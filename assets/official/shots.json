@@ -2155,6 +2155,46 @@
    "shows": "Gameplay (Fox, free to use): cutscene: the long-haired man in sunglasses, deadpan close-up (subtitle: 'I find everything')",
    "source": "free",
    "x": 0.45
+  },
+  "free_Ri94O2FlMGw_02053": {
+   "clip": "free_Ri94O2FlMGw",
+   "source": "free",
+   "start": 205.3,
+   "end": 211.3,
+   "shows": "Gameplay (Fox, free to use): a small white boat passes a big white yacht and a pink flamingo pool float by a sandy island, sunny",
+   "x": 0.6
+  },
+  "free_Ri94O2FlMGw_02173": {
+   "clip": "free_Ri94O2FlMGw",
+   "source": "free",
+   "start": 217.3,
+   "end": 223.3,
+   "shows": "Gameplay (Fox, free to use): a small boat pulls up beside a luxury yacht, a person standing on its bow, sunny sea",
+   "x": 0.35
+  },
+  "free_Ri94O2FlMGw_02533": {
+   "clip": "free_Ri94O2FlMGw",
+   "source": "free",
+   "start": 253.3,
+   "end": 259.3,
+   "shows": "Gameplay (Fox, free to use): a small boat heads into a palm-tree island village with a red-and-white radio mast and docks",
+   "x": 0.6
+  },
+  "free_Ri94O2FlMGw_02807": {
+   "clip": "free_Ri94O2FlMGw",
+   "source": "free",
+   "start": 280.7,
+   "end": 286.7,
+   "shows": "Gameplay (Fox, free to use): cutscene: a shirtless man in a cap and floral shorts leans over a desk in a cluttered dive shop (subtitle on screen)",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_02867": {
+   "clip": "free_Ri94O2FlMGw",
+   "source": "free",
+   "start": 286.7,
+   "end": 292.7,
+   "shows": "Gameplay (Fox, free to use): cutscene: an older man in a yellow beanie and tank top talks at a desk (subtitle: 'I have to find the right buyer. A couple thousand at least, though, eh?')",
+   "x": 0.45
   }
  }
 }
