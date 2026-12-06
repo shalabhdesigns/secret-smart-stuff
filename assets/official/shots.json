@@ -2387,6 +2387,126 @@
    "shows": "Gameplay (FusionRix, free to use): close-up: Lucia in prison, looking up (story cutscene)",
    "source": "free",
    "x": 0.6
+  },
+  "free_OeD5o14j6sw_r0190_00000": {
+   "clip": "free_OeD5o14j6sw_r0190",
+   "start": 0.0,
+   "end": 9.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason (white tank top, camo shorts) runs down a sunny road",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_OeD5o14j6sw_r0190_00110": {
+   "clip": "free_OeD5o14j6sw_r0190",
+   "start": 11.0,
+   "end": 18.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason runs across a busy road and a white car knocks him down",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_OeD5o14j6sw_r0190_00185": {
+   "clip": "free_OeD5o14j6sw_r0190",
+   "start": 18.5,
+   "end": 24.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason lies in the road, then gets back up among the cars",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_OeD5o14j6sw_r0190_00240": {
+   "clip": "free_OeD5o14j6sw_r0190",
+   "start": 24.0,
+   "end": 31.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason opens a blue sedan's door, pulls the driver out and takes the car",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_OeD5o14j6sw_r0190_00510": {
+   "clip": "free_OeD5o14j6sw_r0190",
+   "start": 51.0,
+   "end": 58.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The stolen blue sedan squeezes between a big truck and a camper van",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_OeD5o14j6sw_r0190_00740": {
+   "clip": "free_OeD5o14j6sw_r0190",
+   "start": 74.0,
+   "end": 81.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The blue sedan crashes into another car at a junction",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_OeD5o14j6sw_r0190_00845": {
+   "clip": "free_OeD5o14j6sw_r0190",
+   "start": 84.5,
+   "end": 92.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason gets out of the wrecked sedan; a man in an orange shirt comes over and Jason punches him",
+   "source": "free",
+   "x": 0.42
+  },
+  "free_OeD5o14j6sw_r0190_00990": {
+   "clip": "free_OeD5o14j6sw_r0190",
+   "start": 99.0,
+   "end": 108.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason pulls a driver out of a silver sports car and takes it",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_OeD5o14j6sw_r0335_00060": {
+   "clip": "free_OeD5o14j6sw_r0335",
+   "start": 6.0,
+   "end": 21.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The silver sports car does donuts on a white sand beach by the sea",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_OeD5o14j6sw_r0335_00350": {
+   "clip": "free_OeD5o14j6sw_r0335",
+   "start": 35.0,
+   "end": 41.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason stands on the beach looking at the sea, sports car behind him",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_OeD5o14j6sw_r0335_00480": {
+   "clip": "free_OeD5o14j6sw_r0335",
+   "start": 48.0,
+   "end": 57.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The sports car drives along the beach",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_OeD5o14j6sw_r0335_00880": {
+   "clip": "free_OeD5o14j6sw_r0335",
+   "start": 88.0,
+   "end": 99.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The sports car stops by a dirt bike lying on the sand; Jason gets on the bike",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_OeD5o14j6sw_r0335_01000": {
+   "clip": "free_OeD5o14j6sw_r0335",
+   "start": 100.0,
+   "end": 112.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason rides the dirt bike along the beach, the screen edges red (low health)",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_OeD5o14j6sw_r0335_01170": {
+   "clip": "free_OeD5o14j6sw_r0335",
+   "start": 117.0,
+   "end": 122.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason on the dirt bike crashes into a black car on the road",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_OeD5o14j6sw_r0335_01230": {
+   "clip": "free_OeD5o14j6sw_r0335",
+   "start": 123.0,
+   "end": 127.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason lies on the road; 'Wasted' screen",
+   "source": "free",
+   "x": 0.45
   }
  }
 }

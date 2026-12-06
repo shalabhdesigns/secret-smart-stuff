@@ -4816,6 +4816,48 @@ S["gta6-lucia-robbery"] = dict(
 )
 
 
+OE = "https://www.youtube.com/watch?v=OeD5o14j6sw"
+S["gta6-jason-beach-trip"] = dict(
+    title="Jason's Beach Trip in GTA 6 Was a Total DISASTER 💀",
+    thumb_text="BEACH TRIP",
+    hook_card="JASON'S BEACH TRIP",
+    cover_lines=["JASON'S BEACH TRIP", "TWO STOLEN CARS", "THEN HE GOT WASTED"],
+    cover_frame={"shot": "free_OeD5o14j6sw_r0335_00350", "f": 0.2, "x": 0.45},   # Jason on the beach, sea behind
+    headline="Jason's beach trip was a disaster",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("This is Jason's beach trip in GTA 6. Getting here took two stolen cars.",
+         "CLIP:free_OeD5o14j6sw_r0335_00350", None, "amused"),
+        ("It started with Jason running down the road.", "CLIP:free_OeD5o14j6sw_r0190_00000", None, None),
+        ("Right into traffic. A car flattened him.", "CLIP:free_OeD5o14j6sw_r0190_00110", None, "excited"),
+        ("He got straight back up.", "CLIP:free_OeD5o14j6sw_r0190_00185", None, None),
+        ("Then he dragged a driver out of a blue car and took it.", "CLIP:free_OeD5o14j6sw_r0190_00240", None, None),
+        ("He squeezed it between a truck and a camper.", "CLIP:free_OeD5o14j6sw_r0190_00510", None, None),
+        ("Then smashed it into another car.", "CLIP:free_OeD5o14j6sw_r0190_00740", None, None),
+        ("A man in orange came over. Jason punched him.", "CLIP:free_OeD5o14j6sw_r0190_00845", None, None),
+        ("Then he pulled another driver out of a sports car.", "CLIP:free_OeD5o14j6sw_r0190_00990", None, None),
+        ("And finally, the beach. Donuts in the sand.", "CLIP:free_OeD5o14j6sw_r0335_00060", None, "excited"),
+        ("Then he left the car for a dirt bike.", "CLIP:free_OeD5o14j6sw_r0335_00880", None, None),
+        ("His screen was turning red. Bad sign.", "CLIP:free_OeD5o14j6sw_r0335_01000", None, None),
+        ("Then he hit a car.", "CLIP:free_OeD5o14j6sw_r0335_01170", None, None),
+        ("Wasted. Of course.", "CLIP:free_OeD5o14j6sw_r0335_01230", None, "amused"),
+        ("Would you have made it to the beach? Be honest.", "CLIP:free_OeD5o14j6sw_r0335_00480", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'GTA 6 Beach Free Roam Is Absolutely Beautiful!' (channel GTA 6 No Copyright Gameplay) "
+                  "shows Jason running into traffic and being knocked down by a car, pulling a driver out of a blue sedan, "
+                  "the sedan squeezing between a truck and a camper and crashing into a car, Jason punching a man in an "
+                  "orange shirt, pulling a driver out of a silver sports car, donuts on a beach, Jason on the beach, "
+                  "a dirt bike ride with a red-edged screen, a crash into a black car and the 'Wasted' screen.",
+         "sources": [OE], "main": True},
+    ],
+    description="Jason runs into traffic, steals two cars, crashes, makes it to the beach and leaves on a dirt bike. "
+                "Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

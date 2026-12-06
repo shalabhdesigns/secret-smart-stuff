@@ -315,6 +315,8 @@ V = {
   "M1 meme (4 Dec 2026): 8 s, one line of text over three Jason-and-Lucia date shots, music only. A joke, no fact claim."),
   "gta6-tank-army": ("Jason Stole a TANK From the Army in GTA 6 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use gameplay, Jason takes an army tank, ends Wasted. Every line = what the clip shows."),
+  "gta6-jason-beach-trip": ("Jason's Beach Trip in GTA 6 Was a Total DISASTER 💀",
+  "G1 gameplay story (6 Dec 2026): real free-to-use gameplay, Jason steals two cars on the way to the beach, ends Wasted. Every line = what the clip shows."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use story gameplay, Lucia's check-cashing robbery ends in arrest."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
@@ -564,7 +566,7 @@ PLAN = [
  ("2026-12-06", "2026-12-06T15:00:00Z", "gta6-lucia-robbery"),     # 6 Dec: G1 gameplay story, made in session for TODAY 20:30 IST (owner: "from today itself"); 7 Dec 14:00 slot left empty for the YouTube upload quota
  ("2026-12-07", "2026-12-07T17:00:00Z", "gta6-love-score"),        # E9 part 1 (part 2 8 Dec 17:00)
  ("2026-12-07", "2026-12-07T20:00:00Z", "gta6-jason-house-michael"),  # cut of the 6 Dec long video
- ("2026-12-07", "2026-12-08T02:00:00Z", "gta6-meme-one-more"),     # from RESERVE: M1 meme #6, gameplay (Ftug)
+ ("2026-12-07", "2026-12-08T02:00:00Z", "gta6-jason-beach-trip"),  # 6 Dec: G1 gameplay story (memes stopped; replaced meme-one-more)
 ]
 
 
@@ -573,7 +575,7 @@ PLAN = [
 # this order and only once.
 # 1 Dec 2026: both reserves (gta6-trailer-songs, gta6-vice-city-1986) put 4-7 s lines on 1.5-2.6 s shots, which ran on
 # into other scenes; they fail the new picture-vs-words rules. The daily run writes new reserves that pass.
-RESERVE = ["gta6-meme-dads-boat"]  # 6 Dec: one-more slotted into 7 Dec 02:00; dads-boat (gameplay meme) is the new reserve
+RESERVE = []   # 6 Dec 2026: memes stopped (F58); gameplay stories (G1) are made to order, not kept in reserve  # 6 Dec: one-more slotted into 7 Dec 02:00; dads-boat (gameplay meme) is the new reserve
 _OLD_RESERVE_5DEC = ["gta6-meme-one-more"]   # 5 Dec: wrong-actress + meme-date-lucia slotted into 6 Dec; one-more (gameplay meme) checked on a dry render
 
 
