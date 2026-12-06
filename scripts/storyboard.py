@@ -66,6 +66,10 @@ def render(out: Path, topic: str) -> None:
     job = p.produce(topic)
     d = tmp / "build" / job
     print(job, p.state.get_job(job)["status"])
+    if p.state.get_job(job)["status"] == "failed":       # 6 Dec 2026: say why (the errors only went to the temp db)
+        with p.state.tx() as db:
+            for r in db.execute("select level, message from events order by rowid desc limit 6"):
+                print("  ", tuple(r))
     if (d / "final.mp4").exists():
         (out / f"{topic}_dry.mp4").write_bytes((d / "final.mp4").read_bytes())
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(d / "final.mp4"), "-vf",

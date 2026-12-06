@@ -26605,12 +26605,300 @@
      "official_images": "required",
      "open_hook": true,
      "words": [
-      110,
-      170
+      65,
+      155
      ],
      "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
      "style": "story",
      "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason's Beach Trip in GTA 6 Was a Total DISASTER 💀",
+      "thumb_text": "BEACH TRIP",
+      "hook_card": "JASON'S BEACH TRIP",
+      "hooks": [
+       "This is Jason's beach trip in GTA 6. Getting here took two stolen cars."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_OeD5o14j6sw_r0335_00350",
+       "img2": "CLIP:free_OeD5o14j6sw_r0190_00000",
+       "img3": "CLIP:free_OeD5o14j6sw_r0190_00110",
+       "img4": "CLIP:free_OeD5o14j6sw_r0190_00185",
+       "img5": "CLIP:free_OeD5o14j6sw_r0190_00240",
+       "img6": "CLIP:free_OeD5o14j6sw_r0190_00510",
+       "img7": "CLIP:free_OeD5o14j6sw_r0190_00740",
+       "img8": "CLIP:free_OeD5o14j6sw_r0190_00845",
+       "img9": "CLIP:free_OeD5o14j6sw_r0190_00990",
+       "img10": "CLIP:free_OeD5o14j6sw_r0335_00060",
+       "img11": "CLIP:free_OeD5o14j6sw_r0335_00880",
+       "img12": "CLIP:free_OeD5o14j6sw_r0335_01000",
+       "img13": "CLIP:free_OeD5o14j6sw_r0335_01170",
+       "img14": "CLIP:free_OeD5o14j6sw_r0335_01230",
+       "img15": "CLIP:free_OeD5o14j6sw_r0335_00480"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "This is Jason's beach trip in GTA 6. Getting here took two stolen cars.",
+        "image": "img1",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "It started with Jason running down the road.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Right into traffic. A car flattened him.",
+        "image": "img3",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "He got straight back up.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Then he dragged a driver out of a blue car and took it.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "He squeezed it between a truck and a camper.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Then smashed it into another car.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "A man in orange came over. Jason punched him.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Then he pulled another driver out of a sports car.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "And finally, the beach. Donuts in the sand.",
+        "image": "img10",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Then he left the car for a dirt bike.",
+        "image": "img11",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "His screen was turning red. Bad sign.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b13",
+        "narration": "Then he hit a car.",
+        "image": "img13",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b14",
+        "narration": "Wasted. Of course.",
+        "image": "img14",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b15",
+        "narration": "Would you have made it to the beach? Be honest.",
+        "image": "img15",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Gameplay video 'GTA 6 Beach Free Roam Is Absolutely Beautiful!' (channel GTA 6 No Copyright Gameplay) shows Jason running into traffic and being knocked down by a car, pulling a driver out of a blue sedan, the sedan squeezing between a truck and a camper and crashing into a car, Jason punching a man in an orange shirt, pulling a driver out of a silver sports car, donuts on a beach, Jason on the beach, a dirt bike ride with a red-edged screen, a crash into a black car and the 'Wasted' screen.",
+        "sources": [
+         "https://www.youtube.com/watch?v=OeD5o14j6sw"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Jason runs into traffic, steals two cars, crashes, makes it to the beach and leaves on a dirt bike. Real GTA 6 gameplay.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTA6Gameplay"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "G1-gameplay-story",
+      "open": "motion",
+      "headline": "Jason's beach trip was a disaster",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON'S BEACH TRIP",
+        "TWO STOLEN CARS",
+        "THEN HE GOT WASTED"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_OeD5o14j6sw_r0335_00060",
+        "f": 0.4,
+        "x": 0.5
+       }
+      }
+     },
      "publish_at": "2026-12-08T02:00:00Z",
      "batch": "gta6-launch-footage",
      "seo": {
@@ -26632,7 +26920,8 @@
        "Jason and Lucia",
        "Leonida"
       ]
-     }
+     },
+     "open": "motion"
     }
    }
   }
