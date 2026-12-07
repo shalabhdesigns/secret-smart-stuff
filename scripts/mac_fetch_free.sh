@@ -35,6 +35,7 @@ export PATH="$VENV/bin:$PATH"
 echo "yt-dlp $("$VENV/bin/yt-dlp" --version), $(deno --version 2>/dev/null | head -1)"
 cd "$DIR"
 FF=$("$VENV/bin/python" -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())")
+len() { "$FF" -i "$1" 2>&1 | sed -n 's/.*Duration: \([0-9]*\):\([0-9]*\):\([0-9]*\).*/\1 \2 \3/p' | awk '{print $1*3600+$2*60+$3}' | head -1; }
 # one line per source: id, seconds, max height, a = keep the game's voices (story playthroughs)
 LIST=$(curl -fsSL https://raw.githubusercontent.com/shalabhdesigns/secret-smart-stuff/main/assets/free/sources.json \
       | "$VENV/bin/python" -c "import json,sys
@@ -47,7 +48,14 @@ for k,v in sorted(src.items(), key=lambda kv: kv[1].get('priority',9)):   # stor
 BLOCKS=0; N=0
 while read -r id secs h mode; do
   [ -z "$id" ] && continue
-  if ls "$id".mp4 >/dev/null 2>&1; then echo "have $id"; continue; fi
+  # 7 Dec 2026: a dropped connection ("IO Error: -9806") left 7 files cut short (1-70 s), and the old check skipped any
+  # file that existed. Now a file counts only with its .ok mark (clean finish) or if it is nearly full length.
+  if [ -f "$id.ok" ]; then echo "have $id"; continue; fi
+  if [ -f "$id.mp4" ]; then
+    have=$(len "$id.mp4"); have=${have:-0}
+    if [ "$have" -ge $((secs - 15)) ]; then echo "have $id"; touch "$id.ok"; continue; fi
+    echo "  $id is only ${have} s: downloading it again"; rm -f "$id.mp4"
+  fi
   if [ "$N" -gt 0 ]; then echo "  (pause 30 s)"; sleep 30; fi
   N=$((N+1))
   echo "Downloading $id ..."
@@ -59,10 +67,16 @@ while read -r id secs h mode; do
   SORT="vcodec:h264,res:$( [ "$h" -lt 1080 ] && echo "$h" || echo 1080 ),acodec:m4a"
   for try in 1 2; do
     "$VENV/bin/yt-dlp" --no-warnings --ffmpeg-location "$FF" -f "$F" -S "$SORT" --download-sections "*0-$secs" \
-      --sleep-requests 1 --sleep-interval 5 --max-sleep-interval 15 \
+      --sleep-requests 1 --sleep-interval 5 --max-sleep-interval 15 --retries 10 --fragment-retries 10 \
+      --downloader-args "ffmpeg_i:-reconnect 1 -reconnect_streamed 1 -reconnect_on_network_error 1 -reconnect_delay_max 30" \
       --merge-output-format mp4 --remux-video mp4 -o "%(id)s.%(ext)s" "https://www.youtube.com/watch?v=$id" \
       </dev/null 2>&1 | tee "$DIR/.last.log" || true
-    if ls "$id".mp4 >/dev/null 2>&1; then BLOCKS=0; break; fi
+    if ls "$id".mp4 >/dev/null 2>&1 && ! grep -q "Error during demuxing\|IO Error" "$DIR/.last.log"; then
+      BLOCKS=0; touch "$id.ok"; break
+    fi
+    if ls "$id".mp4 >/dev/null 2>&1; then
+      echo "  connection dropped: $id is only $(len "$id.mp4") s; trying again"; rm -f "$id.mp4"; sleep 20; continue
+    fi
     if grep -q "not a bot" "$DIR/.last.log"; then
       BLOCKS=$((BLOCKS+1))
       if [ "$BLOCKS" -ge 2 ]; then echo; echo "YouTube wants a break. Stopped here; run the same command again in 1-2 hours."; break 2; fi
