@@ -35,6 +35,8 @@ export PATH="$VENV/bin:$PATH"
 echo "yt-dlp $("$VENV/bin/yt-dlp" --version), $(deno --version 2>/dev/null | head -1)"
 cd "$DIR"
 FF=$("$VENV/bin/python" -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())")
+# 7 Dec 2026: YUUqKqzF1_8 froze at 7:02 of 8:00 for 2 hours (ffmpeg waiting on a dead connection): -rw_timeout makes
+# it give up after 60 s with no data, and a failed video is tried once more before moving on.
 # 7 Dec 2026: ffmpeg -i alone exits 1 ("no output file"); with pipefail + set -e that ended the whole run silently.
 len() { { "$FF" -i "$1" </dev/null 2>&1 || true; } | sed -n 's/.*Duration: \([0-9]*\):\([0-9]*\):\([0-9]*\).*/\1 \2 \3/p' | awk '{print $1*3600+$2*60+$3}' | head -1; }
 # one line per source: id, seconds, max height, a = keep the game's voices (story playthroughs)
@@ -69,7 +71,7 @@ while read -r id secs h mode; do
   for try in 1 2; do
     "$VENV/bin/yt-dlp" --no-warnings --ffmpeg-location "$FF" -f "$F" -S "$SORT" --download-sections "*0-$secs" \
       --sleep-requests 1 --sleep-interval 5 --max-sleep-interval 15 --retries 10 --fragment-retries 10 \
-      --downloader-args "ffmpeg_i:-reconnect 1 -reconnect_streamed 1 -reconnect_on_network_error 1 -reconnect_delay_max 30" \
+      --downloader-args "ffmpeg_i:-reconnect 1 -reconnect_streamed 1 -reconnect_on_network_error 1 -reconnect_delay_max 30 -rw_timeout 60000000" \
       --merge-output-format mp4 --remux-video mp4 -o "%(id)s.%(ext)s" "https://www.youtube.com/watch?v=$id" \
       </dev/null 2>&1 | tee "$DIR/.last.log" || true
     if ls "$id".mp4 >/dev/null 2>&1 && ! grep -q "Error during demuxing\|IO Error" "$DIR/.last.log"; then
@@ -88,6 +90,7 @@ while read -r id secs h mode; do
       fi
       echo "  YouTube refused $id. Waiting 2 minutes, then trying once more..."; sleep 120
     else
+      if [ "$try" = 1 ]; then echo "  $id failed; trying once more"; rm -f "$id".mp4.part; sleep 20; continue; fi
       echo "  failed: $id"; break
     fi
   done
