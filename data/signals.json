@@ -1,9 +1,13 @@
 {
- "collected_at": "2026-12-06T07:46:28Z",
+ "collected_at": "2026-12-07T08:30:06Z",
  "errors": [
   "@simplethingshistories: ERROR: [youtube:tab] @simplethingshistories: This channel does not have a shorts tab"
  ],
  "all_titles": [
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Electric Cars Have Special Battery Heaters?"
+  },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Some Batteries Use Salt Instead of Lithium?"
@@ -1201,10 +1205,6 @@
    "title": "Did You Know AI Voices Exist Because of a 1700s Machine?"
   },
   {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know the Handshake Started to Show You Weren’t Armed?"
-  },
-  {
    "channel": "@nameexplain",
    "title": "How Did Gen Alphas Get Their Name?"
   },
@@ -1794,6 +1794,13 @@
    "multiple": 3.5
   },
   {
+   "channel": "@nameexplain",
+   "title": "Grapes & Grapefruit!?",
+   "views": 27000,
+   "url": "https://www.youtube.com/shorts/2zV94ObpQgc",
+   "multiple": 3.4
+  },
+  {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Marble Used to Be Living Animals?",
    "views": 10000,
@@ -1805,13 +1812,6 @@
    "title": "Did you know plugs have holes in the prongs for a reason?",
    "views": 9900,
    "url": "https://www.youtube.com/shorts/gdzta-jO0Bs",
-   "multiple": 3.4
-  },
-  {
-   "channel": "@nameexplain",
-   "title": "Grapes & Grapefruit!?",
-   "views": 27000,
-   "url": "https://www.youtube.com/shorts/2zV94ObpQgc",
    "multiple": 3.4
   },
   {
@@ -1836,13 +1836,6 @@
    "multiple": 3.2
   },
   {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Basketball Began as a Winter Game?",
-   "views": 8900,
-   "url": "https://www.youtube.com/shorts/GaED350XHFU",
-   "multiple": 3.1
-  },
-  {
    "channel": "@nameexplain",
    "title": "How Did Fiji Get Its Name?",
    "views": 25000,
@@ -1858,17 +1851,10 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Some Dams Can Slow Earth’s Rotation?",
-   "views": 8600,
-   "url": "https://www.youtube.com/shorts/c2gY3ivfEGA",
-   "multiple": 3.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Glass Is Made From Melted Sand?",
-   "views": 8800,
-   "url": "https://www.youtube.com/shorts/UY0magmo8dQ",
-   "multiple": 3.0
+   "title": "Did You Know Basketball Began as a Winter Game?",
+   "views": 8900,
+   "url": "https://www.youtube.com/shorts/GaED350XHFU",
+   "multiple": 3.1
   },
   {
    "channel": "@nameexplain",
@@ -1886,17 +1872,24 @@
   },
   {
    "channel": "@historyofsimplethings",
+   "title": "Did You Know Some Dams Can Slow Earth’s Rotation?",
+   "views": 8600,
+   "url": "https://www.youtube.com/shorts/c2gY3ivfEGA",
+   "multiple": 3.0
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Glass Is Made From Melted Sand?",
+   "views": 8800,
+   "url": "https://www.youtube.com/shorts/UY0magmo8dQ",
+   "multiple": 3.0
+  },
+  {
+   "channel": "@historyofsimplethings",
    "title": "Did You Know Copper Turns Green to Protect Itself?",
    "views": 8400,
    "url": "https://www.youtube.com/shorts/82xqySd3ZmM",
    "multiple": 2.9
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Cheese Came From Animal Stomachs?",
-   "views": 8200,
-   "url": "https://www.youtube.com/shorts/eE3K1cOYKDI",
-   "multiple": 2.8
   },
   {
    "channel": "@nameexplain",
@@ -1907,10 +1900,24 @@
   },
   {
    "channel": "@historyofsimplethings",
+   "title": "Did You Know Cheese Came From Animal Stomachs?",
+   "views": 8200,
+   "url": "https://www.youtube.com/shorts/eE3K1cOYKDI",
+   "multiple": 2.8
+  },
+  {
+   "channel": "@historyofsimplethings",
    "title": "Did You Know the Cursor on Your Screen Tilts for a Reason?",
    "views": 7900,
    "url": "https://www.youtube.com/shorts/dfQpC80UsZQ",
    "multiple": 2.7
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "How Did Azerbaijan Get Its Name? #Shorts",
+   "views": 21000,
+   "url": "https://www.youtube.com/shorts/5fSMfBDQxB8",
+   "multiple": 2.6
   },
   {
    "channel": "@historyofsimplethings",
@@ -1938,13 +1945,6 @@
    "title": "Did You Know Cigars Aren’t Meant to Be Inhaled?",
    "views": 7600,
    "url": "https://www.youtube.com/shorts/fR0dq4m2g1I",
-   "multiple": 2.6
-  },
-  {
-   "channel": "@nameexplain",
-   "title": "How Did Azerbaijan Get Its Name? #Shorts",
-   "views": 21000,
-   "url": "https://www.youtube.com/shorts/5fSMfBDQxB8",
    "multiple": 2.6
   },
   {
@@ -1997,6 +1997,13 @@
    "multiple": 2.3
   },
   {
+   "channel": "@nameexplain",
+   "title": "Is PS Short For Something?",
+   "views": 18000,
+   "url": "https://www.youtube.com/shorts/3B1J4kBTQBE",
+   "multiple": 2.2
+  },
+  {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Drainage Pipes Have Ridges for a Reason?",
    "views": 6500,
@@ -2047,51 +2054,44 @@
   },
   {
    "channel": "@nameexplain",
-   "title": "Is PS Short For Something?",
-   "views": 18000,
-   "url": "https://www.youtube.com/shorts/3B1J4kBTQBE",
-   "multiple": 2.2
-  },
-  {
-   "channel": "@nameexplain",
    "title": "How Did Burkina Faso Get Its Name? #Shorts",
    "views": 17000,
    "url": "https://www.youtube.com/shorts/3uqhcdtcaWs",
    "multiple": 2.1
   },
   {
+   "channel": "@nameexplain",
+   "title": "Why is Japan the Land of the Rising Sun?",
+   "views": 16000,
+   "url": "https://www.youtube.com/shorts/XGULHqn8L2g",
+   "multiple": 2.0
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "Denmark But It's Australia",
+   "views": 16000,
+   "url": "https://www.youtube.com/shorts/nSShzKuVtO0",
+   "multiple": 2.0
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "What Are Pro & Con Actually Short For?",
+   "views": 16000,
+   "url": "https://www.youtube.com/shorts/C74V_makJK0",
+   "multiple": 2.0
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "How Did China Get Its Name? #Shorts",
+   "views": 16000,
+   "url": "https://www.youtube.com/shorts/c8PY6GBOXNU",
+   "multiple": 2.0
+  },
+  {
    "channel": "@historyofsimplethings",
    "title": "Did You Know the Colosseum Had a Retractable Roof?",
    "views": 5900,
    "url": "https://www.youtube.com/shorts/ULH7Ps-5Xvs",
-   "multiple": 2.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know “Knots” Came From Rope Knots? ⚓😮",
-   "views": 5800,
-   "url": "https://www.youtube.com/shorts/SOP78XSWf8E",
-   "multiple": 2.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know “Roger That” Has A Military Origin?",
-   "views": 5900,
-   "url": "https://www.youtube.com/shorts/26nx6Wm8-zs",
-   "multiple": 2.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Oil Was Once Worthless?",
-   "views": 5900,
-   "url": "https://www.youtube.com/shorts/PmvCo8pIUSQ",
-   "multiple": 2.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Steering Wheels Were Inspired by Horse Carriages?",
-   "views": 5900,
-   "url": "https://www.youtube.com/shorts/IFhuINek5Pg",
    "multiple": 2.0
   }
  ]
