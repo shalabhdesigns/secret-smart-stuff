@@ -22242,5 +22242,948 @@
     "x": 0.38
    }
   }
+ },
+ "gta6-lucia-one-jacket": {
+  "viable": true,
+  "title": "Lucia Went Shopping for ONE Jacket in GTA 6 💀",
+  "thumb_text": "ONE JACKET",
+  "hook_card": "ONE JACKET",
+  "hooks": [
+   "Lucia went into a store in GTA 6 for one jacket. It got out of hand."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_95zY2c2IKxg_00951",
+   "img2": "CLIP:free_95zY2c2IKxg_00180",
+   "img3": "CLIP:free_95zY2c2IKxg_00300",
+   "img4": "CLIP:free_95zY2c2IKxg_00392",
+   "img5": "CLIP:free_95zY2c2IKxg_00576",
+   "img6": "CLIP:free_95zY2c2IKxg_00891",
+   "img7": "CLIP:free_95zY2c2IKxg_01041",
+   "img8": "CLIP:free_95zY2c2IKxg_01956",
+   "img9": "CLIP:free_95zY2c2IKxg_02831",
+   "img10": "CLIP:free_95zY2c2IKxg_02960",
+   "img11": "CLIP:free_95zY2c2IKxg_04349",
+   "img12": "CLIP:free_95zY2c2IKxg_04687"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Lucia went into a store in GTA 6 for one jacket. It got out of hand.",
+    "image": "img1",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "She pulled up on a dirt bike at night.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Played the arcade machine outside first.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "Then walked into Bargain World.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "Jacket one: a trucker jacket, with a pink cap and shades.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Jacket two: black leather. Honestly, that was the one.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "But she kept going. A pink t-shirt.",
+    "image": "img7",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "A black crop top.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "A camo army cap.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "And then, a creepy hockey mask.",
+    "image": "img10",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "Then sunglasses. So many sunglasses.",
+    "image": "img11",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b12",
+    "narration": "One jacket, remember? Which look should Lucia walk out in? Pick one.",
+    "image": "img12",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright FOR TIKTOK & YOUTUBE No Commentary #2' (channel Ftug - No Copyright Gameplay) shows Lucia arriving at a shop at night on a dirt bike, playing an arcade machine outside, walking into a Bargain World clothing store, trying on a 'Deviant Trucker Jacket' (pink cap and sunglasses), a black leather biker jacket, a pink knotted t-shirt, a black crop top, a camo army cap, a hockey mask and several pairs of sunglasses, and posing in sunglasses by the eyewear stand.",
+    "sources": [
+     "https://www.youtube.com/watch?v=95zY2c2IKxg"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Lucia goes into a GTA 6 store for one jacket. A trucker jacket, leather, a crop top, an army cap, a hockey mask, a wall of sunglasses. Which look wins? Real GTA 6 gameplay.",
+  "hashtags": [
+   "#GTA6",
+   "#LuciaCaminos",
+   "#GTA6Gameplay"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "G1-gameplay-story",
+  "open": "motion",
+  "headline": "Lucia went shopping for one jacket",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "LUCIA'S ONE JACKET",
+    "THEN A HOCKEY MASK",
+    "IT GOT OUT OF HAND"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_95zY2c2IKxg_02960",
+    "f": 0.5,
+    "x": 0.55
+   }
+  }
+ },
+ "gta6-love-tree": {
+  "viable": true,
+  "title": "One Tree in GTA 6 Boosts Jason and Lucia's LOVE",
+  "thumb_text": "LOVE TREE",
+  "hook_card": "THE LOVE TREE",
+  "hooks": [
+   "Yesterday we showed that GTA 6 keeps score of Jason and Lucia's love. Here's the move that sends it up."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_10196",
+   "img2": "OFFICIAL:vi_Jason_and_Lucia_16",
+   "img3": "CLIP:launch_trailer_00670",
+   "img4": "OFFICIAL:vi_Jason_and_Lucia_14",
+   "img5": "OFFICIAL:vi_Vice_City_02",
+   "img6": "CLIP:extended_look_07899",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_03",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_09",
+   "img9": "OFFICIAL:vi_Jason_and_Lucia_13"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Yesterday we showed that GTA 6 keeps score of Jason and Lucia's love. Here's the move that sends it up.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "It's a giant old tree north of Vice City, in a place called Ambrosia.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "AMBROSIA",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Scan it in the game, and its real name comes up: the Old Goliath.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "THE OLD GOLIATH"
+   },
+   {
+    "id": "b4",
+    "narration": "Walk up to it with a knife equipped, and you get the option to carve their initials.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "KNIFE EQUIPPED|CARVE THEIR INITIALS"
+   },
+   {
+    "id": "b5",
+    "narration": "J plus L, inside a heart.",
+    "image": "img3",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "J+L IN A HEART",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Gfinity calls what comes next a very heartwarming cutscene.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "And it will, quote, heavily increase your relationship status.",
+    "image": "img5",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "HEAVY BOOST",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Keep your partner close while you do it, or it may not count the same.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "Remember the score from yesterday? The top level, Hot Together, gets the best ending.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "HOT TOGETHER",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "So this tree is a shortcut toward it.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "Would you carve it, or skip the tree? Tell me.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Gfinity Esports (Andres Aquino, 3 Dec 2026): 'The tree in question, which you can WAiNK scan to reveal its actual name, the Old Goliath, can be found in Ambrosia, north of Vice City.' 'get close to the tree, and you'll have the option to carve Jason and Lucia's initials into it. Do note you need to have a knife equipped' 'I highly recommend you have your partner close by when doing it, as it might not have the same effect if they are split up during the event.' 'a very heartwarming cutscene' 'Doing this will heavily increase your relationship status.'",
+    "sources": [
+     "https://www.gfinityesports.com/article/gta-6-how-to-find-the-giant-tree-and-carve-jason-and-lucias-initials"
+    ],
+    "main": true
+   },
+   {
+    "claim": "LibertyCity.net map (Old Goliath tree carving): with a knife 'there will be an interaction' 'where you will carve the initials \"J+L\" in a heart'; it 'gives a big boost to the relationship stat'.",
+    "sources": [
+     "https://libertycity.net/map/gta6/5083-old-goliath-tree-carving.html"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GTABase (updated 24 Nov 2026): levels from Running on Empty (1/4) to Hot Together (4/4); 'you need the top level, Hot Together, for the best ending.'",
+    "sources": [
+     "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Part 2: carve J+L into the Old Goliath, a giant tree in Ambrosia north of Vice City (knife equipped, partner close by). Gfinity: it 'will heavily increase your relationship status.' Part 1 was yesterday: GTA 6 keeps score of Jason and Lucia's love.\nSources: Gfinity Esports, LibertyCity.net, GTABase.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonAndLucia",
+   "#GTAVI"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "E9-part2",
+  "open": "motion",
+  "headline": "One tree boosts their love score",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON + LUCIA",
+    "CARVED IN A TREE",
+    "HUGE LOVE BOOST"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "launch_trailer_00670",
+    "f": 0.5,
+    "x": 0.5
+   }
+  }
+ },
+ "gta6-boss-root": {
+  "viable": true,
+  "title": "Jason's Boss in GTA 6 Is BILL From King of the Hill",
+  "thumb_text": "JASON'S BOSS",
+  "hook_card": "JASON'S BOSS",
+  "hooks": [
+   "Jason's boss in GTA 6 has a voice you already know."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:launch_trailer_00119",
+   "img2": "CLIP:launch_trailer_00026",
+   "img3": "OFFICIAL:vi_Brian_Heder_01",
+   "img4": "OFFICIAL:vi_Brian_Heder_02",
+   "img5": "OFFICIAL:vi_Leonida_Keys_01",
+   "img6": "OFFICIAL:vi_Vice_City_03",
+   "img7": "OFFICIAL:vi_Brian_Heder_03",
+   "img8": "OFFICIAL:vi_Vice_City_02"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason's boss in GTA 6 has a voice you already know.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "That's his name on this marina: Brian's.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "BRIAN'S MARINA",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Brian Heder gives Jason work on the side, and not the legal kind.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "BRIAN HEDER",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "He's played by Stephen Root.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "STEPHEN ROOT|PLAYS BRIAN"
+   },
+   {
+    "id": "b5",
+    "narration": "If that name rings a bell, you know his voice from King of the Hill, as Bill.",
+    "image": "img3",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "KING OF THE HILL|BILL DAUTERIVE"
+   },
+   {
+    "id": "b6",
+    "narration": "He's also in Office Space and Barry.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Rockstar keeps its actors quiet. But Root said it himself.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "He told the Associated Press: Yeah, you're gonna see me in there.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "QUOTE: STEPHEN ROOT",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "His reason? Too many people who knew me from King of the Hill and my voice.",
+    "image": "img7",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "And his verdict on GTA 6: It's an amazing thing to look at.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "So, did you hear Bill from King of the Hill in Jason's boss right away? Tell me.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "GosuGamers (Timothy Augustin): Rockstar's in-game credits list Stephen Root as Brian Heder; Root is known for Barry and Office Space; Brian Heder 'employs Jason in illicit side hustles'.",
+    "sources": [
+     "https://www.gosugamers.net/entertainment/news/79512-gta-vi-s-full-cast-list-revealed-starring-stephen-root-bobby-moynihan-and-more"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GamesRadar+ (Scott McCrae, 14 Sep 2026): Stephen Root confirmed to the Associated Press that he voices Brian Heder: 'Yeah, you're gonna see me in there.' 'there are too many people who knew me from King of the Hill and my voice' 'I'm so happy to be involved with it. It's an amazing thing to look at.' His starring King of the Hill role was Bill Dauterive.",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/one-of-gta-6s-actors-has-finally-been-confirmed-because-it-was-already-obvious-there-are-too-many-people-who-knew-me-from-king-of-the-hill/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GTABase: Rockstar reminded the GTA 6 cast about NDAs after Stephen Root's reveal.",
+    "sources": [
+     "https://www.gtabase.com/articles/gta-6/rockstar-reminds-gta-6-cast-about-ndas-after-stephen-root-reveal"
+    ],
+    "main": false
+   },
+   {
+    "claim": "Brian's Marina is shown in the GTA 6 launch trailer (aerial shot, sign 'Brian's').",
+    "sources": [
+     "https://www.rockstargames.com/VI"
+    ],
+    "main": false
+   }
+  ],
+  "description": "Brian Heder, the boss who gives Jason illegal side work in GTA 6, is voiced by Stephen Root: Bill Dauterive in King of the Hill, also in Office Space and Barry. Root to the AP: 'Yeah, you're gonna see me in there.'\nSources: GosuGamers (game credits), GamesRadar+ (AP interview), GTABase.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonDuval",
+   "#KingOfTheHill"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R11-real-people",
+  "open": "motion",
+  "headline": "Jason's boss is a voice you know",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON'S BOSS",
+    "IS BILL FROM",
+    "KING OF THE HILL"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "launch_trailer_00119",
+    "f": 0.5,
+    "x": 0.5
+   }
+  }
+ },
+ "gta6-cal-moynihan": {
+  "viable": true,
+  "title": "Jason's Friend Cal in GTA 6 Is SNL's DRUNK UNCLE",
+  "thumb_text": "DRUNK UNCLE",
+  "hook_card": "JASON'S FRIEND CAL",
+  "hooks": [
+   "Jason's close friend in GTA 6 is played by a famous comedian."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_03021",
+   "img2": "OFFICIAL:vi_Cal_Hampton_01",
+   "img3": "OFFICIAL:vi_Brian_Heder_01",
+   "img4": "OFFICIAL:vi_Cal_Hampton_02",
+   "img5": "OFFICIAL:vi_Cal_Hampton_04",
+   "img6": "OFFICIAL:vi_Cal_Hampton_03",
+   "img7": "CLIP:trailer_1_00084"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason's close friend in GTA 6 is played by a famous comedian.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Meet Cal: Jason's friend, and the team's goofball.",
+    "image": "img2",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "CAL HAMPTON",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "He works for Brian, the boss Jason works for too.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "BOSS: BRIAN",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "GosuGamers says the game's credits name Cal's actor: Bobby Moynihan.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "BOBBY MOYNIHAN|PLAYS CAL"
+   },
+   {
+    "id": "b5",
+    "narration": "He was on Saturday Night Live from 2008 to 2017.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "SNL|2008 TO 2017"
+   },
+   {
+    "id": "b6",
+    "narration": "On Weekend Update, he played Drunk Uncle.",
+    "image": "img4",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "DRUNK UNCLE",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "SVG's reviewer says he spotted it from Cal's moves in the cutscenes alone.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Their verdict on Cal: But he's our goofball, and that makes him invaluable to the team.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "While Lucia is in prison, Cal is Jason's main ally.",
+    "image": "img7",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "Would you trust Cal with a job, or is he too much of a goofball? Tell me.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "GosuGamers (Timothy Augustin): Rockstar's in-game credits list Bobby Moynihan as Cal; Moynihan is known for Saturday Night Live; Cal Hompton is 'a close friend of Jason Duval'.",
+    "sources": [
+     "https://www.gosugamers.net/entertainment/news/79512-gta-vi-s-full-cast-list-revealed-starring-stephen-root-bobby-moynihan-and-more"
+    ],
+    "main": true
+   },
+   {
+    "claim": "SVG (Zak Wojnar, 20 Nov 2026): after noting Cal's physicality in the performance-capture cutscenes, 'that's Bobby Moynihan!'; Moynihan was on Saturday Night Live from 2008 to 2017, known for Weekend Update's Drunk Uncle; Cal works for Brian Heder and is Jason's main ally while Lucia is in prison; 'But he's our goofball, and that makes him invaluable to the team.'",
+    "sources": [
+     "https://www.svg.com/2323628/cal-hampton-gta-6-actor-bobby-moynihan/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GosuGamers: Brian Heder 'employs Jason in illicit side hustles'.",
+    "sources": [
+     "https://www.gosugamers.net/entertainment/news/79512-gta-vi-s-full-cast-list-revealed-starring-stephen-root-bobby-moynihan-and-more"
+    ],
+    "main": false
+   }
+  ],
+  "description": "Cal, Jason's goofball friend in GTA 6, is played by Bobby Moynihan (Saturday Night Live 2008-2017, Weekend Update's Drunk Uncle), per the game's credits (GosuGamers) and SVG's reviewer.\nSources: GosuGamers, SVG.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonDuval",
+   "#SNL"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R11-real-people",
+  "open": "motion",
+  "headline": "Jason's friend Cal is a famous comedian",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON'S FRIEND CAL",
+    "IS SNL'S DRUNK UNCLE",
+    "THE CREDITS SAY SO"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_01418",
+    "f": 0.5,
+    "x": 0.5
+   }
+  }
  }
 }

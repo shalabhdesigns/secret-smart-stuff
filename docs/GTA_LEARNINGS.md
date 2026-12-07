@@ -642,9 +642,9 @@ the next videos; identifying patterns and improving is Claude's job, not the own
 ## Numbers
 
 <!-- AUTO:START -->
-_Numbers updated 2026-12-06 07:20 UTC by scripts/gta_learn.py (GTA videos only; no API cost)._
+_Numbers updated 2026-12-07 07:16 UTC by scripts/gta_learn.py (GTA videos only; no API cost)._
 
-**Accounts:** youtube 89 (first seen 15); instagram 17 (first seen 1)
+**Accounts:** youtube 91 (first seen 15); instagram 18 (first seen 1)
 
 | published (UTC) | video | cat | open | s | IG 24h | IG reach | IG watch s | IG skip % | sends/1k | likes/1k | saves/1k | YT 24h | YT now | YT stayed % | YT % viewed | exp |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -662,7 +662,7 @@ _Numbers updated 2026-12-06 07:20 UTC by scripts/gta_learn.py (GTA videos only; 
 | 11-18T23:00 | Why the GTA 6 box has no disc inside | tech | card | 47.2 | 557 | 454 | 18.7 | 32.2 | 0.0 | - | 0.0 | - | 201 | 43.3 | 62 |  |
 | 11-19T14:00 | The GTA 5 record GTA 6 has to beat | records | card | - | 1386 | 1110 | 22.5 | 30.2 | 0.0 | 20.7 | 0.9 | 1077 | 1044 | 51.1 | 102 |  |
 | 11-19T20:00 | GTA 6: Rockstar's war on the leakers | drama | card | - | 1339 | 1131 | 25.9 | 33.3 | 0.0 | 8.0 | 0.0 | 295 | 856 | 49.6 | 80 |  |
-| 11-19T23:00 | GTA 6 is in America, but Tokyo nearly won, says  | real world | card | - | 1647 | 1208 | 28.0 | 27.8 | 3.3 | 21.5 | 2.5 | 73 | 780 | 54.9 | 53 |  |
+| 11-19T23:00 | GTA 6 is in America, but Tokyo nearly won, says  | real world | card | - | 1647 | 1209 | 28.0 | 27.8 | 3.3 | 21.5 | 2.5 | 73 | 780 | 54.9 | 53 |  |
 | 11-20T02:00 | GTA 6's map: the real places it looks like | real world | card | - | 1470 | 1209 | 27.0 | 23.2 | 3.3 | 25.6 | 1.7 | 1040 | 1028 | 58.9 | 58 |  |
 | 11-20T12:00 | GTA 6 costs double GTA 5 in India, but there's a | money | card | - | 1532 | 1249 | 28.5 | 21.2 | 2.4 | 14.4 | 0.0 | 1147 | 1257 | 58.3 | 64 |  |
 | 11-20T14:00 | GTA 6's wildest scenes match real Florida videos | real world | card | - | 1278 | 1147 | 19.6 | 25.7 | 0.0 | 14.8 | 1.7 | 1132 | 1205 | 63.7 | 55 |  |
@@ -678,10 +678,10 @@ _Numbers updated 2026-12-06 07:20 UTC by scripts/gta_learn.py (GTA videos only; 
 | 11-22T02:00 | GTA 6 fans think we saw it back in 2021 | other | card | - | 1497 | 1298 | 30.2 | 22.1 | 0.0 | 11.6 | 1.5 | 1036 | 1124 | 58.3 | 64 |  |
 | 11-22T12:00 | GTA 6 runs best on one console. Here's which | tech | card | 58.0 | 1434 | 1267 | 28.2 | 21.7 | 3.2 | 22.9 | 1.6 | 980 | 1016 | 64.2 | 61 | E1-long |
 | 11-22T14:00 | Is dating Lucia in GTA 6 cheating? Couples disag | characters | card | - | 1347 | 1207 | 22.1 | 32.3 | 5.0 | 1.7 | 4.1 | 1891 | 2936 | 63.2 | 69 | E1-long |
-| 11-22T17:00 | GTA 6 has a secret Kodak Black radio station | other | card | - | 1435 | 1290 | 12.6 | 37.5 | 0.8 | 24.0 | 37.2 | 1408 | 1536 | 53.6 | 86 | E1-short |
+| 11-22T17:00 | GTA 6 has a secret Kodak Black radio station | other | card | - | 1435 | 1290 | 12.6 | 37.6 | 1.6 | 24.0 | 37.2 | 1408 | 1536 | 53.6 | 86 | E1-short |
 | 11-22T20:00 | GTA 6's weirdest secrets players found in week o | other | card | - | 1229 | 1129 | 13.4 | 39.3 | 2.7 | 13.3 | 6.2 | 717 | 980 | 56.5 | 62 | E1-long |
-| 11-23T02:00 | GTA 6 players are trying to make Jason fat | characters | card | - | 1635 | 1438 | 23.1 | 28.1 | 0.7 | 16.7 | 1.4 | 811 | 1224 | 59.2 | 76 | E1-short |
-| 11-23T12:00 | GTA 6's Lucia actress was in GTA 5 all along | characters | card | - | 2259 | 1890 | 30.7 | 21.4 | 1.6 | 27.5 | 6.9 | 1856 | 2389 | 58.7 | 65 | E1-long |
+| 11-23T02:00 | GTA 6 players are trying to make Jason fat | characters | card | - | 1635 | 1438 | 23.1 | 28.1 | 0.7 | 16.7 | 1.4 | 811 | 1225 | 59.2 | 76 | E1-short |
+| 11-23T12:00 | GTA 6's Lucia actress was in GTA 5 all along | characters | card | - | 2259 | 1890 | 30.7 | 21.4 | 1.6 | 27.5 | 6.9 | 1856 | 2400 | 58.8 | 65 | E1-long |
 | 11-23T14:00 | GTA 6's map vs GTA 5: how big is it really? | real world | card | - | 1456 | 1232 | 17.2 | 26.4 | 1.6 | 19.5 | 1.6 | 62 | 246 | 50.4 | 62 | E1-short |
 | 11-23T17:00 | GTA 6 has no online mode. When is it coming? | other | card | - | 1708 | 1501 | 26.0 | 27.4 | 0.0 | 19.3 | 0.0 | 616 | 976 | 62.9 | 67 | E1-long |
 | 11-23T20:00 | GTA 6's Metacritic fight just dragged in Zelda | reviews | card | - | 1338 | 1184 | 18.0 | 34.9 | 0.8 | 11.0 | 1.7 | 459 | 629 | 61.4 | 56 | E1-short |
@@ -696,62 +696,68 @@ _Numbers updated 2026-12-06 07:20 UTC by scripts/gta_learn.py (GTA videos only; 
 | 11-25T17:00 | GTA 6's Jason lives rent-free. Here's the catch | characters | card | - | 1805 | 1343 | 39.3 | 21.2 | 0.7 | 23.1 | 1.5 | 1162 | 1173 | 55.8 | 65 |  |
 | 11-25T20:00 | GTA 6 sold 44.9 million in four days, analyst sa | records | card | - | 957 | 811 | 25.4 | 34.7 | 3.7 | 19.7 | 2.5 | 109 | 148 | 45.9 | 48 |  |
 | 11-26T02:00 | GTA 6 pulled players away from Fortnite, analyst | other | card | - | 1498 | 1198 | 21.3 | 23.8 | 3.3 | 25.0 | 1.7 | 567 | 973 | 62.5 | 57 |  |
-| 11-26T12:00 | GTA 6: Lucia's hidden looks are in magazines. He | characters | card | - | 1646 | 1358 | 17.5 | 28.6 | 3.7 | 21.4 | 24.3 | 1847 | 2203 | 54.8 | 67 | E4-lucia |
+| 11-26T12:00 | GTA 6: Lucia's hidden looks are in magazines. He | characters | card | - | 1646 | 1360 | 17.5 | 28.6 | 3.7 | 21.3 | 24.3 | 1847 | 2210 | 54.7 | 67 | E4-lucia |
 | 11-26T14:00 | GTA 6 is PlayStation's biggest launch ever, Sony | records | card | - | 213 | 188 | 16.8 | 26.1 | 0.0 | 42.6 | 0.0 | 49 | 244 | 59.8 | 46 |  |
 | 11-26T17:00 | GTA 6 won't let you steal every car. Here's how | other | card | - | 1537 | 1162 | 26.1 | 24.7 | 0.0 | 19.8 | 6.9 | 1431 | 1522 | 58.4 | 122 |  |
-| 11-26T20:00 | GTA 6 hides Mario-style caps for Jason and Lucia | characters | card | - | 1484 | 1256 | 11.6 | 31.4 | 1.6 | 15.1 | 17.5 | 525 | 993 | 60.6 | 95 |  |
+| 11-26T20:00 | GTA 6 hides Mario-style caps for Jason and Lucia | characters | card | - | 1484 | 1256 | 11.6 | 31.4 | 1.6 | 15.1 | 17.5 | 525 | 994 | 60.6 | 95 |  |
 | 11-27T02:00 | GTA 6 takes all your cash when you die. Keep it  | other | card | - | 1504 | 1166 | 23.0 | 30.4 | 0.0 | 10.3 | 6.0 | 194 | 460 | 51.7 | 83 |  |
-| 11-27T12:00 | GTA 6's Lucia actress played a boxer on Law & Or | characters | card | - | 1492 | 1271 | 17.8 | 25.2 | 0.0 | 12.6 | 1.6 | 1663 | 2720 | 51.7 | 48 | E4-lucia |
+| 11-27T12:00 | GTA 6's Lucia actress played a boxer on Law & Or | characters | card | - | 1492 | 1271 | 17.8 | 25.2 | 0.0 | 12.6 | 1.6 | 1663 | 2725 | 51.7 | 48 | E4-lucia |
 | 11-27T14:00 | GTA 6 cut tennis, a GTA 5 favourite. Rockstar sa | other | card | - | 1683 | 1364 | 19.9 | 25.3 | 0.7 | 16.9 | 1.5 | 1282 | 1421 | 55.4 | 63 | E5-gta5-callback |
-| 11-27T17:00 | GTA 6 on Black Friday: where it's actually cheap | money | card | - | 1135 | 1044 | 13.8 | 42.7 | 0.0 | 5.7 | 0.0 | 307 | 338 | 40.2 | 42 |  |
-| 11-27T20:00 | GTA 6 hides a GTA 4 legend near the end. Rocksta | other | card | - | 1271 | 1105 | 17.5 | 34.6 | 2.7 | 19.9 | 10.9 | 227 | 434 | 47.3 | 53 | E5-gta5-callback |
-| 11-28T02:00 | GTA 6 fan PC ports hit 5 fps. Take-Two shut one  | tech | card | - | 1499 | 1262 | 23.5 | 19.9 | 0.0 | 7.1 | 0.8 | 303 | 1008 | 60.6 | 59 |  |
-| 11-28T12:00 | GTA 6 fans found Jason and Lucia's ages. Lucia's | characters | card | - | 2016 | 1597 | 24.1 | 20.7 | 9.4 | 26.9 | 5.0 | 1323 | 1391 | 56.0 | 68 | E5-older-gta+E6-still-cover |
-| 11-28T14:00 | GTA 6 nearly had four heroes. Rockstar explains  | other | card | - | 1754 | 1388 | 29.7 | 21.2 | 0.7 | 23.1 | 1.4 | 1220 | 1243 | 50.8 | 62 | E5-older-gta+E6-still-cover |
-| 11-28T17:00 | GTA 6's snap gun opens locked doors quietly. Get | other | card | - | 1464 | 1311 | 15.3 | 33.8 | 2.3 | 19.1 | 24.4 | 989 | 1114 | 51.3 | 55 | E6-still-cover |
+| 11-27T17:00 | GTA 6 on Black Friday: where it's actually cheap | money | card | - | 1135 | 1044 | 13.8 | 42.7 | 0.0 | 5.7 | 0.0 | 307 | 339 | 40.2 | 42 |  |
+| 11-27T20:00 | GTA 6 hides a GTA 4 legend near the end. Rocksta | other | card | - | 1271 | 1105 | 17.5 | 34.6 | 2.7 | 19.9 | 10.9 | 227 | 433 | 47.3 | 53 | E5-gta5-callback |
+| 11-28T02:00 | GTA 6 fan PC ports hit 5 fps. Take-Two shut one  | tech | card | - | 1499 | 1262 | 23.5 | 20 | 0.0 | 7.1 | 0.8 | 303 | 1008 | 60.6 | 59 |  |
+| 11-28T12:00 | GTA 6 fans found Jason and Lucia's ages. Lucia's | characters | card | - | 2016 | 1608 | 24.1 | 20.7 | 9.3 | 26.7 | 5.0 | 1323 | 1395 | 56.0 | 68 | E5-older-gta+E6-still-cover |
+| 11-28T14:00 | GTA 6 nearly had four heroes. Rockstar explains  | other | card | - | 1754 | 1390 | 29.7 | 21.2 | 0.7 | 23.0 | 1.4 | 1220 | 1243 | 50.8 | 62 | E5-older-gta+E6-still-cover |
+| 11-28T17:00 | GTA 6's snap gun opens locked doors quietly. Get | other | card | - | 1464 | 1311 | 15.3 | 33.9 | 2.3 | 19.1 | 24.4 | 989 | 1121 | 51.3 | 55 | E6-still-cover |
 | 11-28T20:00 | GTA 6: can Jason and Lucia break up? Rockstar an | characters | card | - | 1303 | 1136 | 21.5 | 33.5 | 0.0 | 11.4 | 0.0 | 1300 | 1356 | 54.9 | 101 | E6-still-cover |
 | 11-29T02:00 | GTA 6's first update fixed the cops you couldn't | other | card | - | 1455 | 1300 | 17.0 | 33.5 | 0.0 | 7.7 | 0.0 | 476 | 649 | 52.9 | 86 | E6-still-cover |
-| 11-29T12:00 | GTA 6 is making real men buy flowers. Here's why | money | motion | - | 1400 | 1227 | 15.2 | 24.1 | 4.9 | 18.7 | 0.0 | 1054 | 1069 | 60.9 | 52 | E7-send-first |
-| 11-29T14:00 | GTA 6 Lucia Files #1: Lucia's heist friend Vicki | characters | card | - | 6 | 3 | 12.9 | 55.6 | 0.0 | - | 0.0 | 1010 | 1155 | 44.1 | 50 | E8-lucia-files |
+| 11-29T12:00 | GTA 6 is making real men buy flowers. Here's why | money | motion | - | 1400 | 1229 | 15.1 | 24.2 | 4.9 | 18.7 | 0.0 | 1054 | 1069 | 60.9 | 52 | E7-send-first |
+| 11-29T14:00 | GTA 6 Lucia Files #1: Lucia's heist friend Vicki | characters | card | - | 6 | 4 | 12.0 | 50 | 0.0 | - | 0.0 | 1010 | 1155 | 44.1 | 50 | E8-lucia-files |
 | 11-29T17:00 | GTA 6 pays Jason $2,500 for one boar. Here's how | money | card | - | 1231 | 1071 | 17.4 | 31.5 | 1.9 | 14.9 | 12.1 | 671 | 760 | 60.8 | 39 |  |
-| 11-29T20:00 | GTA 6 wipes your cash after Chapter 1. Save $5,0 | money | motion | - | 1320 | 1127 | 14.0 | 36.1 | 0.9 | 11.5 | 16.0 | 322 | 371 | 50.0 | 64 | E7-send-first |
+| 11-29T20:00 | GTA 6 wipes your cash after Chapter 1. Save $5,0 | money | motion | - | 1320 | 1127 | 14.0 | 36 | 0.9 | 11.5 | 16.0 | 322 | 371 | 49.9 | 64 | E7-send-first |
 | 11-30T02:00 | GTA 6 cops remember your car. Here's how to vani | other | card | - | 1392 | 1143 | 15.3 | 32.7 | 0.0 | 11.4 | 1.7 | 997 | 1040 | 47.8 | 62 |  |
 | 11-30T12:00 | GTA 6 Lucia Files #2: the Lucia scene you can mi | characters | card | - | 2415 | 2009 | 23.5 | 25.4 | 0.5 | 11.9 | 3.5 | 1135 | 1149 | 52.2 | 61 | E8-lucia-files |
-| 11-30T14:00 | GTA 6 hides Michael's boat from GTA 5 at Jason's | characters | card | - | 1582 | 1200 | 24.5 | 19.6 | 13.3 | 47.5 | 4.2 | 1203 | 1312 | 54.7 | 98 | R9-older-gta |
-| 11-30T17:00 | GTA 6 lets you keep a sheriff's truck. Here's ho | other | motion | - | 1189 | 1034 | 15.4 | 34.1 | 1.0 | 12.6 | 3.9 | 1104 | 1124 | 50.0 | 86 | E7-send-first |
+| 11-30T14:00 | GTA 6 hides Michael's boat from GTA 5 at Jason's | characters | card | - | 1582 | 1200 | 24.5 | 19.6 | 13.3 | 47.5 | 4.2 | 1203 | 1312 | 54.6 | 98 | R9-older-gta |
+| 11-30T17:00 | GTA 6 lets you keep a sheriff's truck. Here's ho | other | motion | - | 1189 | 1034 | 15.4 | 34.1 | 1.0 | 12.6 | 3.9 | 1104 | 1125 | 50.0 | 86 | E7-send-first |
 | 11-30T20:00 | GTA 6 punishes you for leaving your partner alon | other | motion | - | 1237 | 1098 | 13.8 | 28.7 | 0.9 | 15.5 | 1.8 | 926 | 999 | 55.0 | 66 | E7-send-first |
-| 12-01T02:00 | GTA 6 has a Bigfoot hunter. Here's what he finds | other | card | - | 334 | 301 | 9.8 | 43.3 | 0.0 | 6.6 | 3.3 | 552 | 717 | 45.7 | 49 | R9-older-gta |
-| 12-01T12:00 | GTA 6 Starts With Lucia in PRISON. Here's What S | characters | card | - | - | 1183 | 19.7 | 27.9 | 0.0 | 11.8 | 0.0 | - | 1043 | 49.9 | 70 | E8-lucia-files+cut |
-| 12-01T14:00 | Lucia's Actress Had ONE Fear. Did GTA 6 Make It  | characters | motion | - | - | 1585 | 13.5 | 21.2 | 0.0 | 15.8 | 1.3 | - | 1586 | 68.9 | 59 | E7-send-first+cut |
-| 12-01T17:00 | A UFO ABDUCTS You in GTA 6 for 3 Days. Here's Wh | other | card | - | 1015 | 928 | 13.0 | 41 | 5.4 | 24.8 | 25.9 | 952 | 1026 | 52.7 | 55 | R9-older-gta |
+| 12-01T02:00 | GTA 6 has a Bigfoot hunter. Here's what he finds | other | card | - | 334 | 301 | 9.8 | 43.3 | 0.0 | 6.6 | 3.3 | 552 | 717 | 45.6 | 49 | R9-older-gta |
+| 12-01T12:00 | GTA 6 Starts With Lucia in PRISON. Here's What S | characters | card | - | - | 1183 | 19.7 | 27.9 | 0.0 | 11.8 | 0.0 | - | 1043 | 50.0 | 70 | E8-lucia-files+cut |
+| 12-01T14:00 | Lucia's Actress Had ONE Fear. Did GTA 6 Make It  | characters | motion | - | - | 1687 | 13.6 | 21.9 | 0.0 | 16.0 | 1.8 | - | 1587 | 68.9 | 59 | E7-send-first+cut |
+| 12-01T17:00 | A UFO ABDUCTS You in GTA 6 for 3 Days. Here's Wh | other | card | - | 1015 | 928 | 13.0 | 41.1 | 5.4 | 24.8 | 24.8 | 952 | 1025 | 52.8 | 55 | R9-older-gta |
 | 12-01T20:00 | You Can FIGHT SATAN in GTA 6. Here's the Secret  | other | card | - | 1152 | 1033 | 9.7 | 49.1 | 1.0 | 22.3 | 32.9 | 2 | 2 | - | - |  |
-| 12-02T02:00 | The HIDDEN GTA 6 Trick That Stops Lucia Falling  | characters | motion | - | 1686 | 1370 | 18.3 | 27.9 | 2.9 | 15.3 | 10.2 | 1285 | 1311 | 53.8 | 73 | E7-send-first |
-| 12-02T12:00 | This GTA 6 House Was HIDDEN in San Andreas Since | other | motion | - | 1493 | 1177 | 16.4 | 27.6 | 0.8 | 22.1 | 7.6 | 1179 | 1208 | 57.6 | 58 | R10-jaw-drop-secret |
-| 12-02T14:00 | GTA 6 Mein CHHUPA Hai 2002 Vice City Ka SECRET P | real world | motion | - | 672 | 624 | 9.6 | 36.6 | 1.6 | 17.6 | 11.2 | 115 | 465 | 56.1 | 39 | H1-hinglish |
-| 12-02T17:00 | You're Playing GTA 6 WRONG If You Skip Meals | other | motion | - | 1285 | 1093 | 22.8 | 35.2 | 0.0 | 6.4 | 0.9 | 1352 | 1375 | 52.7 | 54 | R10-playing-wrong |
-| 12-02T20:00 | Rockstar Just KILLED GTA 6's First-Person Trick | other | motion | - | 1302 | 1091 | 12.7 | 27.7 | 0.0 | 6.4 | 1.8 | 1165 | 1187 | 58.1 | 59 | R10-rockstar-vs-fans |
-| 12-03T02:00 | GTA 6's Album Just BEAT Olivia Rodrigo to No. 1 | other | motion | - | 1358 | 1198 | 13.2 | 22 | 4.2 | 35.9 | 3.3 | 1234 | 1260 | 61.7 | 47 | R10-brain-number |
-| 12-03T13:30 | Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUST | characters | motion | - | 1447 | 1178 | 20.5 | 24.2 | 0.0 | 12.7 | 0.0 | 1439 | 1852 | 56.7 | 64 | R10-myth-test |
-| 12-03T14:00 | GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka Ha | characters | motion | - | 308 | 309 | 11.0 | 37.3 | 0.0 | 12.9 | 0.0 | 243 | 561 | 37.8 | 38 | H1-hinglish |
-| 12-03T17:00 | The REAL Outlaw Couple Behind GTA 6's Jason and  | characters | motion | - | 2224 | 1702 | 17.0 | 21.8 | 1.8 | 12.3 | 2.9 | 983 | 1012 | 52.6 | 46 | R10-real-crime |
-| 12-03T20:00 | GTA 6 Has the BEST Music in Gaming History? The  | other | motion | - | 169 | 146 | 10.1 | 26 | 0.0 | - | 0.0 | 1054 | 1090 | 53.9 | 46 | R10-hot-take |
-| 12-04T02:00 | POV: You're Jason in GTA 6. Then You Meet LUCIA | characters | motion | - | 1306 | 1008 | 12.4 | 31.6 | 0.0 | 6.9 | 5.0 | 953 | 1050 | 43.1 | 56 | R10-pov |
-| 12-04T12:00 | Lucia Might Be USING Jason in GTA 6. Rockstar's  | characters | motion | - | 1605 | 1243 | 18.3 | 28.9 | 0.8 | 11.3 | 0.0 | 1238 | 1250 | - | - | R10-couple-drama |
-| 12-04T14:00 | Har Group Mein Ek Aisa DOST Hota Hai: GTA 6 Ka C | characters | motion | - | 132 | 114 | 9.7 | 47.4 | 0.0 | - | 0.0 | 99 | 295 | - | - | H1-hinglish |
-| 12-04T17:00 | Michael's SON Is in GTA 6. You Can Turn Him AWAY | other | motion | - | 173 | 131 | 14.9 | 29 | 0.0 | - | 0.0 | 1298 | 1350 | - | - | R10-jaw-drop-older-gta |
-| 12-04T20:00 | GTA 6's 'DOWNGRADE' Was Just the Weather. Digita | other | motion | - | 1465 | 1187 | 16.2 | 22.2 | 0.0 | 16.0 | 0.8 | 1053 | 1074 | - | - | R10-rockstar-vs-fans |
-| 12-05T02:00 | STOP Playing GTA 6 Until You Change These SETTIN | other | motion | - | 1533 | 1258 | 12.7 | 42.9 | 1.6 | 15.1 | 26.2 | 1035 | 1049 | - | - | R10-playing-it-wrong |
-| 12-05T12:00 | Lucia's Actress Gave GTA 6 Nearly a DECADE. Now  | characters | motion | - | 1466 | 1331 | 17.0 | 22.6 | 0.0 | 25.5 | 2.3 | 1322 | 1322 | - | - | R10-hot-take |
-| 12-05T14:00 | Jason and Lucia Picking a Place to Eat in GTA 6 | characters | motion | - | 138 | 118 | 3.9 | 42.9 | 0.0 | - | 0.0 | 900 | 900 | - | - | M1-meme |
-| 12-05T17:00 | Jason and Lucia Can Stay JUST FRIENDS in GTA 6 | characters | motion | - | - | 1141 | 19.2 | 25.9 | 0.9 | 15.8 | 2.6 | - | 1025 | - | - | E9-part1 |
-| 12-05T20:00 | GTA 6's JASON Started as a Nameless BRO on TV | characters | motion | - | - | 139 | 11.6 | 17 | 0.0 | - | 7.2 | - | 1247 | - | - | R10-jaw-drop-secret |
-| 12-06T02:00 | Lucia Picking Sunglasses in GTA 6 Is Literally M | characters | motion | - | - | 116 | 4.0 | 36.2 | 0.0 | 8.6 | 0.0 | - | 851 | - | - | M1-meme-gameplay |
+| 12-02T02:00 | The HIDDEN GTA 6 Trick That Stops Lucia Falling  | characters | motion | - | 1686 | 1370 | 18.3 | 27.9 | 2.9 | 15.3 | 10.2 | 1285 | 1325 | 53.9 | 72 | E7-send-first |
+| 12-02T12:00 | This GTA 6 House Was HIDDEN in San Andreas Since | other | motion | - | 1493 | 1178 | 16.4 | 27.6 | 0.8 | 22.1 | 7.6 | 1179 | 1214 | 57.5 | 58 | R10-jaw-drop-secret |
+| 12-02T14:00 | GTA 6 Mein CHHUPA Hai 2002 Vice City Ka SECRET P | real world | motion | - | 672 | 624 | 9.6 | 36.6 | 1.6 | 17.6 | 11.2 | 115 | 465 | 56.8 | 39 | H1-hinglish |
+| 12-02T17:00 | You're Playing GTA 6 WRONG If You Skip Meals | other | motion | - | 1285 | 1093 | 22.8 | 35.2 | 0.0 | 6.4 | 0.9 | 1352 | 1375 | 52.8 | 54 | R10-playing-wrong |
+| 12-02T20:00 | Rockstar Just KILLED GTA 6's First-Person Trick | other | motion | - | 1302 | 1091 | 12.7 | 27.7 | 0.0 | 6.4 | 1.8 | 1165 | 1187 | 58.2 | 59 | R10-rockstar-vs-fans |
+| 12-03T02:00 | GTA 6's Album Just BEAT Olivia Rodrigo to No. 1 | other | motion | - | 1358 | 1198 | 13.2 | 22 | 4.2 | 35.9 | 3.3 | 1234 | 1225 | 63.7 | 48 | R10-brain-number |
+| 12-03T13:30 | Is Lucia GTA's FIRST Woman Hero? GTA 6 Myth BUST | characters | motion | - | 1447 | 1178 | 20.5 | 24.1 | 0.0 | 12.7 | 0.0 | 1439 | 1871 | 56.9 | 64 | R10-myth-test |
+| 12-03T14:00 | GTA 6 Ki Lucia Ka SAPNA Asal Mein Uski MAA Ka Ha | characters | motion | - | 308 | 309 | 11.0 | 37.3 | 0.0 | 12.9 | 0.0 | 243 | 559 | 47.1 | 39 | H1-hinglish |
+| 12-03T17:00 | The REAL Outlaw Couple Behind GTA 6's Jason and  | characters | motion | - | 2224 | 1702 | 17.0 | 21.8 | 1.8 | 12.3 | 2.9 | 983 | 1018 | 52.5 | 47 | R10-real-crime |
+| 12-03T20:00 | GTA 6 Has the BEST Music in Gaming History? The  | other | motion | - | 169 | 146 | 10.1 | 26 | 0.0 | - | 0.0 | 1054 | 1093 | 52.9 | 46 | R10-hot-take |
+| 12-04T02:00 | POV: You're Jason in GTA 6. Then You Meet LUCIA | characters | motion | - | 1306 | 1008 | 12.4 | 31.6 | 0.0 | 6.9 | 5.0 | 953 | 1069 | 45.5 | 54 | R10-pov |
+| 12-04T12:00 | Lucia Might Be USING Jason in GTA 6. Rockstar's  | characters | motion | - | 1605 | 1243 | 18.3 | 28.9 | 0.8 | 11.3 | 0.0 | 1238 | 1254 | 51.7 | 71 | R10-couple-drama |
+| 12-04T14:00 | Har Group Mein Ek Aisa DOST Hota Hai: GTA 6 Ka C | characters | motion | - | 132 | 114 | 9.7 | 47.4 | 0.0 | - | 0.0 | 99 | 376 | 41.0 | 53 | H1-hinglish |
+| 12-04T17:00 | Michael's SON Is in GTA 6. You Can Turn Him AWAY | other | motion | - | 173 | 131 | 14.9 | 29 | 0.0 | - | 0.0 | 1298 | 1366 | 53.0 | 114 | R10-jaw-drop-older-gta |
+| 12-04T20:00 | GTA 6's 'DOWNGRADE' Was Just the Weather. Digita | other | motion | - | 1465 | 1187 | 16.2 | 22.2 | 0.0 | 16.0 | 0.8 | 1053 | 1083 | 60.0 | 53 | R10-rockstar-vs-fans |
+| 12-05T02:00 | STOP Playing GTA 6 Until You Change These SETTIN | other | motion | - | 1533 | 1258 | 12.7 | 43.1 | 1.6 | 15.1 | 26.2 | 1035 | 1065 | 46.3 | 68 | R10-playing-it-wrong |
+| 12-05T12:00 | Lucia's Actress Gave GTA 6 Nearly a DECADE. Now  | characters | motion | - | 1467 | 1351 | 16.9 | 22.7 | 0.0 | 25.2 | 2.2 | 1344 | 1393 | - | - | R10-hot-take |
+| 12-05T14:00 | Jason and Lucia Picking a Place to Eat in GTA 6 | characters | motion | - | 138 | 118 | 3.9 | 42.9 | 0.0 | - | 0.0 | 897 | 900 | - | - | M1-meme |
+| 12-05T17:00 | Jason and Lucia Can Stay JUST FRIENDS in GTA 6 | characters | motion | - | 1389 | 1143 | 19.1 | 25.9 | 0.9 | 15.7 | 2.6 | 1040 | 1046 | - | - | E9-part1 |
+| 12-05T20:00 | GTA 6's JASON Started as a Nameless BRO on TV | characters | motion | - | 154 | 139 | 11.6 | 17 | 0.0 | - | 7.2 | 1530 | 1682 | - | - | R10-jaw-drop-secret |
+| 12-06T02:00 | Lucia Picking Sunglasses in GTA 6 Is Literally M | characters | motion | - | 125 | 117 | 4.0 | 36.8 | 0.0 | 8.5 | 0.0 | 893 | 901 | - | - | M1-meme-gameplay |
+| 12-06T12:00 | Fans Named the WRONG Actress as GTA 6's Lucia | characters | motion | - | 1612 | 1314 | 20.5 | 20.8 | 0.0 | 6.8 | 0.0 | 1264 | 1264 | - | - | R10-myth-test |
+| 12-06T14:00 | Your Man Is Just Playing GTA 6. Meanwhile, Lucia | characters | motion | - | 1351 | 1091 | 5.3 | 28.1 | 0.9 | 10.1 | 0.0 | 979 | 979 | - | - | M1-meme |
+| 12-06T15:00 | Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀 | characters | motion | - | 1269 | 1049 | 10.0 | 38.8 | 0.0 | 6.7 | 0.0 | 1057 | 1057 | - | - | G1-gameplay-story |
+| 12-06T17:00 | The REAL Reason GTA 6 Is Built Around Jason and  | characters | motion | - | - | 1320 | 24.2 | 27 | 0.8 | 18.2 | 0.8 | - | 1172 | - | - | E9-part2 |
+| 12-06T20:00 | Rockstar Named the MOVIES Behind GTA 6's Jason a | characters | motion | - | - | 210 | 11.3 | 28 | 0.0 | 14.3 | 9.5 | - | 1210 | - | - | R10-real-crime |
+| 12-07T02:00 | Jason Stole a TANK From the Army in GTA 6 💀 | characters | motion | - | - | 1059 | 22.2 | 27.9 | 0.0 | 10.4 | 0.9 | - | 116 | - | - | G1-gameplay-story |
 
-Videos with 24 h numbers: 93 of 98.
+Videos with 24 h numbers: 99 of 104.
 
 **By topic type** (median per video: IG views 24h / YT views 24h / IG avg watch s / n)
 - reviews: 1498.0 / 888.5 / 23.6 / n=2
-- characters: 1492 / 1182.5 / 18.3 / n=25
+- characters: 1470 / 1148.5 / 18.3 / n=31
 - other: 1392 / 1035.5 / 15.3 / n=31
 - tech: 1377.5 / 303 / 18.4 / n=8
 - drama: 1339 / 295 / 25.9 / n=1
@@ -760,37 +766,38 @@ Videos with 24 h numbers: 93 of 98.
 - real world: 1262 / 217.0 / 15.8 / n=9
 
 **Logo on cover/first screen** (median per video: IG views 24h / YT views 24h / IG avg watch s / n)
-- logo: 1435 / 986.0 / 18.2 / n=80
+- logo: 1423 / 993.0 / 18.0 / n=86
 - no logo: 307 / 1.5 / 14.3 / n=13
 
 **By slot (UTC)** (median per video: IG views 24h / YT views 24h / IG avg watch s / n)
-- 12:00: 1580 / 1219 / 18.3 / n=13
-- 02:00: 1462.5 / 689.0 / 17.6 / n=18
+- 12:00: 1589.5 / 1228.5 / 19.4 / n=14
+- 02:00: 1455 / 811 / 17.0 / n=19
 - 13:30: 1447 / 1439 / 20.5 / n=1
 - 23:00: 1340.5 / 251.5 / 22.1 / n=7
-- 20:00: 1302.5 / 821.5 / 15.8 / n=18
-- 14:00: 1278 / 427 / 17.2 / n=17
-- 17:00: 1258.0 / 1046.5 / 15.8 / n=18
+- 14:00: 1312.5 / 662.0 / 17.0 / n=18
+- 20:00: 1302 / 926 / 15.3 / n=19
+- 17:00: 1285 / 1040 / 16.1 / n=19
+- 15:00: 1269 / 1057 / 10.0 / n=1
 - 11:00: 307 / 1 / 14.8 / n=1
 
 **By length** (median per video: IG views 24h / YT views 24h / IG avg watch s / n)
 - >55 s: 1420.5 / 621.5 / 24.1 / n=4
-- <45 s: 1392 / 986.0 / 17.2 / n=88
+- <45 s: 1386 / 993.0 / 17.0 / n=94
 - 45-55 s: 557 / None / 18.7 / n=1
 
 **Format** (median per video: IG views 24h / YT views 24h / IG avg watch s / n)
-- story format: 1455.5 / 993.0 / 17.3 / n=60
+- story format: 1435.0 / 1003.5 / 17.1 / n=66
 - old format: 1333.0 / 764.0 / 18.9 / n=33
 
 **Opening (E7: motion vs title card)** (median per video: IG views 24h / YT views 24h / IG avg watch s / n)
 - card: 1415.0 / 694.0 / 18.9 / n=71
-- motion: 1313.0 / 1054.0 / 14.4 / n=22
+- motion: 1313.0 / 1054.0 / 13.9 / n=28
 
-**Breakouts (IG reach >= 3,000, i.e. pushed past the first test group):** 0 of 92
+**Breakouts (IG reach >= 3,000, i.e. pushed past the first test group):** 0 of 98
 
 **Top 3 (IG 24h):** GTA 6 Lucia Files #2: the Lucia scene yo (2415; hook: "") | GTA 6's Lucia actress was in GTA 5 all a (2259; hook: "") | The REAL Outlaw Couple Behind GTA 6's Ja (2224; hook: "")
 
-**Bottom 3 (IG 24h):** Har Group Mein Ek Aisa DOST Hota Hai: GT (132; hook: "") | GTA 6 Lucia Files #1: Lucia's heist frie (6; hook: "") | GTA 6 sold 19 million copies? Here's the (None; hook: "")
+**Bottom 3 (IG 24h):** Lucia Picking Sunglasses in GTA 6 Is Lit (125; hook: "") | GTA 6 Lucia Files #1: Lucia's heist frie (6; hook: "") | GTA 6 sold 19 million copies? Here's the (None; hook: "")
 <!-- AUTO:END -->
 
 

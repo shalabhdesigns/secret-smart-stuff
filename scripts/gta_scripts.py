@@ -4900,6 +4900,202 @@ S["gta6-jason-prison-run"] = dict(
 )
 
 
+FT = "https://www.youtube.com/watch?v=95zY2c2IKxg"
+S["gta6-lucia-one-jacket"] = dict(
+    # 7 Dec run: G1 gameplay story #5 (the 8 Dec 14:00 slot). Ftug's free-to-use shopping trip (credited). Escalation
+    # = outfit after outfit; absurd turn = the hockey mask; ending makes viewers pick. Every line = what its clip shows.
+    title="Lucia Went Shopping for ONE Jacket in GTA 6 💀",
+    thumb_text="ONE JACKET",
+    hook_card="ONE JACKET",
+    cover_lines=["LUCIA'S ONE JACKET", "THEN A HOCKEY MASK", "IT GOT OUT OF HAND"],
+    cover_frame={"shot": "free_95zY2c2IKxg_02960", "f": 0.5, "x": 0.55},   # the hockey mask (the wildest moment)
+    headline="Lucia went shopping for one jacket",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Lucia went into a store in GTA 6 for one jacket. It got out of hand.",
+         "CLIP:free_95zY2c2IKxg_00951", None, "amused"),
+        ("She pulled up on a dirt bike at night.", "CLIP:free_95zY2c2IKxg_00180", None, None),
+        ("Played the arcade machine outside first.", "CLIP:free_95zY2c2IKxg_00300", None, None),
+        ("Then walked into Bargain World.", "CLIP:free_95zY2c2IKxg_00392", None, None),
+        ("Jacket one: a trucker jacket, with a pink cap and shades.", "CLIP:free_95zY2c2IKxg_00576", None, None),
+        ("Jacket two: black leather. Honestly, that was the one.", "CLIP:free_95zY2c2IKxg_00891", None, None),
+        ("But she kept going. A pink t-shirt.", "CLIP:free_95zY2c2IKxg_01041", None, "excited"),
+        ("A black crop top.", "CLIP:free_95zY2c2IKxg_01956", None, None),
+        ("A camo army cap.", "CLIP:free_95zY2c2IKxg_02831", None, None),
+        ("And then, a creepy hockey mask.", "CLIP:free_95zY2c2IKxg_02960", None, "serious"),
+        ("Then sunglasses. So many sunglasses.", "CLIP:free_95zY2c2IKxg_04349", None, "amused"),
+        ("One jacket, remember? Which look should Lucia walk out in? Pick one.",
+         "CLIP:free_95zY2c2IKxg_04687", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright FOR TIKTOK & YOUTUBE No Commentary #2' (channel "
+                  "Ftug - No Copyright Gameplay) shows Lucia arriving at a shop at night on a dirt bike, playing an arcade "
+                  "machine outside, walking into a Bargain World clothing store, trying on a 'Deviant Trucker Jacket' "
+                  "(pink cap and sunglasses), a black leather biker jacket, a pink knotted t-shirt, a black crop top, a camo army cap, a "
+                  "hockey mask and several pairs of sunglasses, and posing in sunglasses by the eyewear stand.",
+         "sources": [FT], "main": True},
+    ],
+    description="Lucia goes into a GTA 6 store for one jacket. A trucker jacket, leather, a crop top, an army cap, a "
+                "hockey mask, a wall of sunglasses. Which look wins? Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTA6Gameplay"],
+)
+
+
+# ---- 8 Dec 2026 batch (written in the 7 Dec run): 2 G1 gameplay stories (12:00 prison-run, 14:00 one-jacket),
+# E9 part 2 (17:00 the tree), 2 real-people stories around Jason (20:00 Stephen Root, 02:00 Bobby Moynihan). ----
+LC_TREE = "https://libertycity.net/map/gta6/5083-old-goliath-tree-carving.html"
+GOSU_CAST = ("https://www.gosugamers.net/entertainment/news/79512-gta-vi-s-full-cast-list-revealed-starring-stephen-"
+             "root-bobby-moynihan-and-more")
+GR_ROOT = ("https://www.gamesradar.com/games/grand-theft-auto/one-of-gta-6s-actors-has-finally-been-confirmed-because-it-"
+           "was-already-obvious-there-are-too-many-people-who-knew-me-from-king-of-the-hill/")
+GB_NDA = "https://www.gtabase.com/articles/gta-6/rockstar-reminds-gta-6-cast-about-ndas-after-stephen-root-reveal"
+SVG_CAL = "https://www.svg.com/2323628/cal-hampton-gta-6-actor-bobby-moynihan/"
+
+S["gta6-love-tree"] = dict(
+    # E9 PART 2 (8 Dec 17:00 UTC, same slot as part 1 love-score). Opens by naming part 1. NOT used: "they can never
+    # break up" (GamesRadar/IGN, Aug) vs "they can break up" (Notebookcheck, Sep) - the sources disagree.
+    title="One Tree in GTA 6 Boosts Jason and Lucia's LOVE",
+    thumb_text="LOVE TREE",
+    hook_card="THE LOVE TREE",
+    cover_lines=["JASON + LUCIA", "CARVED IN A TREE", "HUGE LOVE BOOST"],
+    cover_frame={"shot": "launch_trailer_00670", "f": 0.5, "x": 0.5},   # embracing at sunset (faces list)
+    headline="One tree boosts their love score",
+    open="motion",
+    experiment="E9-part2",
+    beats=[
+        ("Yesterday we showed that GTA 6 keeps score of Jason and Lucia's love. Here's the move that sends it up.",
+         "CLIP:extended_look_10196", None, "curious"),
+        ("It's a giant old tree north of Vice City, in a place called Ambrosia.", "OFFICIAL:vi_Jason_and_Lucia_16",
+         "AMBROSIA", None),
+        ("Scan it in the game, and its real name comes up: the Old Goliath.", "FACT", "THE OLD GOLIATH", None),
+        ("Walk up to it with a knife equipped, and you get the option to carve their initials.", "FACT",
+         "KNIFE EQUIPPED|CARVE THEIR INITIALS", None),
+        ("J plus L, inside a heart.", "CLIP:launch_trailer_00670", "J+L IN A HEART", "amused"),
+        ("Gfinity calls what comes next a very heartwarming cutscene.", "OFFICIAL:vi_Jason_and_Lucia_14", None, None),
+        ("And it will, quote, heavily increase your relationship status.", "OFFICIAL:vi_Vice_City_02",
+         "HEAVY BOOST", "excited"),
+        ("Keep your partner close while you do it, or it may not count the same.", "CLIP:extended_look_07899",
+         None, None),
+        ("Remember the score from yesterday? The top level, Hot Together, gets the best ending.",
+         "OFFICIAL:vi_Jason_and_Lucia_03", "HOT TOGETHER", None),
+        ("So this tree is a shortcut toward it.", "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+        ("Would you carve it, or skip the tree? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_13", None, None),
+    ],
+    facts=[
+        {"claim": "Gfinity Esports (Andres Aquino, 3 Dec 2026): 'The tree in question, which you can WAiNK scan to reveal "
+                  "its actual name, the Old Goliath, can be found in Ambrosia, north of Vice City.' 'get close to the tree, "
+                  "and you'll have the option to carve Jason and Lucia's initials into it. Do note you need to have a "
+                  "knife equipped' 'I highly recommend you have your partner close by when doing it, as it might not have "
+                  "the same effect if they are split up during the event.' 'a very heartwarming cutscene' 'Doing this "
+                  "will heavily increase your relationship status.'",
+         "sources": [GF_TREE], "main": True},
+        {"claim": "LibertyCity.net map (Old Goliath tree carving): with a knife 'there will be an interaction' 'where you "
+                  "will carve the initials \"J+L\" in a heart'; it 'gives a big boost to the relationship stat'.",
+         "sources": [LC_TREE], "main": True},
+        {"claim": "GTABase (updated 24 Nov 2026): levels from Running on Empty (1/4) to Hot Together (4/4); 'you need the "
+                  "top level, Hot Together, for the best ending.'",
+         "sources": [GB_REL], "main": True},
+    ],
+    description="Part 2: carve J+L into the Old Goliath, a giant tree in Ambrosia north of Vice City (knife equipped, "
+                "partner close by). Gfinity: it 'will heavily increase your relationship status.' Part 1 was yesterday: "
+                "GTA 6 keeps score of Jason and Lucia's love.\nSources: Gfinity Esports, LibertyCity.net, GTABase.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#GTAVI"],
+)
+
+S["gta6-boss-root"] = dict(
+    # R11 real person behind a character next to Jason (real-people videos: YouTube median 2,367, the best topic).
+    title="Jason's Boss in GTA 6 Is BILL From King of the Hill",
+    thumb_text="JASON'S BOSS",
+    hook_card="JASON'S BOSS",
+    cover_lines=["JASON'S BOSS", "IS BILL FROM", "KING OF THE HILL"],
+    cover_frame={"shot": "launch_trailer_00119", "f": 0.5, "x": 0.5},   # Jason at the marina (faces list)
+    headline="Jason's boss is a voice you know",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason's boss in GTA 6 has a voice you already know.", "CLIP:launch_trailer_00119", None, "curious"),
+        ("That's his name on this marina: Brian's.", "CLIP:launch_trailer_00026", "BRIAN'S MARINA", None),
+        ("Brian Heder gives Jason work on the side, and not the legal kind.", "OFFICIAL:vi_Brian_Heder_01",
+         "BRIAN HEDER", None),
+        ("He's played by Stephen Root.", "FACT", "STEPHEN ROOT|PLAYS BRIAN", None),
+        ("If that name rings a bell, you know his voice from King of the Hill, as Bill.", "FACT",
+         "KING OF THE HILL|BILL DAUTERIVE", "amused"),
+        ("He's also in Office Space and Barry.", "OFFICIAL:vi_Brian_Heder_02", None, None),
+        ("Rockstar keeps its actors quiet. But Root said it himself.", "OFFICIAL:vi_Leonida_Keys_01", None, None),
+        ("He told the Associated Press: Yeah, you're gonna see me in there.", "OFFICIAL:vi_Vice_City_03",
+         "QUOTE: STEPHEN ROOT", None),
+        ("His reason? Too many people who knew me from King of the Hill and my voice.", "OFFICIAL:vi_Brian_Heder_03",
+         None, "amused"),
+        ("And his verdict on GTA 6: It's an amazing thing to look at.", "OFFICIAL:vi_Vice_City_02", None, None),
+        ("So, did you hear Bill from King of the Hill in Jason's boss right away? Tell me.",
+         "OFFICIAL:vi_Brian_Heder_01", None, None),
+    ],
+    facts=[
+        {"claim": "GosuGamers (Timothy Augustin): Rockstar's in-game credits list Stephen Root as Brian Heder; Root is "
+                  "known for Barry and Office Space; Brian Heder 'employs Jason in illicit side hustles'.",
+         "sources": [GOSU_CAST], "main": True},
+        {"claim": "GamesRadar+ (Scott McCrae, 14 Sep 2026): Stephen Root confirmed to the Associated Press that he voices "
+                  "Brian Heder: 'Yeah, you're gonna see me in there.' 'there are too many people who knew me from King of "
+                  "the Hill and my voice' 'I'm so happy to be involved with it. It's an amazing thing to look at.' His "
+                  "starring King of the Hill role was Bill Dauterive.",
+         "sources": [GR_ROOT], "main": True},
+        {"claim": "GTABase: Rockstar reminded the GTA 6 cast about NDAs after Stephen Root's reveal.",
+         "sources": [GB_NDA], "main": False},
+        {"claim": "Brian's Marina is shown in the GTA 6 launch trailer (aerial shot, sign 'Brian's').",
+         "sources": ["https://www.rockstargames.com/VI"], "main": False},
+    ],
+    description="Brian Heder, the boss who gives Jason illegal side work in GTA 6, is voiced by Stephen Root: Bill "
+                "Dauterive in King of the Hill, also in Office Space and Barry. Root to the AP: 'Yeah, you're gonna see "
+                "me in there.'\nSources: GosuGamers (game credits), GamesRadar+ (AP interview), GTABase.",
+    hashtags=["#GTA6", "#JasonDuval", "#KingOfTheHill"],
+)
+
+S["gta6-cal-moynihan"] = dict(
+    # R11 real person behind a character next to Jason. Cal's actor was NOT used on 6 Dec (a writer's guess); the 7 Dec
+    # read found GosuGamers citing the game's credits, plus SVG's reviewer.
+    title="Jason's Friend Cal in GTA 6 Is SNL's DRUNK UNCLE",
+    thumb_text="DRUNK UNCLE",
+    hook_card="JASON'S FRIEND CAL",
+    cover_lines=["JASON'S FRIEND CAL", "IS SNL'S DRUNK UNCLE", "THE CREDITS SAY SO"],
+    cover_frame={"shot": "trailer_2_01418", "f": 0.5, "x": 0.5},   # Jason on a motorbike (faces list)
+    headline="Jason's friend Cal is a famous comedian",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason's close friend in GTA 6 is played by a famous comedian.", "CLIP:extended_look_03021", None, "curious"),
+        ("Meet Cal: Jason's friend, and the team's goofball.", "OFFICIAL:vi_Cal_Hampton_01", "CAL HAMPTON", "amused"),
+        ("He works for Brian, the boss Jason works for too.", "OFFICIAL:vi_Brian_Heder_01", "BOSS: BRIAN", None),
+        ("GosuGamers says the game's credits name Cal's actor: Bobby Moynihan.", "FACT",
+         "BOBBY MOYNIHAN|PLAYS CAL", None),
+        ("He was on Saturday Night Live from 2008 to 2017.", "FACT", "SNL|2008 TO 2017", None),
+        ("On Weekend Update, he played Drunk Uncle.", "OFFICIAL:vi_Cal_Hampton_02", "DRUNK UNCLE", "amused"),
+        ("SVG's reviewer says he spotted it from Cal's moves in the cutscenes alone.", "OFFICIAL:vi_Cal_Hampton_04",
+         None, None),
+        ("Their verdict on Cal: But he's our goofball, and that makes him invaluable to the team.",
+         "OFFICIAL:vi_Cal_Hampton_03", None, None),
+        ("While Lucia is in prison, Cal is Jason's main ally.", "CLIP:trailer_1_00084", None, "serious"),
+        ("Would you trust Cal with a job, or is he too much of a goofball? Tell me.", "OFFICIAL:vi_Cal_Hampton_01",
+         None, None),
+    ],
+    facts=[
+        {"claim": "GosuGamers (Timothy Augustin): Rockstar's in-game credits list Bobby Moynihan as Cal; Moynihan is "
+                  "known for Saturday Night Live; Cal Hompton is 'a close friend of Jason Duval'.",
+         "sources": [GOSU_CAST], "main": True},
+        {"claim": "SVG (Zak Wojnar, 20 Nov 2026): after noting Cal's physicality in the performance-capture cutscenes, "
+                  "'that's Bobby Moynihan!'; Moynihan was on Saturday Night Live from 2008 to 2017, known for Weekend "
+                  "Update's Drunk Uncle; Cal works for Brian Heder and is Jason's main ally while Lucia is in prison; "
+                  "'But he's our goofball, and that makes him invaluable to the team.'",
+         "sources": [SVG_CAL], "main": True},
+        {"claim": "GosuGamers: Brian Heder 'employs Jason in illicit side hustles'.", "sources": [GOSU_CAST], "main": False},
+    ],
+    description="Cal, Jason's goofball friend in GTA 6, is played by Bobby Moynihan (Saturday Night Live 2008-2017, "
+                "Weekend Update's Drunk Uncle), per the game's credits (GosuGamers) and SVG's reviewer.\n"
+                "Sources: GosuGamers, SVG.",
+    hashtags=["#GTA6", "#JasonDuval", "#SNL"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

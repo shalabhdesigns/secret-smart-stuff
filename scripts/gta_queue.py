@@ -319,6 +319,14 @@ V = {
   "G1 gameplay story (6 Dec 2026): real free-to-use gameplay, Jason steals two cars on the way to the beach, ends Wasted. Every line = what the clip shows."),
   "gta6-jason-prison-run": ("Jason Ran Straight at a PRISON in GTA 6 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use gameplay, Jason steals a sports car, drives at a prison, fights the police, Wasted, back on his feet. Every line = what the clip shows."),
+  "gta6-lucia-one-jacket": ("Lucia Went Shopping for ONE Jacket in GTA 6 💀",
+  "G1 gameplay story (7 Dec 2026): Ftug's free-to-use shopping trip; outfit after outfit, a hockey mask, sunglasses; viewers pick the look. Every line = what the clip shows."),
+  "gta6-love-tree": ("One Tree in GTA 6 Boosts Jason and Lucia's LOVE",
+  "VERIFIED 7 Dec 2026. E9 part 2 (8 Dec 17:00 UTC; part 1 love-score). Script in gta_scripts.py. Gfinity (3 Dec): the Old Goliath in Ambrosia, knife equipped, partner close, 'heavily increase your relationship status'; LibertyCity.net: J+L in a heart; GTABase: Hot Together for the best ending."),
+  "gta6-boss-root": ("Jason's Boss in GTA 6 Is BILL From King of the Hill",
+  "VERIFIED 7 Dec 2026. R11 real person (8 Dec 20:00 UTC). Script in gta_scripts.py. GosuGamers (credits): Stephen Root = Brian Heder, employs Jason; GamesRadar+ (AP): Root's quotes; GTABase: NDA reminder."),
+  "gta6-cal-moynihan": ("Jason's Friend Cal in GTA 6 Is SNL's DRUNK UNCLE",
+  "VERIFIED 7 Dec 2026. R11 real person (9 Dec 02:00 UTC). Script in gta_scripts.py. GosuGamers (credits): Bobby Moynihan = Cal; SVG: SNL 2008-2017, Drunk Uncle, Cal works for Brian, main ally while Lucia is in prison."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use story gameplay, Lucia's check-cashing robbery ends in arrest."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
@@ -570,6 +578,10 @@ PLAN = [
  ("2026-12-07", "2026-12-07T20:00:00Z", "gta6-jason-house-michael"),  # cut of the 6 Dec long video
  ("2026-12-07", "2026-12-08T02:00:00Z", "gta6-jason-beach-trip"),
  ("2026-12-08", "2026-12-08T12:00:00Z", "gta6-jason-prison-run"),  # 6 Dec: G1 gameplay story made in session (fIyX footage)  # 6 Dec: G1 gameplay story (memes stopped; replaced meme-one-more)
+ ("2026-12-08", "2026-12-08T14:00:00Z", "gta6-lucia-one-jacket"),  # 7 Dec run: G1 #5 (Ftug shopping footage)
+ ("2026-12-08", "2026-12-08T17:00:00Z", "gta6-love-tree"),         # E9 part 2 (part 1 love-score, same slot)
+ ("2026-12-08", "2026-12-08T20:00:00Z", "gta6-boss-root"),         # R11 real person behind Jason's boss
+ ("2026-12-08", "2026-12-09T02:00:00Z", "gta6-cal-moynihan"),      # R11 real person behind Jason's friend
 ]
 
 
