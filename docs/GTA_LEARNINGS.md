@@ -423,6 +423,35 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   burn the game's subtitles in, with swearing (OeD5 steal scenes) - never use those frames on a cover; check the
   cover crop on a real frame (`x`), the first frames are often a pole or half a face.
 
+- F66 First G1 reads (7 Dec 07:13 UTC; not judged - win bar is 48 h, n=2 of 4). Narrated median YouTube at 24 h
+  (5-6 Dec: manni-decade 1,393, just-friends 1,046, dylan-bro 1,682, wrong-actress 1,264, why-couple 1,172,
+  movie-couples 1,210) = 1,237, so the G1 bar is 3,711 YouTube in 48 h or 3,000 IG reach.
+  - lucia-robbery (6 Dec 15:00, 16 h): IG reach 1,049, skip 38.8 %, watched 10.0 s, 6.7 likes and 0 sends per 1,000;
+    YouTube 1,057. Inside the old band, and the worst skip of any non-meme since 3 Dec (narrated P1: 17-28 %).
+  - tank-army (7 Dec 02:00, 5 h): IG reach 1,059, skip 27.9 %, watched 22.2 s (the longest watch of any recent Short),
+    10.4 likes per 1,000; YouTube only 116 - because the old shark meme (uploaded 6 Dec as private with the same
+    02:00 publish time) also went public at 02:00 on YouTube and took 855 views in the same 5 h. A swapped-out upload
+    still goes public: the YouTube login cannot unschedule it.
+  - Why robbery skipped: its first line explains ("In GTA 6, you meet Lucia in an orange prison jumpsuit") over a
+    still-looking cutscene; tank-army opens on Jason doing something ordinary and escalates at once. Kuza's titles and
+    first seconds are the action itself.
+  Change: (1) every G1 first line = the action + the absurd end in one breath ("Lucia went into a store for one jacket.
+  It got out of hand."), never a setup line; (2) never a story-mission cutscene as beat 1; (3) a replaced upload is
+  logged and its slot left empty (no double slot); (4) G1 decision moves to the 9 Dec run when 4 G1 have 24-48 h numbers
+  (robbery, tank, beach 8 Dec 02:00, prison 8 Dec 12:00); one-jacket (8 Dec 14:00) is G1 #5.
+- F67 What breaks out now (web, 7 Dec): a player's two-hero getaway - Lucia rides a bike into a parked truck, the
+  player switches to Jason, who shuts the doors and drives off - recreating The Place Beyond the Pines; over 7 million
+  views on one X repost (Notebookcheck, 30 Nov). Pattern: BOTH heroes in one clever, planned moment, framed as a movie
+  scene. No like/share counts found. We cannot record our own gameplay, so: the next footage asks for the owner's Mac
+  should be two-hero mission clips ("GTA 6 No Copyright Gameplay" Jason and Lucia reunion and robbery videos, F65).
+- F68 Gameplay footage is the limit (7 Dec): of 102 catalogued free shots, every Jason/Lucia story moment on the media
+  branch is now in a script (fIyX 15/17, OeD5 15/15, Rg-Az 11/11, 9FL 11/13). What is left: Ftug's shopping trip
+  (used today for one-jacket) and Fox's diving trip (no Jason/Lucia face; the diver is not named). Without new Mac
+  downloads, 9 Dec has no new G1 story. New cast facts found for people stories: the in-game credits list Stephen Root
+  as Brian, Bobby Moynihan as Cal, Roselyn Sanchez as Mia Caminos, Taryn Manning as Vicki, Michael Jai White as
+  Kordell Grant (GosuGamers). Change: 8 Dec uses Root (20:00) and Moynihan (02:00); Sanchez, Manning and White are the
+  next people stories (official stills of Vicki exist; check the others before writing).
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day
@@ -532,6 +561,7 @@ the next videos; identifying patterns and improving is Claude's job, not the own
     Files #1 (strip club topic) - reach 2 people vs ~1,200 for every other Reel.
 
 ## Experiments log
+<!-- 7 Dec: M1 ENDED (owner stopped memes 6 Dec; final 24 h: you-pick 118 reach / 900 YT, five-minutes 117 / 901, date-lucia 1,091 / 979, shark 855 YT at 5 h, no IG post; YouTube fine, Instagram no push, 0 sends; no breakout). G1 not judged (F66, 2 of 4). P1 interim (6 narrated with IG numbers): skip manni 22.7, just-friends 25.9, dylan 17.0, wrong-actress 20.8, why-couple 27.0, movie-couples 28.0 = median 24.3 % vs control ~25-30 %: about -3 points, bar is -5; YouTube 10 s hold still not in the data; decide 11 Dec. E9: YouTube subscribers 82 (4 Dec) -> 91 (7 Dec), +3 a day (before: +2.7 a day); per 1,000 views 0.46 (before 0.6); Instagram 14 -> 18. No follow lift so far; part 2 why-couple 1,320 reach / 1,172 YT vs part 1 just-friends 1,143 / 1,046 (+15 % / +12 %). 8 Dec batch: G1 prison-run (12:00), G1 one-jacket (14:00), E9 part 2 love-tree (17:00), R11 boss-root (20:00), R11 cal-moynihan (02:00). -->
 <!-- 6 Dec: M1 not judged (2 of first 4 with numbers, F62). P1 interim (3 videos): IG skip manni-decade 22.6 %, just-friends 25.9 %, dylan-bro 17.0 % (held, F63) vs control ~25-30 %; YouTube 10 s hold not in the data yet; judge at 6. E9: YouTube subscribers 87 (5 Dec) -> 89, Instagram followers 14 -> 17 (6 Dec 07:15); part 1 just-friends 1,141 reach / 1,025 YouTube at 14 h; part 2 why-couple out today. 7 Dec batch: stunt-double (R11 real person, 12:00), meme-cop (M1 me-vs, 14:00), love-score (E9 part 1, 17:00), jason-house-michael (long-video cut, 20:00), meme-one-more (M1 gameplay, 02:00). -->
 <!-- 5 Dec: M1 and P1 not judged (first meme 5 Dec 14:00 UTC, first P1 Short 5 Dec 12:00 UTC). 6 Dec batch: M1 test = meme-date-lucia (14:00), meme-shark (02:00, gameplay); narrated control + P1 = wrong-actress (12:00, myth test run 2), why-couple (17:00, E9 part 2), movie-couples (20:00, real crime doubled). Killed (F58): Rockstar vs fans, playing it wrong, older-GTA jaw-drop, music hot take. -->
 <!-- 30 Nov: E7 + E8 running, no new experiment (max 2). E7 not judged (n=2 vs 2 with numbers; judge 2 Dec at n=6). E8: #1 got no Instagram reach (F37); #2 today, #3 tomorrow. 1 Dec batch: E7 test = lucia-fear (14:00), love-lock (02:00); E7 control = lucia-files-3, ufo-trophy, hell-mission; E8 = lucia-files-3 (12:00). -->

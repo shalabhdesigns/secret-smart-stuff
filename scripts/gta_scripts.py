@@ -4908,25 +4908,24 @@ S["gta6-lucia-one-jacket"] = dict(
     thumb_text="ONE JACKET",
     hook_card="ONE JACKET",
     cover_lines=["LUCIA'S ONE JACKET", "THEN A HOCKEY MASK", "IT GOT OUT OF HAND"],
-    cover_frame={"shot": "free_95zY2c2IKxg_02960", "f": 0.5, "x": 0.55},   # the hockey mask (the wildest moment)
+    cover_frame={"shot": "free_95zY2c2IKxg_02960", "f": 0.5, "x": 0.68},   # the hockey mask (dry render: x 0.55 cut it off at the right)
     headline="Lucia went shopping for one jacket",
     open="motion",
     experiment="G1-gameplay-story",
     beats=[
         ("Lucia went into a store in GTA 6 for one jacket. It got out of hand.",
-         "CLIP:free_95zY2c2IKxg_00951", None, "amused"),
+         "CLIP:free_95zY2c2IKxg_04229", None, "amused"),   # dry render: 00951 put the headline over her face
         ("She pulled up on a dirt bike at night.", "CLIP:free_95zY2c2IKxg_00180", None, None),
         ("Played the arcade machine outside first.", "CLIP:free_95zY2c2IKxg_00300", None, None),
         ("Then walked into Bargain World.", "CLIP:free_95zY2c2IKxg_00392", None, None),
         ("Jacket one: a trucker jacket, with a pink cap and shades.", "CLIP:free_95zY2c2IKxg_00576", None, None),
         ("Jacket two: black leather. Honestly, that was the one.", "CLIP:free_95zY2c2IKxg_00891", None, None),
-        ("But she kept going. A pink t-shirt.", "CLIP:free_95zY2c2IKxg_01041", None, "excited"),
-        ("A black crop top.", "CLIP:free_95zY2c2IKxg_01956", None, None),
+        ("But she kept going. A black crop top.", "CLIP:free_95zY2c2IKxg_01956", None, "excited"),   # dry render: 01041 showed a shelf, not Lucia
         ("A camo army cap.", "CLIP:free_95zY2c2IKxg_02831", None, None),
         ("And then, a creepy hockey mask.", "CLIP:free_95zY2c2IKxg_02960", None, "serious"),
         ("Then sunglasses. So many sunglasses.", "CLIP:free_95zY2c2IKxg_04349", None, "amused"),
         ("One jacket, remember? Which look should Lucia walk out in? Pick one.",
-         "CLIP:free_95zY2c2IKxg_04687", None, None),
+         "CLIP:free_95zY2c2IKxg_04469", None, None),   # dry render: 04687 showed her back
     ],
     facts=[
         {"claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright FOR TIKTOK & YOUTUBE No Commentary #2' (channel "
@@ -4979,7 +4978,7 @@ S["gta6-love-tree"] = dict(
          None, None),
         ("Remember the score from yesterday? The top level, Hot Together, gets the best ending.",
          "OFFICIAL:vi_Jason_and_Lucia_03", "HOT TOGETHER", None),
-        ("So this tree is a shortcut toward it.", "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+        ("So this tree is a shortcut toward it.", "OFFICIAL:vi_Jason_and_Lucia_16", None, None),   # dry render: the motorbike still did not show a tree
         ("Would you carve it, or skip the tree? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_13", None, None),
     ],
     facts=[
@@ -5008,8 +5007,8 @@ S["gta6-boss-root"] = dict(
     title="Jason's Boss in GTA 6 Is BILL From King of the Hill",
     thumb_text="JASON'S BOSS",
     hook_card="JASON'S BOSS",
-    cover_lines=["JASON'S BOSS", "IS BILL FROM", "KING OF THE HILL"],
-    cover_frame={"shot": "launch_trailer_00119", "f": 0.5, "x": 0.5},   # Jason at the marina (faces list)
+    cover_lines=["JASON'S BOSS BRIAN", "IS BILL FROM", "KING OF THE HILL"],   # dry render: "JASON'S BOSS" over Jason read as Jason = Bill
+    cover_frame={"shot": "launch_trailer_00119", "f": 0.5, "x": 0.62},   # Jason at the marina (faces list)
     headline="Jason's boss is a voice you know",
     open="motion",
     experiment="R11-real-people",
@@ -5021,7 +5020,7 @@ S["gta6-boss-root"] = dict(
         ("He's played by Stephen Root.", "FACT", "STEPHEN ROOT|PLAYS BRIAN", None),
         ("If that name rings a bell, you know his voice from King of the Hill, as Bill.", "FACT",
          "KING OF THE HILL|BILL DAUTERIVE", "amused"),
-        ("He's also in Office Space and Barry.", "OFFICIAL:vi_Brian_Heder_02", None, None),
+        ("He's also in Office Space and Barry.", "FACT", "OFFICE SPACE|BARRY", None),   # dry render: Brian_Heder_02 too dark
         ("Rockstar keeps its actors quiet. But Root said it himself.", "OFFICIAL:vi_Leonida_Keys_01", None, None),
         ("He told the Associated Press: Yeah, you're gonna see me in there.", "OFFICIAL:vi_Vice_City_03",
          "QUOTE: STEPHEN ROOT", None),
@@ -5029,7 +5028,7 @@ S["gta6-boss-root"] = dict(
          None, "amused"),
         ("And his verdict on GTA 6: It's an amazing thing to look at.", "OFFICIAL:vi_Vice_City_02", None, None),
         ("So, did you hear Bill from King of the Hill in Jason's boss right away? Tell me.",
-         "OFFICIAL:vi_Brian_Heder_01", None, None),
+         "OFFICIAL:vi_Brian_Heder_03", None, None),   # dry render: Brian_Heder_01 at the end showed only an arm
     ],
     facts=[
         {"claim": "GosuGamers (Timothy Augustin): Rockstar's in-game credits list Stephen Root as Brian Heder; Root is "

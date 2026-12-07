@@ -22253,18 +22253,17 @@
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:free_95zY2c2IKxg_00951",
+   "img1": "CLIP:free_95zY2c2IKxg_04229",
    "img2": "CLIP:free_95zY2c2IKxg_00180",
    "img3": "CLIP:free_95zY2c2IKxg_00300",
    "img4": "CLIP:free_95zY2c2IKxg_00392",
    "img5": "CLIP:free_95zY2c2IKxg_00576",
    "img6": "CLIP:free_95zY2c2IKxg_00891",
-   "img7": "CLIP:free_95zY2c2IKxg_01041",
-   "img8": "CLIP:free_95zY2c2IKxg_01956",
-   "img9": "CLIP:free_95zY2c2IKxg_02831",
-   "img10": "CLIP:free_95zY2c2IKxg_02960",
-   "img11": "CLIP:free_95zY2c2IKxg_04349",
-   "img12": "CLIP:free_95zY2c2IKxg_04687"
+   "img7": "CLIP:free_95zY2c2IKxg_01956",
+   "img8": "CLIP:free_95zY2c2IKxg_02831",
+   "img9": "CLIP:free_95zY2c2IKxg_02960",
+   "img10": "CLIP:free_95zY2c2IKxg_04349",
+   "img11": "CLIP:free_95zY2c2IKxg_04469"
   },
   "scenes": [
    {
@@ -22359,7 +22358,7 @@
    },
    {
     "id": "b7",
-    "narration": "But she kept going. A pink t-shirt.",
+    "narration": "But she kept going. A black crop top.",
     "image": "img7",
     "delivery": "excited",
     "focus": null,
@@ -22374,7 +22373,7 @@
    },
    {
     "id": "b8",
-    "narration": "A black crop top.",
+    "narration": "A camo army cap.",
     "image": "img8",
     "delivery": null,
     "focus": null,
@@ -22389,9 +22388,9 @@
    },
    {
     "id": "b9",
-    "narration": "A camo army cap.",
+    "narration": "And then, a creepy hockey mask.",
     "image": "img9",
-    "delivery": null,
+    "delivery": "serious",
     "focus": null,
     "motion": "drift",
     "transition": "cut",
@@ -22404,23 +22403,8 @@
    },
    {
     "id": "b10",
-    "narration": "And then, a creepy hockey mask.",
-    "image": "img10",
-    "delivery": "serious",
-    "focus": null,
-    "motion": "push",
-    "transition": "cut",
-    "callout": null,
-    "pop": null,
-    "arrow": null,
-    "card_text": null,
-    "tone": "normal",
-    "markers": null
-   },
-   {
-    "id": "b11",
     "narration": "Then sunglasses. So many sunglasses.",
-    "image": "img11",
+    "image": "img10",
     "delivery": "amused",
     "focus": null,
     "motion": "push",
@@ -22433,12 +22417,12 @@
     "markers": null
    },
    {
-    "id": "b12",
+    "id": "b11",
     "narration": "One jacket, remember? Which look should Lucia walk out in? Pick one.",
-    "image": "img12",
+    "image": "img11",
     "delivery": null,
     "focus": null,
-    "motion": "drift",
+    "motion": "push",
     "transition": "cut",
     "callout": null,
     "pop": null,
@@ -22479,7 +22463,7 @@
    "frame": {
     "shot": "free_95zY2c2IKxg_02960",
     "f": 0.5,
-    "x": 0.55
+    "x": 0.68
    }
   }
  },
@@ -22500,8 +22484,7 @@
    "img5": "OFFICIAL:vi_Vice_City_02",
    "img6": "CLIP:extended_look_07899",
    "img7": "OFFICIAL:vi_Jason_and_Lucia_03",
-   "img8": "OFFICIAL:vi_Jason_and_Lucia_09",
-   "img9": "OFFICIAL:vi_Jason_and_Lucia_13"
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_13"
   },
   "scenes": [
    {
@@ -22644,7 +22627,7 @@
    {
     "id": "b10",
     "narration": "So this tree is a shortcut toward it.",
-    "image": "img8",
+    "image": "img2",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -22659,7 +22642,7 @@
    {
     "id": "b11",
     "narration": "Would you carve it, or skip the tree? Tell me.",
-    "image": "img9",
+    "image": "img8",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -22734,11 +22717,10 @@
    "img1": "CLIP:launch_trailer_00119",
    "img2": "CLIP:launch_trailer_00026",
    "img3": "OFFICIAL:vi_Brian_Heder_01",
-   "img4": "OFFICIAL:vi_Brian_Heder_02",
-   "img5": "OFFICIAL:vi_Leonida_Keys_01",
-   "img6": "OFFICIAL:vi_Vice_City_03",
-   "img7": "OFFICIAL:vi_Brian_Heder_03",
-   "img8": "OFFICIAL:vi_Vice_City_02"
+   "img4": "OFFICIAL:vi_Leonida_Keys_01",
+   "img5": "OFFICIAL:vi_Vice_City_03",
+   "img6": "OFFICIAL:vi_Brian_Heder_03",
+   "img7": "OFFICIAL:vi_Vice_City_02"
   },
   "scenes": [
    {
@@ -22821,7 +22803,7 @@
    {
     "id": "b6",
     "narration": "He's also in Office Space and Barry.",
-    "image": "img4",
+    "image": "img3",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -22831,12 +22813,13 @@
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null
+    "markers": null,
+    "fact": "OFFICE SPACE|BARRY"
    },
    {
     "id": "b7",
     "narration": "Rockstar keeps its actors quiet. But Root said it himself.",
-    "image": "img5",
+    "image": "img4",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -22851,7 +22834,7 @@
    {
     "id": "b8",
     "narration": "He told the Associated Press: Yeah, you're gonna see me in there.",
-    "image": "img6",
+    "image": "img5",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -22866,7 +22849,7 @@
    {
     "id": "b9",
     "narration": "His reason? Too many people who knew me from King of the Hill and my voice.",
-    "image": "img7",
+    "image": "img6",
     "delivery": "amused",
     "focus": null,
     "motion": "drift",
@@ -22881,7 +22864,7 @@
    {
     "id": "b10",
     "narration": "And his verdict on GTA 6: It's an amazing thing to look at.",
-    "image": "img8",
+    "image": "img7",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -22896,7 +22879,7 @@
    {
     "id": "b11",
     "narration": "So, did you hear Bill from King of the Hill in Jason's boss right away? Tell me.",
-    "image": "img3",
+    "image": "img6",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -22953,7 +22936,7 @@
   "cover": {
    "image": "img1",
    "lines": [
-    "JASON'S BOSS",
+    "JASON'S BOSS BRIAN",
     "IS BILL FROM",
     "KING OF THE HILL"
    ],
@@ -22961,7 +22944,7 @@
    "frame": {
     "shot": "launch_trailer_00119",
     "f": 0.5,
-    "x": 0.5
+    "x": 0.62
    }
   }
  },
