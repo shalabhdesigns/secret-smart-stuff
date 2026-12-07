@@ -79,9 +79,14 @@ while read -r id secs h mode; do
       echo "  connection dropped: $id is only $(len "$id.mp4") s; trying again"; rm -f "$id.mp4"; sleep 20; continue
     fi
     if grep -q "not a bot" "$DIR/.last.log"; then
-      BLOCKS=$((BLOCKS+1))
-      if [ "$BLOCKS" -ge 2 ]; then echo; echo "YouTube wants a break. Stopped here; run the same command again in 1-2 hours."; break 2; fi
-      echo "  YouTube asked to slow down. Waiting 15 minutes, then trying again..."; sleep 900
+      # 7 Dec 2026: 2od0N-Lh4Yc gave this message on 3 runs in a row while other videos downloaded fine, so it can be
+      # one video, not the whole connection: skip that video; stop only when 3 different videos in a row refuse.
+      if [ "$try" = 2 ]; then
+        BLOCKS=$((BLOCKS+1)); echo "  skipped $id (YouTube refused it)"
+        if [ "$BLOCKS" -ge 3 ]; then echo; echo "YouTube wants a break. Stopped here; run the same command again in 1-2 hours."; break 2; fi
+        break
+      fi
+      echo "  YouTube refused $id. Waiting 2 minutes, then trying once more..."; sleep 120
     else
       echo "  failed: $id"; break
     fi
