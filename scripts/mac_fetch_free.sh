@@ -35,7 +35,8 @@ export PATH="$VENV/bin:$PATH"
 echo "yt-dlp $("$VENV/bin/yt-dlp" --version), $(deno --version 2>/dev/null | head -1)"
 cd "$DIR"
 FF=$("$VENV/bin/python" -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())")
-len() { "$FF" -i "$1" 2>&1 | sed -n 's/.*Duration: \([0-9]*\):\([0-9]*\):\([0-9]*\).*/\1 \2 \3/p' | awk '{print $1*3600+$2*60+$3}' | head -1; }
+# 7 Dec 2026: ffmpeg -i alone exits 1 ("no output file"); with pipefail + set -e that ended the whole run silently.
+len() { { "$FF" -i "$1" </dev/null 2>&1 || true; } | sed -n 's/.*Duration: \([0-9]*\):\([0-9]*\):\([0-9]*\).*/\1 \2 \3/p' | awk '{print $1*3600+$2*60+$3}' | head -1; }
 # one line per source: id, seconds, max height, a = keep the game's voices (story playthroughs)
 LIST=$(curl -fsSL https://raw.githubusercontent.com/shalabhdesigns/secret-smart-stuff/main/assets/free/sources.json \
       | "$VENV/bin/python" -c "import json,sys
