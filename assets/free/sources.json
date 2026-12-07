@@ -286,22 +286,6 @@
    "terms": "Title/description (YouTube search, read 6 Dec 2026): 'Gta 6 Gta 6 Free To Use Gameplay No Copyright FOR TIKTOK & YOUTUBE No Commentary #8 Crawler Moses' / '1️⃣ Free to Use – No Strings Attached This gameplay footage is under Creative Commons feel free to repost it or use it in your ...'",
    "checked": "2026-12-06"
   },
-  "Zt0-MhCkMvc": {
-   "url": "https://www.youtube.com/watch?v=Zt0-MhCkMvc",
-   "title": "GTA 6 NO COPYRIGHT Gameplay Full Game Part 7 FREE TO USE No Commentary",
-   "channel": "PressStartPlay",
-   "channel_url": "https://www.youtube.com/channel/UCpLyM_DmzSO3mbZEDI99OSQ",
-   "terms": "Title/description (YouTube search, read 6 Dec 2026): 'GTA 6 NO COPYRIGHT Gameplay Full Game Part 7 FREE TO USE No Commentary' / 'GTA 6 No Copyright Gameplay – Part 7 | Grand Theft Auto VI Full Game Walkthrough (No Commentary) Looking for GTA 6 no ...'",
-   "checked": "2026-12-06"
-  },
-  "nv2cO445Nog": {
-   "url": "https://www.youtube.com/watch?v=nv2cO445Nog",
-   "title": "GTA 6 No Copyright Gameplay LIVE – Free To Use for Shorts & TikTok | 4K No Commentary",
-   "channel": "Minko_Mamu_Op🧿",
-   "channel_url": "https://www.youtube.com/channel/UCIjfP2hsYrAk8w__8wLhDzQ",
-   "terms": "Title/description (YouTube search, read 6 Dec 2026): 'GTA 6 No Copyright Gameplay LIVE – Free To Use for Shorts & TikTok | 4K No Commentary' / 'GTA 6 No Copyright Gameplay, streamed live and free to use. Pure Grand Theft Auto VI gameplay: no commentary, no facecam, ...'",
-   "checked": "2026-12-06"
-  },
   "v2UD0S_3E-U": {
    "url": "https://www.youtube.com/watch?v=v2UD0S_3E-U",
    "title": "GTA 6 Gameplay (no copyrights) FREE TO USE",
@@ -353,6 +337,18 @@
    "channel_url": "https://www.youtube.com/channel/UC0KcdakmljclXQINg5QJ6jQ",
    "terms": "Uploader's own title (YouTube search + oEmbed, read 6 Dec 2026): 'GTA 6 Gameplay No Copyright (Vertical)'",
    "checked": "2026-12-06"
+  }
+ },
+ "dropped": {
+  "Zt0-MhCkMvc": {
+   "title": "GTA 6 NO COPYRIGHT Gameplay Full Game Part 7 FREE TO USE No Commentary",
+   "channel": "PressStartPlay",
+   "why": "8 Dec 2026: YouTube marks it age-restricted ('Sign in to confirm your age'); downloading needs a login, which we never use"
+  },
+  "nv2cO445Nog": {
+   "title": "GTA 6 No Copyright Gameplay LIVE – Free To Use for Shorts & TikTok | 4K No Commentary",
+   "channel": "Minko_Mamu_Op🧿",
+   "why": "8 Dec 2026: YouTube marks it age-restricted ('Sign in to confirm your age'); downloading needs a login, which we never use"
   }
  }
 }
