@@ -577,3 +577,40 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - Fixed after the renders: a cop-chase clip turned out to show masked men aiming guns (swapped for a police
     chopper chase; clip flagged); a boat line was over a street shot (re-cut); a Lucia picture under a line about the
     stuntwoman (swapped); a dark, faceless meme cover (replaced). Reserve: "dad's boat" gameplay meme.
+
+## 7 Dec 2026 (daily run, 12:41 IST)
+- **Today's videos: all made, checked frame by frame (match.jpg + covers), uploaded and scheduled.** Beach-trip
+  credits its creator (GTA 6 No Copyright Gameplay). 14:00 slot stays empty (upload quota).
+  - IST: 17:30 Lucia's SECRET Stunt Double in GTA 6 Finally Spoke Out · 22:30 GTA 6 Keeps SCORE of Jason and Lucia's
+    Love (E9 part 1) · 01:30 Jason's House in GTA 6 Is Full of MICHAEL's Secrets · 07:30 (8 Dec) Jason's Beach Trip in
+    GTA 6 Was a Total DISASTER 💀 (G1).
+- **G1 gameplay stories vs narrated (not judged yet, 2 of 4; bar = 3,711 YouTube in 48 h or 3,000 IG reach):**
+  - Lucia's robbery (16 h): IG 1,049 reach, 38.8 % skip, 10 s watched; YouTube 1,057. Old band; the opening line
+    explained instead of showing action.
+  - Jason's tank (5 h): IG 1,059, 27.9 % skip, 22.2 s watched (best watch time this week); YouTube only 116, because the
+    swapped-out shark meme was still scheduled for the same minute and went public too (855 views).
+  - Changed: G1 first lines now say the action and the absurd end at once; no cutscene openings; a swapped-out upload
+    leaves its slot empty. Verdict on the 9 Dec run (4 G1 with numbers).
+- **Narrated (same days):** YouTube median 1,237; why-couple (E9 part 2) 1,320 reach / 1,172 YouTube; wrong-actress
+  1,314 / 1,264; movie-couples 210 reach (Instagram held it) / 1,210. Viral benchmark still far: best 25 likes per 1,000,
+  0-0.9 sends (viral: 100-170 likes, 10-30 shares).
+- **Memes: ended.** Final: 118 / 117 / 1,091 reach, 0 sends; YouTube ~900 each. Fine on YouTube, no Instagram push.
+- **P1 headline:** skip median 24.3 % over 6 videos vs ~25-30 % before. Better, not yet the 5-point bar. Decide 11 Dec.
+- **E9 two-part stories:** YouTube subscribers 82 -> 91 in 3 days (+3 a day vs +2.7 before); Instagram 14 -> 18.
+  Part 2 beat part 1 by 12-15 %. No real follow lift yet.
+- **What breaks out (web):** a player's two-hero getaway (Lucia rides into a truck, Jason drives off) recreating a
+  Ryan Gosling film: over 7 million views on one X repost. Both heroes, one clever planned moment.
+- **Gameplay footage is the one thing that limits growth.** Every Jason/Lucia story moment on the media branch is now
+  used. Left: Ftug's shopping trip (used for tomorrow) and Fox's diving trip (no Jason/Lucia face). There is no new
+  gameplay story for 9 Dec unless new videos come from the Mac script (best: the "GTA 6 No Copyright Gameplay" Jason and
+  Lucia reunion and robbery missions).
+- **Cost:** last 24 h $0.37 (voice only, ~$0.05-0.07 a Short). Waste $0.04 (tank-army first version). Nothing to cut.
+- **Tomorrow (8 Dec), IST - 2 G1 + E9 part 2 + 2 real-people stories, all checked on real dry renders:**
+  - 17:30 Jason Ran Straight at a PRISON in GTA 6 💀 (G1)
+  - 19:30 Lucia Went Shopping for ONE Jacket in GTA 6 💀 (G1)
+  - 22:30 One Tree in GTA 6 Boosts Jason and Lucia's LOVE (E9 part 2: the Old Goliath tree)
+  - 01:30 Jason's Boss in GTA 6 Is BILL From King of the Hill (Stephen Root as Brian)
+  - 07:30 (9 Dec) Jason's Friend Cal in GTA 6 Is SNL's DRUNK UNCLE (Bobby Moynihan as Cal)
+  - Fixed after the renders: a shelf shot under a line about Lucia, two shots that hid Lucia's face or showed her
+    back, a dark still, a cover that cut off the hockey mask, a cover line that read as "Jason is Bill".
+  - Not used: "Jason and Lucia can never break up" (two sources disagree).

@@ -27303,7 +27303,7 @@
        "img2": "CLIP:free_95zY2c2IKxg_00180",
        "img3": "CLIP:free_95zY2c2IKxg_00300",
        "img4": "CLIP:free_95zY2c2IKxg_00392",
-       "img5": "CLIP:free_95zY2c2IKxg_00576",
+       "img5": "CLIP:free_95zY2c2IKxg_01611",
        "img6": "CLIP:free_95zY2c2IKxg_00891",
        "img7": "CLIP:free_95zY2c2IKxg_01956",
        "img8": "CLIP:free_95zY2c2IKxg_02831",
@@ -27374,7 +27374,7 @@
        },
        {
         "id": "b5",
-        "narration": "Jacket one: a trucker jacket, with a pink cap and shades.",
+        "narration": "Jacket one: light denim.",
         "image": "img5",
         "delivery": null,
         "focus": null,
@@ -27480,14 +27480,14 @@
       ],
       "facts": [
        {
-        "claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright FOR TIKTOK & YOUTUBE No Commentary #2' (channel Ftug - No Copyright Gameplay) shows Lucia arriving at a shop at night on a dirt bike, playing an arcade machine outside, walking into a Bargain World clothing store, trying on a 'Deviant Trucker Jacket' (pink cap and sunglasses), a black leather biker jacket, a pink knotted t-shirt, a black crop top, a camo army cap, a hockey mask and several pairs of sunglasses, and posing in sunglasses by the eyewear stand.",
+        "claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright FOR TIKTOK & YOUTUBE No Commentary #2' (channel Ftug - No Copyright Gameplay) shows Lucia arriving at a shop at night on a dirt bike, playing an arcade machine outside, walking into a Bargain World clothing store, trying on a light denim jacket, a black leather biker jacket, a pink knotted t-shirt, a black crop top, a camo army cap, a hockey mask and several pairs of sunglasses, and posing in sunglasses by the eyewear stand.",
         "sources": [
          "https://www.youtube.com/watch?v=95zY2c2IKxg"
         ],
         "main": true
        }
       ],
-      "description": "Lucia goes into a GTA 6 store for one jacket. A trucker jacket, leather, a crop top, an army cap, a hockey mask, a wall of sunglasses. Which look wins? Real GTA 6 gameplay.",
+      "description": "Lucia goes into a GTA 6 store for one jacket. Denim, leather, a crop top, an army cap, a hockey mask, a wall of sunglasses. Which look wins? Real GTA 6 gameplay.",
       "hashtags": [
        "#GTA6",
        "#LuciaCaminos",
@@ -28090,9 +28090,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "launch_trailer_00119",
+        "shot": "launch_trailer_00026",
         "f": 0.5,
-        "x": 0.62
+        "x": 0.5
        }
       }
      },

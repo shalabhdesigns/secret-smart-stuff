@@ -4918,7 +4918,7 @@ S["gta6-lucia-one-jacket"] = dict(
         ("She pulled up on a dirt bike at night.", "CLIP:free_95zY2c2IKxg_00180", None, None),
         ("Played the arcade machine outside first.", "CLIP:free_95zY2c2IKxg_00300", None, None),
         ("Then walked into Bargain World.", "CLIP:free_95zY2c2IKxg_00392", None, None),
-        ("Jacket one: a trucker jacket, with a pink cap and shades.", "CLIP:free_95zY2c2IKxg_00576", None, None),
+        ("Jacket one: light denim.", "CLIP:free_95zY2c2IKxg_01611", None, None),   # 2nd dry render: 00576 showed only an arm
         ("Jacket two: black leather. Honestly, that was the one.", "CLIP:free_95zY2c2IKxg_00891", None, None),
         ("But she kept going. A black crop top.", "CLIP:free_95zY2c2IKxg_01956", None, "excited"),   # dry render: 01041 showed a shelf, not Lucia
         ("A camo army cap.", "CLIP:free_95zY2c2IKxg_02831", None, None),
@@ -4930,12 +4930,12 @@ S["gta6-lucia-one-jacket"] = dict(
     facts=[
         {"claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright FOR TIKTOK & YOUTUBE No Commentary #2' (channel "
                   "Ftug - No Copyright Gameplay) shows Lucia arriving at a shop at night on a dirt bike, playing an arcade "
-                  "machine outside, walking into a Bargain World clothing store, trying on a 'Deviant Trucker Jacket' "
-                  "(pink cap and sunglasses), a black leather biker jacket, a pink knotted t-shirt, a black crop top, a camo army cap, a "
+                  "machine outside, walking into a Bargain World clothing store, trying on a light denim jacket, "
+                  "a black leather biker jacket, a pink knotted t-shirt, a black crop top, a camo army cap, a "
                   "hockey mask and several pairs of sunglasses, and posing in sunglasses by the eyewear stand.",
          "sources": [FT], "main": True},
     ],
-    description="Lucia goes into a GTA 6 store for one jacket. A trucker jacket, leather, a crop top, an army cap, a "
+    description="Lucia goes into a GTA 6 store for one jacket. Denim, leather, a crop top, an army cap, a "
                 "hockey mask, a wall of sunglasses. Which look wins? Real GTA 6 gameplay.",
     hashtags=["#GTA6", "#LuciaCaminos", "#GTA6Gameplay"],
 )
@@ -5008,7 +5008,7 @@ S["gta6-boss-root"] = dict(
     thumb_text="JASON'S BOSS",
     hook_card="JASON'S BOSS",
     cover_lines=["JASON'S BOSS BRIAN", "IS BILL FROM", "KING OF THE HILL"],   # dry render: "JASON'S BOSS" over Jason read as Jason = Bill
-    cover_frame={"shot": "launch_trailer_00119", "f": 0.5, "x": 0.62},   # Jason at the marina (faces list)
+    cover_frame={"shot": "launch_trailer_00026", "f": 0.5, "x": 0.5},   # Brian's Marina sign (2nd render: Jason's face under "BOSS BRIAN" read as Jason = Brian)
     headline="Jason's boss is a voice you know",
     open="motion",
     experiment="R11-real-people",
