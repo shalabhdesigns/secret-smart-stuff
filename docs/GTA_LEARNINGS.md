@@ -491,7 +491,7 @@ the next videos; identifying patterns and improving is Claude's job, not the own
 
 - F73 Footage (8 Dec, session): the owner's Mac finished the downloads (39 of 41 sources; 2 age-restricted ones dropped:
   they need a login, which we never use). All 39 were staged here and 15 story cuts pushed to the media branch (866 MB),
-  with 128 shots catalogued. New Jason/Lucia moments ready for G1: Lucia's first robbery after the Taco Bomb drive-thru
+  with 90 shots catalogued. New Jason/Lucia moments ready for G1: Lucia's first robbery after the Taco Bomb drive-thru
   refuses her dirt bike (UpQ, the game's message on screen), Jason drives his SUV into the sea and swims to a boat
   (8HmN r0120), three-on-one beach fight (8HmN r0215), Jason fights a police officer and takes the police car (BrUk r0055;
   the officer is a woman: frame it neutrally or skip), Jason & Lucia at home - kitchen chat with her lines as subtitles,
