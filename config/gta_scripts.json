@@ -24102,9 +24102,9 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "free_Ri94O2FlMGw_02867",
+    "shot": "free_Ri94O2FlMGw_04725",
     "f": 0.5,
-    "x": 0.3
+    "x": 0.55
    }
   }
  },
@@ -24119,10 +24119,10 @@
   "chosen_hook": 0,
   "images": {
    "img1": "CLIP:trailer_1_00686",
-   "img2": "OFFICIAL:vi_Raul_Bautista_04",
+   "img2": "OFFICIAL:vi_Raul_Bautista_01",
    "img3": "OFFICIAL:vi_Raul_Bautista_02",
    "img4": "OFFICIAL:vi_Raul_Bautista_03",
-   "img5": "OFFICIAL:vi_Raul_Bautista_01"
+   "img5": "OFFICIAL:vi_Raul_Bautista_04"
   },
   "scenes": [
    {
@@ -24220,7 +24220,7 @@
    {
     "id": "b7",
     "narration": "His words on GTA 6: This has been a fun journey, a long journey,",
-    "image": "img5",
+    "image": "img2",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -24235,7 +24235,7 @@
    {
     "id": "b8",
     "narration": "and I've met some amazing people, worked with some amazing cast and crew.",
-    "image": "img2",
+    "image": "img5",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -24300,7 +24300,7 @@
    ],
    "why": "written in session",
    "frame": {
-    "image": "img2"
+    "image": "img5"
    }
   }
  }

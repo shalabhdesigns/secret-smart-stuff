@@ -5234,7 +5234,7 @@ S["gta6-kenton-montano"] = dict(
     thumb_text="SOCA STAR",
     hook_card="JASON'S DIVE BOSS",
     cover_lines=["JASON'S DIVE BOSS", "IS A REAL SOCA STAR", "MACHEL MONTANO"],
-    cover_frame={"shot": "free_Ri94O2FlMGw_02867", "f": 0.5, "x": 0.3},   # Kenton close-up (dry render: 03014 is a mixed shot, not Kenton)
+    cover_frame={"shot": "free_Ri94O2FlMGw_04725", "f": 0.5, "x": 0.55},   # Kenton smiling at his counter (2nd dry render: 02867 at f 0.5 showed a window)
     headline="Jason's dive boss is a real star",
     open="motion",
     experiment="R11-real-people",
@@ -5277,13 +5277,13 @@ S["gta6-raul-perez"] = dict(
     thumb_text="BLUE BLOODS",
     hook_card="THE BANK ROBBER",
     cover_lines=["GTA'S BANK ROBBER RAUL", "IS A BLUE BLOODS ACTOR", "MEET MANNY PEREZ"],
-    cover_frame={"image": "img2"},   # Raul in a white suit, face clear (dry render: masked Lucia under "RAUL" read as Lucia = Raul)
+    cover_frame={"image": "img5"},   # Raul in a white suit (vi_Raul_Bautista_04), face clear (dry render: masked Lucia under "RAUL" read as Lucia = Raul)
     headline="The bank robber is a real actor",
     open="motion",
     experiment="R11-real-people",
     beats=[
         ("Jason and Lucia rob stores.", "CLIP:trailer_1_00686", None, "curious"),
-        ("But Raul Bautista robs banks, and he's always on the hunt for talent.", "OFFICIAL:vi_Raul_Bautista_04",
+        ("But Raul Bautista robs banks, and he's always on the hunt for talent.", "OFFICIAL:vi_Raul_Bautista_01",
          "RAUL BAUTISTA", None),
         ("Rockstar sums him up: confidence, charm and cunning.", "OFFICIAL:vi_Raul_Bautista_02", "QUOTE: ROCKSTAR", None),
         ("He's played by Manny Perez.", "FACT", "MANNY PEREZ|PLAYS RAUL", "excited"),

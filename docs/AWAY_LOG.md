@@ -641,3 +641,12 @@ Results of each scheduled run while the owner is away (newest last). Simple word
 - **Long video:** none this Wednesday. Numbers: "Who Is Lucia?" 267 views in 9 days; "20 Old GTA Secrets" 28 views in
   2 days. The winning topic (the real cast) has almost no long clips of the side characters, and long videos can't use
   stills yet. Try 3 on Sat 12 Dec (written Friday). If it is under 500 views too, long videos go to 1 a week.
+- **Tomorrow (9 Dec), IST - 2 G1 + 3 real-people stories, all checked on real dry renders:**
+  - 17:30 Lucia's MOM in GTA 6 Is a Hollywood STAR (Roselyn Sanchez, Rush Hour 2)
+  - 19:30 Jason Keeps Getting WASTED in GTA 6 💀 (G1 fail cut: tank, beach, prison)
+  - 22:30 Jason Went Treasure Diving in GTA 6 With a SHARK 💀 (G1 + E9 part 1; part 2 on 10 Dec: the rival)
+  - 01:30 Jason's Dive Boss in GTA 6 Is a Real SOCA STAR (Machel Montano)
+  - 07:30 (10 Dec) GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor (Manny Perez)
+  - Fixed after the renders: two Kenton shots that showed other men (one had his name label), the burning boat cropped
+    out of the opening, Raul's face under the headline, four weak covers (faceless, a door, Lucia under "RAUL").
+  - Not used: Boobie's actor (only a rapper's own guess); the Real Dimez rappers (stills only, no clips).
