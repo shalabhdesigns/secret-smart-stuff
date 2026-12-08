@@ -2745,9 +2745,10 @@
    "clip": "free_UpQ-zMzDpCg_r0000",
    "start": 25.5,
    "end": 28.0,
-   "shows": "Gameplay (Ftug, free to use): Lucia in the trees, a red bandana now over her face, the bike behind her",
+   "shows": "Gameplay (Ftug, free to use): Lucia in the trees in a red bandana, mostly seen from behind, running towards the gas station",
    "source": "free",
-   "x": 0.35
+   "x": 0.35,
+   "avoid": "8 Dec dry render: the face shows for a split second only; use _00720 for her face"
   },
   "free_UpQ-zMzDpCg_r0000_00280": {
    "clip": "free_UpQ-zMzDpCg_r0000",
@@ -2777,7 +2778,7 @@
    "clip": "free_UpQ-zMzDpCg_r0000",
    "start": 59.0,
    "end": 64.0,
-   "shows": "Gameplay (Ftug, free to use): Lucia walks out of the store, pistol in hand",
+   "shows": "Gameplay (Ftug, free to use): Lucia leaves the store into bright sunlight (frame washed out white at first), then runs across the forecourt",
    "source": "free",
    "x": 0.55
   },
@@ -2875,7 +2876,8 @@
    "end": 3.0,
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason arrives by boat at a beach camp with a wrecked pickup and rubbish",
    "source": "free",
-   "x": 0.45
+   "x": 0.45,
+   "avoid": "8 Dec dry render: in the 9:16 crop it is a close-up of the back of Jason's head; use r0120_00370 for the boat"
   },
   "free_8HmNyGA5noA_r0215_00030": {
    "clip": "free_8HmNyGA5noA_r0215",
@@ -2907,7 +2909,7 @@
    "end": 34.0,
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The men lie on the sand; Jason is the one still standing (subtitle 'That's enough. Get back!' at 30 s)",
    "source": "free",
-   "x": 0.4
+   "x": 0.52
   },
   "free_8HmNyGA5noA_r0215_00340": {
    "clip": "free_8HmNyGA5noA_r0215",
@@ -3020,6 +3022,30 @@
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason fights two of the men at once on the beach, the third on the sand (subtitles blurred)",
    "source": "free",
    "x": 0.5
+  },
+  "free_UpQ-zMzDpCg_r0000_00720": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 72.0,
+   "end": 74.2,
+   "shows": "Gameplay (Ftug, free to use): close-up of Lucia's face in a pink cap and red bandana, in the trees",
+   "source": "free",
+   "x": 0.22
+  },
+  "free_UpQ-zMzDpCg_r0000_00596": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 59.6,
+   "end": 61.6,
+   "shows": "Gameplay (Ftug, free to use): Lucia, bandana on, at the store's glass door, pistol in hand, pushing it open",
+   "source": "free",
+   "x": 0.35
+  },
+  "free_UpQ-zMzDpCg_r0000_00750": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 75.0,
+   "end": 77.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia, bandana on, climbs back onto the dirt bike in the trees",
+   "source": "free",
+   "x": 0.2
   }
  }
 }

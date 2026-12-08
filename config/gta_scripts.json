@@ -24317,11 +24317,11 @@
    "img1": "CLIP:free_UpQ-zMzDpCg_r0000_00050",
    "img2": "CLIP:free_UpQ-zMzDpCg_r0000_00115",
    "img3": "CLIP:free_UpQ-zMzDpCg_r0000_00170",
-   "img4": "CLIP:free_UpQ-zMzDpCg_r0000_00255",
+   "img4": "CLIP:free_UpQ-zMzDpCg_r0000_00720",
    "img5": "CLIP:free_UpQ-zMzDpCg_r0000_00280",
    "img6": "CLIP:free_UpQ-zMzDpCg_r0000_00460",
-   "img7": "CLIP:free_UpQ-zMzDpCg_r0000_00590",
-   "img8": "CLIP:free_UpQ-zMzDpCg_r0000_00710",
+   "img7": "CLIP:free_UpQ-zMzDpCg_r0000_00596",
+   "img8": "CLIP:free_UpQ-zMzDpCg_r0000_00750",
    "img9": "CLIP:free_UpQ-zMzDpCg_r0000_00790",
    "img10": "CLIP:free_UpQ-zMzDpCg_r0000_00000"
   },
@@ -24343,8 +24343,8 @@
    },
    {
     "id": "b2",
-    "narration": "The game said no. So she went to the gas station instead.",
-    "image": "img2",
+    "narration": "The game said: you can't use the drive-thru in this vehicle.",
+    "image": "img1",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -24354,12 +24354,13 @@
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null
+    "markers": null,
+    "fact": "YOU CAN'T USE THE|DRIVE-THRU"
    },
    {
     "id": "b3",
-    "narration": "She hid the bike in the trees,",
-    "image": "img3",
+    "narration": "So she went to the gas station instead.",
+    "image": "img2",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -24373,6 +24374,21 @@
    },
    {
     "id": "b4",
+    "narration": "She hid the bike in the trees,",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
     "narration": "pulled on a bandana,",
     "image": "img4",
     "delivery": null,
@@ -24387,25 +24403,10 @@
     "markers": null
    },
    {
-    "id": "b5",
+    "id": "b6",
     "narration": "and ran for the store.",
     "image": "img5",
     "delivery": null,
-    "focus": null,
-    "motion": "push",
-    "transition": "cut",
-    "callout": null,
-    "pop": null,
-    "arrow": null,
-    "card_text": null,
-    "tone": "normal",
-    "markers": null
-   },
-   {
-    "id": "b6",
-    "narration": "She went straight for the clerk.",
-    "image": "img6",
-    "delivery": "excited",
     "focus": null,
     "motion": "drift",
     "transition": "cut",
@@ -24418,6 +24419,21 @@
    },
    {
     "id": "b7",
+    "narration": "She went straight for the clerk.",
+    "image": "img6",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
     "narration": "Out the door, gun in hand.",
     "image": "img7",
     "delivery": null,
@@ -24432,24 +24448,9 @@
     "markers": null
    },
    {
-    "id": "b8",
+    "id": "b9",
     "narration": "Back to the bike,",
     "image": "img8",
-    "delivery": null,
-    "focus": null,
-    "motion": "push",
-    "transition": "cut",
-    "callout": null,
-    "pop": null,
-    "arrow": null,
-    "card_text": null,
-    "tone": "normal",
-    "markers": null
-   },
-   {
-    "id": "b9",
-    "narration": "and gone through the woods.",
-    "image": "img9",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -24463,6 +24464,21 @@
    },
    {
     "id": "b10",
+    "narration": "and gone through the woods.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
     "narration": "Would you have got the tacos first? Be honest.",
     "image": "img10",
     "delivery": "amused",
@@ -24506,9 +24522,9 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "free_UpQ-zMzDpCg_r0000_00255",
-    "f": 0.6,
-    "x": 0.35
+    "shot": "free_UpQ-zMzDpCg_r0000_00460",
+    "f": 0.3,
+    "x": 0.45
    }
   }
  },
@@ -24529,7 +24545,7 @@
    "img5": "CLIP:free_8HmNyGA5noA_r0120_00280",
    "img6": "CLIP:free_8HmNyGA5noA_r0120_00310",
    "img7": "CLIP:free_8HmNyGA5noA_r0120_00370",
-   "img8": "CLIP:free_8HmNyGA5noA_r0215_00000",
+   "img8": "CLIP:free_8HmNyGA5noA_r0215_00030",
    "img9": "CLIP:free_8HmNyGA5noA_r0215_00120"
   },
   "scenes": [
@@ -24698,9 +24714,9 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "free_8HmNyGA5noA_r0120_00260",
-    "f": 0.3,
-    "x": 0.6
+    "shot": "free_8HmNyGA5noA_r0120_00240",
+    "f": 0.2,
+    "x": 0.5
    }
   }
  },
@@ -24716,13 +24732,13 @@
   "images": {
    "img1": "CLIP:free_8HmNyGA5noA_r0215_00210",
    "img2": "CLIP:free_8HmNyGA5noA_r0120_00260",
-   "img3": "CLIP:free_8HmNyGA5noA_r0215_00000",
+   "img3": "CLIP:free_8HmNyGA5noA_r0120_00370",
    "img4": "CLIP:free_8HmNyGA5noA_r0215_00030",
    "img5": "CLIP:free_8HmNyGA5noA_r0215_00120",
    "img6": "CLIP:free_8HmNyGA5noA_r0215_00255",
    "img7": "CLIP:free_8HmNyGA5noA_r0215_00310",
    "img8": "CLIP:free_8HmNyGA5noA_r0215_00340",
-   "img9": "CLIP:free_8HmNyGA5noA_r0120_00370"
+   "img9": "CLIP:free_8HmNyGA5noA_r0120_00310"
   },
   "scenes": [
    {

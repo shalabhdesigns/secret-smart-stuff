@@ -5323,20 +5323,21 @@ S["gta6-lucia-drive-thru"] = dict(
     thumb_text="DRIVE-THRU",
     hook_card="LUCIA'S FIRST ROBBERY",
     cover_lines=["LUCIA'S FIRST ROBBERY", "STARTED AT THE", "TACO DRIVE-THRU"],
-    cover_frame={"shot": "free_UpQ-zMzDpCg_r0000_00255", "f": 0.6, "x": 0.35},   # Lucia's face, red bandana
+    cover_frame={"shot": "free_UpQ-zMzDpCg_r0000_00460", "f": 0.3, "x": 0.45},   # Lucia at the counter, the clerk above the logo (dry render: her bandana face sits under the logo and the minimap)
     headline="Lucia's first robbery",
     open="motion",
     experiment="G1-gameplay-story",
     beats=[
         ("Before her first robbery in GTA 6, Lucia rode her dirt bike up to a drive-thru.",
          "CLIP:free_UpQ-zMzDpCg_r0000_00050", None, "amused"),
-        ("The game said no. So she went to the gas station instead.", "CLIP:free_UpQ-zMzDpCg_r0000_00115", None, None),
+        ("The game said: you can't use the drive-thru in this vehicle.", "FACT", "YOU CAN'T USE THE|DRIVE-THRU", None),
+        ("So she went to the gas station instead.", "CLIP:free_UpQ-zMzDpCg_r0000_00115", None, None),
         ("She hid the bike in the trees,", "CLIP:free_UpQ-zMzDpCg_r0000_00170", None, None),
-        ("pulled on a bandana,", "CLIP:free_UpQ-zMzDpCg_r0000_00255", None, None),
+        ("pulled on a bandana,", "CLIP:free_UpQ-zMzDpCg_r0000_00720", None, None),
         ("and ran for the store.", "CLIP:free_UpQ-zMzDpCg_r0000_00280", None, None),
         ("She went straight for the clerk.", "CLIP:free_UpQ-zMzDpCg_r0000_00460", None, "excited"),
-        ("Out the door, gun in hand.", "CLIP:free_UpQ-zMzDpCg_r0000_00590", None, None),
-        ("Back to the bike,", "CLIP:free_UpQ-zMzDpCg_r0000_00710", None, None),
+        ("Out the door, gun in hand.", "CLIP:free_UpQ-zMzDpCg_r0000_00596", None, None),
+        ("Back to the bike,", "CLIP:free_UpQ-zMzDpCg_r0000_00750", None, None),
         ("and gone through the woods.", "CLIP:free_UpQ-zMzDpCg_r0000_00790", None, None),
         ("Would you have got the tacos first? Be honest.", "CLIP:free_UpQ-zMzDpCg_r0000_00000", None, "amused"),
     ],
@@ -5358,7 +5359,7 @@ S["gta6-jason-car-sea"] = dict(
     thumb_text="INTO THE SEA",
     hook_card="JASON VS THE SEA",
     cover_lines=["JASON DROVE HIS CAR", "INTO THE SEA", "THEN TOOK A BOAT"],
-    cover_frame={"shot": "free_8HmNyGA5noA_r0120_00260", "f": 0.3, "x": 0.6},   # SUV half under water, Jason climbing out
+    cover_frame={"shot": "free_8HmNyGA5noA_r0120_00240", "f": 0.2, "x": 0.5},   # SUV driving into the sea beside the boat (dry render: 00260 was a blurred roof close-up)
     headline="Jason drove into the sea",
     open="motion",
     experiment="G1-E9-part1",
@@ -5370,7 +5371,7 @@ S["gta6-jason-car-sea"] = dict(
         ("He swam to the boat right next to it,", "CLIP:free_8HmNyGA5noA_r0120_00280", None, None),
         ("climbed in,", "CLIP:free_8HmNyGA5noA_r0120_00310", None, None),
         ("and drove off like this was the plan all along.", "CLIP:free_8HmNyGA5noA_r0120_00370", None, "amused"),
-        ("He was headed for an island.", "CLIP:free_8HmNyGA5noA_r0215_00000", None, None),
+        ("He was headed for an island.", "CLIP:free_8HmNyGA5noA_r0215_00030", None, None),
         ("And on that island, this guy walked straight up to him. Part 2 tomorrow, same time.",
          "CLIP:free_8HmNyGA5noA_r0215_00120", None, "serious"),
     ],
@@ -5399,13 +5400,13 @@ S["gta6-jason-island-fight"] = dict(
     beats=[
         ("Jason ended up in a three-on-one fight on an island in GTA 6.", "CLIP:free_8HmNyGA5noA_r0215_00210", None, "excited"),
         ("Yesterday he sank his car to get here.", "CLIP:free_8HmNyGA5noA_r0120_00260", None, None),
-        ("He took a boat across,", "CLIP:free_8HmNyGA5noA_r0215_00000", None, None),
+        ("He took a boat across,", "CLIP:free_8HmNyGA5noA_r0120_00370", None, None),
         ("walked into a camp on the beach,", "CLIP:free_8HmNyGA5noA_r0215_00030", None, None),
         ("and this guy walked straight up to him.", "CLIP:free_8HmNyGA5noA_r0215_00120", None, None),
         ("Then two more joined in.", "CLIP:free_8HmNyGA5noA_r0215_00255", None, "excited"),
         ("Jason was the last one standing.", "CLIP:free_8HmNyGA5noA_r0215_00310", None, None),
         ("Then he went through their stuff like nothing happened.", "CLIP:free_8HmNyGA5noA_r0215_00340", None, "amused"),
-        ("Would you have stayed on the boat? Be honest.", "CLIP:free_8HmNyGA5noA_r0120_00370", None, None),
+        ("Would you have stayed on the boat? Be honest.", "CLIP:free_8HmNyGA5noA_r0120_00310", None, None),
     ],
     facts=[
         {"claim": "Gameplay video 'GTA 6 No Copyright Gameplay 4K 60FPS | Kingfishers Robbery Operation Mission' (GTA 6 No "
