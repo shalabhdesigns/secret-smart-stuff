@@ -5095,6 +5095,226 @@ S["gta6-cal-moynihan"] = dict(
 )
 
 
+# ---- 9 Dec 2026 (daily run 8 Dec): G1 dive story (E9 part 1), G1 "wasted" cut, R11 Lucia's mom, Kenton, Raul ----
+FOX = "https://www.youtube.com/watch?v=Ri94O2FlMGw"
+ALU_ISLAND = "https://www.alucare.fr/en/gta-6-soluce-mission-island-dreams/"
+AYTHER_KENTON = "https://ayther.fr/gta-6-qui-est-kenton-rees-le-chasseur-de-tresors/"
+SHACK_CAST = "https://www.shacknews.com/article/151450/gta6-voice-cast"
+VGC_CAST = "https://www.videogameschronicle.com/guide/gta-6-full-cast-confirmed-every-actor-in-grand-theft-auto-6/"
+PPX_MIA = "https://www.powerpyx.com/gta-6-mia-caminos-character/"
+WIKI_MIA = "https://gta.wiki/w/Mia_Caminos"
+IMDB_ROSELYN = "https://m.imdb.com/name/nm0761052"
+GLP_PEREZ = "https://www.golocalprov.com/lifestyle/a-rhode-islander-has-a-starring-role-in-grand-theft-auto-6"
+BOOM_CHARS = "https://www.gtaboom.com/every-gta-6-character-confirmed-so-far-156f"
+
+S["gta6-jason-dive"] = dict(
+    # G1 gameplay story + E9 part 1 (part 2 on 10 Dec 17:00: Sir Todd Bancroft, from the same Fox cutscene). F69: shorter
+    # lines, the shark in the first 8 s, the story ends on a person walking in (open loop for part 2).
+    title="Jason Went Treasure Diving in GTA 6 With a SHARK 💀",
+    thumb_text="SHARK DIVE",
+    hook_card="JASON WENT DIVING",
+    cover_lines=["JASON WENT DIVING", "A SHARK SHOWED UP", "THEN A RIVAL WALKED IN"],
+    cover_frame={"shot": "free_Ri94O2FlMGw_00180", "f": 0.5, "x": 0.6},   # the shark right next to Jason
+    headline="Jason went treasure diving",
+    open="motion",
+    experiment="G1-E9-part1",
+    beats=[
+        ("Jason went treasure diving in GTA 6, right next to a boat on fire.", "CLIP:free_Ri94O2FlMGw_00000", None, "amused"),
+        ("He jumped in anyway.", "CLIP:free_Ri94O2FlMGw_00120", None, None),
+        ("Then a shark showed up. Right next to him.", "CLIP:free_Ri94O2FlMGw_00180", None, "excited"),
+        ("He just kept swimming.", "CLIP:free_Ri94O2FlMGw_00240", None, None),
+        ("He came up in the middle of the wreck,", "CLIP:free_Ri94O2FlMGw_00337", None, None),
+        ("right next to the burning boat.", "CLIP:free_Ri94O2FlMGw_00660", None, None),
+        ("Then he drove back to the islands like nothing happened.", "CLIP:free_Ri94O2FlMGw_02533", None, None),
+        ("His boss Kenton: come here, look at this.", "CLIP:free_Ri94O2FlMGw_02778", None, None),
+        ("Got to be over two hundred years old.", "CLIP:free_Ri94O2FlMGw_02807", None, "amused"),
+        ("He just needs the right buyer. A couple thousand, at least.", "CLIP:free_Ri94O2FlMGw_02867", None, None),
+        ("And then this guy walked in.", "CLIP:free_Ri94O2FlMGw_03098", None, "serious"),
+        ("Friend or rival? Guess in the comments. Part 2 tomorrow, same time.", "CLIP:free_Ri94O2FlMGw_03338", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright ... #20' (Fox - No Copyright Gameplay) shows the "
+                  "player in scuba gear by a burning boat, a shark beside him underwater, surfacing among wreck debris, "
+                  "driving a boat to an island village, walking into the Island Dreams dive shop, and a cutscene with "
+                  "subtitles 'What up, man? Come here. Look at this', 'Got to be over two hundred years old', 'I have to "
+                  "find the right buyer. A couple thousand at least, though', then a man arriving ('Kenton. Sir Todd').",
+         "sources": [FOX], "main": True},
+        {"claim": "Alucare walkthrough: the Island Dreams mission (Kenton Rees's dive business) is played as Jason; Kenton "
+                  "is a friend of Brian's and mentions his rival, Sir Todd Bancroft.",
+         "sources": [ALU_ISLAND], "main": True},
+    ],
+    description="Jason dives next to a burning boat, meets a shark, and brings his find to Kenton's dive shop. Then "
+                "someone walks in. Part 2 tomorrow. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+S["gta6-jason-wasted"] = dict(
+    # G1 test: a fail cut (one character trait, three escalating disasters, each ending on the Wasted screen).
+    title="Jason Keeps Getting WASTED in GTA 6 💀",
+    thumb_text="WASTED",
+    hook_card="JASON KEEPS DYING",
+    cover_lines=["JASON KEEPS DYING", "EVERY TIME HIS FAULT", "WHICH WAS DUMBEST"],
+    cover_frame={"shot": "free_fIyXySnqDi8_r0196_00640", "f": 0.5, "x": 0.42},   # Jason, gun drawn, vs the police
+    headline="Jason keeps getting wasted",
+    open="motion",
+    experiment="G1-fail-cut",
+    beats=[
+        ("Jason keeps getting wasted in GTA 6, and every time, it's his own fault.",
+         "CLIP:free_OeD5o14j6sw_r0335_00350", None, "amused"),
+        ("Once, he ran into an army base", "CLIP:free_Rg-AzVZzfOs_r0125_00060", None, None),
+        ("and took a tank.", "CLIP:free_Rg-AzVZzfOs_r0125_00120", None, "excited"),
+        ("The whole base blew up.", "CLIP:free_Rg-AzVZzfOs_r0125_00840", None, None),
+        ("Wasted.", "CLIP:free_Rg-AzVZzfOs_r0125_01375", None, "amused"),
+        ("Another time, he did donuts on the beach in a stolen sports car.", "CLIP:free_OeD5o14j6sw_r0335_00060", None, None),
+        ("Then he got on a dirt bike with almost no health", "CLIP:free_OeD5o14j6sw_r0335_01000", None, None),
+        ("and hit a car.", "CLIP:free_OeD5o14j6sw_r0335_01170", None, None),
+        ("Wasted again.", "CLIP:free_OeD5o14j6sw_r0335_01230", None, "amused"),
+        ("And once, he ran straight at a prison", "CLIP:free_fIyXySnqDi8_r0196_00360", None, None),
+        ("and picked a fight with the police.", "CLIP:free_fIyXySnqDi8_r0196_00640", None, "excited"),
+        ("You know how that ended.", "CLIP:free_fIyXySnqDi8_r0412_00025", None, None),
+        ("And he always comes back like nothing happened. Which one was the dumbest? Tell me.",
+         "CLIP:free_fIyXySnqDi8_r0412_00220", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay videos (channel GTA 6 No Copyright Gameplay): Rg-AzVZzfOs shows Jason running into a military "
+                  "base, taking a tank, explosions and the Wasted screen; OeD5o14j6sw shows a stolen silver sports car doing "
+                  "donuts on a beach, Jason on a dirt bike with a red-edged screen, crashing into a car and the Wasted "
+                  "screen; fIyXySnqDi8 shows Jason running at a prison, fighting the police, the Wasted screen and Jason "
+                  "standing with his hands on his hips.",
+         "sources": [RG, OE, FY], "main": True},
+    ],
+    description="An army tank, a beach and a prison: three times Jason got wasted in GTA 6, and all three were his own "
+                "fault. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+S["gta6-lucia-mom"] = dict(
+    # R11 real person behind a character in Lucia's life (real-people videos: the best topic).
+    title="Lucia's MOM in GTA 6 Is a Hollywood STAR",
+    thumb_text="LUCIA'S MOM",
+    hook_card="LUCIA'S MOM",
+    cover_lines=["LUCIA'S MOM", "IS FROM RUSH HOUR 2", "SHE DOESN'T LIKE JASON"],
+    cover_frame={"shot": "extended_look_10196", "f": 0.5, "x": 0.5},   # Lucia close-up, bright
+    headline="Lucia's mom is a Hollywood star",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Lucia's mom in GTA 6 is played by a Hollywood star.", "CLIP:extended_look_10196", None, "curious"),
+        ("Her name is Mia Caminos, and she calls her daughter Lucita.", "CLIP:extended_look_10132", "LUCIA", None),
+        ("She's played by Roselyn Sanchez, voice and motion capture.", "FACT", "ROSELYN SANCHEZ|PLAYS MIA", None),
+        ("Yes, the Roselyn Sanchez from Rush Hour 2 and Devious Maids.", "FACT", "RUSH HOUR 2|DEVIOUS MAIDS", "excited"),
+        ("In the game, Mia is a real estate agent.", "FACT", "MIA CAMINOS|REAL ESTATE AGENT", None),
+        ("Lucia steals her a red car.", "CLIP:launch_trailer_00263", None, "amused"),
+        ("And Jason? Mia does not like him.", "CLIP:trailer_2_00795", None, None),
+        ("Because Lucia told her a story: that Jason isn't into being a dad.", "CLIP:extended_look_07899", None, None),
+        ("She even wants Lucia to come work with her in real estate.", "CLIP:extended_look_10196", None, None),
+        ("Win over Lucia's mom, or stay away? Tell me.", "CLIP:trailer_1_00728", None, None),
+    ],
+    facts=[
+        {"claim": "VGC full cast list: 'Mia Caminos — Roselyn Sanchez'. GTA Wiki: Mia Caminos is voiced and "
+                  "motion-captured by Roselyn Sanchez; she is Lucia Caminos's mother and a real estate agent; Lucia "
+                  "steals a red Greta for Mia so she can appear successful to clients.",
+         "sources": [VGC_CAST, WIKI_MIA], "main": True},
+        {"claim": "PowerPyx: 'Mia Caminos is Lucia's mother'; a real estate agent who offers Lucia to come work with her "
+                  "in the real estate business; calls her daughter 'Lucita'; doesn't like Jason because Lucia invented a "
+                  "story that Jason isn't 'into being a dad'.",
+         "sources": [PPX_MIA], "main": True},
+        {"claim": "IMDb: Roselyn Sanchez played Isabella Molina in Rush Hour 2 (2001) and Carmen Luna in Devious Maids.",
+         "sources": [IMDB_ROSELYN], "main": True},
+    ],
+    description="Lucia's mother in GTA 6, Mia Caminos, is played by Roselyn Sanchez (Rush Hour 2, Devious Maids). Mia is "
+                "a real estate agent, calls Lucia 'Lucita', and does not like Jason.\n"
+                "Sources: VGC (cast list), GTA Wiki, PowerPyx, IMDb.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#RushHour2"],
+)
+
+S["gta6-kenton-montano"] = dict(
+    # R11 real person behind Jason's dive boss; same day as the dive story (gameplay shots of Kenton).
+    title="Jason's Dive Boss in GTA 6 Is a Real SOCA STAR",
+    thumb_text="SOCA STAR",
+    hook_card="JASON'S DIVE BOSS",
+    cover_lines=["JASON'S DIVE BOSS", "IS A REAL SOCA STAR", "MACHEL MONTANO"],
+    cover_frame={"shot": "free_Ri94O2FlMGw_03014", "f": 0.4, "x": 0.5},   # Kenton close-up
+    headline="Jason's dive boss is a real star",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason's dive boss in GTA 6 is a superstar.", "CLIP:launch_trailer_00119", None, "curious"),
+        ("Meet Kenton Rees. He runs Island Dreams, a dive shop in Key Lento,", "CLIP:free_Ri94O2FlMGw_03014",
+         "KENTON REES", None),
+        ("and he hunts treasure in the wrecks of the Keys.", "CLIP:free_Ri94O2FlMGw_02533", None, None),
+        ("He's from Trinidad, and he's an old friend of Brian, Jason's boss.", "CLIP:free_Ri94O2FlMGw_03713", None, None),
+        ("He's played by Machel Montano,", "FACT", "MACHEL MONTANO|PLAYS KENTON", "excited"),
+        ("a soca star from Trinidad and Tobago, and one of the best-known soca artists in the world.",
+         "CLIP:free_Ri94O2FlMGw_02867", None, None),
+        ("Shacknews says he's worked with Pitbull, Boyz II Men and Ariana Grande.", "FACT",
+         "PITBULL, BOYZ II MEN|ARIANA GRANDE", None),
+        ("And look at the wall of his shop: the Trinidad and Tobago flag.", "CLIP:free_Ri94O2FlMGw_03152", None, None),
+        ("It's his first time in a GTA game.", "CLIP:free_Ri94O2FlMGw_04725", None, None),
+        ("Did you know Jason's dive boss was a soca legend? Tell me.", "CLIP:free_Ri94O2FlMGw_03014", None, None),
+    ],
+    facts=[
+        {"claim": "Ayther: Kenton Rees is a treasure hunter from Trinidad who runs Island Dreams, a dive shop and boat "
+                  "rental in Key Lento, searches the wrecks of the Keys, is an old friend of Brian; played by Machel "
+                  "Montano, 'star de la soca venue de Trinité-et-Tobago', 'l'un des artistes de soca les plus connus au "
+                  "monde'; his first appearance in the series.",
+         "sources": [AYTHER_KENTON], "main": True},
+        {"claim": "Shacknews: 'Treasure hunter Kenton Rees is voiced by Machel Montano'; he has collaborated with Pitbull, "
+                  "Boyz II Men, and Ariana Grande. VGC cast list: 'Kenton Rees — Machel Montano'.",
+         "sources": [SHACK_CAST, VGC_CAST], "main": True},
+        {"claim": "GosuGamers: Brian Heder employs Jason in illicit side hustles (Brian is Jason's boss).",
+         "sources": [GOSU_CAST], "main": False},
+        {"claim": "Fox's free-to-use gameplay #20 shows Kenton's Island Dreams shop with a Trinidad and Tobago flag on the wall.",
+         "sources": [FOX], "main": False},
+    ],
+    description="Kenton Rees, the Key Lento treasure hunter who runs Island Dreams in GTA 6, is played by Machel Montano, "
+                "the soca star from Trinidad and Tobago.\nSources: Ayther, Shacknews, VGC. Gameplay: Fox (free to use).",
+    hashtags=["#GTA6", "#MachelMontano", "#Soca"],
+)
+
+S["gta6-raul-perez"] = dict(
+    # R11 real person behind the bank robber in Jason and Lucia's world.
+    title="GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor",
+    thumb_text="BLUE BLOODS",
+    hook_card="THE BANK ROBBER",
+    cover_lines=["GTA'S BANK ROBBER RAUL", "IS A BLUE BLOODS ACTOR", "MEET MANNY PEREZ"],
+    cover_frame={"shot": "trailer_1_00686", "f": 0.5, "x": 0.35},   # masked Lucia (robbery list)
+    headline="The bank robber is a real actor",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason and Lucia rob stores.", "CLIP:trailer_1_00686", None, "curious"),
+        ("But Raul Bautista robs banks, and he's always on the hunt for talent.", "OFFICIAL:vi_Raul_Bautista_03",
+         "RAUL BAUTISTA", None),
+        ("Rockstar sums him up: confidence, charm and cunning.", "OFFICIAL:vi_Raul_Bautista_02", "QUOTE: ROCKSTAR", None),
+        ("He's played by Manny Perez.", "FACT", "MANNY PEREZ|PLAYS RAUL", "excited"),
+        ("Born in the Dominican Republic, he moved to Rhode Island at eight and grew up in South Providence.",
+         "OFFICIAL:vi_Raul_Bautista_01", None, None),
+        ("You've seen him in Blue Bloods and Sound of Freedom.", "FACT", "BLUE BLOODS|SOUND OF FREEDOM", None),
+        ("His words on GTA 6: This has been a fun journey, a long journey,", "OFFICIAL:vi_Raul_Bautista_04",
+         "QUOTE: MANNY PEREZ", None),
+        ("and I've met some amazing people, worked with some amazing cast and crew.", "OFFICIAL:vi_Raul_Bautista_03",
+         None, None),
+        ("Would you trust Raul with a heist, or keep it to Jason and Lucia? Tell me.", "OFFICIAL:vi_Raul_Bautista_02",
+         None, None),
+    ],
+    facts=[
+        {"claim": "GoLocalProv: Manny Perez, born in the Dominican Republic, moved to Rhode Island at eight and grew up in "
+                  "South Providence; plays Raul Bautista, who has 'confidence, charm and cunning,' per Rockstar; known for "
+                  "Blue Bloods, Sound of Freedom and Pride and Glory; quote: 'This has been a fun journey, a long journey, "
+                  "and I've met some amazing people, worked with some amazing cast and crew'. VGC: 'Raul Bautista — Manny "
+                  "Perez'.",
+         "sources": [GLP_PEREZ, VGC_CAST], "main": True},
+        {"claim": "Rockstar's description of Raul: 'a seasoned bank robber always on the hunt for talent'.",
+         "sources": [BOOM_CHARS], "main": True},
+    ],
+    description="Raul Bautista, GTA 6's seasoned bank robber, is played by Manny Perez (Blue Bloods, Sound of Freedom), "
+                "who grew up in South Providence, Rhode Island.\nSources: GoLocalProv, VGC (cast list), GTA BOOM "
+                "(Rockstar's description).",
+    hashtags=["#GTA6", "#GTAVI", "#BlueBloods"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

@@ -28393,6 +28393,1415 @@
      "open": "motion"
     }
    }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-lucia-mom",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lucia-mom-2026-12-09",
+   "day": "2026-12-09",
+   "topic_def": {
+    "id": "gta6-lucia-mom",
+    "title": "Lucia's MOM in GTA 6 Is a Hollywood STAR",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Lucia's MOM in GTA 6 Is a Hollywood STAR",
+     "angle": "VERIFIED 8 Dec 2026. R11 real person (9 Dec 12:00 UTC). Script in gta_scripts.py. VGC cast + GTA Wiki: Roselyn Sanchez = Mia Caminos, Lucia's mother, real estate agent, red car; PowerPyx: 'Lucita', doesn't like Jason; IMDb: Rush Hour 2, Devious Maids.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Lucia's MOM in GTA 6 Is a Hollywood STAR",
+      "thumb_text": "LUCIA'S MOM",
+      "hook_card": "LUCIA'S MOM",
+      "hooks": [
+       "Lucia's mom in GTA 6 is played by a Hollywood star."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10196",
+       "img2": "CLIP:extended_look_10132",
+       "img3": "CLIP:launch_trailer_00263",
+       "img4": "CLIP:trailer_2_00795",
+       "img5": "CLIP:extended_look_07899",
+       "img6": "CLIP:trailer_1_00728"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia's mom in GTA 6 is played by a Hollywood star.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Her name is Mia Caminos, and she calls her daughter Lucita.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "LUCIA",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "She's played by Roselyn Sanchez, voice and motion capture.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "ROSELYN SANCHEZ|PLAYS MIA"
+       },
+       {
+        "id": "b4",
+        "narration": "Yes, the Roselyn Sanchez from Rush Hour 2 and Devious Maids.",
+        "image": "img2",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "RUSH HOUR 2|DEVIOUS MAIDS"
+       },
+       {
+        "id": "b5",
+        "narration": "In the game, Mia is a real estate agent.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "MIA CAMINOS|REAL ESTATE AGENT"
+       },
+       {
+        "id": "b6",
+        "narration": "Lucia steals her a red car.",
+        "image": "img3",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And Jason? Mia does not like him.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Because Lucia told her a story: that Jason isn't into being a dad.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "She even wants Lucia to come work with her in real estate.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Win over Lucia's mom, or stay away? Tell me.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "VGC full cast list: 'Mia Caminos — Roselyn Sanchez'. GTA Wiki: Mia Caminos is voiced and motion-captured by Roselyn Sanchez; she is Lucia Caminos's mother and a real estate agent; Lucia steals a red Greta for Mia so she can appear successful to clients.",
+        "sources": [
+         "https://www.videogameschronicle.com/guide/gta-6-full-cast-confirmed-every-actor-in-grand-theft-auto-6/",
+         "https://gta.wiki/w/Mia_Caminos"
+        ],
+        "main": true
+       },
+       {
+        "claim": "PowerPyx: 'Mia Caminos is Lucia's mother'; a real estate agent who offers Lucia to come work with her in the real estate business; calls her daughter 'Lucita'; doesn't like Jason because Lucia invented a story that Jason isn't 'into being a dad'.",
+        "sources": [
+         "https://www.powerpyx.com/gta-6-mia-caminos-character/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "IMDb: Roselyn Sanchez played Isabella Molina in Rush Hour 2 (2001) and Carmen Luna in Devious Maids.",
+        "sources": [
+         "https://m.imdb.com/name/nm0761052"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Lucia's mother in GTA 6, Mia Caminos, is played by Roselyn Sanchez (Rush Hour 2, Devious Maids). Mia is a real estate agent, calls Lucia 'Lucita', and does not like Jason.\nSources: VGC (cast list), GTA Wiki, PowerPyx, IMDb.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#RushHour2"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Lucia's mom is a Hollywood star",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA'S MOM",
+        "IS FROM RUSH HOUR 2",
+        "SHE DOESN'T LIKE JASON"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_10196",
+        "f": 0.5,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-09T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-wasted",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-wasted-2026-12-09",
+   "day": "2026-12-09",
+   "topic_def": {
+    "id": "gta6-jason-wasted",
+    "title": "Jason Keeps Getting WASTED in GTA 6 💀",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason Keeps Getting WASTED in GTA 6 💀",
+     "angle": "G1 fail cut (8 Dec 2026): three times Jason got wasted (tank, beach, prison) from the free-to-use gameplay already catalogued. Every line = what the clip shows.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason Keeps Getting WASTED in GTA 6 💀",
+      "thumb_text": "WASTED",
+      "hook_card": "JASON KEEPS DYING",
+      "hooks": [
+       "Jason keeps getting wasted in GTA 6, and every time, it's his own fault."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_OeD5o14j6sw_r0335_00350",
+       "img2": "CLIP:free_Rg-AzVZzfOs_r0125_00060",
+       "img3": "CLIP:free_Rg-AzVZzfOs_r0125_00120",
+       "img4": "CLIP:free_Rg-AzVZzfOs_r0125_00840",
+       "img5": "CLIP:free_Rg-AzVZzfOs_r0125_01375",
+       "img6": "CLIP:free_OeD5o14j6sw_r0335_00060",
+       "img7": "CLIP:free_OeD5o14j6sw_r0335_01000",
+       "img8": "CLIP:free_OeD5o14j6sw_r0335_01170",
+       "img9": "CLIP:free_OeD5o14j6sw_r0335_01230",
+       "img10": "CLIP:free_fIyXySnqDi8_r0196_00360",
+       "img11": "CLIP:free_fIyXySnqDi8_r0196_00640",
+       "img12": "CLIP:free_fIyXySnqDi8_r0412_00025",
+       "img13": "CLIP:free_fIyXySnqDi8_r0412_00220"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason keeps getting wasted in GTA 6, and every time, it's his own fault.",
+        "image": "img1",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Once, he ran into an army base",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "and took a tank.",
+        "image": "img3",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "The whole base blew up.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Wasted.",
+        "image": "img5",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Another time, he did donuts on the beach in a stolen sports car.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Then he got on a dirt bike with almost no health",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "and hit a car.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Wasted again.",
+        "image": "img9",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "And once, he ran straight at a prison",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "and picked a fight with the police.",
+        "image": "img11",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "You know how that ended.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b13",
+        "narration": "And he always comes back like nothing happened. Which one was the dumbest? Tell me.",
+        "image": "img13",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Gameplay videos (channel GTA 6 No Copyright Gameplay): Rg-AzVZzfOs shows Jason running into a military base, taking a tank, explosions and the Wasted screen; OeD5o14j6sw shows a stolen silver sports car doing donuts on a beach, Jason on a dirt bike with a red-edged screen, crashing into a car and the Wasted screen; fIyXySnqDi8 shows Jason running at a prison, fighting the police, the Wasted screen and Jason standing with his hands on his hips.",
+        "sources": [
+         "https://www.youtube.com/watch?v=Rg-AzVZzfOs",
+         "https://www.youtube.com/watch?v=OeD5o14j6sw",
+         "https://www.youtube.com/watch?v=fIyXySnqDi8"
+        ],
+        "main": true
+       }
+      ],
+      "description": "An army tank, a beach and a prison: three times Jason got wasted in GTA 6, and all three were his own fault. Real GTA 6 gameplay.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTA6Gameplay"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "G1-fail-cut",
+      "open": "motion",
+      "headline": "Jason keeps getting wasted",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON KEEPS DYING",
+        "EVERY TIME HIS FAULT",
+        "WHICH WAS DUMBEST"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_fIyXySnqDi8_r0196_00640",
+        "f": 0.5,
+        "x": 0.42
+       }
+      }
+     },
+     "publish_at": "2026-12-09T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-dive",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-dive-2026-12-09",
+   "day": "2026-12-09",
+   "topic_def": {
+    "id": "gta6-jason-dive",
+    "title": "Jason Went Treasure Diving in GTA 6 With a SHARK 💀",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason Went Treasure Diving in GTA 6 With a SHARK 💀",
+     "angle": "G1 gameplay story + E9 part 1 (8 Dec 2026): Fox's free-to-use #20: burning boat, shark, wreck, Kenton's Island Dreams dive shop, a 200-year-old find, then Sir Todd walks in. Part 2 10 Dec 17:00 UTC.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason Went Treasure Diving in GTA 6 With a SHARK 💀",
+      "thumb_text": "SHARK DIVE",
+      "hook_card": "JASON WENT DIVING",
+      "hooks": [
+       "Jason went treasure diving in GTA 6, right next to a boat on fire."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_Ri94O2FlMGw_00000",
+       "img2": "CLIP:free_Ri94O2FlMGw_00120",
+       "img3": "CLIP:free_Ri94O2FlMGw_00180",
+       "img4": "CLIP:free_Ri94O2FlMGw_00240",
+       "img5": "CLIP:free_Ri94O2FlMGw_00337",
+       "img6": "CLIP:free_Ri94O2FlMGw_00660",
+       "img7": "CLIP:free_Ri94O2FlMGw_02533",
+       "img8": "CLIP:free_Ri94O2FlMGw_02778",
+       "img9": "CLIP:free_Ri94O2FlMGw_02807",
+       "img10": "CLIP:free_Ri94O2FlMGw_02867",
+       "img11": "CLIP:free_Ri94O2FlMGw_03098",
+       "img12": "CLIP:free_Ri94O2FlMGw_03338"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason went treasure diving in GTA 6, right next to a boat on fire.",
+        "image": "img1",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "He jumped in anyway.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Then a shark showed up. Right next to him.",
+        "image": "img3",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "He just kept swimming.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "He came up in the middle of the wreck,",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "right next to the burning boat.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Then he drove back to the islands like nothing happened.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "His boss Kenton: come here, look at this.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Got to be over two hundred years old.",
+        "image": "img9",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "He just needs the right buyer. A couple thousand, at least.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "And then this guy walked in.",
+        "image": "img11",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Friend or rival? Guess in the comments. Part 2 tomorrow, same time.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright ... #20' (Fox - No Copyright Gameplay) shows the player in scuba gear by a burning boat, a shark beside him underwater, surfacing among wreck debris, driving a boat to an island village, walking into the Island Dreams dive shop, and a cutscene with subtitles 'What up, man? Come here. Look at this', 'Got to be over two hundred years old', 'I have to find the right buyer. A couple thousand at least, though', then a man arriving ('Kenton. Sir Todd').",
+        "sources": [
+         "https://www.youtube.com/watch?v=Ri94O2FlMGw"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Alucare walkthrough: the Island Dreams mission (Kenton Rees's dive business) is played as Jason; Kenton is a friend of Brian's and mentions his rival, Sir Todd Bancroft.",
+        "sources": [
+         "https://www.alucare.fr/en/gta-6-soluce-mission-island-dreams/"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Jason dives next to a burning boat, meets a shark, and brings his find to Kenton's dive shop. Then someone walks in. Part 2 tomorrow. Real GTA 6 gameplay.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTA6Gameplay"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "G1-E9-part1",
+      "open": "motion",
+      "headline": "Jason went treasure diving",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON WENT DIVING",
+        "A SHARK SHOWED UP",
+        "THEN A RIVAL WALKED IN"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_Ri94O2FlMGw_00180",
+        "f": 0.5,
+        "x": 0.6
+       }
+      }
+     },
+     "publish_at": "2026-12-09T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-kenton-montano",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-kenton-montano-2026-12-09",
+   "day": "2026-12-09",
+   "topic_def": {
+    "id": "gta6-kenton-montano",
+    "title": "Jason's Dive Boss in GTA 6 Is a Real SOCA STAR",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason's Dive Boss in GTA 6 Is a Real SOCA STAR",
+     "angle": "VERIFIED 8 Dec 2026. R11 real person (9 Dec 20:00 UTC). Script in gta_scripts.py. Ayther: Kenton Rees (Trinidad, Island Dreams, Key Lento, Brian's friend) = Machel Montano, soca star, first GTA; Shacknews: Pitbull, Boyz II Men, Ariana Grande.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason's Dive Boss in GTA 6 Is a Real SOCA STAR",
+      "thumb_text": "SOCA STAR",
+      "hook_card": "JASON'S DIVE BOSS",
+      "hooks": [
+       "Jason's dive boss in GTA 6 is a superstar."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:launch_trailer_00119",
+       "img2": "CLIP:free_Ri94O2FlMGw_03014",
+       "img3": "CLIP:free_Ri94O2FlMGw_02533",
+       "img4": "CLIP:free_Ri94O2FlMGw_03713",
+       "img5": "CLIP:free_Ri94O2FlMGw_02867",
+       "img6": "CLIP:free_Ri94O2FlMGw_03152",
+       "img7": "CLIP:free_Ri94O2FlMGw_04725"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason's dive boss in GTA 6 is a superstar.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Meet Kenton Rees. He runs Island Dreams, a dive shop in Key Lento,",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "KENTON REES",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "and he hunts treasure in the wrecks of the Keys.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "He's from Trinidad, and he's an old friend of Brian, Jason's boss.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "He's played by Machel Montano,",
+        "image": "img4",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "MACHEL MONTANO|PLAYS KENTON"
+       },
+       {
+        "id": "b6",
+        "narration": "a soca star from Trinidad and Tobago, and one of the best-known soca artists in the world.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Shacknews says he's worked with Pitbull, Boyz II Men and Ariana Grande.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "PITBULL, BOYZ II MEN|ARIANA GRANDE"
+       },
+       {
+        "id": "b8",
+        "narration": "And look at the wall of his shop: the Trinidad and Tobago flag.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "It's his first time in a GTA game.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Did you know Jason's dive boss was a soca legend? Tell me.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Ayther: Kenton Rees is a treasure hunter from Trinidad who runs Island Dreams, a dive shop and boat rental in Key Lento, searches the wrecks of the Keys, is an old friend of Brian; played by Machel Montano, 'star de la soca venue de Trinité-et-Tobago', 'l'un des artistes de soca les plus connus au monde'; his first appearance in the series.",
+        "sources": [
+         "https://ayther.fr/gta-6-qui-est-kenton-rees-le-chasseur-de-tresors/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Shacknews: 'Treasure hunter Kenton Rees is voiced by Machel Montano'; he has collaborated with Pitbull, Boyz II Men, and Ariana Grande. VGC cast list: 'Kenton Rees — Machel Montano'.",
+        "sources": [
+         "https://www.shacknews.com/article/151450/gta6-voice-cast",
+         "https://www.videogameschronicle.com/guide/gta-6-full-cast-confirmed-every-actor-in-grand-theft-auto-6/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GosuGamers: Brian Heder employs Jason in illicit side hustles (Brian is Jason's boss).",
+        "sources": [
+         "https://www.gosugamers.net/entertainment/news/79512-gta-vi-s-full-cast-list-revealed-starring-stephen-root-bobby-moynihan-and-more"
+        ],
+        "main": false
+       },
+       {
+        "claim": "Fox's free-to-use gameplay #20 shows Kenton's Island Dreams shop with a Trinidad and Tobago flag on the wall.",
+        "sources": [
+         "https://www.youtube.com/watch?v=Ri94O2FlMGw"
+        ],
+        "main": false
+       }
+      ],
+      "description": "Kenton Rees, the Key Lento treasure hunter who runs Island Dreams in GTA 6, is played by Machel Montano, the soca star from Trinidad and Tobago.\nSources: Ayther, Shacknews, VGC. Gameplay: Fox (free to use).",
+      "hashtags": [
+       "#GTA6",
+       "#MachelMontano",
+       "#Soca"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Jason's dive boss is a real star",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON'S DIVE BOSS",
+        "IS A REAL SOCA STAR",
+        "MACHEL MONTANO"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_Ri94O2FlMGw_03014",
+        "f": 0.4,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-09T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-raul-perez",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-raul-perez-2026-12-09",
+   "day": "2026-12-09",
+   "topic_def": {
+    "id": "gta6-raul-perez",
+    "title": "GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor",
+     "angle": "VERIFIED 8 Dec 2026. R11 real person (10 Dec 02:00 UTC). Script in gta_scripts.py. GoLocalProv: Manny Perez = Raul Bautista, Dominican Republic -> South Providence, Blue Bloods, Sound of Freedom, his quote; Rockstar via GTA BOOM: seasoned bank robber.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor",
+      "thumb_text": "BLUE BLOODS",
+      "hook_card": "THE BANK ROBBER",
+      "hooks": [
+       "Jason and Lucia rob stores."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_1_00686",
+       "img2": "OFFICIAL:vi_Raul_Bautista_03",
+       "img3": "OFFICIAL:vi_Raul_Bautista_02",
+       "img4": "OFFICIAL:vi_Raul_Bautista_01",
+       "img5": "OFFICIAL:vi_Raul_Bautista_04"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason and Lucia rob stores.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "But Raul Bautista robs banks, and he's always on the hunt for talent.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "RAUL BAUTISTA",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Rockstar sums him up: confidence, charm and cunning.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "QUOTE: ROCKSTAR",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "He's played by Manny Perez.",
+        "image": "img3",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "MANNY PEREZ|PLAYS RAUL"
+       },
+       {
+        "id": "b5",
+        "narration": "Born in the Dominican Republic, he moved to Rhode Island at eight and grew up in South Providence.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "You've seen him in Blue Bloods and Sound of Freedom.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "BLUE BLOODS|SOUND OF FREEDOM"
+       },
+       {
+        "id": "b7",
+        "narration": "His words on GTA 6: This has been a fun journey, a long journey,",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "QUOTE: MANNY PEREZ",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "and I've met some amazing people, worked with some amazing cast and crew.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Would you trust Raul with a heist, or keep it to Jason and Lucia? Tell me.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "GoLocalProv: Manny Perez, born in the Dominican Republic, moved to Rhode Island at eight and grew up in South Providence; plays Raul Bautista, who has 'confidence, charm and cunning,' per Rockstar; known for Blue Bloods, Sound of Freedom and Pride and Glory; quote: 'This has been a fun journey, a long journey, and I've met some amazing people, worked with some amazing cast and crew'. VGC: 'Raul Bautista — Manny Perez'.",
+        "sources": [
+         "https://www.golocalprov.com/lifestyle/a-rhode-islander-has-a-starring-role-in-grand-theft-auto-6",
+         "https://www.videogameschronicle.com/guide/gta-6-full-cast-confirmed-every-actor-in-grand-theft-auto-6/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Rockstar's description of Raul: 'a seasoned bank robber always on the hunt for talent'.",
+        "sources": [
+         "https://www.gtaboom.com/every-gta-6-character-confirmed-so-far-156f"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Raul Bautista, GTA 6's seasoned bank robber, is played by Manny Perez (Blue Bloods, Sound of Freedom), who grew up in South Providence, Rhode Island.\nSources: GoLocalProv, VGC (cast list), GTA BOOM (Rockstar's description).",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#BlueBloods"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "The bank robber is a real actor",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "GTA'S BANK ROBBER RAUL",
+        "IS A BLUE BLOODS ACTOR",
+        "MEET MANNY PEREZ"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00686",
+        "f": 0.5,
+        "x": 0.35
+       }
+      }
+     },
+     "publish_at": "2026-12-10T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
   }
  ]
 }

@@ -327,6 +327,16 @@ V = {
   "VERIFIED 7 Dec 2026. R11 real person (8 Dec 20:00 UTC). Script in gta_scripts.py. GosuGamers (credits): Stephen Root = Brian Heder, employs Jason; GamesRadar+ (AP): Root's quotes; GTABase: NDA reminder."),
   "gta6-cal-moynihan": ("Jason's Friend Cal in GTA 6 Is SNL's DRUNK UNCLE",
   "VERIFIED 7 Dec 2026. R11 real person (9 Dec 02:00 UTC). Script in gta_scripts.py. GosuGamers (credits): Bobby Moynihan = Cal; SVG: SNL 2008-2017, Drunk Uncle, Cal works for Brian, main ally while Lucia is in prison."),
+  "gta6-lucia-mom": ("Lucia's MOM in GTA 6 Is a Hollywood STAR",
+  "VERIFIED 8 Dec 2026. R11 real person (9 Dec 12:00 UTC). Script in gta_scripts.py. VGC cast + GTA Wiki: Roselyn Sanchez = Mia Caminos, Lucia's mother, real estate agent, red car; PowerPyx: 'Lucita', doesn't like Jason; IMDb: Rush Hour 2, Devious Maids."),
+  "gta6-jason-wasted": ("Jason Keeps Getting WASTED in GTA 6 💀",
+  "G1 fail cut (8 Dec 2026): three times Jason got wasted (tank, beach, prison) from the free-to-use gameplay already catalogued. Every line = what the clip shows."),
+  "gta6-jason-dive": ("Jason Went Treasure Diving in GTA 6 With a SHARK 💀",
+  "G1 gameplay story + E9 part 1 (8 Dec 2026): Fox's free-to-use #20: burning boat, shark, wreck, Kenton's Island Dreams dive shop, a 200-year-old find, then Sir Todd walks in. Part 2 10 Dec 17:00 UTC."),
+  "gta6-kenton-montano": ("Jason's Dive Boss in GTA 6 Is a Real SOCA STAR",
+  "VERIFIED 8 Dec 2026. R11 real person (9 Dec 20:00 UTC). Script in gta_scripts.py. Ayther: Kenton Rees (Trinidad, Island Dreams, Key Lento, Brian's friend) = Machel Montano, soca star, first GTA; Shacknews: Pitbull, Boyz II Men, Ariana Grande."),
+  "gta6-raul-perez": ("GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor",
+  "VERIFIED 8 Dec 2026. R11 real person (10 Dec 02:00 UTC). Script in gta_scripts.py. GoLocalProv: Manny Perez = Raul Bautista, Dominican Republic -> South Providence, Blue Bloods, Sound of Freedom, his quote; Rockstar via GTA BOOM: seasoned bank robber."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use story gameplay, Lucia's check-cashing robbery ends in arrest."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
@@ -582,6 +592,11 @@ PLAN = [
  ("2026-12-08", "2026-12-08T17:00:00Z", "gta6-love-tree"),         # E9 part 2 (part 1 love-score, same slot)
  ("2026-12-08", "2026-12-08T20:00:00Z", "gta6-boss-root"),         # R11 real person behind Jason's boss
  ("2026-12-08", "2026-12-09T02:00:00Z", "gta6-cal-moynihan"),      # R11 real person behind Jason's friend
+ ("2026-12-09", "2026-12-09T12:00:00Z", "gta6-lucia-mom"),         # 8 Dec run: R11 real person behind Lucia's mother (12:00 = best slot)
+ ("2026-12-09", "2026-12-09T14:00:00Z", "gta6-jason-wasted"),      # G1 fail cut
+ ("2026-12-09", "2026-12-09T17:00:00Z", "gta6-jason-dive"),        # G1 + E9 part 1 (part 2: Sir Todd, 10 Dec 17:00)
+ ("2026-12-09", "2026-12-09T20:00:00Z", "gta6-kenton-montano"),    # R11 real person behind Jason's dive boss
+ ("2026-12-09", "2026-12-10T02:00:00Z", "gta6-raul-perez"),        # R11 real person behind Raul
 ]
 
 

@@ -2032,7 +2032,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 0.0,
    "end": 6.0,
-   "shows": "Gameplay (Fox, free to use): a diver in red shorts on a small white boat at sea, a wrecked boat burning with black smoke behind",
+   "shows": "Gameplay (Fox, free to use): Jason in red shorts and scuba gear on a small white boat at sea, a wrecked boat burning with black smoke behind",
    "source": "free",
    "x": 0.5
   },
@@ -2040,7 +2040,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 18.0,
    "end": 24.0,
-   "shows": "Gameplay (Fox, free to use): underwater: a scuba diver (yellow tank, red shorts) with a shark swimming right beside him",
+   "shows": "Gameplay (Fox, free to use): underwater: Jason, in scuba gear, (yellow tank, red shorts) with a shark swimming right beside him",
    "source": "free",
    "x": 0.6
   },
@@ -2048,7 +2048,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 24.0,
    "end": 30.0,
-   "shows": "Gameplay (Fox, free to use): underwater: a scuba diver swims while a shark passes behind him",
+   "shows": "Gameplay (Fox, free to use): underwater: Jason, in scuba gear, swims while a shark passes behind him",
    "source": "free",
    "x": 0.4
   },
@@ -2056,7 +2056,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 33.7,
    "end": 39.7,
-   "shows": "Gameplay (Fox, free to use): a diver surfaces among floating wreck debris next to a broken boat",
+   "shows": "Gameplay (Fox, free to use): Jason, in scuba gear, surfaces among floating wreck debris next to a broken boat",
    "source": "free",
    "x": 0.55
   },
@@ -2064,7 +2064,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 54.0,
    "end": 60.0,
-   "shows": "Gameplay (Fox, free to use): underwater: a diver swims on his back under floating debris, looking up at the surface",
+   "shows": "Gameplay (Fox, free to use): underwater: Jason, in scuba gear, swims on his back under floating debris, looking up at the surface",
    "source": "free",
    "x": 0.5
   },
@@ -2072,7 +2072,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 66.0,
    "end": 72.0,
-   "shows": "Gameplay (Fox, free to use): a diver swims past a boat on fire, black smoke, debris in the water",
+   "shows": "Gameplay (Fox, free to use): Jason, in scuba gear, swims past a boat on fire, black smoke, debris in the water",
    "source": "free",
    "x": 0.5
   },
@@ -2643,6 +2643,70 @@
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason runs along the bridge between cars",
    "source": "free",
    "x": 0.5
+  },
+  "free_Ri94O2FlMGw_00120": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 12.0,
+   "end": 18.0,
+   "shows": "Gameplay (Fox, free to use): Jason in scuba gear swims off the boat's outboard motor, a burning wreck behind",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_02778": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 277.8,
+   "end": 280.7,
+   "shows": "Gameplay (Fox, free to use): cutscene, Island Dreams dive shop: Kenton (yellow beanie) holds up a magnifying glass, Jason's shoulder in front (subtitle 'What up, man? Come here. Look at this')",
+   "source": "free",
+   "x": 0.6
+  },
+  "free_Ri94O2FlMGw_03014": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 301.4,
+   "end": 309.8,
+   "shows": "Gameplay (Fox, free to use): cutscene: Kenton, the dive-shop owner in a yellow beanie, close-up, calm (subtitle 'Just relax, man. Be cool')",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_03098": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 309.8,
+   "end": 315.2,
+   "shows": "Gameplay (Fox, free to use): cutscene: Sir Todd Bancroft, a man with grey curly hair in a white floral shirt, walks into the dive shop (subtitle 'Kenton. Sir Todd')",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_Ri94O2FlMGw_03152": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 315.2,
+   "end": 321.2,
+   "shows": "Gameplay (Fox, free to use): cutscene: wide shot of the dive shop, a Trinidad and Tobago flag on the wall, Sir Todd in a floral shirt and a shirtless man leaning on the counter",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_Ri94O2FlMGw_03338": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 333.8,
+   "end": 338.6,
+   "shows": "Gameplay (Fox, free to use): cutscene: Sir Todd in a floral shirt by the door (subtitle 'Not me. I am Sir Todd Bancroft')",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_Ri94O2FlMGw_04398": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 439.8,
+   "end": 445.8,
+   "shows": "Gameplay (Fox, free to use): Kenton behind the dive-shop counter facing Jason (seen from behind), money and map on screen",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_Ri94O2FlMGw_04725": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 472.5,
+   "end": 480.0,
+   "shows": "Gameplay (Fox, free to use): Kenton smiles behind the dive-shop counter, Jason (from behind, cap) in front of him",
+   "source": "free",
+   "x": 0.55
   }
  }
 }
