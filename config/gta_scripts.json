@@ -22954,11 +22954,11 @@
   "thumb_text": "DRUNK UNCLE",
   "hook_card": "JASON'S FRIEND CAL",
   "hooks": [
-   "Jason's close friend in GTA 6 is played by a famous comedian."
+   "Jason's close friend in GTA 6 is a famous comedian."
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:extended_look_03021",
+   "img1": "CLIP:extended_look_03869",
    "img2": "OFFICIAL:vi_Cal_Hampton_01",
    "img3": "OFFICIAL:vi_Brian_Heder_01",
    "img4": "OFFICIAL:vi_Cal_Hampton_02",
@@ -22969,7 +22969,7 @@
   "scenes": [
    {
     "id": "b1",
-    "narration": "Jason's close friend in GTA 6 is played by a famous comedian.",
+    "narration": "Jason's close friend in GTA 6 is a famous comedian.",
     "image": "img1",
     "delivery": "curious",
     "focus": null,

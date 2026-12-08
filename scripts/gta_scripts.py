@@ -5062,7 +5062,7 @@ S["gta6-cal-moynihan"] = dict(
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Jason's close friend in GTA 6 is played by a famous comedian.", "CLIP:extended_look_03021", None, "curious"),
+        ("Jason's close friend in GTA 6 is a famous comedian.", "CLIP:extended_look_03869", None, "curious"),   # 8 Dec: extended_look_03021 opened on a dark, empty frame
         ("Meet Cal: Jason's friend, and the team's goofball.", "OFFICIAL:vi_Cal_Hampton_01", "CAL HAMPTON", "amused"),
         ("He works for Brian, the boss Jason works for too.", "OFFICIAL:vi_Brian_Heder_01", "BOSS: BRIAN", None),
         ("GosuGamers says the game's credits name Cal's actor: Bobby Moynihan.", "FACT",
