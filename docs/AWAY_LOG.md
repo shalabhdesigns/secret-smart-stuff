@@ -614,3 +614,30 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - Fixed after the renders: a shelf shot under a line about Lucia, two shots that hid Lucia's face or showed her
     back, a dark still, a cover that cut off the hockey mask, a cover line that read as "Jason is Bill".
   - Not used: "Jason and Lucia can never break up" (two sources disagree).
+
+## 8 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made, checked frame by frame (match.jpg + covers), uploaded and scheduled.** Prison-run and
+  one-jacket credit their creators. Fixes: cal-moynihan opened on a dark, empty frame -> remade before upload with a
+  bright Jason opening (no extra upload); boss-root's cover was a faceless marina -> now Brian's face.
+  - IST: 17:30 Jason Ran Straight at a PRISON in GTA 6 💀 · 19:30 Lucia Went Shopping for ONE Jacket in GTA 6 💀 ·
+    22:30 One Tree in GTA 6 Boosts Jason and Lucia's LOVE (E9 part 2) · 01:30 Jason's Boss in GTA 6 Is BILL From King of
+    the Hill · 07:30 (9 Dec) Jason's Friend Cal in GTA 6 Is SNL's DRUNK UNCLE.
+- **G1 gameplay stories vs narrated (3 of 4 with numbers; verdict tomorrow):** all inside the old band.
+  - Robbery (40 h): IG 1,056 reach, 39 % skip; YouTube 1,136. Tank (29 h): IG 1,071, 22 s watched; YouTube 539 (shark
+    clash). Beach trip (5 h): IG 628; YouTube 443.
+  - Narrated median: YouTube ~1,200, IG ~1,300. Win bar (YouTube ~3,600 or IG 3,000): not reached.
+  - What differs from Kuza's Moves: theirs have the game's own voices (NPCs talking back), one situation, a punchline
+    end, 15-25 s. Ours are muted, narrated, 10-15 cuts, a quiz end, 33-35 s. Changed for tomorrow: one trait per video,
+    the hook inside 5 s, the game's own subtitled lines, a cliffhanger end, a fail compilation test.
+- **P1 headline:** skip median ~23 % over the last 6 narrated (before ~25-30 %). Decide 11 Dec.
+- **E9 two-part stories:** Instagram followers 18 -> 20. Part 2 (love-tree) out today. Decide 11 Dec.
+- **Viral benchmark:** still far. Ours 3-18 likes and 0-0.9 sends per 1,000; viral 100-170 likes, 10-30 shares.
+- **What breaks out (web):** launch week's top GTA 6 TikToks (9-17.5M views) are one moment where an NPC reacts in the
+  game's own voice, under 25 s.
+- **Gameplay footage is the one thing that limits growth.** Fox's diving video turned out to be Jason's Island Dreams
+  mission: 8 new shots (dive shop, rival). It gives tomorrow's dive story and its part 2 (10 Dec). After that there is
+  no new Jason/Lucia gameplay story. Needed: new Mac downloads (best: the Jason and Lucia reunion and robbery missions).
+- **Cost:** last 24 h $0.24 (~$0.05 a Short, voice only). Waste ~$0.05 (cal-moynihan first version). Nothing to cut.
+- **Long video:** none this Wednesday. Numbers: "Who Is Lucia?" 267 views in 9 days; "20 Old GTA Secrets" 28 views in
+  2 days. The winning topic (the real cast) has almost no long clips of the side characters, and long videos can't use
+  stills yet. Try 3 on Sat 12 Dec (written Friday). If it is under 500 views too, long videos go to 1 a week.

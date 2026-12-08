@@ -452,6 +452,43 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   Kordell Grant (GosuGamers). Change: 8 Dec uses Root (20:00) and Moynihan (02:00); Sanchez, Manning and White are the
   next people stories (official stills of Vicki exist; check the others before writing).
 
+- F69 G1 read (8 Dec 07:20 UTC; 3 of 4 with numbers, verdict on the 9 Dec run). Narrated median YouTube at 24 h
+  (6-7 Dec: wrong-actress 1,333, why-couple 1,194, movie-couples 1,633, stunt-double 1,049, love-score 891,
+  jason-house 1,205) = ~1,200, so the bar stays ~3,600 YouTube in 48 h or 3,000 IG reach.
+  - lucia-robbery (~40 h): IG reach 1,056, skip 38.9 %, watched 9.9 s, 6.6 likes and 0 sends per 1,000; YouTube 1,136.
+  - tank-army (~29 h): IG reach 1,071, skip 28.1 %, watched 22.0 s, 10.3 likes, 0 sends; YouTube 539 (shark clash, F66).
+  - jason-beach-trip (~5 h): IG reach 628, skip 30.1 %, watched 11.5 s, 3.2 likes, 0 sends; YouTube 443.
+  - All three inside the old band (YouTube 0.4-0.95x narrated, IG ~1,050). Viral GTA 6 Shorts: 100-170 likes and
+    10-30 shares per 1,000; G1 so far 3-10 likes, 0 sends. The format change alone did not break the wall.
+  What differs from Kuza's Moves (and the launch-week top 10, F70): (1) theirs carry the game's own audio - NPCs
+  talking back, the gym bro grunting, the old man calling Jason "a terrible person"; ours are muted (free footage rule)
+  with a narrator retelling what you can already see; (2) theirs are one situation with one trait ("NOT giving up",
+  "took the invitation too seriously"), ours are a chain of 10-15 cuts; (3) theirs end on a punchline moment, ours on
+  a question to the viewer; (4) theirs run 15-25 s, ours 33-35 s.
+  Changes for the next G1 (9 Dec): (a) one trait per video in the title and first line ("Jason keeps getting wasted"),
+  (b) the hook moment inside 5 s (the shark is beat 3, ~6 s), (c) NPC lines shown as the game's own subtitles where
+  the cut has them (the dive story uses Kenton's subtitled lines word for word), (d) the dive story ends on a person
+  walking in (E9 part 1 cliffhanger) instead of a quiz, (e) the fail cut tests a compilation (three disasters, three
+  Wasted screens). Still untested and blocked by the muted-footage rule: game audio (NPC voices) - ask the owner only
+  if G1 stays in band after 9 Dec.
+- F70 What breaks out (web, launch-week top 10 GTA 6 TikToks, TikFuel 21 Nov): 17.5M (an in-game influencer vlogging
+  about ducks while a python waits in the grass; 23 s; 11 % likes, 1.9 % shares), 15.9M (5 s text meme), 14.9M (face cam:
+  Jason finds a full airport security checkpoint), 9.0M (19 s: Jason takes an old man's pink scooter and the man calls
+  him a terrible person; 24 % likes, 5 % shares), 5.7M (15 s Lucia selfie poses to a song). Pattern: 5 of the top 10
+  hinge on an NPC reacting in the game's own voice, all are one moment, most are under 25 s. Steal: one moment, the
+  reaction is the payoff, under 25 s. No newer (48 h) list was found.
+- F71 Footage (8 Dec): Fox #20 is the Island Dreams mission, which Alucare's walkthrough says is played as Jason, so its
+  diver is Jason; 8 new shots catalogued (Kenton's dive shop, Sir Todd Bancroft walking in, the Trinidad flag). Used:
+  jason-dive (G1 + E9 part 1) and kenton-montano. Left for part 2 (10 Dec 17:00): Sir Todd's lines ("I swam two wrecks
+  this week that were allegedly unexplored", "Not me. I am Sir Todd Bancroft", "I always find something", "You guys
+  are so screwed", "Now I will find proof") - avoid 297-301 s (a swear word in the subtitle). After part 2 the media
+  branch has no new Jason/Lucia story; the fail cut reuses old cuts. New Mac downloads are the one thing that limits
+  growth.
+- F72 New cast facts (8 Dec, checked): Roselyn Sanchez = Mia Caminos, Lucia's mother (VGC cast list, GTA Wiki; Rush
+  Hour 2, Devious Maids per IMDb); Machel Montano = Kenton Rees (Ayther, Shacknews, VGC); Manny Perez = Raul Bautista
+  (GoLocalProv, VGC); Krissy Celess = Roxy and Hood Brat = Bae-Luxe of the Real Dimez (HotNewHipHop) - not used yet (no
+  clips of them, stills only). Kia Shine as Boobie is his own guess, not confirmed - never say it.
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day
@@ -472,6 +509,14 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   our best send numbers (older-GTA secrets, F41) instead of a character profile; a shouting number title ("Rockstar HID
   20 Old GTA Secrets Inside GTA 6") instead of a plain question; a cold open on the most surprising visual (Michael's
   boat + Los Santos GPS); 3-4 thumbnails compared before publishing. Public Wed 2 Dec 15:30 UTC.
+
+- 8 Dec (Tuesday read): "Who Is Lucia?" 267 YouTube views in 9 days (201 from subscriber feeds, 28 related, 4 search);
+  "Rockstar HID 20 Old GTA Secrets" 28 views in 2 days, 1 like. Two tries, both far under 500. No Wednesday long video
+  this week: the people topic that wins in Shorts (the cast) has almost no long official clips of the side characters,
+  and long-form cannot use the official stills, so a 10-minute version would be FACT cards over the same few Lucia shots
+  (F38). Next long video = try 3, Sat 12 Dec 15:30 UTC, written on the Friday run: "The real people behind GTA 6" built
+  on gameplay + trailer clips, or long-form gets official-still support first. If try 3 is also under 500 views in
+  5 days, long-form goes to 1 a week (owner's rule).
 
 ## Adopted rules (proven on our GTA numbers)
 - R1 (20 Nov): real GTA VI logo on the cover and first screen + story format (F1).
@@ -561,6 +606,7 @@ the next videos; identifying patterns and improving is Claude's job, not the own
     Files #1 (strip club topic) - reach 2 people vs ~1,200 for every other Reel.
 
 ## Experiments log
+<!-- 8 Dec: G1 3 of 4 in band (F69); verdict 9 Dec. 9 Dec batch: R11 lucia-mom (12:00), G1 fail cut jason-wasted (14:00), G1 + E9 part 1 jason-dive (17:00), R11 kenton-montano (20:00), R11 raul-perez (02:00). P1 + E9 decide 11 Dec. -->
 <!-- 7 Dec: M1 ENDED (owner stopped memes 6 Dec; final 24 h: you-pick 118 reach / 900 YT, five-minutes 117 / 901, date-lucia 1,091 / 979, shark 855 YT at 5 h, no IG post; YouTube fine, Instagram no push, 0 sends; no breakout). G1 not judged (F66, 2 of 4). P1 interim (6 narrated with IG numbers): skip manni 22.7, just-friends 25.9, dylan 17.0, wrong-actress 20.8, why-couple 27.0, movie-couples 28.0 = median 24.3 % vs control ~25-30 %: about -3 points, bar is -5; YouTube 10 s hold still not in the data; decide 11 Dec. E9: YouTube subscribers 82 (4 Dec) -> 91 (7 Dec), +3 a day (before: +2.7 a day); per 1,000 views 0.46 (before 0.6); Instagram 14 -> 18. No follow lift so far; part 2 why-couple 1,320 reach / 1,172 YT vs part 1 just-friends 1,143 / 1,046 (+15 % / +12 %). 8 Dec batch: G1 prison-run (12:00), G1 one-jacket (14:00), E9 part 2 love-tree (17:00), R11 boss-root (20:00), R11 cal-moynihan (02:00). -->
 <!-- 6 Dec: M1 not judged (2 of first 4 with numbers, F62). P1 interim (3 videos): IG skip manni-decade 22.6 %, just-friends 25.9 %, dylan-bro 17.0 % (held, F63) vs control ~25-30 %; YouTube 10 s hold not in the data yet; judge at 6. E9: YouTube subscribers 87 (5 Dec) -> 89, Instagram followers 14 -> 17 (6 Dec 07:15); part 1 just-friends 1,141 reach / 1,025 YouTube at 14 h; part 2 why-couple out today. 7 Dec batch: stunt-double (R11 real person, 12:00), meme-cop (M1 me-vs, 14:00), love-score (E9 part 1, 17:00), jason-house-michael (long-video cut, 20:00), meme-one-more (M1 gameplay, 02:00). -->
 <!-- 5 Dec: M1 and P1 not judged (first meme 5 Dec 14:00 UTC, first P1 Short 5 Dec 12:00 UTC). 6 Dec batch: M1 test = meme-date-lucia (14:00), meme-shark (02:00, gameplay); narrated control + P1 = wrong-actress (12:00, myth test run 2), why-couple (17:00, E9 part 2), movie-couples (20:00, real crime doubled). Killed (F58): Rockstar vs fans, playing it wrong, older-GTA jaw-drop, music hot take. -->

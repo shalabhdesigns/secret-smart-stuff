@@ -28944,9 +28944,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "free_fIyXySnqDi8_r0196_00640",
+        "shot": "extended_look_03869",
         "f": 0.5,
-        "x": 0.42
+        "x": 0.32
        }
       }
      },
@@ -29242,9 +29242,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "free_Ri94O2FlMGw_00180",
-        "f": 0.5,
-        "x": 0.6
+        "shot": "free_Ri94O2FlMGw_00240",
+        "f": 0.05,
+        "x": 0.4
        }
       }
      },
@@ -29310,12 +29310,10 @@
       "chosen_hook": 0,
       "images": {
        "img1": "CLIP:launch_trailer_00119",
-       "img2": "CLIP:free_Ri94O2FlMGw_03014",
+       "img2": "CLIP:free_Ri94O2FlMGw_04725",
        "img3": "CLIP:free_Ri94O2FlMGw_02533",
-       "img4": "CLIP:free_Ri94O2FlMGw_03713",
-       "img5": "CLIP:free_Ri94O2FlMGw_02867",
-       "img6": "CLIP:free_Ri94O2FlMGw_03152",
-       "img7": "CLIP:free_Ri94O2FlMGw_04725"
+       "img4": "CLIP:free_Ri94O2FlMGw_02778",
+       "img5": "CLIP:free_Ri94O2FlMGw_02867"
       },
       "scenes": [
        {
@@ -29427,8 +29425,8 @@
        },
        {
         "id": "b8",
-        "narration": "And look at the wall of his shop: the Trinidad and Tobago flag.",
-        "image": "img6",
+        "narration": "It's his first time in a GTA game.",
+        "image": "img2",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -29442,26 +29440,11 @@
        },
        {
         "id": "b9",
-        "narration": "It's his first time in a GTA game.",
-        "image": "img7",
+        "narration": "Did you know Jason's dive boss was a soca legend? Tell me.",
+        "image": "img5",
         "delivery": null,
         "focus": null,
         "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b10",
-        "narration": "Did you know Jason's dive boss was a soca legend? Tell me.",
-        "image": "img2",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -29473,7 +29456,7 @@
       ],
       "facts": [
        {
-        "claim": "Ayther: Kenton Rees is a treasure hunter from Trinidad who runs Island Dreams, a dive shop and boat rental in Key Lento, searches the wrecks of the Keys, is an old friend of Brian; played by Machel Montano, 'star de la soca venue de Trinité-et-Tobago', 'l'un des artistes de soca les plus connus au monde'; his first appearance in the series.",
+        "claim": "Ayther: Kenton Rees is a treasure hunter from Trinidad who runs Island Dreams, a dive shop and boat rental in Key Lento, searches the wrecks of the Keys, is an old friend of Brian; played by Machel Montano, 'star de la soca venue de Trinité-et-Tobago', 'l'un des artistes de soca les plus connus au monde' (one of the best-known soca artists in the world); his first appearance in the series.",
         "sources": [
          "https://ayther.fr/gta-6-qui-est-kenton-rees-le-chasseur-de-tresors/"
         ],
@@ -29522,9 +29505,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "free_Ri94O2FlMGw_03014",
-        "f": 0.4,
-        "x": 0.5
+        "shot": "free_Ri94O2FlMGw_02867",
+        "f": 0.5,
+        "x": 0.3
        }
       }
      },
@@ -29590,10 +29573,10 @@
       "chosen_hook": 0,
       "images": {
        "img1": "CLIP:trailer_1_00686",
-       "img2": "OFFICIAL:vi_Raul_Bautista_03",
+       "img2": "OFFICIAL:vi_Raul_Bautista_04",
        "img3": "OFFICIAL:vi_Raul_Bautista_02",
-       "img4": "OFFICIAL:vi_Raul_Bautista_01",
-       "img5": "OFFICIAL:vi_Raul_Bautista_04"
+       "img4": "OFFICIAL:vi_Raul_Bautista_03",
+       "img5": "OFFICIAL:vi_Raul_Bautista_01"
       },
       "scenes": [
        {
@@ -29771,9 +29754,7 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "trailer_1_00686",
-        "f": 0.5,
-        "x": 0.35
+        "image": "img2"
        }
       }
      },

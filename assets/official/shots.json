@@ -2034,7 +2034,7 @@
    "end": 6.0,
    "shows": "Gameplay (Fox, free to use): Jason in red shorts and scuba gear on a small white boat at sea, a wrecked boat burning with black smoke behind",
    "source": "free",
-   "x": 0.5
+   "x": 0.62
   },
   "free_Ri94O2FlMGw_00180": {
    "clip": "free_Ri94O2FlMGw",
@@ -2666,7 +2666,8 @@
    "end": 309.8,
    "shows": "Gameplay (Fox, free to use): cutscene: Kenton, the dive-shop owner in a yellow beanie, close-up, calm (subtitle 'Just relax, man. Be cool')",
    "source": "free",
-   "x": 0.5
+   "x": 0.5,
+   "avoid": "mixed shot: the render shows other men (floral shirt, shirtless man), not Kenton (8 Dec dry render)"
   },
   "free_Ri94O2FlMGw_03098": {
    "clip": "free_Ri94O2FlMGw",
@@ -2680,7 +2681,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 315.2,
    "end": 321.2,
-   "shows": "Gameplay (Fox, free to use): cutscene: wide shot of the dive shop, a Trinidad and Tobago flag on the wall, Sir Todd in a floral shirt and a shirtless man leaning on the counter",
+   "shows": "Gameplay (Fox, free to use): cutscene: wide shot of the dive shop, a Trinidad and Tobago flag on the wall, Sir Todd in a floral shirt and a shirtless man leaning on the counter (the flag is near the top: hidden by the headline in the 9:16 crop)",
    "source": "free",
    "x": 0.45
   },

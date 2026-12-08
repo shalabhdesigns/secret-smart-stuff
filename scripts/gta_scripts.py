@@ -5114,7 +5114,7 @@ S["gta6-jason-dive"] = dict(
     thumb_text="SHARK DIVE",
     hook_card="JASON WENT DIVING",
     cover_lines=["JASON WENT DIVING", "A SHARK SHOWED UP", "THEN A RIVAL WALKED IN"],
-    cover_frame={"shot": "free_Ri94O2FlMGw_00180", "f": 0.5, "x": 0.6},   # the shark right next to Jason
+    cover_frame={"shot": "free_Ri94O2FlMGw_00240", "f": 0.05, "x": 0.4},   # dry render: shark above Jason (00180 put the shark under the logo)
     headline="Jason went treasure diving",
     open="motion",
     experiment="G1-E9-part1",
@@ -5154,7 +5154,7 @@ S["gta6-jason-wasted"] = dict(
     thumb_text="WASTED",
     hook_card="JASON KEEPS DYING",
     cover_lines=["JASON KEEPS DYING", "EVERY TIME HIS FAULT", "WHICH WAS DUMBEST"],
-    cover_frame={"shot": "free_fIyXySnqDi8_r0196_00640", "f": 0.5, "x": 0.42},   # Jason, gun drawn, vs the police
+    cover_frame={"shot": "extended_look_03869", "f": 0.5, "x": 0.32},   # Jason face (faces list); dry render: the police shot showed his back
     headline="Jason keeps getting wasted",
     open="motion",
     experiment="G1-fail-cut",
@@ -5234,30 +5234,29 @@ S["gta6-kenton-montano"] = dict(
     thumb_text="SOCA STAR",
     hook_card="JASON'S DIVE BOSS",
     cover_lines=["JASON'S DIVE BOSS", "IS A REAL SOCA STAR", "MACHEL MONTANO"],
-    cover_frame={"shot": "free_Ri94O2FlMGw_03014", "f": 0.4, "x": 0.5},   # Kenton close-up
+    cover_frame={"shot": "free_Ri94O2FlMGw_02867", "f": 0.5, "x": 0.3},   # Kenton close-up (dry render: 03014 is a mixed shot, not Kenton)
     headline="Jason's dive boss is a real star",
     open="motion",
     experiment="R11-real-people",
     beats=[
         ("Jason's dive boss in GTA 6 is a superstar.", "CLIP:launch_trailer_00119", None, "curious"),
-        ("Meet Kenton Rees. He runs Island Dreams, a dive shop in Key Lento,", "CLIP:free_Ri94O2FlMGw_03014",
+        ("Meet Kenton Rees. He runs Island Dreams, a dive shop in Key Lento,", "CLIP:free_Ri94O2FlMGw_04725",
          "KENTON REES", None),
         ("and he hunts treasure in the wrecks of the Keys.", "CLIP:free_Ri94O2FlMGw_02533", None, None),
-        ("He's from Trinidad, and he's an old friend of Brian, Jason's boss.", "CLIP:free_Ri94O2FlMGw_03713", None, None),
+        ("He's from Trinidad, and he's an old friend of Brian, Jason's boss.", "CLIP:free_Ri94O2FlMGw_02778", None, None),
         ("He's played by Machel Montano,", "FACT", "MACHEL MONTANO|PLAYS KENTON", "excited"),
         ("a soca star from Trinidad and Tobago, and one of the best-known soca artists in the world.",
          "CLIP:free_Ri94O2FlMGw_02867", None, None),
         ("Shacknews says he's worked with Pitbull, Boyz II Men and Ariana Grande.", "FACT",
          "PITBULL, BOYZ II MEN|ARIANA GRANDE", None),
-        ("And look at the wall of his shop: the Trinidad and Tobago flag.", "CLIP:free_Ri94O2FlMGw_03152", None, None),
         ("It's his first time in a GTA game.", "CLIP:free_Ri94O2FlMGw_04725", None, None),
-        ("Did you know Jason's dive boss was a soca legend? Tell me.", "CLIP:free_Ri94O2FlMGw_03014", None, None),
+        ("Did you know Jason's dive boss was a soca legend? Tell me.", "CLIP:free_Ri94O2FlMGw_02867", None, None),
     ],
     facts=[
         {"claim": "Ayther: Kenton Rees is a treasure hunter from Trinidad who runs Island Dreams, a dive shop and boat "
                   "rental in Key Lento, searches the wrecks of the Keys, is an old friend of Brian; played by Machel "
                   "Montano, 'star de la soca venue de Trinité-et-Tobago', 'l'un des artistes de soca les plus connus au "
-                  "monde'; his first appearance in the series.",
+                  "monde' (one of the best-known soca artists in the world); his first appearance in the series.",
          "sources": [AYTHER_KENTON], "main": True},
         {"claim": "Shacknews: 'Treasure hunter Kenton Rees is voiced by Machel Montano'; he has collaborated with Pitbull, "
                   "Boyz II Men, and Ariana Grande. VGC cast list: 'Kenton Rees — Machel Montano'.",
@@ -5278,22 +5277,22 @@ S["gta6-raul-perez"] = dict(
     thumb_text="BLUE BLOODS",
     hook_card="THE BANK ROBBER",
     cover_lines=["GTA'S BANK ROBBER RAUL", "IS A BLUE BLOODS ACTOR", "MEET MANNY PEREZ"],
-    cover_frame={"shot": "trailer_1_00686", "f": 0.5, "x": 0.35},   # masked Lucia (robbery list)
+    cover_frame={"image": "img2"},   # Raul in a white suit, face clear (dry render: masked Lucia under "RAUL" read as Lucia = Raul)
     headline="The bank robber is a real actor",
     open="motion",
     experiment="R11-real-people",
     beats=[
         ("Jason and Lucia rob stores.", "CLIP:trailer_1_00686", None, "curious"),
-        ("But Raul Bautista robs banks, and he's always on the hunt for talent.", "OFFICIAL:vi_Raul_Bautista_03",
+        ("But Raul Bautista robs banks, and he's always on the hunt for talent.", "OFFICIAL:vi_Raul_Bautista_04",
          "RAUL BAUTISTA", None),
         ("Rockstar sums him up: confidence, charm and cunning.", "OFFICIAL:vi_Raul_Bautista_02", "QUOTE: ROCKSTAR", None),
         ("He's played by Manny Perez.", "FACT", "MANNY PEREZ|PLAYS RAUL", "excited"),
         ("Born in the Dominican Republic, he moved to Rhode Island at eight and grew up in South Providence.",
-         "OFFICIAL:vi_Raul_Bautista_01", None, None),
+         "OFFICIAL:vi_Raul_Bautista_03", None, None),
         ("You've seen him in Blue Bloods and Sound of Freedom.", "FACT", "BLUE BLOODS|SOUND OF FREEDOM", None),
-        ("His words on GTA 6: This has been a fun journey, a long journey,", "OFFICIAL:vi_Raul_Bautista_04",
+        ("His words on GTA 6: This has been a fun journey, a long journey,", "OFFICIAL:vi_Raul_Bautista_01",
          "QUOTE: MANNY PEREZ", None),
-        ("and I've met some amazing people, worked with some amazing cast and crew.", "OFFICIAL:vi_Raul_Bautista_03",
+        ("and I've met some amazing people, worked with some amazing cast and crew.", "OFFICIAL:vi_Raul_Bautista_04",
          None, None),
         ("Would you trust Raul with a heist, or keep it to Jason and Lucia? Tell me.", "OFFICIAL:vi_Raul_Bautista_02",
          None, None),
