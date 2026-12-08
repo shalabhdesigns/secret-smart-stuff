@@ -489,6 +489,24 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   (GoLocalProv, VGC); Krissy Celess = Roxy and Hood Brat = Bae-Luxe of the Real Dimez (HotNewHipHop) - not used yet (no
   clips of them, stills only). Kia Shine as Boobie is his own guess, not confirmed - never say it.
 
+- F73 Footage (8 Dec, session): the owner's Mac finished the downloads (39 of 41 sources; 2 age-restricted ones dropped:
+  they need a login, which we never use). All 39 were staged here and 15 story cuts pushed to the media branch (866 MB),
+  with 128 shots catalogued. New Jason/Lucia moments ready for G1: Lucia's first robbery after the Taco Bomb drive-thru
+  refuses her dirt bike (UpQ, the game's message on screen), Jason drives his SUV into the sea and swims to a boat
+  (8HmN r0120), three-on-one beach fight (8HmN r0215), Jason fights a police officer and takes the police car (BrUk r0055;
+  the officer is a woman: frame it neutrally or skip), Jason & Lucia at home - kitchen chat with her lines as subtitles,
+  floorboard stash (UUAH r0008/r0145), Jason's pickup flies off a broken bridge then he steals an ATV (D6Kj), an alligator
+  grabs Jason, he shoots it, and the game warns 'Extremely violent behavior will contribute toward a psycho criminal
+  profile' (KGPh r0300), Jason finds a plane in an abandoned hangar (yQkb r0172) and another flight that ends Wasted in
+  the sea (2od0N r0255), Jason knocks out a worker and takes an electric car (YUUq), Lucia sneaks into a scrapyard and
+  steals a jeep (Zd2f). Burned-in swearing subtitles are blurred in the cuts (8HmN r0215, BrUk r0055). Not cut yet (raw
+  files only in the 8 Dec session's workspace): cmbyet (Lucia's prologue cutscenes with voices), 9vjX (Chapter 1 boat
+  cutscene; swearing subtitles at the end), e6in (impound lot), Urq3 (Ammu-Nation), TNGv, qJBh, 5C1f, v2UD, 6CKx (repeats
+  the fIyX prison run). Scheduled from it: lucia-drive-thru (10 Dec 12:00), jason-car-sea (10 Dec 14:00, E9 part 1),
+  jason-island-fight (11 Dec 14:00, part 2). Next G1 ideas: alligator (one moment + the game's own warning), bridge jump,
+  hangar plane. Lesson from 3 dry renders: an in-game message in a screen corner is cropped out of 9:16 - show it as a
+  FACT card with the game's exact words.
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day
