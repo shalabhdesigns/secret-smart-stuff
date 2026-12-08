@@ -1634,6 +1634,12 @@ def main(path: str) -> int:
         return do_rerender(p, req)
     if action == "status":
         return do_status(p)
+    if action == "tell":   # 8 Dec 2026 (owner: alert when footage runs low): one plain Telegram message to the owner
+        text = str(req.get("text") or "").strip()[:900]
+        if text:
+            r = notify.send(p.state, notify.esc(text))
+            print("sent" if r else "not sent (quiet mode or no chat)")
+        return 0
     if action == "backfill":
         # videos published before features/experiments existed: record what they were made of
         import time as _t
