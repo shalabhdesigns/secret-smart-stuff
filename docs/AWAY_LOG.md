@@ -648,5 +648,6 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - 01:30 Jason's Dive Boss in GTA 6 Is a Real SOCA STAR (Machel Montano)
   - 07:30 (10 Dec) GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor (Manny Perez)
   - Fixed after the renders: two Kenton shots that showed other men (one had his name label), the burning boat cropped
-    out of the opening, Raul's face under the headline, four weak covers (faceless, a door, Lucia under "RAUL").
+    out of the opening, four weak covers (faceless, a door, Lucia under "RAUL").
   - Not used: Boobie's actor (only a rapper's own guess); the Real Dimez rappers (stills only, no clips).
+  - Small flaw left in: Raul's eyes sit under the headline in beat 2 (the rest of his face shows); tomorrow's check looks at it again.
