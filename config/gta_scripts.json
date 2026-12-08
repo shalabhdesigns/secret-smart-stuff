@@ -24303,5 +24303,597 @@
     "image": "img5"
    }
   }
+ },
+ "gta6-lucia-drive-thru": {
+  "viable": true,
+  "title": "Lucia Tried a DRIVE-THRU on a Dirt Bike in GTA 6 💀",
+  "thumb_text": "DRIVE-THRU",
+  "hook_card": "LUCIA'S FIRST ROBBERY",
+  "hooks": [
+   "Before her first robbery in GTA 6, Lucia rode her dirt bike up to a drive-thru."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_UpQ-zMzDpCg_r0000_00050",
+   "img2": "CLIP:free_UpQ-zMzDpCg_r0000_00115",
+   "img3": "CLIP:free_UpQ-zMzDpCg_r0000_00170",
+   "img4": "CLIP:free_UpQ-zMzDpCg_r0000_00255",
+   "img5": "CLIP:free_UpQ-zMzDpCg_r0000_00280",
+   "img6": "CLIP:free_UpQ-zMzDpCg_r0000_00460",
+   "img7": "CLIP:free_UpQ-zMzDpCg_r0000_00590",
+   "img8": "CLIP:free_UpQ-zMzDpCg_r0000_00710",
+   "img9": "CLIP:free_UpQ-zMzDpCg_r0000_00790",
+   "img10": "CLIP:free_UpQ-zMzDpCg_r0000_00000"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Before her first robbery in GTA 6, Lucia rode her dirt bike up to a drive-thru.",
+    "image": "img1",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "The game said no. So she went to the gas station instead.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "She hid the bike in the trees,",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "pulled on a bandana,",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "and ran for the store.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "She went straight for the clerk.",
+    "image": "img6",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Out the door, gun in hand.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Back to the bike,",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "and gone through the woods.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "Would you have got the tacos first? Be honest.",
+    "image": "img10",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Gameplay video 'Gta 6 My First Robbery ... Free To Use Gameplay' (Ftug - No Copyright Gameplay) shows Lucia on a dirt bike at the Taco Bomb drive-thru with the game message 'You can't use the drive-thru in this vehicle.', riding to the Alpha gas station, leaving the bike in the trees, a red bandana over her face, going into the store to the clerk, walking out with a pistol, and riding off through the woods.",
+    "sources": [
+     "https://www.youtube.com/watch?v=UpQ-zMzDpCg"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Lucia's first robbery in GTA 6 starts with a drive-thru that will not serve her dirt bike. Then the gas station. Real GTA 6 gameplay.",
+  "hashtags": [
+   "#GTA6",
+   "#Lucia",
+   "#GTA6Gameplay"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "G1-gameplay-story",
+  "open": "motion",
+  "headline": "Lucia's first robbery",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "LUCIA'S FIRST ROBBERY",
+    "STARTED AT THE",
+    "TACO DRIVE-THRU"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_UpQ-zMzDpCg_r0000_00255",
+    "f": 0.6,
+    "x": 0.35
+   }
+  }
+ },
+ "gta6-jason-car-sea": {
+  "viable": true,
+  "title": "Jason Drove His Car Straight Into the SEA in GTA 6 💀",
+  "thumb_text": "INTO THE SEA",
+  "hook_card": "JASON VS THE SEA",
+  "hooks": [
+   "Jason drove his car straight into the sea in GTA 6."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_8HmNyGA5noA_r0120_00260",
+   "img2": "CLIP:free_8HmNyGA5noA_r0120_00060",
+   "img3": "CLIP:free_8HmNyGA5noA_r0120_00210",
+   "img4": "CLIP:free_8HmNyGA5noA_r0120_00240",
+   "img5": "CLIP:free_8HmNyGA5noA_r0120_00280",
+   "img6": "CLIP:free_8HmNyGA5noA_r0120_00310",
+   "img7": "CLIP:free_8HmNyGA5noA_r0120_00370",
+   "img8": "CLIP:free_8HmNyGA5noA_r0215_00000",
+   "img9": "CLIP:free_8HmNyGA5noA_r0215_00120"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason drove his car straight into the sea in GTA 6.",
+    "image": "img1",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Here's how. He was flying down a sandy track,",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "then the road ran out,",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "and he just kept going.",
+    "image": "img4",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "He swam to the boat right next to it,",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "climbed in,",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "and drove off like this was the plan all along.",
+    "image": "img7",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "He was headed for an island.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "And on that island, this guy walked straight up to him. Part 2 tomorrow, same time.",
+    "image": "img9",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Gameplay video 'GTA 6 No Copyright Gameplay 4K 60FPS | Kingfishers Robbery Operation Mission' (GTA 6 No Copyright Gameplay) shows Jason's green SUV racing down a sandy track and driving into the sea beside a small boat, Jason climbing out and swimming to the boat, driving the boat to an island beach camp, and a man in a blue tank top walking up to him.",
+    "sources": [
+     "https://www.youtube.com/watch?v=8HmNyGA5noA"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Jason drives his SUV straight into the sea, swims to a boat and heads for an island. Someone is waiting. Part 2 tomorrow. Real GTA 6 gameplay.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonDuval",
+   "#GTA6Gameplay"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "G1-E9-part1",
+  "open": "motion",
+  "headline": "Jason drove into the sea",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON DROVE HIS CAR",
+    "INTO THE SEA",
+    "THEN TOOK A BOAT"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_8HmNyGA5noA_r0120_00260",
+    "f": 0.3,
+    "x": 0.6
+   }
+  }
+ },
+ "gta6-jason-island-fight": {
+  "viable": true,
+  "title": "Jason Picked the WRONG Beach in GTA 6 💀",
+  "thumb_text": "WRONG BEACH",
+  "hook_card": "JASON VS THE ISLAND",
+  "hooks": [
+   "Jason ended up in a three-on-one fight on an island in GTA 6."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_8HmNyGA5noA_r0215_00210",
+   "img2": "CLIP:free_8HmNyGA5noA_r0120_00260",
+   "img3": "CLIP:free_8HmNyGA5noA_r0215_00000",
+   "img4": "CLIP:free_8HmNyGA5noA_r0215_00030",
+   "img5": "CLIP:free_8HmNyGA5noA_r0215_00120",
+   "img6": "CLIP:free_8HmNyGA5noA_r0215_00255",
+   "img7": "CLIP:free_8HmNyGA5noA_r0215_00310",
+   "img8": "CLIP:free_8HmNyGA5noA_r0215_00340",
+   "img9": "CLIP:free_8HmNyGA5noA_r0120_00370"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason ended up in a three-on-one fight on an island in GTA 6.",
+    "image": "img1",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Yesterday he sank his car to get here.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "He took a boat across,",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "walked into a camp on the beach,",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "and this guy walked straight up to him.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Then two more joined in.",
+    "image": "img6",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "Jason was the last one standing.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Then he went through their stuff like nothing happened.",
+    "image": "img8",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "Would you have stayed on the boat? Be honest.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Gameplay video 'GTA 6 No Copyright Gameplay 4K 60FPS | Kingfishers Robbery Operation Mission' (GTA 6 No Copyright Gameplay) shows Jason arriving by boat at a beach camp, a man in a blue tank top walking up to him, a fist fight with three men, the men on the sand with Jason standing, and Jason searching the camp.",
+    "sources": [
+     "https://www.youtube.com/watch?v=8HmNyGA5noA"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Part 2: Jason reaches the island and walks into the wrong beach camp. Three against one. Real GTA 6 gameplay.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonDuval",
+   "#GTA6Gameplay"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "G1-E9-part2",
+  "open": "motion",
+  "headline": "Jason picked the wrong beach",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "JASON WALKED INTO",
+    "THE WRONG BEACH CAMP",
+    "ONE WAS LEFT STANDING"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "free_8HmNyGA5noA_r0215_00210",
+    "f": 0.5,
+    "x": 0.5
+   }
+  }
  }
 }

@@ -5314,6 +5314,111 @@ S["gta6-raul-perez"] = dict(
 )
 
 
+UPQ = "https://www.youtube.com/watch?v=UpQ-zMzDpCg"
+HMN = "https://www.youtube.com/watch?v=8HmNyGA5noA"
+S["gta6-lucia-drive-thru"] = dict(
+    # G1 (8 Dec session, new Mac footage): one moment with the game's own words on screen (F69/F70): the drive-thru
+    # refuses Lucia's dirt bike, then her first robbery. Ftug "My First Robbery".
+    title="Lucia Tried a DRIVE-THRU on a Dirt Bike in GTA 6 💀",
+    thumb_text="DRIVE-THRU",
+    hook_card="LUCIA'S FIRST ROBBERY",
+    cover_lines=["LUCIA'S FIRST ROBBERY", "STARTED AT THE", "TACO DRIVE-THRU"],
+    cover_frame={"shot": "free_UpQ-zMzDpCg_r0000_00255", "f": 0.6, "x": 0.35},   # Lucia's face, red bandana
+    headline="Lucia's first robbery",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Before her first robbery in GTA 6, Lucia rode her dirt bike up to a drive-thru.",
+         "CLIP:free_UpQ-zMzDpCg_r0000_00050", None, "amused"),
+        ("The game said no. So she went to the gas station instead.", "CLIP:free_UpQ-zMzDpCg_r0000_00115", None, None),
+        ("She hid the bike in the trees,", "CLIP:free_UpQ-zMzDpCg_r0000_00170", None, None),
+        ("pulled on a bandana,", "CLIP:free_UpQ-zMzDpCg_r0000_00255", None, None),
+        ("and ran for the store.", "CLIP:free_UpQ-zMzDpCg_r0000_00280", None, None),
+        ("She went straight for the clerk.", "CLIP:free_UpQ-zMzDpCg_r0000_00460", None, "excited"),
+        ("Out the door, gun in hand.", "CLIP:free_UpQ-zMzDpCg_r0000_00590", None, None),
+        ("Back to the bike,", "CLIP:free_UpQ-zMzDpCg_r0000_00710", None, None),
+        ("and gone through the woods.", "CLIP:free_UpQ-zMzDpCg_r0000_00790", None, None),
+        ("Would you have got the tacos first? Be honest.", "CLIP:free_UpQ-zMzDpCg_r0000_00000", None, "amused"),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'Gta 6 My First Robbery ... Free To Use Gameplay' (Ftug - No Copyright Gameplay) shows "
+                  "Lucia on a dirt bike at the Taco Bomb drive-thru with the game message 'You can't use the drive-thru in "
+                  "this vehicle.', riding to the Alpha gas station, leaving the bike in the trees, a red bandana over her "
+                  "face, going into the store to the clerk, walking out with a pistol, and riding off through the woods.",
+         "sources": [UPQ], "main": True},
+    ],
+    description="Lucia's first robbery in GTA 6 starts with a drive-thru that will not serve her dirt bike. Then the gas "
+                "station. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#Lucia", "#GTA6Gameplay"],
+)
+
+S["gta6-jason-car-sea"] = dict(
+    # G1 + E9 part 1 (part 2: gta6-jason-island-fight, next day same slot). The hook is the action itself (F66).
+    title="Jason Drove His Car Straight Into the SEA in GTA 6 💀",
+    thumb_text="INTO THE SEA",
+    hook_card="JASON VS THE SEA",
+    cover_lines=["JASON DROVE HIS CAR", "INTO THE SEA", "THEN TOOK A BOAT"],
+    cover_frame={"shot": "free_8HmNyGA5noA_r0120_00260", "f": 0.3, "x": 0.6},   # SUV half under water, Jason climbing out
+    headline="Jason drove into the sea",
+    open="motion",
+    experiment="G1-E9-part1",
+    beats=[
+        ("Jason drove his car straight into the sea in GTA 6.", "CLIP:free_8HmNyGA5noA_r0120_00260", None, "amused"),
+        ("Here's how. He was flying down a sandy track,", "CLIP:free_8HmNyGA5noA_r0120_00060", None, None),
+        ("then the road ran out,", "CLIP:free_8HmNyGA5noA_r0120_00210", None, None),
+        ("and he just kept going.", "CLIP:free_8HmNyGA5noA_r0120_00240", None, "excited"),
+        ("He swam to the boat right next to it,", "CLIP:free_8HmNyGA5noA_r0120_00280", None, None),
+        ("climbed in,", "CLIP:free_8HmNyGA5noA_r0120_00310", None, None),
+        ("and drove off like this was the plan all along.", "CLIP:free_8HmNyGA5noA_r0120_00370", None, "amused"),
+        ("He was headed for an island.", "CLIP:free_8HmNyGA5noA_r0215_00000", None, None),
+        ("And on that island, this guy walked straight up to him. Part 2 tomorrow, same time.",
+         "CLIP:free_8HmNyGA5noA_r0215_00120", None, "serious"),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'GTA 6 No Copyright Gameplay 4K 60FPS | Kingfishers Robbery Operation Mission' (GTA 6 No "
+                  "Copyright Gameplay) shows Jason's green SUV racing down a sandy track and driving into the sea beside a "
+                  "small boat, Jason climbing out and swimming to the boat, driving the boat to an island beach camp, and a "
+                  "man in a blue tank top walking up to him.",
+         "sources": [HMN], "main": True},
+    ],
+    description="Jason drives his SUV straight into the sea, swims to a boat and heads for an island. Someone is waiting. "
+                "Part 2 tomorrow. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+S["gta6-jason-island-fight"] = dict(
+    # G1 + E9 part 2 of gta6-jason-car-sea (same slot, next day). Swearing subtitles are blurred in the media cut.
+    title="Jason Picked the WRONG Beach in GTA 6 💀",
+    thumb_text="WRONG BEACH",
+    hook_card="JASON VS THE ISLAND",
+    cover_lines=["JASON WALKED INTO", "THE WRONG BEACH CAMP", "ONE WAS LEFT STANDING"],
+    cover_frame={"shot": "free_8HmNyGA5noA_r0215_00210", "f": 0.5, "x": 0.5},   # the beach fight
+    headline="Jason picked the wrong beach",
+    open="motion",
+    experiment="G1-E9-part2",
+    beats=[
+        ("Jason ended up in a three-on-one fight on an island in GTA 6.", "CLIP:free_8HmNyGA5noA_r0215_00210", None, "excited"),
+        ("Yesterday he sank his car to get here.", "CLIP:free_8HmNyGA5noA_r0120_00260", None, None),
+        ("He took a boat across,", "CLIP:free_8HmNyGA5noA_r0215_00000", None, None),
+        ("walked into a camp on the beach,", "CLIP:free_8HmNyGA5noA_r0215_00030", None, None),
+        ("and this guy walked straight up to him.", "CLIP:free_8HmNyGA5noA_r0215_00120", None, None),
+        ("Then two more joined in.", "CLIP:free_8HmNyGA5noA_r0215_00255", None, "excited"),
+        ("Jason was the last one standing.", "CLIP:free_8HmNyGA5noA_r0215_00310", None, None),
+        ("Then he went through their stuff like nothing happened.", "CLIP:free_8HmNyGA5noA_r0215_00340", None, "amused"),
+        ("Would you have stayed on the boat? Be honest.", "CLIP:free_8HmNyGA5noA_r0120_00370", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'GTA 6 No Copyright Gameplay 4K 60FPS | Kingfishers Robbery Operation Mission' (GTA 6 No "
+                  "Copyright Gameplay) shows Jason arriving by boat at a beach camp, a man in a blue tank top walking up to "
+                  "him, a fist fight with three men, the men on the sand with Jason standing, and Jason searching the camp.",
+         "sources": [HMN], "main": True},
+    ],
+    description="Part 2: Jason reaches the island and walks into the wrong beach camp. Three against one. Real GTA 6 "
+                "gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

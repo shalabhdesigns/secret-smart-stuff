@@ -337,6 +337,12 @@ V = {
   "VERIFIED 8 Dec 2026. R11 real person (9 Dec 20:00 UTC). Script in gta_scripts.py. Ayther: Kenton Rees (Trinidad, Island Dreams, Key Lento, Brian's friend) = Machel Montano, soca star, first GTA; Shacknews: Pitbull, Boyz II Men, Ariana Grande."),
   "gta6-raul-perez": ("GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor",
   "VERIFIED 8 Dec 2026. R11 real person (10 Dec 02:00 UTC). Script in gta_scripts.py. GoLocalProv: Manny Perez = Raul Bautista, Dominican Republic -> South Providence, Blue Bloods, Sound of Freedom, his quote; Rockstar via GTA BOOM: seasoned bank robber."),
+  "gta6-lucia-drive-thru": ("Lucia Tried a DRIVE-THRU on a Dirt Bike in GTA 6 💀",
+  "G1 (8 Dec): real free-to-use gameplay; the drive-thru refuses Lucia's dirt bike, then her first robbery. Every line = what the clip shows."),
+  "gta6-jason-car-sea": ("Jason Drove His Car Straight Into the SEA in GTA 6 💀",
+  "G1 + E9 part 1 (8 Dec): Jason drives his SUV into the sea, swims to a boat, reaches an island; cliffhanger for part 2."),
+  "gta6-jason-island-fight": ("Jason Picked the WRONG Beach in GTA 6 💀",
+  "G1 + E9 part 2 (8 Dec): the island beach camp, a three-on-one fight, Jason the last one standing."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use story gameplay, Lucia's check-cashing robbery ends in arrest."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
@@ -597,6 +603,9 @@ PLAN = [
  ("2026-12-09", "2026-12-09T17:00:00Z", "gta6-jason-dive"),        # G1 + E9 part 1 (part 2: Sir Todd, 10 Dec 17:00)
  ("2026-12-09", "2026-12-09T20:00:00Z", "gta6-kenton-montano"),    # R11 real person behind Jason's dive boss
  ("2026-12-09", "2026-12-10T02:00:00Z", "gta6-raul-perez"),        # R11 real person behind Raul
+ ("2026-12-10", "2026-12-10T12:00:00Z", "gta6-lucia-drive-thru"),  # 8 Dec session: G1 from new Mac footage (Ftug robbery); the game's own message on screen
+ ("2026-12-10", "2026-12-10T14:00:00Z", "gta6-jason-car-sea"),     # 8 Dec session: G1 + E9 part 1 (part 2 island-fight, 11 Dec 14:00)
+ ("2026-12-11", "2026-12-11T14:00:00Z", "gta6-jason-island-fight"),  # 8 Dec session: E9 part 2 of car-sea, same slot next day
 ]
 
 

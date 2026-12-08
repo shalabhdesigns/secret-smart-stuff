@@ -2708,6 +2708,318 @@
    "shows": "Gameplay (Fox, free to use): Kenton smiles behind the dive-shop counter, Jason (from behind, cap) in front of him",
    "source": "free",
    "x": 0.55
+  },
+  "free_UpQ-zMzDpCg_r0000_00000": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 0.0,
+   "end": 5.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia (pink cap, black top) rides a dirt bike past the Taco Bomb restaurant",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UpQ-zMzDpCg_r0000_00050": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 5.0,
+   "end": 11.5,
+   "shows": "Gameplay (Ftug, free to use): Lucia on the dirt bike at the Taco Bomb drive-thru window; game message 'You can't use the drive-thru in this vehicle.'",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UpQ-zMzDpCg_r0000_00115": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 11.5,
+   "end": 17.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia rides the dirt bike into the Alpha gas station",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UpQ-zMzDpCg_r0000_00170": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 17.0,
+   "end": 23.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia rides the dirt bike off the road into long grass and trees behind the gas station",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UpQ-zMzDpCg_r0000_00255": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 25.5,
+   "end": 28.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia in the trees, a red bandana now over her face, the bike behind her",
+   "source": "free",
+   "x": 0.35
+  },
+  "free_UpQ-zMzDpCg_r0000_00280": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 28.0,
+   "end": 37.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia runs through the grass to the gas station store",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UpQ-zMzDpCg_r0000_00370": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 37.0,
+   "end": 46.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia walks into the gas station store and down the aisle to the counter",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UpQ-zMzDpCg_r0000_00460": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 46.0,
+   "end": 58.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia at the counter, arm raised at the clerk in a red shirt (her first robbery mission)",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_UpQ-zMzDpCg_r0000_00590": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 59.0,
+   "end": 64.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia walks out of the store, pistol in hand",
+   "source": "free",
+   "x": 0.55
+  },
+  "free_UpQ-zMzDpCg_r0000_00640": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 64.0,
+   "end": 71.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia runs back across the grass to the trees",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UpQ-zMzDpCg_r0000_00710": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 71.0,
+   "end": 79.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia, bandana on, back at her dirt bike in the trees",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_UpQ-zMzDpCg_r0000_00790": {
+   "clip": "free_UpQ-zMzDpCg_r0000",
+   "start": 79.0,
+   "end": 85.0,
+   "shows": "Gameplay (Ftug, free to use): Lucia rides the dirt bike away through the woods",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_8HmNyGA5noA_r0120_00000": {
+   "clip": "free_8HmNyGA5noA_r0120",
+   "start": 0.0,
+   "end": 5.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): A green SUV on a sandy road through scrub",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_8HmNyGA5noA_r0120_00060": {
+   "clip": "free_8HmNyGA5noA_r0120",
+   "start": 6.0,
+   "end": 21.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The green SUV races down a sandy track through bushes, dust behind it",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_8HmNyGA5noA_r0120_00210": {
+   "clip": "free_8HmNyGA5noA_r0120",
+   "start": 21.0,
+   "end": 24.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The SUV reaches the shore; a small boat sits at the water's edge",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_8HmNyGA5noA_r0120_00240": {
+   "clip": "free_8HmNyGA5noA_r0120",
+   "start": 24.0,
+   "end": 27.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The SUV drives straight into the sea next to the boat",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_8HmNyGA5noA_r0120_00260": {
+   "clip": "free_8HmNyGA5noA_r0120",
+   "start": 26.0,
+   "end": 30.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The SUV half under water; Jason climbs out of it and starts to swim",
+   "source": "free",
+   "x": 0.6
+  },
+  "free_8HmNyGA5noA_r0120_00280": {
+   "clip": "free_8HmNyGA5noA_r0120",
+   "start": 28.0,
+   "end": 31.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason swims to the boat, the SUV sinking behind him",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_8HmNyGA5noA_r0120_00310": {
+   "clip": "free_8HmNyGA5noA_r0120",
+   "start": 31.0,
+   "end": 34.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason climbs into the boat",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_8HmNyGA5noA_r0120_00370": {
+   "clip": "free_8HmNyGA5noA_r0120",
+   "start": 37.0,
+   "end": 42.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason stands at the wheel of the boat and drives off",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_8HmNyGA5noA_r0215_00000": {
+   "clip": "free_8HmNyGA5noA_r0215",
+   "start": 0.0,
+   "end": 3.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason arrives by boat at a beach camp with a wrecked pickup and rubbish",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_8HmNyGA5noA_r0215_00030": {
+   "clip": "free_8HmNyGA5noA_r0215",
+   "start": 3.0,
+   "end": 12.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason walks across a white-sand beach camp, a man lying on the sand",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_8HmNyGA5noA_r0215_00120": {
+   "clip": "free_8HmNyGA5noA_r0215",
+   "start": 12.0,
+   "end": 21.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): A man in a light-blue tank top and cap walks up to Jason, another man behind him (subtitle 'Hey, look.' at 14 s; later lines blurred)",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_8HmNyGA5noA_r0215_00210": {
+   "clip": "free_8HmNyGA5noA_r0215",
+   "start": 21.0,
+   "end": 31.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Fist fight on the beach: Jason against the man in blue and two others (subtitles blurred)",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_8HmNyGA5noA_r0215_00310": {
+   "clip": "free_8HmNyGA5noA_r0215",
+   "start": 31.0,
+   "end": 34.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The men lie on the sand; Jason is the one still standing (subtitle 'That's enough. Get back!' at 30 s)",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_8HmNyGA5noA_r0215_00340": {
+   "clip": "free_8HmNyGA5noA_r0215",
+   "start": 34.0,
+   "end": 41.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason walks across the camp and searches a pile of junk",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_BrUkfMb7pj4_r0055_00000": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 0.0,
+   "end": 9.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason drives his red pickup, on a phone call with Kenton (call on screen)",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_BrUkfMb7pj4_r0055_00090": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 9.0,
+   "end": 21.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason, on the phone, walks up to a police car; a female officer stands by it",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_BrUkfMb7pj4_r0055_00210": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 21.0,
+   "end": 29.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason punches the officer and they grapple against the police car (swearing subtitles blurred; 'Get on the ground!' 'Just... stop!' at 28 s)",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_BrUkfMb7pj4_r0055_00290": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 29.0,
+   "end": 35.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The officer is down on the road; Jason stands by the police car",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_BrUkfMb7pj4_r0055_00350": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 35.0,
+   "end": 45.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason drives off in the police car",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UUAHtTzBoug_r0008_00040": {
+   "clip": "free_UUAHtTzBoug_r0008",
+   "start": 4.0,
+   "end": 10.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason (shirtless, in boxers) in the hallway; Lucia in a grey hoodie walks past (subtitle 'Aww, thanks, babe.' at 5 s)",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_UUAHtTzBoug_r0008_00100": {
+   "clip": "free_UUAHtTzBoug_r0008",
+   "start": 10.0,
+   "end": 16.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason walks to the kitchen where Lucia, in an orange hi-vis work vest, is at the fridge (subtitles 'So... what ya been up to?' 11 s, 'You know... same old...' 15 s)",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UUAHtTzBoug_r0008_00160": {
+   "clip": "free_UUAHtTzBoug_r0008",
+   "start": 16.0,
+   "end": 24.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason and Lucia face each other in the kitchen (subtitle \"You're looking good. Hittin' those kettlebells?\" 20-22 s; 'I did not.' 24 s)",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UUAHtTzBoug_r0008_00240": {
+   "clip": "free_UUAHtTzBoug_r0008",
+   "start": 24.0,
+   "end": 42.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason pours coffee at the counter while Lucia, in the hi-vis vest, drinks from a bottle",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_UUAHtTzBoug_r0145_00050": {
+   "clip": "free_UUAHtTzBoug_r0145",
+   "start": 5.0,
+   "end": 17.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason kneels, lifts a floorboard and pulls out a hidden metal box",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_UUAHtTzBoug_r0145_00220": {
+   "clip": "free_UUAHtTzBoug_r0145",
+   "start": 22.0,
+   "end": 31.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason sits on his bed reading",
+   "source": "free",
+   "x": 0.6
+  },
+  "free_UUAHtTzBoug_r0145_00380": {
+   "clip": "free_UUAHtTzBoug_r0145",
+   "start": 38.0,
+   "end": 46.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason wakes up in bed next to Lucia (subtitle 'Mornin'.'); bed scene, use only if the line needs it",
+   "source": "free",
+   "x": 0.6
+  },
+  "free_8HmNyGA5noA_r0215_00255": {
+   "clip": "free_8HmNyGA5noA_r0215",
+   "start": 25.5,
+   "end": 31.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason fights two of the men at once on the beach, the third on the sand (subtitles blurred)",
+   "source": "free",
+   "x": 0.5
   }
  }
 }
