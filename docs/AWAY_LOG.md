@@ -651,3 +651,42 @@ Results of each scheduled run while the owner is away (newest last). Simple word
     out of the opening, four weak covers (faceless, a door, Lucia under "RAUL").
   - Not used: Boobie's actor (only a rapper's own guess); the Real Dimez rappers (stills only, no clips).
   - Small flaw left in: Raul's eyes sit under the headline in beat 2 (the rest of his face shows); tomorrow's check looks at it again.
+
+## 9 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made, checked frame by frame (match.jpg + covers), uploaded and scheduled.** The two gameplay
+  videos credit their creators (GTA 6 No Copyright Gameplay; Fox - No Copyright Gameplay).
+  - IST: 17:30 Lucia's MOM in GTA 6 Is a Hollywood STAR · 19:30 Jason Keeps Getting WASTED in GTA 6 💀 · 22:30 Jason
+    Went Treasure Diving in GTA 6 With a SHARK 💀 · 01:30 Jason's Dive Boss in GTA 6 Is a Real SOCA STAR · 07:30 (10 Dec)
+    GTA 6's Bank Robber Raul Is a BLUE BLOODS Actor.
+- **G1 gameplay stories vs narrated: G1 LOST (F74).** 5 G1s, all in the old band.
+  - YouTube: robbery 1,172 · tank 859 · beach 977 · prison 1,001 · one-jacket 1,395. Bar was ~3,600.
+  - Instagram reach: 1,056 · 1,071 · 675 · 1,054 · 121 (held). Bar was 3,000.
+  - YouTube viewers stay less on G1: 24-42 % vs 57-67 % for narrated people stories.
+  - Decision: G1 stays at 2 a day (not 3-5). Only single moments with the game's own words, ~25 s. If today's two
+    (wasted, dive) also stay in band, G1 drops to 1 a day on the 10 Dec run.
+  - What still separates us from Kuza's Moves: their game audio (NPC voices). Ours are muted by the free-footage rule.
+- **Best engagement ever: love-tree (E9 part 2):** 30.7 likes, 38.3 saves, 7.7 sends per 1,000 reached. Useful,
+  surprising facts about Jason and Lucia get saved and sent. Narrated topics lean that way.
+- **P1 headline:** skip median ~22.7 % over 9 narrated videos (before ~25-30 %). Decide 11 Dec.
+- **E9 two-part stories:** Instagram followers 18 -> 20 (flat since 8 Dec); YouTube +4 / -2 subscribers on 6 Dec.
+  Decide 11 Dec.
+- **Instagram is holding more Reels:** one-jacket 121, boss-root 122, cal 106 reach (normal ~1,050-1,300). Account
+  reach fell 6,082 (6 Dec) -> 4,307 -> 2,538 (8 Dec). YouTube is normal (channel views 5,200 -> 7,900 a day).
+- **What breaks out (web, F75):** Jason's solo stealth hangar raid in a Ghost outfit: 31 million views on X. A video
+  joking that men do more for Lucia in the game than for real partners: 838,000 on TikTok. Pattern: one cool or
+  relatable moment framed as real life.
+- **Gameplay footage:** footage_left.py = 8 stories left (OK, no alert). 15 more Fox cutscene shots described (Sir Todd).
+  Not usable: the Jason-and-Lucia-at-home cuts (Jason in boxers, a bed scene, dim, faces hidden).
+- **Cost:** last 24 h $0.26 (~$0.04 a Short, voice only). Waste $0. Nothing to cut.
+- **Long video:** none today (Wednesday; next is try 3 on Sat 12 Dec, written on the Friday run).
+- **Tomorrow (10 Dec), IST - 3 G1 + 2 people stories:**
+  - 17:30 Lucia Tried a DRIVE-THRU on a Dirt Bike in GTA 6 💀 (G1, made 8 Dec)
+  - 19:30 Jason Drove His Car Straight Into the SEA in GTA 6 💀 (G1 + E9 part 1, made 8 Dec)
+  - 22:30 Jason Met His Boss's RIVAL in GTA 6 💀 (G1 + E9 part 2 of the dive: Sir Todd)
+  - 01:30 Jason Barely TALKS in GTA 6, and Rockstar Says Why (Rockstar: Steve McQueen in The Getaway + Army Rangers)
+  - 07:30 (11 Dec) GTA 6's Real Dimez Are REAL Miami Rappers (Krissy Celess, Hood Brat)
+  - Fixed after the dry renders: Sir Todd's face hidden under the headline (shot swapped), a "Jason just stared" line
+    over a subtitle of someone talking (cut), a swear word in a game subtitle (shot dropped), a dim last shot (now a bright still), the Real Dimez cover showed Lucia
+    (now Roxy, with ROXY on her jacket).
+  - Not used: Dre'Quan Priest (his story is a strip club), Boobie's actor (no source on who he is), Vicki and Kordell
+    (no pictures of them).

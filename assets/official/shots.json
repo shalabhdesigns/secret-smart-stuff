@@ -3501,7 +3501,8 @@
    "end": 393.2,
    "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses) close-up, Sir Todd's curly hair in the foreground (a subtitle question on screen)",
    "source": "free",
-   "x": 0.4
+   "x": 0.4,
+   "avoid": "swearing subtitle at ~392 s ('The shit house') (9 Dec dry render)"
   },
   "free_Ri94O2FlMGw_03992": {
    "clip": "free_Ri94O2FlMGw",

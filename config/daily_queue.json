@@ -30333,7 +30333,7 @@
       "thumb_text": "THE RIVAL",
       "hook_card": "SIR TODD WALKED IN",
       "hooks": [
-       "Yesterday Jason found treasure in GTA 6. Today, his boss's rival walked in."
+       "Jason's boss's rival just walked into the dive shop in GTA 6."
       ],
       "chosen_hook": 0,
       "images": {
@@ -30345,12 +30345,12 @@
        "img6": "CLIP:free_Ri94O2FlMGw_03871",
        "img7": "CLIP:free_Ri94O2FlMGw_03932",
        "img8": "CLIP:free_Ri94O2FlMGw_04030",
-       "img9": "CLIP:free_Ri94O2FlMGw_03889"
+       "img9": "CLIP:free_Ri94O2FlMGw_04725"
       },
       "scenes": [
        {
         "id": "b1",
-        "narration": "Yesterday Jason found treasure in GTA 6. Today, his boss's rival walked in.",
+        "narration": "Jason's boss's rival just walked into the dive shop in GTA 6.",
         "image": "img1",
         "delivery": "serious",
         "focus": null,
@@ -30583,16 +30583,16 @@
       "thumb_text": "JASON'S SILENCE",
       "hook_card": "JASON BARELY TALKS",
       "hooks": [
-       "Jason barely talks in GTA 6, and Rockstar did that on purpose."
+       "Jason barely talks in GTA 6. Rockstar did it on purpose."
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:free_Ri94O2FlMGw_03889",
+       "img1": "CLIP:free_Ri94O2FlMGw_03450",
        "img2": "OFFICIAL:vi_Jason_Duval_09",
        "img3": "OFFICIAL:vi_Jason_Duval_02",
        "img4": "OFFICIAL:vi_Jason_Duval_01",
        "img5": "CLIP:free_Rg-AzVZzfOs_r0125_00060",
-       "img6": "CLIP:free_Ri94O2FlMGw_03450",
+       "img6": "CLIP:free_Ri94O2FlMGw_03580",
        "img7": "CLIP:free_Ri94O2FlMGw_03848",
        "img8": "CLIP:free_Ri94O2FlMGw_03871",
        "img9": "OFFICIAL:vi_Jason_and_Lucia_03"
@@ -30600,7 +30600,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "Jason barely talks in GTA 6, and Rockstar did that on purpose.",
+        "narration": "Jason barely talks in GTA 6. Rockstar did it on purpose.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -30889,7 +30889,7 @@
       "thumb_text": "REAL DIMEZ",
       "hook_card": "THE REAL DIMEZ",
       "hooks": [
-       "GTA 6 isn't just Jason and Lucia. Two real Miami rappers are in it too."
+       "Two real Miami rappers are hiding in GTA 6, right next to Jason and Lucia."
       ],
       "chosen_hook": 0,
       "images": {
@@ -30902,7 +30902,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "GTA 6 isn't just Jason and Lucia. Two real Miami rappers are in it too.",
+        "narration": "Two real Miami rappers are hiding in GTA 6, right next to Jason and Lucia.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,

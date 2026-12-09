@@ -5432,7 +5432,7 @@ S["gta6-sir-todd"] = dict(
     open="motion",
     experiment="G1-E9-part2",
     beats=[
-        ("Yesterday Jason found treasure in GTA 6. Today, his boss's rival walked in.",
+        ("Jason's boss's rival just walked into the dive shop in GTA 6.",
          "CLIP:free_Ri94O2FlMGw_03450", None, "serious"),
         ("His name? Sir Todd Bancroft.", "CLIP:free_Ri94O2FlMGw_03098", "SIR TODD", None),
         ("He bragged he swam two wrecks this week, allegedly unexplored.", "CLIP:free_Ri94O2FlMGw_03992", None, "amused"),
@@ -5441,7 +5441,7 @@ S["gta6-sir-todd"] = dict(
         ("Jason: I don't like threats, man.", "CLIP:free_Ri94O2FlMGw_03871", None, "serious"),
         ("Sir Todd looked around the whole shop,", "CLIP:free_Ri94O2FlMGw_03932", None, None),
         ("and promised: now, I will find proof.", "CLIP:free_Ri94O2FlMGw_04030", None, None),
-        ("Who finds the next treasure first, Jason or Sir Todd? Tell me.", "CLIP:free_Ri94O2FlMGw_03889", None, None),
+        ("Who finds the next treasure first, Jason or Sir Todd? Tell me.", "CLIP:free_Ri94O2FlMGw_04725", None, None),
     ],
     facts=[
         {"claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright ... #20' (Fox - No Copyright Gameplay), Island "
@@ -5473,7 +5473,7 @@ S["gta6-real-dimez"] = dict(
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("GTA 6 isn't just Jason and Lucia. Two real Miami rappers are in it too.", "CLIP:extended_look_07899", None,
+        ("Two real Miami rappers are hiding in GTA 6, right next to Jason and Lucia.", "CLIP:extended_look_07899", None,
          "curious"),
         ("They play the Real Dimez.", "OFFICIAL:vi_Real_Dimez_03", None, None),
         ("In the game, Bae-Luxe and Roxy have been friends since school, and they live on social media.",
@@ -5522,7 +5522,7 @@ S["gta6-jason-quiet"] = dict(
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Jason barely talks in GTA 6, and Rockstar did that on purpose.", "CLIP:free_Ri94O2FlMGw_03889", None, "curious"),
+        ("Jason barely talks in GTA 6. Rockstar did it on purpose.", "CLIP:free_Ri94O2FlMGw_03450", None, "curious"),
         ("Rupert Humphries, Rockstar's head of narrative, said where it came from.", "FACT",
          "RUPERT HUMPHRIES|ROCKSTAR NARRATIVE", None),
         ("A crime movie from 1972: Sam Peckinpah's The Getaway.", "FACT", "THE GETAWAY|1972", None),
@@ -5535,7 +5535,7 @@ S["gta6-jason-quiet"] = dict(
          None, None),
         ("In the game, they're called Marauders.", "FACT", "IN THE GAME|MARAUDERS", None),
         ("Men who typically aren't running their mouths, unless it's strictly necessary.",
-         "CLIP:free_Ri94O2FlMGw_03450", None, None),
+         "CLIP:free_Ri94O2FlMGw_03580", None, None),
         ("A rival's friend: you guys are so screwed.", "CLIP:free_Ri94O2FlMGw_03848", None, None),
         ("Jason: I don't like threats, man.", "CLIP:free_Ri94O2FlMGw_03871", None, "amused"),
         ("Quiet Jason, or should he talk more? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
