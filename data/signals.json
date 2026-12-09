@@ -1,9 +1,17 @@
 {
- "collected_at": "2026-12-08T11:00:23Z",
+ "collected_at": "2026-12-09T11:39:26Z",
  "errors": [
   "@simplethingshistories: ERROR: [youtube:tab] @simplethingshistories: This channel does not have a shorts tab"
  ],
  "all_titles": [
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Noise-Canceling Headphones Create Opposite Sound Waves?"
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Wireless Chargers Use Invisible Magnetic Fields?"
+  },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Electric Cars Have Special Battery Heaters?"
@@ -1197,12 +1205,8 @@
    "title": "Did You Know Ice Used to Be Shipped Across the World as a Luxury?"
   },
   {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Oil Is the Reason Plastic Even Exists?"
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know AI Voices Exist Because of a 1700s Machine?"
+   "channel": "@nameexplain",
+   "title": "Why Do Some Country Names End With Stan?"
   },
   {
    "channel": "@nameexplain",
@@ -1679,21 +1683,21 @@
    "title": "How Did Austria Get Its Name? #Shorts",
    "views": 290000,
    "url": "https://www.youtube.com/shorts/FL3QhU8Qnk0",
-   "multiple": 36.2
+   "multiple": 36.5
   },
   {
    "channel": "@nameexplain",
    "title": "How Did Albania Get Its Name? #Short",
    "views": 148000,
    "url": "https://www.youtube.com/shorts/ZBhLog20r7A",
-   "multiple": 18.5
+   "multiple": 18.6
   },
   {
    "channel": "@nameexplain",
    "title": "How Did Finland Get Its Name?",
    "views": 139000,
    "url": "https://www.youtube.com/shorts/9TfBENxGKM0",
-   "multiple": 17.4
+   "multiple": 17.5
   },
   {
    "channel": "@nameexplain",
@@ -1714,14 +1718,14 @@
    "title": "How Did Afghanistan Get Its Name? #Short",
    "views": 50000,
    "url": "https://www.youtube.com/shorts/yt3KGZOu0aM",
-   "multiple": 6.2
+   "multiple": 6.3
   },
   {
    "channel": "@nameexplain",
    "title": "How Did El Salvador Get Its Name? #shorts",
    "views": 45000,
    "url": "https://www.youtube.com/shorts/MSekKfY92kw",
-   "multiple": 5.6
+   "multiple": 5.7
   },
   {
    "channel": "@historyofsimplethings",
@@ -1742,7 +1746,7 @@
    "title": "UK Country Names Explain",
    "views": 34000,
    "url": "https://www.youtube.com/shorts/yZWFg_BkxH8",
-   "multiple": 4.2
+   "multiple": 4.3
   },
   {
    "channel": "@nameexplain",
@@ -1794,6 +1798,13 @@
    "multiple": 3.5
   },
   {
+   "channel": "@nameexplain",
+   "title": "Grapes & Grapefruit!?",
+   "views": 27000,
+   "url": "https://www.youtube.com/shorts/2zV94ObpQgc",
+   "multiple": 3.4
+  },
+  {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Marble Used to Be Living Animals?",
    "views": 10000,
@@ -1809,10 +1820,17 @@
   },
   {
    "channel": "@nameexplain",
-   "title": "Grapes & Grapefruit!?",
-   "views": 27000,
-   "url": "https://www.youtube.com/shorts/2zV94ObpQgc",
-   "multiple": 3.4
+   "title": "Why Does Sino Mean China?",
+   "views": 26000,
+   "url": "https://www.youtube.com/shorts/Vq1YHAVViDg",
+   "multiple": 3.3
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "The Many Names Of Germany",
+   "views": 26000,
+   "url": "https://www.youtube.com/shorts/8X9rVA--EG4",
+   "multiple": 3.3
   },
   {
    "channel": "@historyofsimplethings",
@@ -1820,27 +1838,6 @@
    "views": 9600,
    "url": "https://www.youtube.com/shorts/58rlT470JyU",
    "multiple": 3.3
-  },
-  {
-   "channel": "@nameexplain",
-   "title": "Why Does Sino Mean China?",
-   "views": 26000,
-   "url": "https://www.youtube.com/shorts/Vq1YHAVViDg",
-   "multiple": 3.2
-  },
-  {
-   "channel": "@nameexplain",
-   "title": "The Many Names Of Germany",
-   "views": 26000,
-   "url": "https://www.youtube.com/shorts/8X9rVA--EG4",
-   "multiple": 3.2
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Basketball Began as a Winter Game?",
-   "views": 8900,
-   "url": "https://www.youtube.com/shorts/GaED350XHFU",
-   "multiple": 3.1
   },
   {
    "channel": "@nameexplain",
@@ -1858,17 +1855,10 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "Did You Know Some Dams Can Slow Earth’s Rotation?",
-   "views": 8600,
-   "url": "https://www.youtube.com/shorts/c2gY3ivfEGA",
-   "multiple": 3.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Glass Is Made From Melted Sand?",
-   "views": 8800,
-   "url": "https://www.youtube.com/shorts/UY0magmo8dQ",
-   "multiple": 3.0
+   "title": "Did You Know Basketball Began as a Winter Game?",
+   "views": 8900,
+   "url": "https://www.youtube.com/shorts/GaED350XHFU",
+   "multiple": 3.1
   },
   {
    "channel": "@nameexplain",
@@ -1886,17 +1876,24 @@
   },
   {
    "channel": "@historyofsimplethings",
+   "title": "Did You Know Some Dams Can Slow Earth’s Rotation?",
+   "views": 8600,
+   "url": "https://www.youtube.com/shorts/c2gY3ivfEGA",
+   "multiple": 3.0
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Glass Is Made From Melted Sand?",
+   "views": 8800,
+   "url": "https://www.youtube.com/shorts/UY0magmo8dQ",
+   "multiple": 3.0
+  },
+  {
+   "channel": "@historyofsimplethings",
    "title": "Did You Know Copper Turns Green to Protect Itself?",
    "views": 8400,
    "url": "https://www.youtube.com/shorts/82xqySd3ZmM",
    "multiple": 2.9
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Cheese Came From Animal Stomachs?",
-   "views": 8200,
-   "url": "https://www.youtube.com/shorts/eE3K1cOYKDI",
-   "multiple": 2.8
   },
   {
    "channel": "@nameexplain",
@@ -1907,10 +1904,24 @@
   },
   {
    "channel": "@historyofsimplethings",
+   "title": "Did You Know Cheese Came From Animal Stomachs?",
+   "views": 8200,
+   "url": "https://www.youtube.com/shorts/eE3K1cOYKDI",
+   "multiple": 2.8
+  },
+  {
+   "channel": "@historyofsimplethings",
    "title": "Did You Know the Cursor on Your Screen Tilts for a Reason?",
    "views": 7900,
    "url": "https://www.youtube.com/shorts/dfQpC80UsZQ",
    "multiple": 2.7
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "How Did Azerbaijan Get Its Name? #Shorts",
+   "views": 21000,
+   "url": "https://www.youtube.com/shorts/5fSMfBDQxB8",
+   "multiple": 2.6
   },
   {
    "channel": "@historyofsimplethings",
@@ -1942,13 +1953,6 @@
   },
   {
    "channel": "@nameexplain",
-   "title": "How Did Azerbaijan Get Its Name? #Shorts",
-   "views": 21000,
-   "url": "https://www.youtube.com/shorts/5fSMfBDQxB8",
-   "multiple": 2.6
-  },
-  {
-   "channel": "@nameexplain",
    "title": "How Did Brunei Get Its Name? #Shorts",
    "views": 20000,
    "url": "https://www.youtube.com/shorts/4LarInTV84I",
@@ -1964,9 +1968,16 @@
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Saltwater Destroys Iron Faster? 🌊",
-   "views": 6900,
+   "views": 7000,
    "url": "https://www.youtube.com/shorts/TRm5hFjWhgI",
    "multiple": 2.4
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "Is PS Short For Something?",
+   "views": 18000,
+   "url": "https://www.youtube.com/shorts/3B1J4kBTQBE",
+   "multiple": 2.3
   },
   {
    "channel": "@historyofsimplethings",
@@ -2047,51 +2058,44 @@
   },
   {
    "channel": "@nameexplain",
-   "title": "Is PS Short For Something?",
-   "views": 18000,
-   "url": "https://www.youtube.com/shorts/3B1J4kBTQBE",
-   "multiple": 2.2
-  },
-  {
-   "channel": "@nameexplain",
    "title": "How Did Burkina Faso Get Its Name? #Shorts",
    "views": 17000,
    "url": "https://www.youtube.com/shorts/3uqhcdtcaWs",
    "multiple": 2.1
   },
   {
+   "channel": "@nameexplain",
+   "title": "Why is Japan the Land of the Rising Sun?",
+   "views": 16000,
+   "url": "https://www.youtube.com/shorts/XGULHqn8L2g",
+   "multiple": 2.0
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "Denmark But It's Australia",
+   "views": 16000,
+   "url": "https://www.youtube.com/shorts/nSShzKuVtO0",
+   "multiple": 2.0
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "What Are Pro & Con Actually Short For?",
+   "views": 16000,
+   "url": "https://www.youtube.com/shorts/C74V_makJK0",
+   "multiple": 2.0
+  },
+  {
+   "channel": "@nameexplain",
+   "title": "How Did China Get Its Name? #Shorts",
+   "views": 16000,
+   "url": "https://www.youtube.com/shorts/c8PY6GBOXNU",
+   "multiple": 2.0
+  },
+  {
    "channel": "@historyofsimplethings",
    "title": "Did You Know the Colosseum Had a Retractable Roof?",
    "views": 5900,
    "url": "https://www.youtube.com/shorts/ULH7Ps-5Xvs",
-   "multiple": 2.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Titanic’s Sister Ship Also Sank? 🚢💔",
-   "views": 5800,
-   "url": "https://www.youtube.com/shorts/blUmI18V4So",
-   "multiple": 2.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know “Knots” Came From Rope Knots? ⚓😮",
-   "views": 5800,
-   "url": "https://www.youtube.com/shorts/SOP78XSWf8E",
-   "multiple": 2.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know “Roger That” Has A Military Origin?",
-   "views": 5900,
-   "url": "https://www.youtube.com/shorts/26nx6Wm8-zs",
-   "multiple": 2.0
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Oil Was Once Worthless?",
-   "views": 5900,
-   "url": "https://www.youtube.com/shorts/PmvCo8pIUSQ",
    "multiple": 2.0
   }
  ]
