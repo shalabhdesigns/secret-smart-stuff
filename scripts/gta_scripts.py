@@ -5435,13 +5435,12 @@ S["gta6-sir-todd"] = dict(
         ("Yesterday Jason found treasure in GTA 6. Today, his boss's rival walked in.",
          "CLIP:free_Ri94O2FlMGw_03450", None, "serious"),
         ("His name? Sir Todd Bancroft.", "CLIP:free_Ri94O2FlMGw_03098", "SIR TODD", None),
-        ("He bragged he swam two wrecks this week, allegedly unexplored.", "CLIP:free_Ri94O2FlMGw_03212", None, "amused"),
+        ("He bragged he swam two wrecks this week, allegedly unexplored.", "CLIP:free_Ri94O2FlMGw_03992", None, "amused"),
         ("Then he went through the shelves. I always find something.", "CLIP:free_Ri94O2FlMGw_03386", None, None),
         ("His friend smirked: you guys are so screwed.", "CLIP:free_Ri94O2FlMGw_03848", None, None),
         ("Jason: I don't like threats, man.", "CLIP:free_Ri94O2FlMGw_03871", None, "serious"),
         ("Sir Todd looked around the whole shop,", "CLIP:free_Ri94O2FlMGw_03932", None, None),
         ("and promised: now, I will find proof.", "CLIP:free_Ri94O2FlMGw_04030", None, None),
-        ("Jason just stared.", "CLIP:free_Ri94O2FlMGw_04067", None, "amused"),
         ("Who finds the next treasure first, Jason or Sir Todd? Tell me.", "CLIP:free_Ri94O2FlMGw_03889", None, None),
     ],
     facts=[
@@ -5469,7 +5468,7 @@ S["gta6-real-dimez"] = dict(
     thumb_text="REAL DIMEZ",
     hook_card="THE REAL DIMEZ",
     cover_lines=["THE REAL DIMEZ", "ARE REAL RAPPERS", "FROM MIAMI"],
-    cover_frame={"shot": "vi_Real_Dimez_03", "f": 0.5, "x": 0.5},
+    cover_frame={"image": "img2", "zone": "lower"},   # Roxy (ROXY on her jacket), official still; dry render: a "shot" key fell back to Lucia
     headline="The Real Dimez are real rappers",
     open="motion",
     experiment="R11-real-people",
@@ -5531,14 +5530,15 @@ S["gta6-jason-quiet"] = dict(
          None, None),
         ("and saying things with his presence alone.", "OFFICIAL:vi_Jason_Duval_02", None, None),
         ("Rockstar wanted some of that in Jason.", "OFFICIAL:vi_Jason_Duval_01", None, "serious"),
-        ("It matched their research on veterans, especially former Army Rangers.", "CLIP:free_Rg-AzVZzfOs_r0125_00060",
+        ("Jason did a stint in the Army, and it matched their research on veterans, especially former Army Rangers.",
+         "CLIP:free_Rg-AzVZzfOs_r0125_00060",
          None, None),
         ("In the game, they're called Marauders.", "FACT", "IN THE GAME|MARAUDERS", None),
         ("Men who typically aren't running their mouths, unless it's strictly necessary.",
          "CLIP:free_Ri94O2FlMGw_03450", None, None),
         ("A rival's friend: you guys are so screwed.", "CLIP:free_Ri94O2FlMGw_03848", None, None),
         ("Jason: I don't like threats, man.", "CLIP:free_Ri94O2FlMGw_03871", None, "amused"),
-        ("Quiet Jason, or should he talk more? Tell me.", "CLIP:extended_look_03021", None, None),
+        ("Quiet Jason, or should he talk more? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
     ],
     facts=[
         {"claim": "GamesRadar (21 Nov 2026): Rupert Humphries, senior vice president of narrative at Rockstar Games, in a "
@@ -5553,6 +5553,10 @@ S["gta6-jason-quiet"] = dict(
                   "Dreams mission (played as Jason, per Alucare): after 'You guys are so screwed', the shirtless man in a "
                   "cap and sunglasses (Jason) says 'I don't like threats, man' (subtitle).",
          "sources": [FOX, ALU_ISLAND], "main": True},
+        {"claim": "GamesRadar+ (5 Oct 2026): Rockstar introduced Jason as someone who spent 'a stint in the Army trying "
+                  "to shake off his troubled teens'.",
+         "sources": ["https://gamesradar.com/games/grand-theft-auto/gta-6-story-lead-insists-rockstar-didnt-want-to-make-"
+                     "any-kind-of-statement-with-jasons-ex-military-background"], "main": True},
     ],
     description="Why does Jason barely talk in GTA 6? Rockstar's Rupert Humphries says Steve McQueen in The Getaway "
                 "(1972) and research on former Army Rangers shaped him.\nSources: GamesRadar (Destructoid statement), "

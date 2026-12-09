@@ -507,6 +507,33 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   hangar plane. Lesson from 3 dry renders: an in-game message in a screen corner is cropped out of 9:16 - show it as a
   FACT card with the game's exact words.
 
+- F74 G1 verdict (9 Dec 07:20 UTC; 5 G1 with 17-64 h numbers). Bar: YouTube >= 3x the narrated median (~1,200 -> 3,600)
+  in 48 h or IG reach >= 3,000. Result: LOST, all five inside the old band.
+  - YouTube now: robbery 1,172 (64 h), tank 859 (53 h; shark clash), beach 977 (29 h), prison 1,001 (19 h), one-jacket
+    1,395 (17 h, the best G1). IG reach: 1,056 / 1,071 / 675 / 1,054 / 121 (one-jacket held by Instagram).
+  - YouTube stayed %: G1 24-42 % vs narrated people stories 57-67 % (wrong-actress 64.7, movie-couples 67.0, why-couple
+    56.8). Viewers swipe G1 away more on YouTube. Likes 3-10 per 1,000, 0 sends (viral: 100-170 likes, 10-30 shares).
+  - Same days, narrated people stories: YouTube 1,049-1,633, IG 1,100-1,324. The best engagement of the week is a
+    narrated utility story: love-tree (E9 part 2) 30.7 likes, 38.3 saves and 7.7 sends per 1,000 reached at ~14 h, all
+    three our best ever.
+  - What still differs from Kuza's Moves (F69): game audio (theirs have NPC voices; ours are muted by the free-footage
+    rule) and their creator's own fresh footage of one funny situation. Our G1s are retellings of other people's
+    walkthrough footage.
+  Decision: G1 stays at the 2-a-day minimum (not 3-5). The next G1s are only single moments with the game's own words
+  (subtitles or messages) as the payoff, 70-85 words (~25 s): sir-todd (10 Dec 17:00) and the queued drive-thru, car-sea,
+  island-fight. The narrated people stories keep 3 slots a day. Saves and sends come from useful, surprising facts about
+  Jason and Lucia (love-tree), so narrated topics lean that way. The 9 Dec G1s (wasted = fail compilation, dive = E9
+  cliffhanger) are read on the 10 Dec run; if both stay in band, G1 drops to 1 a day.
+- F75 What breaks out (web, 9 Dec): Jason's solo stealth raid through a military hangar in a Ghost (Call of Duty) outfit,
+  one quiet continuous sequence, passed 31 million views on X in a few days (VGTimes, 1 Dec; no like/share counts). A
+  narrated Facebook video listing Jason's chores for Lucia (flowers, a necklace, groceries, a haircut, fixing the house),
+  with the joke that men try harder for a game girlfriend; a related TikTok by Dallas Dwyer passed 838,000 views (IBTimes,
+  23 Nov). Pattern: one competent or relatable moment framed as a joke about real life. Steal: the relatable couple
+  angle for narrated Jason/Lucia stories; the hangar footage we hold (yQkb r0172) is a candidate one-moment G1.
+- F76 Footage (9 Dec): 15 more Fox cutscene shots described (Sir Todd's visit, 321-440 s); the shirtless man in a cap and
+  sunglasses in that cutscene is Jason. 404 s and up has a swearing subtitle (04150: avoid). The UUAH home cuts show Jason
+  in boxers and the couple in bed, mostly from behind and dim: not used (Instagram suppression risk, no faces).
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day
