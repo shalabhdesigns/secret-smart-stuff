@@ -3430,6 +3430,126 @@
    "shows": "Gameplay (Ftug - No Copyright Gameplay, free to use): Lucia drives the white jeep out of the yard",
    "source": "free",
    "x": 0.5
+  },
+  "free_Ri94O2FlMGw_03212": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 321.2,
+   "end": 327.0,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03270": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 327.0,
+   "end": 333.8,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03386": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 338.6,
+   "end": 345.0,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03450": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 345.0,
+   "end": 352.0,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03520": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 352.0,
+   "end": 358.0,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03580": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 358.0,
+   "end": 364.5,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03645": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 364.5,
+   "end": 371.3,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03787": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 378.7,
+   "end": 384.8,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03889": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 388.9,
+   "end": 393.2,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_03992": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 399.2,
+   "end": 403.0,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_04030": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 403.0,
+   "end": 406.7,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_04083": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 408.3,
+   "end": 415.0,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_04150": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 415.0,
+   "end": 422.0,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_04220": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 422.0,
+   "end": 430.0,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
+  },
+  "free_Ri94O2FlMGw_04300": {
+   "clip": "free_Ri94O2FlMGw",
+   "start": 430.0,
+   "end": 439.8,
+   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "source": "free",
+   "avoid": "not described yet (9 Dec): look before use"
   }
  }
 }
