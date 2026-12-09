@@ -5420,6 +5420,147 @@ S["gta6-jason-island-fight"] = dict(
 )
 
 
+S["gta6-sir-todd"] = dict(
+    # G1 + E9 part 2 of gta6-jason-dive (same 17:00 slot, next day). 9 Dec: the shirtless man in a cap and sunglasses
+    # in this cutscene is Jason (same look as the dive shop shots from behind); lines only from on-screen subtitles.
+    title="Jason Met His Boss's RIVAL in GTA 6 💀",
+    thumb_text="THE RIVAL",
+    hook_card="SIR TODD WALKED IN",
+    cover_lines=["SIR TODD WALKED IN", "HE HUNTS TREASURE TOO", "JASON DIDN'T BLINK"],
+    cover_frame={"shot": "free_Ri94O2FlMGw_03932", "f": 0.5, "x": 0.22},   # Sir Todd looking up, face in the top third
+    headline="The rival walked in",
+    open="motion",
+    experiment="G1-E9-part2",
+    beats=[
+        ("Yesterday Jason found treasure in GTA 6. Today, his boss's rival walked in.",
+         "CLIP:free_Ri94O2FlMGw_03450", None, "serious"),
+        ("His name? Sir Todd Bancroft.", "CLIP:free_Ri94O2FlMGw_03098", "SIR TODD", None),
+        ("He bragged he swam two wrecks this week, allegedly unexplored.", "CLIP:free_Ri94O2FlMGw_03212", None, "amused"),
+        ("Then he went through the shelves. I always find something.", "CLIP:free_Ri94O2FlMGw_03386", None, None),
+        ("His friend smirked: you guys are so screwed.", "CLIP:free_Ri94O2FlMGw_03848", None, None),
+        ("Jason: I don't like threats, man.", "CLIP:free_Ri94O2FlMGw_03871", None, "serious"),
+        ("Sir Todd looked around the whole shop,", "CLIP:free_Ri94O2FlMGw_03932", None, None),
+        ("and promised: now, I will find proof.", "CLIP:free_Ri94O2FlMGw_04030", None, None),
+        ("Jason just stared.", "CLIP:free_Ri94O2FlMGw_04067", None, "amused"),
+        ("Who finds the next treasure first, Jason or Sir Todd? Tell me.", "CLIP:free_Ri94O2FlMGw_03889", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright ... #20' (Fox - No Copyright Gameplay), Island "
+                  "Dreams cutscene with subtitles: a man in a floral shirt walks in ('Kenton. Sir Todd'), 'I swam two "
+                  "wrecks this week, that were allegedly unexplored', 'Not me. I am Sir Todd Bancroft', he searches a "
+                  "shelf ('I always find something'), a man in a teal tank top: 'You guys are so screwed', the shirtless "
+                  "man in a cap and sunglasses: 'I don't like threats, man', Sir Todd: 'no, no. Now, I will find proof.'",
+         "sources": [FOX], "main": True},
+        {"claim": "Alucare walkthrough: the Island Dreams mission is played as Jason; Kenton Rees runs the dive business "
+                  "(Jason's boss there) and mentions his rival, Sir Todd Bancroft.",
+         "sources": [ALU_ISLAND], "main": True},
+    ],
+    description="Part 2: after Jason's treasure dive, Kenton's rival Sir Todd Bancroft walks into the dive shop. Real "
+                "GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+HNHH_DIMEZ = "https://www.hotnewhiphop.com/1017143-krissy-celess-hood-brat-real-dimez-gta-vi"
+RB_CAST = "https://redbull.com/int-en/gta-6-characters-cast"
+GI_CHARS = "https://www.gameinformer.com/2025/05/06/rockstar-details-9-of-grand-theft-auto-vi-presumably-many-many-characters"
+S["gta6-real-dimez"] = dict(
+    # R11 real people behind characters (9 Dec run). No name label on either woman: the stills do not say who is who.
+    title="GTA 6's Real Dimez Are REAL Miami Rappers",
+    thumb_text="REAL DIMEZ",
+    hook_card="THE REAL DIMEZ",
+    cover_lines=["THE REAL DIMEZ", "ARE REAL RAPPERS", "FROM MIAMI"],
+    cover_frame={"shot": "vi_Real_Dimez_03", "f": 0.5, "x": 0.5},
+    headline="The Real Dimez are real rappers",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("GTA 6 isn't just Jason and Lucia. Two real Miami rappers are in it too.", "CLIP:extended_look_07899", None,
+         "curious"),
+        ("They play the Real Dimez.", "OFFICIAL:vi_Real_Dimez_03", None, None),
+        ("In the game, Bae-Luxe and Roxy have been friends since school, and they live on social media.",
+         "OFFICIAL:vi_Real_Dimez_04", None, None),
+        ("They made money shaking down local drug dealers, then turned it into rap.", "OFFICIAL:vi_Real_Dimez_01",
+         None, None),
+        ("Now they're signed to Only Raw Records, Dre'Quan Priest's label.", "OFFICIAL:vi_DreQuan_Priest_04", None, None),
+        ("Roxy is Krissy Celess, a Miami rapper.", "FACT", "KRISSY CELESS|PLAYS ROXY", "excited"),
+        ("Bae-Luxe is Hood Brat, from Love and Hip Hop Miami.", "FACT", "HOOD BRAT|PLAYS BAE-LUXE", None),
+        ("Krissy announced it herself: I can finally announce that I play Roxy Rashad of The Real Dimez.",
+         "OFFICIAL:vi_Real_Dimez_03", "QUOTE: KRISSY CELESS", None),
+        ("And in real life, the two of them dropped a song together this year.", "OFFICIAL:vi_Real_Dimez_04", None,
+         "amused"),
+        ("Would you play the Real Dimez on the radio in GTA 6? Tell me.", "OFFICIAL:vi_Real_Dimez_01", None, None),
+    ],
+    facts=[
+        {"claim": "VGC full cast list: 'Roxy Rashad — Krissy Celess', 'Bae-Luxe — Hood Brat'. HotNewHipHop (26 Nov 2026): "
+                  "Hood Brat and Krissy Celess 'voice Bae-Luxe and Roxy Rashad, the fictional duo known as Real Dimez'; "
+                  "both are Miami rappers; Hood Brat joined Love & Hip Hop: Miami as a main cast member in season three; "
+                  "Celess on X: 'I can finally announce that I play Roxy Rashad of The Real Dimez.'; 'F.A.B.' with Hood "
+                  "Brat (April 2026); the duo is signed to Only Raw Records, run by Dre'Quan Priest.",
+         "sources": [VGC_CAST, HNHH_DIMEZ], "main": True},
+        {"claim": "Red Bull (GTA 6 characters): 'Bae-Luxe and Roxy have been friends since secondary school'; before music "
+                  "they made money extorting local drug dealers, then turned it into rap and social media content; they "
+                  "signed with Only Raw Records, Dre'Quan Priest's label. Game Informer: they are high school friends and "
+                  "'heavily invested in social media'.",
+         "sources": [RB_CAST, GI_CHARS], "main": True},
+    ],
+    description="GTA 6's rap duo the Real Dimez, Bae-Luxe and Roxy, are played by real Miami rappers Hood Brat and Krissy "
+                "Celess.\nSources: VGC (cast list), HotNewHipHop, Red Bull, Game Informer.",
+    hashtags=["#GTA6", "#RealDimez", "#GTAVI"],
+)
+
+
+GR_JASON_QUIET = ("https://gamesradar.com/uk/games/grand-theft-auto/gta-6s-narrative-lead-says-jasons-reserved-demeanor-"
+                  "was-inspired-by-a-1972-crime-movie-and-research-we-were-doing-around-veterans")
+S["gta6-jason-quiet"] = dict(
+    # R11 people story (9 Dec run): Rockstar's own words on why Jason barely talks (Rupert Humphries to Destructoid,
+    # reported by GamesRadar 21 Nov 2026). The payoff is a real in-game line from Jason (Fox gameplay, subtitled).
+    title="Jason Barely TALKS in GTA 6, and Rockstar Says Why",
+    thumb_text="JASON'S SILENCE",
+    hook_card="JASON BARELY TALKS",
+    cover_lines=["JASON BARELY TALKS", "INSPIRED BY MCQUEEN", "AND ARMY RANGERS"],
+    cover_frame={"shot": "trailer_2_00976", "f": 0.2, "x": 0.46},   # Jason close-up in a car (faces list)
+    headline="Why Jason barely talks",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason barely talks in GTA 6, and Rockstar did that on purpose.", "CLIP:free_Ri94O2FlMGw_03889", None, "curious"),
+        ("Rupert Humphries, Rockstar's head of narrative, said where it came from.", "FACT",
+         "RUPERT HUMPHRIES|ROCKSTAR NARRATIVE", None),
+        ("A crime movie from 1972: Sam Peckinpah's The Getaway.", "FACT", "THE GETAWAY|1972", None),
+        ("Its star, Steve McQueen, was famous for pulling lines out of scripts,", "OFFICIAL:vi_Jason_Duval_09",
+         None, None),
+        ("and saying things with his presence alone.", "OFFICIAL:vi_Jason_Duval_02", None, None),
+        ("Rockstar wanted some of that in Jason.", "OFFICIAL:vi_Jason_Duval_01", None, "serious"),
+        ("It matched their research on veterans, especially former Army Rangers.", "CLIP:free_Rg-AzVZzfOs_r0125_00060",
+         None, None),
+        ("In the game, they're called Marauders.", "FACT", "IN THE GAME|MARAUDERS", None),
+        ("Men who typically aren't running their mouths, unless it's strictly necessary.",
+         "CLIP:free_Ri94O2FlMGw_03450", None, None),
+        ("A rival's friend: you guys are so screwed.", "CLIP:free_Ri94O2FlMGw_03848", None, None),
+        ("Jason: I don't like threats, man.", "CLIP:free_Ri94O2FlMGw_03871", None, "amused"),
+        ("Quiet Jason, or should he talk more? Tell me.", "CLIP:extended_look_03021", None, None),
+    ],
+    facts=[
+        {"claim": "GamesRadar (21 Nov 2026): Rupert Humphries, senior vice president of narrative at Rockstar Games, in a "
+                  "statement to Destructoid, said of similar crime movies 'one of the ones that really stood out was [Sam] "
+                  "Peckinpah's The Getaway' (1972); Steve McQueen 'was famous for pulling lines out of scripts and saying "
+                  "things with his presence alone'; the team wanted Jason to have some of that; it 'resonated with the "
+                  "research we were doing around veterans and particularly former Army Rangers', called 'Marauders' in "
+                  "the game's world, men who 'typically aren't running their mouths or reacting to something unless it's "
+                  "strictly necessary'.",
+         "sources": [GR_JASON_QUIET], "main": True},
+        {"claim": "Gameplay video 'Gta 6 Free To Use Gameplay No Copyright ... #20' (Fox - No Copyright Gameplay), Island "
+                  "Dreams mission (played as Jason, per Alucare): after 'You guys are so screwed', the shirtless man in a "
+                  "cap and sunglasses (Jason) says 'I don't like threats, man' (subtitle).",
+         "sources": [FOX, ALU_ISLAND], "main": True},
+    ],
+    description="Why does Jason barely talk in GTA 6? Rockstar's Rupert Humphries says Steve McQueen in The Getaway "
+                "(1972) and research on former Army Rangers shaped him.\nSources: GamesRadar (Destructoid statement), "
+                "Alucare; gameplay: Fox - No Copyright Gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTAVI"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

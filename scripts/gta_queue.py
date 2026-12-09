@@ -341,6 +341,12 @@ V = {
   "G1 (8 Dec): real free-to-use gameplay; the drive-thru refuses Lucia's dirt bike, then her first robbery. Every line = what the clip shows."),
   "gta6-jason-car-sea": ("Jason Drove His Car Straight Into the SEA in GTA 6 💀",
   "G1 + E9 part 1 (8 Dec): Jason drives his SUV into the sea, swims to a boat, reaches an island; cliffhanger for part 2."),
+  "gta6-sir-todd": ("Jason Met His Boss's RIVAL in GTA 6 💀",
+  "G1 + E9 part 2 of jason-dive (9 Dec): Sir Todd Bancroft walks into Kenton's dive shop; subtitled lines only."),
+  "gta6-real-dimez": ("GTA 6's Real Dimez Are REAL Miami Rappers",
+  "R11 real people (9 Dec): Krissy Celess (Roxy) and Hood Brat (Bae-Luxe) play the Real Dimez (VGC cast list, HNHH)."),
+  "gta6-jason-quiet": ("Jason Barely TALKS in GTA 6, and Rockstar Says Why",
+  "R11 people story (9 Dec): Rupert Humphries: Steve McQueen in The Getaway and Army Rangers research shaped Jason."),
   "gta6-jason-island-fight": ("Jason Picked the WRONG Beach in GTA 6 💀",
   "G1 + E9 part 2 (8 Dec): the island beach camp, a three-on-one fight, Jason the last one standing."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
@@ -605,6 +611,9 @@ PLAN = [
  ("2026-12-09", "2026-12-10T02:00:00Z", "gta6-raul-perez"),        # R11 real person behind Raul
  ("2026-12-10", "2026-12-10T12:00:00Z", "gta6-lucia-drive-thru"),  # 8 Dec session: G1 from new Mac footage (Ftug robbery); the game's own message on screen
  ("2026-12-10", "2026-12-10T14:00:00Z", "gta6-jason-car-sea"),     # 8 Dec session: G1 + E9 part 1 (part 2 island-fight, 11 Dec 14:00)
+ ("2026-12-10", "2026-12-10T17:00:00Z", "gta6-sir-todd"),          # 9 Dec run: G1 + E9 part 2 of jason-dive (same slot)
+ ("2026-12-10", "2026-12-10T20:00:00Z", "gta6-jason-quiet"),       # 9 Dec run: R11 Rockstar's words on Jason
+ ("2026-12-10", "2026-12-11T02:00:00Z", "gta6-real-dimez"),        # 9 Dec run: R11 real rappers behind the Real Dimez
  ("2026-12-11", "2026-12-11T14:00:00Z", "gta6-jason-island-fight"),  # 8 Dec session: E9 part 2 of car-sea, same slot next day
 ]
 

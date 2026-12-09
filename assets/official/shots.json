@@ -2128,7 +2128,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 384.8,
    "end": 387.1,
-   "shows": "Gameplay (Fox, free to use): cutscene: a man in a teal tank top and yellow glasses smirks (subtitle: 'You guys are so screwed')",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Sir Todd's friend, a large man in a teal tank top and yellow glasses, smirks (subtitle: 'You guys are so screwed')",
    "source": "free",
    "x": 0.55
   },
@@ -2136,7 +2136,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 387.1,
    "end": 388.9,
-   "shows": "Gameplay (Fox, free to use): cutscene: a shirtless long-haired man in a cap and sunglasses, deadpan (subtitle: 'I don't like threats, man')",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses), deadpan close-up (subtitle: 'I don't like threats, man')",
    "source": "free",
    "x": 0.4
   },
@@ -2144,7 +2144,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 393.2,
    "end": 399.2,
-   "shows": "Gameplay (Fox, free to use): cutscene: an older man in a floral shirt looks up dramatically inside a dive shop",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Sir Todd looks up dramatically; the man in teal and Kenton behind him",
    "source": "free",
    "x": 0.3
   },
@@ -2152,7 +2152,7 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 406.7,
    "end": 408.3,
-   "shows": "Gameplay (Fox, free to use): cutscene: the long-haired man in sunglasses, deadpan close-up (subtitle: 'I find everything')",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses), deadpan close-up (subtitle: 'I find everything')",
    "source": "free",
    "x": 0.45
   },
@@ -3435,121 +3435,122 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 321.2,
    "end": 327.0,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Sir Todd (grey curly hair, floral shirt) in the dive shop beside a large man in a teal tank top; shirtless Jason (cap, sunglasses) leans on the counter (subtitle 'I swam two wrecks this week, that were allegedly unexplored')",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.45
   },
   "free_Ri94O2FlMGw_03270": {
    "clip": "free_Ri94O2FlMGw",
    "start": 327.0,
    "end": 333.8,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Sir Todd from behind at the shop door, looking out",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.4
   },
   "free_Ri94O2FlMGw_03386": {
    "clip": "free_Ri94O2FlMGw",
    "start": 338.6,
    "end": 345.0,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Sir Todd leans over a wicker shelf, searching it (subtitle 'I always find something')",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.5
   },
   "free_Ri94O2FlMGw_03450": {
    "clip": "free_Ri94O2FlMGw",
    "start": 345.0,
    "end": 352.0,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses) and the man in the teal tank top face each other",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.6
   },
   "free_Ri94O2FlMGw_03520": {
    "clip": "free_Ri94O2FlMGw",
    "start": 352.0,
    "end": 358.0,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses) faces Sir Todd (back of his curly head) by the wetsuit wall (subtitle 'you are nobody. You can always play dumb if you get caught')",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.4
   },
   "free_Ri94O2FlMGw_03580": {
    "clip": "free_Ri94O2FlMGw",
    "start": 358.0,
    "end": 364.5,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses) faces Sir Todd (back of his curly head)",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.4
   },
   "free_Ri94O2FlMGw_03645": {
    "clip": "free_Ri94O2FlMGw",
    "start": 364.5,
    "end": 371.3,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Sir Todd looks down at the counter; Kenton (yellow beanie) behind him",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.4
   },
   "free_Ri94O2FlMGw_03787": {
    "clip": "free_Ri94O2FlMGw",
    "start": 378.7,
    "end": 384.8,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Kenton and Jason (back) watch Sir Todd at the door (subtitle 'and I just need to catch you once, and then it's over')",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.5
   },
   "free_Ri94O2FlMGw_03889": {
    "clip": "free_Ri94O2FlMGw",
    "start": 388.9,
    "end": 393.2,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses) close-up, Sir Todd's curly hair in the foreground (a subtitle question on screen)",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.4
   },
   "free_Ri94O2FlMGw_03992": {
    "clip": "free_Ri94O2FlMGw",
    "start": 399.2,
    "end": 403.0,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Sir Todd in the foreground, the man in teal and Kenton behind",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.45
   },
   "free_Ri94O2FlMGw_04030": {
    "clip": "free_Ri94O2FlMGw",
    "start": 403.0,
    "end": 406.7,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Sir Todd waves a hand by the door (subtitle 'no, no. Now, I will find proof.')",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.5
   },
   "free_Ri94O2FlMGw_04083": {
    "clip": "free_Ri94O2FlMGw",
    "start": 408.3,
    "end": 415.0,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Kenton (yellow beanie) standing in the shop, side view",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.35
   },
   "free_Ri94O2FlMGw_04150": {
    "clip": "free_Ri94O2FlMGw",
    "start": 415.0,
    "end": 422.0,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Jason close-up",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.45,
+   "avoid": "swearing subtitle on screen"
   },
   "free_Ri94O2FlMGw_04220": {
    "clip": "free_Ri94O2FlMGw",
    "start": 422.0,
    "end": 430.0,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Kenton walks past Jason (out of focus)",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.5
   },
   "free_Ri94O2FlMGw_04300": {
    "clip": "free_Ri94O2FlMGw",
    "start": 430.0,
    "end": 439.8,
-   "shows": "Gameplay (Fox, free to use): dive-shop cutscene (not described yet)",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Jason and Kenton shake hands (subtitle 'I don't doubt it, man')",
    "source": "free",
-   "avoid": "not described yet (9 Dec): look before use"
+   "x": 0.6
   }
  }
 }
