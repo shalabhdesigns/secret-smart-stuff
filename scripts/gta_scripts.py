@@ -5577,7 +5577,7 @@ S["gta6-jason-secret-son"] = dict(
     thumb_text="SECRET SON",
     hook_card="JASON HAS A SON",
     cover_lines=["JASON HAS A SON", "LUCIA NEVER TOLD HIM", "HIS NAME IS TOMMY"],
-    cover_frame={"shot": "extended_look_03021", "f": 0.8, "x": 0.3},   # Jason close-up, Lucia behind (faces list, unused)
+    cover_frame={"shot": "trailer_1_00065", "f": 0.5, "x": 0.33},   # Lucia in prison (dry render: the Jason frame was dim and blurred)
     headline="Jason didn't know he had a son",
     open="motion",
     experiment="R11-real-people",
@@ -5592,7 +5592,7 @@ S["gta6-jason-secret-son"] = dict(
         ("Before she gets out, he buys a gold chain with Tomás's name on it.", "FACT", "A GOLD CHAIN|ENGRAVED: TOMAS",
          None),
         ("Later, Lucia can send her aunt five thousand dollars for him.", "OFFICIAL:vi_Lucia_Caminos_09", None, None),
-        ("A few days later, Lorena sends Lucia photos of Tommy.", "OFFICIAL:vi_Lucia_Caminos_08", None, None),
+        ("A few days later, Lorena sends Lucia photos of Tommy.", "CLIP:extended_look_09026", None, None),   # dry render: _08 showed only a backpack
         ("Send money twice, and the bank gets suspicious.", "FACT", "THE BANK|GETS SUSPICIOUS", None),
         ("So her aunt covers it with a story about winning the lottery.", "CLIP:extended_look_07899", None, "amused"),
         ("Would Jason make a good dad? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_13", None, None),
@@ -5631,8 +5631,8 @@ S["gta6-kordell-tyson"] = dict(
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Jason and Lucia's next job in GTA 6 is robbing a bodybuilder's gang, and he's a real movie tough guy.", "CLIP:extended_look_03021", None,
-         "curious"),
+        ("Jason and Lucia's next job in GTA 6: rob a real movie tough guy.", "CLIP:extended_look_10132", None,
+         "curious"),   # dry render: 03021 opened on a dark alley
         ("He's Kordell Grant, played by Michael Jai White.", "FACT", "MICHAEL JAI WHITE|PLAYS KORDELL GRANT", None),
         ("Yes, the actor who played Mike Tyson in the movie Tyson.", "FACT", "HE PLAYED|MIKE TYSON", "excited"),
         ("He was also Spawn, and Gambol in The Dark Knight.", "FACT", "SPAWN|THE DARK KNIGHT", None),
@@ -5673,12 +5673,12 @@ S["gta6-radio-stars"] = dict(
     thumb_text="SCAR IS A DJ",
     hook_card="SCAR IS YOUR DJ",
     cover_lines=["SCAR FROM LION KING", "IS A RADIO DJ", "SO IS KEITH RICHARDS"],
-    cover_frame={"shot": "extended_look_09026", "f": 0.6, "x": 0.58},   # Lucia driving, face clear (faces list)
+    cover_frame={"image": "img8", "zone": "lower"},   # Lucia close-up in the car, neon (dry render: the driving frame put her face behind the logo)
     headline="Famous voices on Jason's car radio",
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Turn on the radio in Jason and Lucia's car in GTA 6, and Scar from The Lion King might be your DJ.",
+        ("Scar from The Lion King is a radio DJ in Jason and Lucia's car in GTA 6.",
          "CLIP:extended_look_07899", None, "curious"),
         ("Jeremy Irons, the voice of Scar, hosts Kaleidoscope FM as DJ Dicky.", "FACT", "JEREMY IRONS|KALEIDOSCOPE FM",
          None),
@@ -5719,7 +5719,7 @@ S["gta6-jason-gator"] = dict(
     thumb_text="GATOR",
     hook_card="JASON VS THE GATOR",
     cover_lines=["AN ALLIGATOR", "GRABBED JASON", "THE GAME JUDGED HIM"],
-    cover_frame={"shot": "free_KGPht-3mp9Y_r0300_00230", "f": 0.4, "x": 0.45},   # the lunge
+    cover_frame={"shot": "free_KGPht-3mp9Y_r0300_00170", "f": 0.2, "x": 0.45},   # Jason and the alligator on the shore (the lunge frame was blurred)
     headline="Jason vs the alligator",
     open="motion",
     experiment="G1-gameplay-story",
@@ -5728,11 +5728,11 @@ S["gta6-jason-gator"] = dict(
         ("He was walking down to the water,", "CLIP:free_KGPht-3mp9Y_r0300_00000", None, None),
         ("and it was lying right there on the sand.", "CLIP:free_KGPht-3mp9Y_r0300_00170", None, None),
         ("He ran for the rocks, screen glowing red.", "CLIP:free_KGPht-3mp9Y_r0300_00290", None, None),
-        ("Then Jason turned around with his shotgun.", "CLIP:free_KGPht-3mp9Y_r0300_00330", None, "serious"),
+        ("Then Jason turned around with his shotgun.", "CLIP:free_KGPht-3mp9Y_r0300_00450", None, "serious"),   # dry render: 00330 runs into the weapon wheel
         ("And the game judged him: extremely violent behavior will contribute toward a psycho criminal profile.",
          "FACT", "EXTREMELY VIOLENT|BEHAVIOR -> PSYCHO|CRIMINAL PROFILE", "amused"),
         ("Jason just walked off under the bridge.", "CLIP:free_KGPht-3mp9Y_r0300_00760", None, None),
-        ("Self-defense, or psycho? Tell me.", "CLIP:free_KGPht-3mp9Y_r0300_00580", None, None),
+        ("Self-defense, or psycho? Tell me.", "CLIP:free_KGPht-3mp9Y_r0300_00170", None, None),   # dry render: 00580 opens on the clothes menu
     ],
     facts=[
         {"claim": "Gameplay video (Playlon, free to use, " + KGP + "): Jason walks to the shore, an alligator on the sand "

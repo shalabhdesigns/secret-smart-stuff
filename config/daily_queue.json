@@ -31164,7 +31164,7 @@
        "img5": "CLIP:trailer_1_00084",
        "img6": "OFFICIAL:vi_Jason_Duval_02",
        "img7": "OFFICIAL:vi_Lucia_Caminos_09",
-       "img8": "OFFICIAL:vi_Lucia_Caminos_08",
+       "img8": "CLIP:extended_look_09026",
        "img9": "CLIP:extended_look_07899",
        "img10": "OFFICIAL:vi_Jason_and_Lucia_13"
       },
@@ -31411,9 +31411,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "extended_look_03021",
-        "f": 0.8,
-        "x": 0.3
+        "shot": "trailer_1_00065",
+        "f": 0.5,
+        "x": 0.33
        }
       }
      },
@@ -31717,11 +31717,11 @@
       "thumb_text": "TYSON ACTOR",
       "hook_card": "THE TYSON ACTOR",
       "hooks": [
-       "Jason and Lucia's next job in GTA 6 is robbing a bodybuilder's gang, and he's a real movie tough guy."
+       "Jason and Lucia's next job in GTA 6: rob a real movie tough guy."
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_03021",
+       "img1": "CLIP:extended_look_10132",
        "img2": "OFFICIAL:vi_Raul_Bautista_01",
        "img3": "OFFICIAL:vi_Raul_Bautista_03",
        "img4": "CLIP:trailer_2_00498",
@@ -31732,7 +31732,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "Jason and Lucia's next job in GTA 6 is robbing a bodybuilder's gang, and he's a real movie tough guy.",
+        "narration": "Jason and Lucia's next job in GTA 6: rob a real movie tough guy.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -31990,7 +31990,7 @@
       "thumb_text": "SCAR IS A DJ",
       "hook_card": "SCAR IS YOUR DJ",
       "hooks": [
-       "Turn on the radio in Jason and Lucia's car in GTA 6, and Scar from The Lion King might be your DJ."
+       "Scar from The Lion King is a radio DJ in Jason and Lucia's car in GTA 6."
       ],
       "chosen_hook": 0,
       "images": {
@@ -32005,7 +32005,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "Turn on the radio in Jason and Lucia's car in GTA 6, and Scar from The Lion King might be your DJ.",
+        "narration": "Scar from The Lion King is a radio DJ in Jason and Lucia's car in GTA 6.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -32193,9 +32193,8 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "extended_look_09026",
-        "f": 0.6,
-        "x": 0.58
+        "image": "img8",
+        "zone": "lower"
        }
       }
      },
@@ -32264,9 +32263,8 @@
        "img2": "CLIP:free_KGPht-3mp9Y_r0300_00000",
        "img3": "CLIP:free_KGPht-3mp9Y_r0300_00170",
        "img4": "CLIP:free_KGPht-3mp9Y_r0300_00290",
-       "img5": "CLIP:free_KGPht-3mp9Y_r0300_00330",
-       "img6": "CLIP:free_KGPht-3mp9Y_r0300_00760",
-       "img7": "CLIP:free_KGPht-3mp9Y_r0300_00580"
+       "img5": "CLIP:free_KGPht-3mp9Y_r0300_00450",
+       "img6": "CLIP:free_KGPht-3mp9Y_r0300_00760"
       },
       "scenes": [
        {
@@ -32378,7 +32376,7 @@
        {
         "id": "b8",
         "narration": "Self-defense, or psycho? Tell me.",
-        "image": "img7",
+        "image": "img3",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -32420,8 +32418,8 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "free_KGPht-3mp9Y_r0300_00230",
-        "f": 0.4,
+        "shot": "free_KGPht-3mp9Y_r0300_00170",
+        "f": 0.2,
         "x": 0.45
        }
       }

@@ -3173,7 +3173,8 @@
    "end": 45.0,
    "shows": "Gameplay (Playlon, free to use): Jason aims his shotgun at the alligator on the shore",
    "source": "free",
-   "x": 0.45
+   "x": 0.45,
+   "avoid": "game menu on screen (weapon wheel / clothes menu; 10 Dec dry render)"
   },
   "free_KGPht-3mp9Y_r0300_00450": {
    "clip": "free_KGPht-3mp9Y_r0300",
@@ -3189,7 +3190,8 @@
    "end": 68.0,
    "shows": "Gameplay (Playlon, free to use): Jason with his shotgun beside the dead alligator on the sand",
    "source": "free",
-   "x": 0.45
+   "x": 0.45,
+   "avoid": "game menu on screen (weapon wheel / clothes menu; 10 Dec dry render)"
   },
   "free_KGPht-3mp9Y_r0300_00760": {
    "clip": "free_KGPht-3mp9Y_r0300",
