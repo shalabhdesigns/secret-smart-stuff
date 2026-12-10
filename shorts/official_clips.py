@@ -435,7 +435,9 @@ if __name__ == "__main__":
         have = shots_catalogue()
         desc = describe(sh, have=have)
         for sid, v in desc.items():      # keep the drug rule (16 Nov 2026)
-            if not v.get("avoid") and any(w in v["shows"].lower() for w in ("drug", "meth", "cocaine", " lab")):
+            # 10 Dec 2026: whole words only - "something" matched "meth" and banned a clean Sir Todd shot after its
+            # script was checked, so the render swapped in an unrelated night bike ride.
+            if not v.get("avoid") and re.search(r"\b(drugs?|meth|cocaine|lab)\b", v["shows"].lower()):
                 v["avoid"] = "drugs"
         (BASE / "shots.json").write_text(json.dumps(
             {"note": "Shots of Rockstar's official GTA VI videos (rockstargames.com/VI/media/videos), described by "
