@@ -31124,6 +31124,327 @@
   },
   {
    "action": "produce",
+   "topic": "gta6-jason-secret-son",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-secret-son-2026-12-11",
+   "day": "2026-12-11",
+   "topic_def": {
+    "id": "gta6-jason-secret-son",
+    "title": "Jason Has a SECRET Son in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason Has a SECRET Son in GTA 6",
+     "angle": "R11 people story (10 Dec): Tomás is Jason and Lucia's son; Lucia never told Jason; aunt Lorena raises him (PowerPyx, TechWiser).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason Has a SECRET Son in GTA 6",
+      "thumb_text": "SECRET SON",
+      "hook_card": "JASON HAS A SON",
+      "hooks": [
+       "Jason has a son in GTA 6, and for a long time, he had no idea."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10196",
+       "img2": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img3": "CLIP:extended_look_10132",
+       "img4": "CLIP:trailer_1_00065",
+       "img5": "CLIP:trailer_1_00084",
+       "img6": "OFFICIAL:vi_Jason_Duval_02",
+       "img7": "OFFICIAL:vi_Lucia_Caminos_09",
+       "img8": "OFFICIAL:vi_Lucia_Caminos_08",
+       "img9": "CLIP:extended_look_07899",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_13"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason has a son in GTA 6, and for a long time, he had no idea.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "His name is Tomás, Tommy for short, and his mom is Lucia.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "LUCIA",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Lucia didn't tell Jason she was pregnant.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Then she got locked up.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "While she's inside, her aunt Lorena raises Tommy.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "AUNT LORENA|RAISES TOMMY"
+       },
+       {
+        "id": "b6",
+        "narration": "Jason finds out about Tommy while Lucia is in prison.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And he's thrilled.",
+        "image": "img6",
+        "delivery": "warm",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Before she gets out, he buys a gold chain with Tomás's name on it.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "A GOLD CHAIN|ENGRAVED: TOMAS"
+       },
+       {
+        "id": "b9",
+        "narration": "Later, Lucia can send her aunt five thousand dollars for him.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "A few days later, Lorena sends Lucia photos of Tommy.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Send money twice, and the bank gets suspicious.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "THE BANK|GETS SUSPICIOUS"
+       },
+       {
+        "id": "b12",
+        "narration": "So her aunt covers it with a story about winning the lottery.",
+        "image": "img9",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b13",
+        "narration": "Would Jason make a good dad? Tell me.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "PowerPyx (Tomás page): Jason Duval is the father; 'Lucia had his baby boy \"Tommy\" (Tomás) without telling him she got pregnant from him'; 'Lorena Caminos (she takes care of Lucia's baby while Lucia is in prison)'.",
+        "sources": [
+         "https://www.powerpyx.com/?p=376152"
+        ],
+        "main": true
+       },
+       {
+        "claim": "TechWiser (20 Nov 2026): 'Tomás is the son of Lucia Caminos and Jason Duval'; during her time inside he lives with Lucia's aunt Lorena; 'Jason didn't even know he had a son until Lucia was in prison'; Jason is thrilled and 'even buys a custom gold chain engraved with Tomás's name before Lucia is released'.",
+        "sources": [
+         "https://techwiser.com/gta-6-tomas-tommy/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "PowerPyx (Lorena page): 'Lorena is Lucia's aunt'; in Chapter 3 Lucia can send her $5,000 twice through BuckMe; after the second, Lorena tells Lucia to stop because the bank has grown suspicious, and covers the transfers with a made-up story about winning the lottery.",
+        "sources": [
+         "https://www.powerpyx.com/?p=376259"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Jason and Lucia have a son in GTA 6: Tomás, Tommy for short. Lucia never told Jason; her aunt Lorena raises him while Lucia is in prison.\nSources: PowerPyx, TechWiser.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#LuciaCaminos"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Jason didn't know he had a son",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON HAS A SON",
+        "LUCIA NEVER TOLD HIM",
+        "HIS NAME IS TOMMY"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_03021",
+        "f": 0.8,
+        "x": 0.3
+       }
+      }
+     },
+     "publish_at": "2026-12-11T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
    "topic": "gta6-jason-island-fight",
    "fresh": true,
    "nonce": "gta-footage-gta6-jason-island-fight-2026-12-11",
@@ -31340,6 +31661,772 @@
       }
      },
      "publish_at": "2026-12-11T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-kordell-tyson",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-kordell-tyson-2026-12-11",
+   "day": "2026-12-11",
+   "topic_def": {
+    "id": "gta6-kordell-tyson",
+    "title": "The Actor Who Played Mike TYSON Is in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "The Actor Who Played Mike TYSON Is in GTA 6",
+     "angle": "R11 famous name (10 Dec): Michael Jai White plays Kordell Grant, the gym crew boss Raul, Jason and Lucia rob (VGC, Beebom, Games.gg).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "The Actor Who Played Mike TYSON Is in GTA 6",
+      "thumb_text": "TYSON ACTOR",
+      "hook_card": "THE TYSON ACTOR",
+      "hooks": [
+       "Jason and Lucia's next job in GTA 6 is robbing a bodybuilder's gang, and he's a real movie tough guy."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_03021",
+       "img2": "OFFICIAL:vi_Raul_Bautista_01",
+       "img3": "OFFICIAL:vi_Raul_Bautista_03",
+       "img4": "CLIP:trailer_2_00498",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_07",
+       "img6": "CLIP:extended_look_10387",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_03"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason and Lucia's next job in GTA 6 is robbing a bodybuilder's gang, and he's a real movie tough guy.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "He's Kordell Grant, played by Michael Jai White.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "MICHAEL JAI WHITE|PLAYS KORDELL GRANT"
+       },
+       {
+        "id": "b3",
+        "narration": "Yes, the actor who played Mike Tyson in the movie Tyson.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "HE PLAYED|MIKE TYSON"
+       },
+       {
+        "id": "b4",
+        "narration": "He was also Spawn, and Gambol in The Dark Knight.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "SPAWN|THE DARK KNIGHT"
+       },
+       {
+        "id": "b5",
+        "narration": "In the game, Raul the bank robber sees Kordell as a rival.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "RAUL",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "They once worked together, until Kordell left Raul behind on a heist.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Raul got arrested.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Now Raul has a plan to rob Kordell's gang, and he brings in Jason and Lucia.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "His base is a gym. The mission where you meet him? Heavy Lifting.",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Would you rob the man who played Mike Tyson? Tell me.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "VGC full cast list: 'Kordell Grant — Michael Jai White'.",
+        "sources": [
+         "https://www.videogameschronicle.com/guide/gta-6-full-cast-confirmed-every-actor-in-grand-theft-auto-6/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Beebom (30 Nov 2026): 'Kordell Grant is a bodybuilder and leader of a heist crew in GTA 6'; he once worked with Raul but abandoned him during a heist, which led to Raul's arrest; 'Raul considers Grant one of his competitors and sets up a plan to steal from him with Jason and Lucia'; Michael Jai White played Mike Tyson in Tyson.",
+        "sources": [
+         "https://beebom.com/gta-6-kordell-grant-michael-jai-white/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Games.gg (2 Dec 2026): Kordell's base is Ajax's Gym in Washington Beach; you meet him in the Chapter 4 mission Heavy Lifting; Michael Jai White's roles include Mike Tyson in Tyson, Al Simmons in Spawn and Gambol in The Dark Knight.",
+        "sources": [
+         "https://games.gg/grand-theft-auto-vi/guides/who-does-michael-jai-white-play-in-grand-theft-auto-6/"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Kordell Grant, the bodybuilder crew boss Jason and Lucia go after in GTA 6, is played by Michael Jai White: Mike Tyson in Tyson, Spawn, Gambol in The Dark Knight.\nSources: VGC, Beebom, Games.gg.",
+      "hashtags": [
+       "#GTA6",
+       "#MichaelJaiWhite",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Mike Tyson's actor is in GTA 6",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "MIKE TYSON'S ACTOR",
+        "IS JASON AND LUCIA'S",
+        "NEXT TARGET"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_10387",
+        "f": 0.5,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-11T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-radio-stars",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-radio-stars-2026-12-11",
+   "day": "2026-12-11",
+   "topic_def": {
+    "id": "gta6-radio-stars",
+    "title": "Jeremy Irons, the Voice of SCAR, Is a GTA 6 DJ",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jeremy Irons, the Voice of SCAR, Is a GTA 6 DJ",
+     "angle": "R11 famous names (10 Dec): Jeremy Irons, Keith Richards, Buddy Guy, Weird Al, Bad Bunny, Jason Sudeikis on the radio (VGC, BroBible).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jeremy Irons, the Voice of SCAR, Is a GTA 6 DJ",
+      "thumb_text": "SCAR IS A DJ",
+      "hook_card": "SCAR IS YOUR DJ",
+      "hooks": [
+       "Turn on the radio in Jason and Lucia's car in GTA 6, and Scar from The Lion King might be your DJ."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_07899",
+       "img2": "OFFICIAL:vi_Jason_and_Lucia_06",
+       "img3": "OFFICIAL:vi_Jason_Duval_19",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_07",
+       "img5": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img6": "OFFICIAL:vi_Jason_Duval_02",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_03"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Turn on the radio in Jason and Lucia's car in GTA 6, and Scar from The Lion King might be your DJ.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Jeremy Irons, the voice of Scar, hosts Kaleidoscope FM as DJ Dicky.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "JEREMY IRONS|KALEIDOSCOPE FM"
+       },
+       {
+        "id": "b3",
+        "narration": "It plays international music and covers of pop songs.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Switch to the blues station, and the DJ is Keith Richards of the Rolling Stones.",
+        "image": "img2",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "KEITH RICHARDS|BLUES RADIO"
+       },
+       {
+        "id": "b5",
+        "narration": "He shares it with blues legend Buddy Guy, two guitar greats on one station.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "The eighties station? Weird Al Yankovic.",
+        "image": "img3",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "WEIRD AL|VICE CITY FM"
+       },
+       {
+        "id": "b7",
+        "narration": "He hosts it with Brigitte Nielsen, and he wrote some of the ads too.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Bad Bunny hosts the Latin station, Cocoteo FM.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "And Jason Sudeikis, Ted Lasso himself, plays a talk radio host.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Which station is on in your car? Tell me.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "VGC (21 Nov 2026): Jeremy Irons hosts Kaleidoscope FM (DJ Dicky; 'International music and covers of pop songs'); Keith Richards (DJ Keith) and Buddy Guy (DJ Buddy) host Gloriana Blues Radio; 'Weird Al' Yankovic (DJ Al) and Brigitte Nielsen (Madame Brigitte) host Vice City FM ('80s'); Jason Sudeikis plays Richard Bastion on WKTT Talk Radio; Bad Bunny hosts Cocoteo FM (El Martillo, 'Modern Latin').",
+        "sources": [
+         "https://www.videogameschronicle.com/guide/gta-6-radio-djs-and-podcast-hosts-every-famous-voice-on-gta-6s-radio/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "BroBible (23 Nov 2026): Jeremy Irons 'plays DJ Dicky, host of Kaleidoscope FM'; Keith Richards 'hosts Gloriana Blues Radio as DJ Keith'; Weird Al 'plays DJ Al on Vice City FM' with Brigitte Nielsen and contributes writing, original music and ads; Jason Sudeikis 'voices Richard Bastion'. Jeremy Irons voiced Scar in The Lion King (1994); Jason Sudeikis plays Ted Lasso; Keith Richards is the Rolling Stones' guitarist.",
+        "sources": [
+         "https://brobible.com/culture/article/grand-theft-auto-6-celebrity-cameos-voice-roles/"
+        ],
+        "main": true
+       }
+      ],
+      "description": "GTA 6's radio DJs include Jeremy Irons (the voice of Scar), Keith Richards and Buddy Guy, Weird Al Yankovic with Brigitte Nielsen, Bad Bunny, and Jason Sudeikis.\nSources: VGC, BroBible.",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GTA6Radio"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Famous voices on Jason's car radio",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "SCAR FROM LION KING",
+        "IS A RADIO DJ",
+        "SO IS KEITH RICHARDS"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_09026",
+        "f": 0.6,
+        "x": 0.58
+       }
+      }
+     },
+     "publish_at": "2026-12-11T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-gator",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-gator-2026-12-11",
+   "day": "2026-12-11",
+   "topic_def": {
+    "id": "gta6-jason-gator",
+    "title": "Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
+     "angle": "G1 single moment (10 Dec): an alligator grabs Jason; the game's psycho-profile warning is the payoff (Playlon free footage).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
+      "thumb_text": "GATOR",
+      "hook_card": "JASON VS THE GATOR",
+      "hooks": [
+       "An alligator grabbed Jason in GTA 6."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_KGPht-3mp9Y_r0300_00230",
+       "img2": "CLIP:free_KGPht-3mp9Y_r0300_00000",
+       "img3": "CLIP:free_KGPht-3mp9Y_r0300_00170",
+       "img4": "CLIP:free_KGPht-3mp9Y_r0300_00290",
+       "img5": "CLIP:free_KGPht-3mp9Y_r0300_00330",
+       "img6": "CLIP:free_KGPht-3mp9Y_r0300_00760",
+       "img7": "CLIP:free_KGPht-3mp9Y_r0300_00580"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "An alligator grabbed Jason in GTA 6.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "He was walking down to the water,",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "and it was lying right there on the sand.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "He ran for the rocks, screen glowing red.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Then Jason turned around with his shotgun.",
+        "image": "img5",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "And the game judged him: extremely violent behavior will contribute toward a psycho criminal profile.",
+        "image": "img5",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "EXTREMELY VIOLENT|BEHAVIOR -> PSYCHO|CRIMINAL PROFILE"
+       },
+       {
+        "id": "b7",
+        "narration": "Jason just walked off under the bridge.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Self-defense, or psycho? Tell me.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Gameplay video (Playlon, free to use, https://www.youtube.com/watch?v=KGPht-3mp9Y): Jason walks to the shore, an alligator on the sand lunges and grabs him (red screen), he runs to the rocks under a bridge, aims his shotgun at it, the game shows 'Extremely violent behavior will contribute toward a psycho criminal profile', he stands beside the dead alligator and walks away under the bridge.",
+        "sources": [
+         "https://www.youtube.com/watch?v=KGPht-3mp9Y"
+        ],
+        "main": true
+       }
+      ],
+      "description": "An alligator grabs Jason on a Leonida beach, and the game has an opinion about what he does next. Real GTA 6 gameplay.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTA6Gameplay"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "G1-gameplay-story",
+      "open": "motion",
+      "headline": "Jason vs the alligator",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "AN ALLIGATOR",
+        "GRABBED JASON",
+        "THE GAME JUDGED HIM"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_KGPht-3mp9Y_r0300_00230",
+        "f": 0.4,
+        "x": 0.45
+       }
+      }
+     },
+     "publish_at": "2026-12-12T02:00:00Z",
      "batch": "gta6-launch-footage",
      "seo": {
       "category_id": "20",

@@ -5565,6 +5565,188 @@ S["gta6-jason-quiet"] = dict(
 )
 
 
+# ---- 11 Dec 2026 Shorts (written by the 10 Dec run): G1 stays at the 2-a-day minimum (wasted + dive also stayed in
+# band, F77); the other three are people stories with famous names (mom 1,767 YouTube beat obscure names: Kenton 661).
+PP_TOMAS = "https://www.powerpyx.com/?p=376152"
+PP_LORENA = "https://www.powerpyx.com/?p=376259"
+TW_TOMAS = "https://techwiser.com/gta-6-tomas-tommy/"
+S["gta6-jason-secret-son"] = dict(
+    # R11 people story about Jason + Lucia. Two guides agree (PowerPyx, TechWiser): Tomás is Jason and Lucia's son,
+    # Lucia never told Jason, her aunt Lorena raises him while Lucia is in prison. The gold chain is TechWiser only.
+    title="Jason Has a SECRET Son in GTA 6",
+    thumb_text="SECRET SON",
+    hook_card="JASON HAS A SON",
+    cover_lines=["JASON HAS A SON", "LUCIA NEVER TOLD HIM", "HIS NAME IS TOMMY"],
+    cover_frame={"shot": "extended_look_03021", "f": 0.8, "x": 0.3},   # Jason close-up, Lucia behind (faces list, unused)
+    headline="Jason didn't know he had a son",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason has a son in GTA 6, and for a long time, he had no idea.", "CLIP:extended_look_10196", None, "curious"),
+        ("His name is Tomás, Tommy for short, and his mom is Lucia.", "OFFICIAL:vi_Lucia_Caminos_10", "LUCIA", None),
+        ("Lucia didn't tell Jason she was pregnant.", "CLIP:extended_look_10132", None, "serious"),
+        ("Then she got locked up.", "CLIP:trailer_1_00065", None, None),
+        ("While she's inside, her aunt Lorena raises Tommy.", "FACT", "AUNT LORENA|RAISES TOMMY", None),
+        ("Jason finds out about Tommy while Lucia is in prison.", "CLIP:trailer_1_00084", None, None),
+        ("And he's thrilled.", "OFFICIAL:vi_Jason_Duval_02", None, "warm"),
+        ("Before she gets out, he buys a gold chain with Tomás's name on it.", "FACT", "A GOLD CHAIN|ENGRAVED: TOMAS",
+         None),
+        ("Later, Lucia can send her aunt five thousand dollars for him.", "OFFICIAL:vi_Lucia_Caminos_09", None, None),
+        ("A few days later, Lorena sends Lucia photos of Tommy.", "OFFICIAL:vi_Lucia_Caminos_08", None, None),
+        ("Send money twice, and the bank gets suspicious.", "FACT", "THE BANK|GETS SUSPICIOUS", None),
+        ("So her aunt covers it with a story about winning the lottery.", "CLIP:extended_look_07899", None, "amused"),
+        ("Would Jason make a good dad? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_13", None, None),
+    ],
+    facts=[
+        {"claim": "PowerPyx (Tomás page): Jason Duval is the father; 'Lucia had his baby boy \"Tommy\" (Tomás) without "
+                  "telling him she got pregnant from him'; 'Lorena Caminos (she takes care of Lucia's baby while Lucia is in "
+                  "prison)'.",
+         "sources": [PP_TOMAS], "main": True},
+        {"claim": "TechWiser (20 Nov 2026): 'Tomás is the son of Lucia Caminos and Jason Duval'; during her time inside he "
+                  "lives with Lucia's aunt Lorena; 'Jason didn't even know he had a son until Lucia was in prison'; Jason "
+                  "is thrilled and 'even buys a custom gold chain engraved with Tomás's name before Lucia is released'.",
+         "sources": [TW_TOMAS], "main": True},
+        {"claim": "PowerPyx (Lorena page): 'Lorena is Lucia's aunt'; in Chapter 3 Lucia can send her $5,000 twice through "
+                  "BuckMe; after the second, Lorena tells Lucia to stop because the bank has grown suspicious, and covers "
+                  "the transfers with a made-up story about winning the lottery.",
+         "sources": [PP_LORENA], "main": True},
+    ],
+    description="Jason and Lucia have a son in GTA 6: Tomás, Tommy for short. Lucia never told Jason; her aunt Lorena "
+                "raises him while Lucia is in prison.\nSources: PowerPyx, TechWiser.",
+    hashtags=["#GTA6", "#JasonDuval", "#LuciaCaminos"],
+)
+
+BEEBOM_KORDELL = "https://beebom.com/gta-6-kordell-grant-michael-jai-white/"
+GG_KORDELL = "https://games.gg/grand-theft-auto-vi/guides/who-does-michael-jai-white-play-in-grand-theft-auto-6/"
+S["gta6-kordell-tyson"] = dict(
+    # R11 real person (famous name) behind a story character. No picture of Kordell exists in our footage, so his
+    # facts go on FACT cards and the rest shows Raul, the prison, Lucia in a gym and Jason + Lucia. The ending
+    # (what happens to Kordell) is left out: no spoilers.
+    title="The Actor Who Played Mike TYSON Is in GTA 6",
+    thumb_text="TYSON ACTOR",
+    hook_card="THE TYSON ACTOR",
+    cover_lines=["MIKE TYSON'S ACTOR", "IS JASON AND LUCIA'S", "NEXT TARGET"],
+    cover_frame={"shot": "extended_look_10387", "f": 0.5, "x": 0.5},   # Lucia bench pressing, face up (faces list)
+    headline="Mike Tyson's actor is in GTA 6",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason and Lucia's next job in GTA 6 is robbing a bodybuilder's gang, and he's a real movie tough guy.", "CLIP:extended_look_03021", None,
+         "curious"),
+        ("He's Kordell Grant, played by Michael Jai White.", "FACT", "MICHAEL JAI WHITE|PLAYS KORDELL GRANT", None),
+        ("Yes, the actor who played Mike Tyson in the movie Tyson.", "FACT", "HE PLAYED|MIKE TYSON", "excited"),
+        ("He was also Spawn, and Gambol in The Dark Knight.", "FACT", "SPAWN|THE DARK KNIGHT", None),
+        ("In the game, Raul the bank robber sees Kordell as a rival.", "OFFICIAL:vi_Raul_Bautista_01", "RAUL", None),
+        ("They once worked together, until Kordell left Raul behind on a heist.", "OFFICIAL:vi_Raul_Bautista_03", None,
+         "serious"),
+        ("Raul got arrested.", "CLIP:trailer_2_00498", None, None),
+        ("Now Raul has a plan to rob Kordell's gang, and he brings in Jason and Lucia.", "OFFICIAL:vi_Jason_and_Lucia_07", None,
+         None),
+        ("His base is a gym. The mission where you meet him? Heavy Lifting.", "CLIP:extended_look_10387",
+         None, "amused"),
+        ("Would you rob the man who played Mike Tyson? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
+    ],
+    facts=[
+        {"claim": "VGC full cast list: 'Kordell Grant — Michael Jai White'.", "sources": [VGC_CAST], "main": True},
+        {"claim": "Beebom (30 Nov 2026): 'Kordell Grant is a bodybuilder and leader of a heist crew in GTA 6'; he once "
+                  "worked with Raul but abandoned him during a heist, which led to Raul's arrest; 'Raul considers Grant "
+                  "one of his competitors and sets up a plan to steal from him with Jason and Lucia'; Michael Jai White "
+                  "played Mike Tyson in Tyson.",
+         "sources": [BEEBOM_KORDELL], "main": True},
+        {"claim": "Games.gg (2 Dec 2026): Kordell's base is Ajax's Gym in Washington Beach; you meet him in the Chapter 4 "
+                  "mission Heavy Lifting; Michael Jai White's roles include Mike Tyson in Tyson, Al Simmons in Spawn and "
+                  "Gambol in The Dark Knight.",
+         "sources": [GG_KORDELL], "main": True},
+    ],
+    description="Kordell Grant, the bodybuilder crew boss Jason and Lucia go after in GTA 6, is played by Michael Jai "
+                "White: Mike Tyson in Tyson, Spawn, Gambol in The Dark Knight.\nSources: VGC, Beebom, Games.gg.",
+    hashtags=["#GTA6", "#MichaelJaiWhite", "#GTAVI"],
+)
+
+VGC_RADIO = ("https://www.videogameschronicle.com/guide/gta-6-radio-djs-and-podcast-hosts-every-famous-voice-on-gta-6s-"
+             "radio/")
+BRO_CAMEOS = "https://brobible.com/culture/article/grand-theft-auto-6-celebrity-cameos-voice-roles/"
+S["gta6-radio-stars"] = dict(
+    # R11 famous names. Every line is about what plays in Jason and Lucia's car, so every picture is them in a car;
+    # the names go on FACT cards (3).
+    title="Jeremy Irons, the Voice of SCAR, Is a GTA 6 DJ",
+    thumb_text="SCAR IS A DJ",
+    hook_card="SCAR IS YOUR DJ",
+    cover_lines=["SCAR FROM LION KING", "IS A RADIO DJ", "SO IS KEITH RICHARDS"],
+    cover_frame={"shot": "extended_look_09026", "f": 0.6, "x": 0.58},   # Lucia driving, face clear (faces list)
+    headline="Famous voices on Jason's car radio",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Turn on the radio in Jason and Lucia's car in GTA 6, and Scar from The Lion King might be your DJ.",
+         "CLIP:extended_look_07899", None, "curious"),
+        ("Jeremy Irons, the voice of Scar, hosts Kaleidoscope FM as DJ Dicky.", "FACT", "JEREMY IRONS|KALEIDOSCOPE FM",
+         None),
+        ("It plays international music and covers of pop songs.", "OFFICIAL:vi_Jason_and_Lucia_06", None, None),
+        ("Switch to the blues station, and the DJ is Keith Richards of the Rolling Stones.", "FACT",
+         "KEITH RICHARDS|BLUES RADIO", "excited"),
+        ("He shares it with blues legend Buddy Guy, two guitar greats on one station.", "OFFICIAL:vi_Jason_Duval_19", None, None),
+        ("The eighties station? Weird Al Yankovic.", "FACT", "WEIRD AL|VICE CITY FM", "amused"),
+        ("He hosts it with Brigitte Nielsen, and he wrote some of the ads too.", "OFFICIAL:vi_Lucia_Caminos_07", None,
+         None),
+        ("Bad Bunny hosts the Latin station, Cocoteo FM.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("And Jason Sudeikis, Ted Lasso himself, plays a talk radio host.", "OFFICIAL:vi_Jason_Duval_02", None, None),
+        ("Which station is on in your car? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
+    ],
+    facts=[
+        {"claim": "VGC (21 Nov 2026): Jeremy Irons hosts Kaleidoscope FM (DJ Dicky; 'International music and covers of pop "
+                  "songs'); Keith Richards (DJ Keith) and Buddy Guy (DJ Buddy) host Gloriana Blues Radio; 'Weird Al' "
+                  "Yankovic (DJ Al) and Brigitte Nielsen (Madame Brigitte) host Vice City FM ('80s'); Jason Sudeikis "
+                  "plays Richard Bastion on WKTT Talk Radio; Bad Bunny hosts Cocoteo FM (El Martillo, 'Modern Latin').",
+         "sources": [VGC_RADIO], "main": True},
+        {"claim": "BroBible (23 Nov 2026): Jeremy Irons 'plays DJ Dicky, host of Kaleidoscope FM'; Keith Richards 'hosts "
+                  "Gloriana Blues Radio as DJ Keith'; Weird Al 'plays DJ Al on Vice City FM' with Brigitte Nielsen and "
+                  "contributes writing, original music and ads; Jason Sudeikis 'voices Richard Bastion'. Jeremy Irons "
+                  "voiced Scar in The Lion King (1994); Jason Sudeikis plays Ted Lasso; Keith Richards is the Rolling "
+                  "Stones' guitarist.",
+         "sources": [BRO_CAMEOS], "main": True},
+    ],
+    description="GTA 6's radio DJs include Jeremy Irons (the voice of Scar), Keith Richards and Buddy Guy, Weird Al "
+                "Yankovic with Brigitte Nielsen, Bad Bunny, and Jason Sudeikis.\nSources: VGC, BroBible.",
+    hashtags=["#GTA6", "#GTAVI", "#GTA6Radio"],
+)
+
+KGP = "https://www.youtube.com/watch?v=KGPht-3mp9Y"
+S["gta6-jason-gator"] = dict(
+    # G1 single moment (F74): ~25 s, the game's own words are the payoff. The corner message is cropped out of 9:16,
+    # so it is a FACT card with the game's exact words (F73).
+    title="Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
+    thumb_text="GATOR",
+    hook_card="JASON VS THE GATOR",
+    cover_lines=["AN ALLIGATOR", "GRABBED JASON", "THE GAME JUDGED HIM"],
+    cover_frame={"shot": "free_KGPht-3mp9Y_r0300_00230", "f": 0.4, "x": 0.45},   # the lunge
+    headline="Jason vs the alligator",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("An alligator grabbed Jason in GTA 6.", "CLIP:free_KGPht-3mp9Y_r0300_00230", None, "excited"),
+        ("He was walking down to the water,", "CLIP:free_KGPht-3mp9Y_r0300_00000", None, None),
+        ("and it was lying right there on the sand.", "CLIP:free_KGPht-3mp9Y_r0300_00170", None, None),
+        ("He ran for the rocks, screen glowing red.", "CLIP:free_KGPht-3mp9Y_r0300_00290", None, None),
+        ("Then Jason turned around with his shotgun.", "CLIP:free_KGPht-3mp9Y_r0300_00330", None, "serious"),
+        ("And the game judged him: extremely violent behavior will contribute toward a psycho criminal profile.",
+         "FACT", "EXTREMELY VIOLENT|BEHAVIOR -> PSYCHO|CRIMINAL PROFILE", "amused"),
+        ("Jason just walked off under the bridge.", "CLIP:free_KGPht-3mp9Y_r0300_00760", None, None),
+        ("Self-defense, or psycho? Tell me.", "CLIP:free_KGPht-3mp9Y_r0300_00580", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video (Playlon, free to use, " + KGP + "): Jason walks to the shore, an alligator on the sand "
+                  "lunges and grabs him (red screen), he runs to the rocks under a bridge, aims his shotgun at it, the "
+                  "game shows 'Extremely violent behavior will contribute toward a psycho criminal profile', he stands "
+                  "beside the dead alligator and walks away under the bridge.",
+         "sources": [KGP], "main": True},
+    ],
+    description="An alligator grabs Jason on a Leonida beach, and the game has an opinion about what he does next. Real "
+                "GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

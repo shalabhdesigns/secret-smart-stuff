@@ -349,6 +349,14 @@ V = {
   "R11 people story (9 Dec): Rupert Humphries: Steve McQueen in The Getaway and Army Rangers research shaped Jason."),
   "gta6-jason-island-fight": ("Jason Picked the WRONG Beach in GTA 6 💀",
   "G1 + E9 part 2 (8 Dec): the island beach camp, a three-on-one fight, Jason the last one standing."),
+  "gta6-jason-secret-son": ("Jason Has a SECRET Son in GTA 6",
+  "R11 people story (10 Dec): Tomás is Jason and Lucia's son; Lucia never told Jason; aunt Lorena raises him (PowerPyx, TechWiser)."),
+  "gta6-kordell-tyson": ("The Actor Who Played Mike TYSON Is in GTA 6",
+  "R11 famous name (10 Dec): Michael Jai White plays Kordell Grant, the gym crew boss Raul, Jason and Lucia rob (VGC, Beebom, Games.gg)."),
+  "gta6-radio-stars": ("Jeremy Irons, the Voice of SCAR, Is a GTA 6 DJ",
+  "R11 famous names (10 Dec): Jeremy Irons, Keith Richards, Buddy Guy, Weird Al, Bad Bunny, Jason Sudeikis on the radio (VGC, BroBible)."),
+  "gta6-jason-gator": ("Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
+  "G1 single moment (10 Dec): an alligator grabs Jason; the game's psycho-profile warning is the payoff (Playlon free footage)."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
   "G1 gameplay story (6 Dec 2026): real free-to-use story gameplay, Lucia's check-cashing robbery ends in arrest."),
   "gta6-wrong-actress": ("Fans Named the WRONG Actress as GTA 6's Lucia",
@@ -614,7 +622,11 @@ PLAN = [
  ("2026-12-10", "2026-12-10T17:00:00Z", "gta6-sir-todd"),          # 9 Dec run: G1 + E9 part 2 of jason-dive (same slot)
  ("2026-12-10", "2026-12-10T20:00:00Z", "gta6-jason-quiet"),       # 9 Dec run: R11 Rockstar's words on Jason
  ("2026-12-10", "2026-12-11T02:00:00Z", "gta6-real-dimez"),        # 9 Dec run: R11 real rappers behind the Real Dimez
+ ("2026-12-11", "2026-12-11T12:00:00Z", "gta6-jason-secret-son"),   # 10 Dec run: R11 Jason + Lucia people story (best slot)
  ("2026-12-11", "2026-12-11T14:00:00Z", "gta6-jason-island-fight"),  # 8 Dec session: E9 part 2 of car-sea, same slot next day
+ ("2026-12-11", "2026-12-11T17:00:00Z", "gta6-kordell-tyson"),      # 10 Dec run: R11 famous name (Michael Jai White)
+ ("2026-12-11", "2026-12-11T20:00:00Z", "gta6-radio-stars"),        # 10 Dec run: R11 famous names on the radio
+ ("2026-12-11", "2026-12-12T02:00:00Z", "gta6-jason-gator"),        # 10 Dec run: G1 single moment (2nd G1 of the day)
 ]
 
 
