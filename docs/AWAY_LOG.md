@@ -690,3 +690,37 @@ Results of each scheduled run while the owner is away (newest last). Simple word
     (now Roxy, with ROXY on her jacket).
   - Not used: Dre'Quan Priest (his story is a strip club), Boobie's actor (no source on who he is), Vicki and Kordell
     (no pictures of them).
+
+## 10 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made, checked frame by frame (match.jpg + covers), approved with their slots.** The gameplay
+  videos credit their creators (Ftug; GTA 6 No Copyright Gameplay; Fox).
+  - IST: 17:30 Lucia Tried a DRIVE-THRU on a Dirt Bike · 19:30 Jason Drove His Car Straight Into the SEA · 22:30 Jason
+    Met His Boss's RIVAL (remade) · 01:30 Jason Barely TALKS, and Rockstar Says Why · 07:30 (11 Dec) GTA 6's Real Dimez
+    Are REAL Miami Rappers.
+  - Fixed: Sir Todd showed a night motorbike ride under "he went through the shelves". Cause: the daily shot sync bans
+    any shot whose description contains "meth", and "something" contains it. Fixed the word match, un-banned the shot,
+    remade before upload (no extra upload), checked, approved (F79).
+  - Car-sea cover has no face (the gameplay shows Jason only from behind); the car going into the sea is the strongest
+    frame, so it stays.
+- **G1 gameplay vs narrated (F77):** 7 of 7 G1 inside the old band. Wasted: IG 1,266 reach, 17 % skip (our lowest ever),
+  YouTube 926. Dive: IG 1,083, YouTube 1,041. Famous-name people stories do best: Lucia's mom YouTube 1,767; an obscure
+  name (Kenton) 661. Decision: G1 stays at 2 a day, single moments only; narrated slots go to famous names and big
+  Jason/Lucia facts.
+- **P1 headline:** skip median ~22-23 % on the last narrated videos (before 25-30 %). Decide 11 Dec.
+- **E9 two-part stories:** Instagram followers still 20. Decide 11 Dec.
+- **Instagram holds half our Reels:** 5 of the last 10 got ~110-150 reach with normal skip rates. If 3+ of today's are
+  held, test 3 Reels a day on Instagram for 3 days (YouTube keeps 5).
+- **Viral benchmark (web, F78):** no new 48-hour breakout. Best recent: a TikTok joking about Lucia's list of demands
+  for Jason, 3.2M views, 443K likes (13.9 %). Steal: one surprising Jason/Lucia relationship fact framed as real life.
+- **Gameplay footage:** footage_left.py = 7 stories left (OK, no alert). Two alligator shots banned (game menus on screen).
+- **Cost:** last 24 h $0.21 (~$0.04 a Short, voice only). Waste $0 (the Sir Todd remake reuses the voice). Nothing to cut.
+- **Long video:** none today (Thursday). Try 3 is written on the Friday run for Sat 12 Dec.
+- **Tomorrow (11 Dec), IST - 2 G1 + 3 people stories, all checked on dry renders:**
+  - 17:30 Jason Has a SECRET Son in GTA 6 (Tomás; Lucia never told him; her aunt raises him)
+  - 19:30 Jason Picked the WRONG Beach in GTA 6 💀 (G1 + E9 part 2 of car-sea, made 8 Dec)
+  - 22:30 The Actor Who Played Mike TYSON Is in GTA 6 (Michael Jai White as Kordell Grant)
+  - 01:30 Jeremy Irons, the Voice of SCAR, Is a GTA 6 DJ (plus Keith Richards, Weird Al, Bad Bunny, Jason Sudeikis)
+  - 07:30 (12 Dec) Jason Walked Right Up to an ALLIGATOR in GTA 6 💀 (G1; the game's "psycho criminal profile" warning)
+  - Fixed after the dry renders: two dark openings, a backpack shot under a line about Lucia, game menus in the gator
+    story, three weak covers.
+  - Not used: Vicki (Taryn Manning) and Mario (Bad Bunny): both strip-club stories. Mandy: a thirst-trap topic.
