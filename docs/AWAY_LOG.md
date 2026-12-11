@@ -758,3 +758,9 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - Fixed after the dry renders: a strip-club logo on Lucia's cap (cover + opening swapped), a dark bridge cover, Lucia's
     face hidden on the fishing cover, an unrelated subtitle in the Little Sam opening, a cover that read as if Jason were
     the old man.
+- **Long video try 3: "Jason and Lucia's WORST Days in GTA 6" (9:41), public Sat 12 Dec 21:00 IST**
+  (https://youtu.be/HBIE_TfTa54). Built only from free-to-use gameplay that shows every line (tank, prison run, robbery,
+  drive-thru, shopping, car in the sea, island fight, bridge jump, alligator, shark, hangar plane, flying tip, jeep);
+  verdict takes Lucia's side. Thumbnail: Jason and Lucia on the motorbike (checked). Fixed on the way: long videos
+  showed gameplay as a narrow strip on black (9:16 crop), and the final encode timed out. Earlier long videos: "Who Is
+  Lucia?" 273 views, "20 Old GTA Secrets" 59. If this one is under 500 by Thu 17 Dec, long videos go to 1 a week.
