@@ -638,10 +638,10 @@ PLAN = [
  ("2026-12-11", "2026-12-11T20:00:00Z", "gta6-radio-stars"),        # 10 Dec run: R11 famous names on the radio
  ("2026-12-11", "2026-12-12T02:00:00Z", "gta6-jason-gator"),        # 10 Dec run: G1 single moment (2nd G1 of the day)
  ("2026-12-12", "2026-12-12T12:00:00Z", "gta6-lucia-denzel"),       # 11 Dec run: R11 famous names, Lucia story (best slot)
- ("2026-12-12", "2026-12-12T14:00:00Z", "gta6-jason-bridge-jump"),  # 11 Dec run: G1 single moment
  ("2026-12-12", "2026-12-12T17:00:00Z", "gta6-jason-fishing"),      # 11 Dec run: R11 + F80 relatable players story
  ("2026-12-12", "2026-12-12T20:00:00Z", "gta6-little-sam"),         # 11 Dec run: real-person mystery (Sam Houser)
- ("2026-12-12", "2026-12-13T02:00:00Z", "gta6-jason-hangar-plane"), # 11 Dec run: G1 single moment (2nd G1 of the day)
+ ("2026-12-12", "2026-12-12T23:00:00Z", "gta6-jason-bridge-jump"),  # 11 Dec run: G1. Not 14:00: kordell-tyson was approved without publish_at and sits at 12 Dec 13:30, island-fight at 12 Dec 02:00 (F81)
+ ("2026-12-13", "2026-12-13T14:00:00Z", "gta6-jason-hangar-plane"), # 11 Dec run: G1, moved to 13 Dec (radio-stars took 13 Dec 02:00, gator 13 Dec 13:30; F81)
 ]
 
 

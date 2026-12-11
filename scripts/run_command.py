@@ -719,7 +719,13 @@ def do_decision(p: Pipeline, req: dict) -> int:
     if not p.cfg.live:
         notify.send(p.state, "✅ Approved (dry-run mode: nothing uploaded).")
         return 0
-    when = req.get("publish_at") or X.next_publish_time(p.state, X.slot_for(p.state, job))
+    # 11 Dec 2026: 5 approvals without "publish_at" went to the old 13:30/02:00 fallback slots although each video's
+    # topic notes carry its planned slot (F50 again). A planned slot still 20+ min away now wins over the fallback.
+    planned = (json.loads((p.state.get_topic(j["topic_id"]) or {}).get("notes") or "{}") or {}).get("publish_at")
+    import datetime as _dtp
+    if planned and _dtp.datetime.fromisoformat(planned.replace("Z", "+00:00")).timestamp() <= time.time() + 20 * 60:
+        planned = None
+    when = req.get("publish_at") or planned or X.next_publish_time(p.state, X.slot_for(p.state, job))
     try:
         rec = p.publish(job, publish_at=when)
     except Exception as e:  # noqa: BLE001
