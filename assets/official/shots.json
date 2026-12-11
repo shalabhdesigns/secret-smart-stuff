@@ -3059,7 +3059,7 @@
    "clip": "free_D6KjrSVCb-E_r0212",
    "start": 7.0,
    "end": 11.0,
-   "shows": "Gameplay (Gta6 Origins, free to use): the pickup flies off the end of the broken bridge, high over the sea",
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason's dark pickup flies off the end of the broken bridge, high over the sea at sunset",
    "source": "free",
    "x": 0.45
   },
@@ -3373,7 +3373,7 @@
    "clip": "free_yQkb6x6IavY_r0172",
    "start": 46.0,
    "end": 88.0,
-   "shows": "Gameplay (GameOn Sonu, free to use): the plane on the overgrown airstrip, turning and taking off",
+   "shows": "Gameplay (GameOn Sonu, free to use): the red plane on the overgrown airstrip, turning and taxiing (it stays on the ground in this cut; GPU stats overlay top-left, cropped out)",
    "source": "free",
    "x": 0.5
   },
@@ -3554,6 +3554,54 @@
    "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: Jason and Kenton shake hands (subtitle 'I don't doubt it, man')",
    "source": "free",
    "x": 0.6
+  },
+  "free_D6KjrSVCb-E_r0212_00166": {
+   "clip": "free_D6KjrSVCb-E_r0212",
+   "start": 16.6,
+   "end": 19.0,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason's pickup lands on the far piece of the broken bridge, nose down ('Stunt Jump complete' on screen, right edge)",
+   "source": "free",
+   "x": 0.55
+  },
+  "free_D6KjrSVCb-E_r0212_00190": {
+   "clip": "free_D6KjrSVCb-E_r0212",
+   "start": 19.0,
+   "end": 21.4,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason's pickup tips off the end of the broken bridge, wheels in the air ('Stunt Jump failed' on screen, right edge)",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0212_00214": {
+   "clip": "free_D6KjrSVCb-E_r0212",
+   "start": 21.4,
+   "end": 26.0,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason's pickup sinks in the sea under the old bridge arches ('Engine damaged' on screen)",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0212_00360": {
+   "clip": "free_D6KjrSVCb-E_r0212",
+   "start": 36.0,
+   "end": 40.0,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason swims away between the bridge arches at dusk",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_yQkb6x6IavY_r0172_00500": {
+   "clip": "free_yQkb6x6IavY_r0172",
+   "start": 50.0,
+   "end": 58.0,
+   "shows": "Gameplay (GameOn Sonu, free to use): the red plane taxis along an overgrown, cracked runway in the sun",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_yQkb6x6IavY_r0172_00800": {
+   "clip": "free_yQkb6x6IavY_r0172",
+   "start": 80.0,
+   "end": 88.0,
+   "shows": "Gameplay (GameOn Sonu, free to use): the red plane rolls head-on down the runway towards the camera",
+   "source": "free",
+   "x": 0.5
   }
  }
 }

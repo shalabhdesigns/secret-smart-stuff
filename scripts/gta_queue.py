@@ -355,6 +355,16 @@ V = {
   "R11 famous name (10 Dec): Michael Jai White plays Kordell Grant, the gym crew boss Raul, Jason and Lucia rob (VGC, Beebom, Games.gg)."),
   "gta6-radio-stars": ("Jeremy Irons, the Voice of SCAR, Is a GTA 6 DJ",
   "R11 famous names (10 Dec): Jeremy Irons, Keith Richards, Buddy Guy, Weird Al, Bad Bunny, Jason Sudeikis on the radio (VGC, BroBible)."),
+  "gta6-lucia-denzel": ("Lucia Takes Down a Rapper Played by DENZEL CURRY in GTA 6",
+  "R11 famous names (11 Dec): Headliners mission; Lucia vs DWNPLY (Denzel Curry), Tyreek Hill's Maleek Rivers (VGC, RareThief, The Droid Guy)."),
+  "gta6-jason-bridge-jump": ("Jason Jumped a BROKEN Bridge in GTA 6 💀",
+  "G1 single moment (11 Dec): stunt jump complete, then failed, into the sea; the game's tow advice (Gta6 Origins free footage)."),
+  "gta6-jason-fishing": ("Players Keep Jason FISHING Instead of Finishing GTA 6",
+  "R11 + F80 (11 Dec): players stay in early chapters; 9 in 10 hadn't finished chapter 4 (Everything Edinburgh, IBTimes, Cut.pro)."),
+  "gta6-little-sam": ("Rockstar Won't Say If SAM HOUSER Is in GTA 6",
+  "R11 real-person mystery (11 Dec): Little Sam in Boobie Time; Rob Nelson won't confirm (Kotaku, Notebookcheck)."),
+  "gta6-jason-hangar-plane": ("Jason Found a Hidden PLANE in an Old Hangar in GTA 6 💀",
+  "G1 single moment (11 Dec): a red plane in an abandoned hangar, 'standout vehicle' (GameOn Sonu free footage)."),
   "gta6-jason-gator": ("Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
   "G1 single moment (10 Dec): an alligator grabs Jason; the game's psycho-profile warning is the payoff (Playlon free footage)."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
@@ -627,6 +637,11 @@ PLAN = [
  ("2026-12-11", "2026-12-11T17:00:00Z", "gta6-kordell-tyson"),      # 10 Dec run: R11 famous name (Michael Jai White)
  ("2026-12-11", "2026-12-11T20:00:00Z", "gta6-radio-stars"),        # 10 Dec run: R11 famous names on the radio
  ("2026-12-11", "2026-12-12T02:00:00Z", "gta6-jason-gator"),        # 10 Dec run: G1 single moment (2nd G1 of the day)
+ ("2026-12-12", "2026-12-12T12:00:00Z", "gta6-lucia-denzel"),       # 11 Dec run: R11 famous names, Lucia story (best slot)
+ ("2026-12-12", "2026-12-12T14:00:00Z", "gta6-jason-bridge-jump"),  # 11 Dec run: G1 single moment
+ ("2026-12-12", "2026-12-12T17:00:00Z", "gta6-jason-fishing"),      # 11 Dec run: R11 + F80 relatable players story
+ ("2026-12-12", "2026-12-12T20:00:00Z", "gta6-little-sam"),         # 11 Dec run: real-person mystery (Sam Houser)
+ ("2026-12-12", "2026-12-13T02:00:00Z", "gta6-jason-hangar-plane"), # 11 Dec run: G1 single moment (2nd G1 of the day)
 ]
 
 

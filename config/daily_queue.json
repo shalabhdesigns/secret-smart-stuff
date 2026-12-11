@@ -32449,6 +32449,1423 @@
      "open": "motion"
     }
    }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-lucia-denzel",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lucia-denzel-2026-12-12",
+   "day": "2026-12-12",
+   "topic_def": {
+    "id": "gta6-lucia-denzel",
+    "title": "Lucia Takes Down a Rapper Played by DENZEL CURRY in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Lucia Takes Down a Rapper Played by DENZEL CURRY in GTA 6",
+     "angle": "R11 famous names (11 Dec): Headliners mission; Lucia vs DWNPLY (Denzel Curry), Tyreek Hill's Maleek Rivers (VGC, RareThief, The Droid Guy).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Lucia Takes Down a Rapper Played by DENZEL CURRY in GTA 6",
+      "thumb_text": "LUCIA VS DWNPLY",
+      "hook_card": "LUCIA VS A RAPPER",
+      "hooks": [
+       "Lucia pulls a rapper off his own stage in GTA 6, and Denzel Curry plays him."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_95zY2c2IKxg_00951",
+       "img2": "OFFICIAL:vi_Jason_and_Lucia_14",
+       "img3": "OFFICIAL:vi_Jason_and_Lucia_05",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_06",
+       "img5": "OFFICIAL:vi_Boobie_Ike_02",
+       "img6": "OFFICIAL:vi_Jason_Duval_10",
+       "img7": "OFFICIAL:vi_Lucia_Caminos_04",
+       "img8": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img9": "CLIP:extended_look_03869"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia pulls a rapper off his own stage in GTA 6, and Denzel Curry plays him.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Yes, the real rapper from Miami Gardens. He voices a rival called DWNPLY.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "DENZEL CURRY|PLAYS DWNPLY"
+       },
+       {
+        "id": "b3",
+        "narration": "It happens in a mission called Headliners, at a club's launch party.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Jason works the door and decides who gets the VIP tables.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "One booth belongs to a football star, played by NFL star Tyreek Hill.",
+        "image": "img3",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "TYREEK HILL|MALEEK RIVERS"
+       },
+       {
+        "id": "b6",
+        "narration": "Lucia checks on him, and all he wants is different lights.",
+        "image": "img4",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Then DWNPLY and an armed crew crash the Real Dimez' show.",
+        "image": "img5",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Lucia drops under the stage and pulls him down.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "LUCIA PULLS HIM|OFF THE STAGE"
+       },
+       {
+        "id": "b9",
+        "narration": "His crew jumps in, and Jason fights one of them with brass knuckles.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Later, DWNPLY bursts into the green room with a gun.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "It jams. Lucia knocks him out and takes it.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Or you just wait, and he shoots himself in the foot.",
+        "image": "img9",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b13",
+        "narration": "Knock him out, or let him shoot his own foot? Tell me.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "VGC (7 Dec 2026): Headliners is the final mission in Dre'Quan's questline, at Club VYB during a launch party; Jason and Lucia alternate; the player assigns VIP tables and deals with DWNPLY and his crew. VGC cast list: 'DWNPLY: Denzel Curry', 'Maleek Rivers: Tyreek Hill'.",
+        "sources": [
+         "https://www.videogameschronicle.com/guide/gta-6-headliners-walkthrough-pick-the-best-vip-table-guests/",
+         "https://www.videogameschronicle.com/guide/gta-6-full-cast-confirmed-every-actor-in-grand-theft-auto-6/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "RareThief (3 Dec 2026): Maleek Rivers is a football player at the fourth VIP booth (Change Lights impresses him); DWNPLY takes over the Real Dimez' set at the Jack of Hearts with an armed crew; Jason fights a crew member in a lounge with brass knuckles; DWNPLY bursts into the green room with a gun, it jams and Lucia knocks him out; the other option is to wait, and he shoots himself in the foot. Jason works the door and assigns VIP tables.",
+        "sources": [
+         "https://rarethief.com/gta-vi-headliners-walkthrough/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "The Droid Guy (updated 2 Dec 2026): Lucia drops to the lower level, moves under DWNPLY on stage and pulls him down; Lucia checks on Maleek Rivers and goes along with his request to change the lights; in the green room Lucia hits DWNPLY to take his gun and knock him out.",
+        "sources": [
+         "https://thedroidguy.com/gta-6-headliners-mission-1294236"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Denzel Curry voices DWNPLY, a rapper who is the antagonist toward Real Dimez (HotNewHipHop, 24 Nov 2026); 'an American rapper from Miami Gardens, Florida' (GTA Wiki). Tyreek Hill plays Maleek Rivers, a wide receiver, voice and likeness (Sportsdunia, 26 Nov 2026).",
+        "sources": [
+         "https://www.hotnewhiphop.com/1017011-denzel-curry-gta-vi-dwnply",
+         "https://gta.wiki/w/Denzel_Curry",
+         "https://www.sportsdunia.com/gaming/gta-6-celebrity-cameos-list"
+        ],
+        "main": true
+       }
+      ],
+      "description": "In GTA 6's Headliners mission, Lucia takes down DWNPLY, a rival rapper voiced by Denzel Curry, and NFL star Tyreek Hill's footballer just wants new lights.\nSources: VGC, RareThief, The Droid Guy, HotNewHipHop, GTA Wiki, Sportsdunia.",
+      "hashtags": [
+       "#GTA6",
+       "#DenzelCurry",
+       "#LuciaCaminos"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Lucia vs Denzel Curry's rapper",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA VS A RAPPER",
+        "PLAYED BY DENZEL CURRY",
+        "HIS GUN JAMMED"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_95zY2c2IKxg_00951",
+        "f": 0.5,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-12T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-bridge-jump",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-bridge-jump-2026-12-12",
+   "day": "2026-12-12",
+   "topic_def": {
+    "id": "gta6-jason-bridge-jump",
+    "title": "Jason Jumped a BROKEN Bridge in GTA 6 💀",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason Jumped a BROKEN Bridge in GTA 6 💀",
+     "angle": "G1 single moment (11 Dec): stunt jump complete, then failed, into the sea; the game's tow advice (Gta6 Origins free footage).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason Jumped a BROKEN Bridge in GTA 6 💀",
+      "thumb_text": "BRIDGE JUMP",
+      "hook_card": "JASON VS THE BRIDGE",
+      "hooks": [
+       "Jason jumped his truck off a broken bridge in GTA 6."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_D6KjrSVCb-E_r0212_00070",
+       "img2": "CLIP:free_D6KjrSVCb-E_r0212_00110",
+       "img3": "CLIP:free_D6KjrSVCb-E_r0212_00190",
+       "img4": "CLIP:free_D6KjrSVCb-E_r0212_00214",
+       "img5": "CLIP:free_D6KjrSVCb-E_r0212_00280",
+       "img6": "CLIP:free_D6KjrSVCb-E_r0212_00360"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason jumped his truck off a broken bridge in GTA 6.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "He flew the gap and landed on the next piece.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "The game said: stunt jump complete.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "STUNT JUMP|COMPLETE"
+       },
+       {
+        "id": "b4",
+        "narration": "Then the front wheels rolled over the edge.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Stunt jump failed.",
+        "image": "img3",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "STUNT JUMP|FAILED"
+       },
+       {
+        "id": "b6",
+        "narration": "The truck went straight into the sea.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And the game's advice: head to a nearby mod shop to request a tow.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "HEAD TO A MOD SHOP|TO REQUEST A TOW"
+       },
+       {
+        "id": "b8",
+        "narration": "Jason swam out of the sunken truck,",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "and just swam away under the bridge.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Complete or failed? You decide. Tell me.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Gameplay video (Gta6 Origins, free to use, https://www.youtube.com/watch?v=D6KjrSVCb-E): Jason's pickup speeds along an old broken bridge at sunset and flies off the end, lands on the next broken piece ('Stunt Jump complete'), tips over the edge ('Stunt Jump failed'), sinks under the bridge ('Engine damaged'); Jason swims out and the game says 'You'll need to head to a nearby mod shop to request a tow.'",
+        "sources": [
+         "https://www.youtube.com/watch?v=D6KjrSVCb-E"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Jason jumps his truck across a broken bridge in the Keys. The game says complete. Then it says failed. Real GTA 6 gameplay.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTA6Gameplay"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "G1-gameplay-story",
+      "open": "motion",
+      "headline": "Jason vs the broken bridge",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON JUMPED THE GAP",
+        "THEN IT SAID FAILED",
+        "STRAIGHT INTO THE SEA"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_D6KjrSVCb-E_r0212_00190",
+        "f": 0.15,
+        "x": 0.45
+       }
+      }
+     },
+     "publish_at": "2026-12-12T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-fishing",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-fishing-2026-12-12",
+   "day": "2026-12-12",
+   "topic_def": {
+    "id": "gta6-jason-fishing",
+    "title": "Players Keep Jason FISHING Instead of Finishing GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Players Keep Jason FISHING Instead of Finishing GTA 6",
+     "angle": "R11 + F80 (11 Dec): players stay in early chapters; 9 in 10 hadn't finished chapter 4 (Everything Edinburgh, IBTimes, Cut.pro).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Players Keep Jason FISHING Instead of Finishing GTA 6",
+      "thumb_text": "NOT LEAVING",
+      "hook_card": "JASON GONE FISHING",
+      "hooks": [
+       "One player left Lucia in prison for up to eighteen hours in GTA 6, because Jason was busy."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_9FL_IE9FJnM_r0278_00180",
+       "img2": "OFFICIAL:vi_Jason_Duval_02",
+       "img3": "CLIP:extended_look_10330",
+       "img4": "OFFICIAL:vi_Jason_Duval_03",
+       "img5": "CLIP:free_Ri94O2FlMGw_00337",
+       "img6": "OFFICIAL:vi_Jason_Duval_15",
+       "img7": "OFFICIAL:vi_Jason_Duval_14",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_01",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_03"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "One player left Lucia in prison for up to eighteen hours in GTA 6, because Jason was busy.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Busy doing what? A juice bar every morning.",
+        "image": "img2",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Another player hit forty-one hours without a single heist.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Others spend whole days fishing,",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "scuba diving,",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "fixing up the house, and working out.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And it shows. Trophy trackers checked over a hundred and seventy thousand players.",
+        "image": "img6",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "174,208 PLAYERS|TRACKED"
+       },
+       {
+        "id": "b8",
+        "narration": "Only about one in ten had finished chapter four.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "9 IN 10 HAVEN'T|FINISHED CHAPTER 4"
+       },
+       {
+        "id": "b9",
+        "narration": "A Forbes writer says random fights and people pull him off the missions for an hour or more.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "On TikTok it's a whole trend: I'm not leaving chapter three.",
+        "image": "img7",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "I'M NOT LEAVING|CHAPTER 3"
+       },
+       {
+        "id": "b11",
+        "narration": "Lucia's out by now. Probably.",
+        "image": "img8",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Are you rushing the story, or living in Leonida? Tell me.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Everything Edinburgh (25 Nov 2026): Aaron Espionza spent 15 to 18 hours before collecting Lucia from prison and visited a juice bar each morning; @CS11__ had 41 hours without doing a heist; fans spend Chapter 1 fishing, scuba diving, fixing up their house, working out, playing basketball.",
+        "sources": [
+         "https://everythingedinburgh.com/games/news/gta-6-chapter-1-fans-roleplay-slower-pace/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "IBTimes UK (7 Dec 2026): on 3 December about 9.6 % of 174,208 tracked profiles (PSNProfiles + TrueAchievements) had completed Chapter 4; Forbes contributor Brian Mazique says random encounters, fights and NPC interactions pull him away from missions, an hour or 90 minutes at a time. Tracker figures, not Rockstar's.",
+        "sources": [
+         "https://www.ibtimes.co.uk/gta-6-chapter-4-completion-tracked-profiles-1837114"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Cut.pro (10 Dec 2026, citing Polygon): players stay in chapter 3; 'im not leaving chapter 3' has become a TikTok trend.",
+        "sources": [
+         "https://cut.pro/en/blog/gta-6-nobody-leaving-chapter-3-trend-2026"
+        ],
+        "main": true
+       }
+      ],
+      "description": "GTA 6 players are fishing, diving and lifting as Jason instead of finishing the story: trackers say about 9 in 10 hadn't finished chapter 4 by 3 December.\nSources: Everything Edinburgh, IBTimes UK, Cut.pro.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Nobody wants to finish GTA 6",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA LEFT IN PRISON",
+        "FOR EIGHTEEN HOURS",
+        "JASON WAS BUSY"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00065",
+        "f": 0.5,
+        "x": 0.33
+       }
+      }
+     },
+     "publish_at": "2026-12-12T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-little-sam",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-little-sam-2026-12-12",
+   "day": "2026-12-12",
+   "topic_def": {
+    "id": "gta6-little-sam",
+    "title": "Rockstar Won't Say If SAM HOUSER Is in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Rockstar Won't Say If SAM HOUSER Is in GTA 6",
+     "angle": "R11 real-person mystery (11 Dec): Little Sam in Boobie Time; Rob Nelson won't confirm (Kotaku, Notebookcheck).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Rockstar Won't Say If SAM HOUSER Is in GTA 6",
+      "thumb_text": "LITTLE SAM",
+      "hook_card": "WHO IS LITTLE SAM",
+      "hooks": [
+       "In one of Jason's missions in GTA 6, a silent old man shows up in a Rockstar Games T-shirt."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_Ri94O2FlMGw_03450",
+       "img2": "OFFICIAL:vi_Boobie_Ike_01",
+       "img3": "OFFICIAL:vi_Jason_Duval_19",
+       "img4": "CLIP:extended_look_07446",
+       "img5": "CLIP:launch_trailer_00026",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_06",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_03"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "In one of Jason's missions in GTA 6, a silent old man shows up in a Rockstar Games T-shirt.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "The game calls him Little Sam.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "THE GAME CALLS HIM|LITTLE SAM"
+       },
+       {
+        "id": "b3",
+        "narration": "It's a mission called Boobie Time.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "BOOBIE IKE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Jason drives Boobie Ike around Vice City to collect payments.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Little Sam barely says a word.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Fans think he's Sam Houser, Rockstar's co-founder and president.",
+        "image": "img4",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "SAM HOUSER?|ROCKSTAR CO-FOUNDER"
+       },
+       {
+        "id": "b7",
+        "narration": "So Kotaku asked Rob Nelson, co-head of Rockstar North.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "ROB NELSON|ROCKSTAR NORTH"
+       },
+       {
+        "id": "b8",
+        "narration": "He smirked: that's little Sam; his name is little Sam.",
+        "image": "img5",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "QUOTE: ROB NELSON",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "He don't say much.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "And in the credits, Little Sam is listed as himself.",
+        "image": "img6",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "The boss in his own game, or just a guy called Sam? Tell me.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Kotaku (19 Nov 2026): an older man who 'doesn't say anything' appears 'wearing a shirt featuring the Rockstar Games logo'; 'All signs pointed to this being Sam Houser'; Rob Nelson: '\"Little Sam?\" replied Nelson with a smirk' ... 'That's little Sam; his name is little Sam. He don't say much.' Rockstar did not confirm it.",
+        "sources": [
+         "https://kotaku.com/rockstar-wouldnt-confirm-or-deny-if-thats-studio-president-sam-houser-in-gta-6-2000758489"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Notebookcheck (21 Nov 2026): the game labels him 'Little Sam'; he appears in Chapter 3's 'Boobie Time' mission, in which Jason Duval drives Boobie Ike around Vice City to collect payments; fans believe he is Rockstar co-founder Sam Houser; Rob Nelson is head of development and co-studio head at Rockstar North; Rockstar's credits list Little Sam as 'Himself'.",
+        "sources": [
+         "https://notebookcheck.net/GTA-6-s-Little-Sam-looks-a-lot-like-Sam-Houser-and-Rockstar-is-enjoying-the-mystery.1456044.0.html"
+        ],
+        "main": true
+       }
+      ],
+      "description": "A silent old man in a Rockstar Games T-shirt turns up in Jason's Boobie Time mission. The game calls him Little Sam. Fans think he's Sam Houser; Rockstar won't confirm or deny.\nSources: Kotaku, Notebookcheck.",
+      "hashtags": [
+       "#GTA6",
+       "#SamHouser",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Who is Little Sam?",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "A SILENT OLD MAN",
+        "IN A ROCKSTAR SHIRT",
+        "ROCKSTAR WON'T SAY"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_11609",
+        "f": 0.5,
+        "x": 0.8
+       }
+      }
+     },
+     "publish_at": "2026-12-12T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-hangar-plane",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-hangar-plane-2026-12-12",
+   "day": "2026-12-12",
+   "topic_def": {
+    "id": "gta6-jason-hangar-plane",
+    "title": "Jason Found a Hidden PLANE in an Old Hangar in GTA 6 💀",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason Found a Hidden PLANE in an Old Hangar in GTA 6 💀",
+     "angle": "G1 single moment (11 Dec): a red plane in an abandoned hangar, 'standout vehicle' (GameOn Sonu free footage).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason Found a Hidden PLANE in an Old Hangar in GTA 6 💀",
+      "thumb_text": "HIDDEN PLANE",
+      "hook_card": "A PLANE IN THE HANGAR",
+      "hooks": [
+       "Jason found a plane hidden in an abandoned hangar in GTA 6."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_yQkb6x6IavY_r0172_00150",
+       "img2": "CLIP:free_yQkb6x6IavY_r0172_00000",
+       "img3": "CLIP:free_yQkb6x6IavY_r0172_00060",
+       "img4": "CLIP:free_yQkb6x6IavY_r0172_00240",
+       "img5": "CLIP:free_yQkb6x6IavY_r0172_00460",
+       "img6": "CLIP:free_yQkb6x6IavY_r0172_00330",
+       "img7": "CLIP:free_yQkb6x6IavY_r0172_00500",
+       "img8": "CLIP:free_yQkb6x6IavY_r0172_00800"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason found a plane hidden in an abandoned hangar in GTA 6.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "He rode a motorbike out to an old airfield,",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "parked it, and walked into the dark hangar.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "And there it was. A little red plane.",
+        "image": "img4",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "The game told him: you've found a standout vehicle.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "YOU'VE FOUND A|STANDOUT VEHICLE"
+       },
+       {
+        "id": "b6",
+        "narration": "Some of its parts may be unique and can't be reapplied if modified.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "So he rolled it straight out of the hangar,",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "onto a runway full of weeds.",
+        "image": "img7",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Where should Jason fly it first? Tell me.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Gameplay video (GameOn Sonu, free to use, https://www.youtube.com/watch?v=yQkb6x6IavY): Jason rides a motorbike to an old hangar on an abandoned airfield, walks in, finds a small red plane (N26614V); the game shows 'You've found a standout vehicle. Some of its parts may be unique and can't be reapplied if modified.'; the plane rolls out of the hangar and taxis on the overgrown airstrip.",
+        "sources": [
+         "https://www.youtube.com/watch?v=yQkb6x6IavY"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Jason rides out to an abandoned airfield, opens an old hangar, and finds a plane the game calls a standout vehicle. Real GTA 6 gameplay.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTA6Gameplay"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "G1-gameplay-story",
+      "open": "motion",
+      "headline": "Jason's hidden plane",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "AN OLD HANGAR",
+        "HID A PLANE",
+        "JASON TOOK IT"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_yQkb6x6IavY_r0172_00150",
+        "f": 0.4,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-13T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
   }
  ]
 }

@@ -5747,6 +5747,252 @@ S["gta6-jason-gator"] = dict(
 )
 
 
+# ---- 12 Dec 2026 Shorts (written by the 11 Dec run): G1 stays at 2 a day, single moments with the game's own words
+# (F77, F80). P1 kept as a rule (R12). The narrated three: a Lucia mission with famous names (Denzel Curry, Tyreek
+# Hill), a relatable players story the footage can show (F80: the 'not leaving the chapter' trend), and Little Sam.
+D6K = "https://www.youtube.com/watch?v=D6KjrSVCb-E"
+S["gta6-jason-bridge-jump"] = dict(
+    # G1 single moment: the game's own words twice (complete, then failed) and its tow advice. The messages sit at
+    # the frame edges and are cropped out of 9:16, so they are FACT cards with the exact words (F73).
+    title="Jason Jumped a BROKEN Bridge in GTA 6 💀",
+    thumb_text="BRIDGE JUMP",
+    hook_card="JASON VS THE BRIDGE",
+    cover_lines=["JASON JUMPED THE GAP", "THEN IT SAID FAILED", "STRAIGHT INTO THE SEA"],
+    cover_frame={"shot": "free_D6KjrSVCb-E_r0212_00190", "f": 0.15, "x": 0.45},
+    headline="Jason vs the broken bridge",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Jason jumped his truck off a broken bridge in GTA 6.", "CLIP:free_D6KjrSVCb-E_r0212_00070", None, "excited"),
+        ("He flew the gap and landed on the next piece.", "CLIP:free_D6KjrSVCb-E_r0212_00110", None, None),
+        ("The game said: stunt jump complete.", "FACT", "STUNT JUMP|COMPLETE", None),
+        ("Then the front wheels rolled over the edge.", "CLIP:free_D6KjrSVCb-E_r0212_00190", None, "serious"),
+        ("Stunt jump failed.", "FACT", "STUNT JUMP|FAILED", "amused"),
+        ("The truck went straight into the sea.", "CLIP:free_D6KjrSVCb-E_r0212_00214", None, None),
+        ("And the game's advice: head to a nearby mod shop to request a tow.", "FACT",
+         "HEAD TO A MOD SHOP|TO REQUEST A TOW", None),
+        ("Jason swam out of the sunken truck,", "CLIP:free_D6KjrSVCb-E_r0212_00280", None, None),
+        ("and just swam away under the bridge.", "CLIP:free_D6KjrSVCb-E_r0212_00360", None, None),
+        ("Complete or failed? You decide. Tell me.", "CLIP:free_D6KjrSVCb-E_r0212_00070", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video (Gta6 Origins, free to use, " + D6K + "): Jason's pickup speeds along an old broken "
+                  "bridge at sunset and flies off the end, lands on the next broken piece ('Stunt Jump complete'), tips "
+                  "over the edge ('Stunt Jump failed'), sinks under the bridge ('Engine damaged'); Jason swims out and the "
+                  "game says 'You'll need to head to a nearby mod shop to request a tow.'",
+         "sources": [D6K], "main": True},
+    ],
+    description="Jason jumps his truck across a broken bridge in the Keys. The game says complete. Then it says "
+                "failed. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+YQKB = "https://www.youtube.com/watch?v=yQkb6x6IavY"
+S["gta6-jason-hangar-plane"] = dict(
+    # G1 single moment, the 'one cool moment' pattern (F75: the hangar raid). The plane never takes off in this cut,
+    # so the script never says it flies. The game's message is cropped out of 9:16: FACT card, exact words.
+    title="Jason Found a Hidden PLANE in an Old Hangar in GTA 6 💀",
+    thumb_text="HIDDEN PLANE",
+    hook_card="A PLANE IN THE HANGAR",
+    cover_lines=["AN OLD HANGAR", "HID A PLANE", "JASON TOOK IT"],
+    cover_frame={"shot": "free_yQkb6x6IavY_r0172_00150", "f": 0.4, "x": 0.5},
+    headline="Jason's hidden plane",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Jason found a plane hidden in an abandoned hangar in GTA 6.", "CLIP:free_yQkb6x6IavY_r0172_00150", None,
+         "curious"),
+        ("He rode a motorbike out to an old airfield,", "CLIP:free_yQkb6x6IavY_r0172_00000", None, None),
+        ("parked it, and walked into the dark hangar.", "CLIP:free_yQkb6x6IavY_r0172_00060", None, None),
+        ("And there it was. A little red plane.", "CLIP:free_yQkb6x6IavY_r0172_00240", None, "excited"),
+        ("The game told him: you've found a standout vehicle.", "FACT", "YOU'VE FOUND A|STANDOUT VEHICLE", None),
+        ("Some of its parts may be unique and can't be reapplied if modified.", "CLIP:free_yQkb6x6IavY_r0172_00460",
+         None, None),
+        ("So he rolled it straight out of the hangar,", "CLIP:free_yQkb6x6IavY_r0172_00330", None, None),
+        ("onto a runway full of weeds.", "CLIP:free_yQkb6x6IavY_r0172_00500", None, "amused"),
+        ("Where should Jason fly it first? Tell me.", "CLIP:free_yQkb6x6IavY_r0172_00800", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video (GameOn Sonu, free to use, " + YQKB + "): Jason rides a motorbike to an old hangar on "
+                  "an abandoned airfield, walks in, finds a small red plane (N26614V); the game shows 'You've found a "
+                  "standout vehicle. Some of its parts may be unique and can't be reapplied if modified.'; the plane "
+                  "rolls out of the hangar and taxis on the overgrown airstrip.",
+         "sources": [YQKB], "main": True},
+    ],
+    description="Jason rides out to an abandoned airfield, opens an old hangar, and finds a plane the game calls a "
+                "standout vehicle. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+RT_HEAD = "https://rarethief.com/gta-vi-headliners-walkthrough/"
+DROID_HEAD = "https://thedroidguy.com/gta-6-headliners-mission-1294236"
+VGC_HEAD = "https://www.videogameschronicle.com/guide/gta-6-headliners-walkthrough-pick-the-best-vip-table-guests/"
+HNHH_CURRY = "https://www.hotnewhiphop.com/1017011-denzel-curry-gta-vi-dwnply"
+WIKI_CURRY = "https://gta.wiki/w/Denzel_Curry"
+SD_CAMEOS = "https://www.sportsdunia.com/gaming/gta-6-celebrity-cameos-list"
+S["gta6-lucia-denzel"] = dict(
+    # R11 people story with famous names (F77: famous names win). Lucia's takedown of DWNPLY (Denzel Curry) in the
+    # Headliners mission; Tyreek Hill's footballer wants new lights. No footage of DWNPLY or Maleek exists, so their
+    # names are FACT cards (3); the rest shows Jason and Lucia at clubs and parties. No mission ending spoilers.
+    title="Lucia Takes Down a Rapper Played by DENZEL CURRY in GTA 6",
+    thumb_text="LUCIA VS DWNPLY",
+    hook_card="LUCIA VS A RAPPER",
+    cover_lines=["LUCIA VS A RAPPER", "PLAYED BY DENZEL CURRY", "HIS GUN JAMMED"],
+    cover_frame={"shot": "free_95zY2c2IKxg_00951", "f": 0.5, "x": 0.5},
+    headline="Lucia vs Denzel Curry's rapper",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Lucia pulls a rapper off his own stage in GTA 6, and Denzel Curry plays him.",
+         "CLIP:free_95zY2c2IKxg_00951", None, "curious"),
+        ("Yes, the real rapper from Miami Gardens. He voices a rival called DWNPLY.", "FACT",
+         "DENZEL CURRY|PLAYS DWNPLY", None),
+        ("It happens in a mission called Headliners, at a club's launch party.", "OFFICIAL:vi_Jason_and_Lucia_14",
+         None, None),
+        ("Jason works the door and decides who gets the VIP tables.", "OFFICIAL:vi_Jason_and_Lucia_05", None, None),
+        ("One booth belongs to a football star, played by NFL star Tyreek Hill.", "FACT",
+         "TYREEK HILL|MALEEK RIVERS", "excited"),
+        ("Lucia checks on him, and all he wants is different lights.", "OFFICIAL:vi_Lucia_Caminos_06", None,
+         "amused"),
+        ("Then DWNPLY and an armed crew crash the Real Dimez' show.", "OFFICIAL:vi_Boobie_Ike_02",
+         None, "serious"),
+        ("Lucia drops under the stage and pulls him down.", "FACT", "LUCIA PULLS HIM|OFF THE STAGE", None),
+        ("His crew jumps in, and Jason fights one of them with brass knuckles.", "OFFICIAL:vi_Jason_Duval_10",
+         None, None),
+        ("Later, DWNPLY bursts into the green room with a gun.", "OFFICIAL:vi_Lucia_Caminos_04", None, None),
+        ("It jams. Lucia knocks him out and takes it.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("Or you just wait, and he shoots himself in the foot.", "CLIP:extended_look_03869", None, "amused"),
+        ("Knock him out, or let him shoot his own foot? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_14", None, None),
+    ],
+    facts=[
+        {"claim": "VGC (7 Dec 2026): Headliners is the final mission in Dre'Quan's questline, at Club VYB during a launch "
+                  "party; Jason and Lucia alternate; the player assigns VIP tables and deals with DWNPLY and his crew. "
+                  "VGC cast list: 'DWNPLY: Denzel Curry', 'Maleek Rivers: Tyreek Hill'.",
+         "sources": [VGC_HEAD, VGC_CAST], "main": True},
+        {"claim": "RareThief (3 Dec 2026): Maleek Rivers is a football player at the fourth VIP booth (Change Lights "
+                  "impresses him); DWNPLY takes over the Real Dimez' set at the Jack of Hearts with an armed crew; Jason "
+                  "fights a crew member in a lounge with brass knuckles; DWNPLY bursts into the green room with a gun, "
+                  "it jams and Lucia knocks him out; the other option is to wait, and he shoots himself in the foot. "
+                  "Jason works the door and assigns VIP tables.",
+         "sources": [RT_HEAD], "main": True},
+        {"claim": "The Droid Guy (updated 2 Dec 2026): Lucia drops to the lower level, moves under DWNPLY on stage and "
+                  "pulls him down; Lucia checks on Maleek Rivers and goes along with his request to change the lights; "
+                  "in the green room Lucia hits DWNPLY to take his gun and knock him out.",
+         "sources": [DROID_HEAD], "main": True},
+        {"claim": "Denzel Curry voices DWNPLY, a rapper who is the antagonist toward Real Dimez (HotNewHipHop, 24 Nov "
+                  "2026); 'an American rapper from Miami Gardens, Florida' (GTA Wiki). Tyreek Hill plays Maleek Rivers, "
+                  "a wide receiver, voice and likeness (Sportsdunia, 26 Nov 2026).",
+         "sources": [HNHH_CURRY, WIKI_CURRY, SD_CAMEOS], "main": True},
+    ],
+    description="In GTA 6's Headliners mission, Lucia takes down DWNPLY, a rival rapper voiced by Denzel Curry, and "
+                "NFL star Tyreek Hill's footballer just wants new lights.\nSources: VGC, RareThief, The Droid Guy, "
+                "HotNewHipHop, GTA Wiki, Sportsdunia.",
+    hashtags=["#GTA6", "#DenzelCurry", "#LuciaCaminos"],
+)
+
+EE_CH1 = "https://everythingedinburgh.com/games/news/gta-6-chapter-1-fans-roleplay-slower-pace/"
+IBT_CH4 = "https://www.ibtimes.co.uk/gta-6-chapter-4-completion-tracked-profiles-1837114"
+CUT_CH3 = "https://cut.pro/en/blog/gta-6-nobody-leaving-chapter-3-trend-2026"
+S["gta6-jason-fishing"] = dict(
+    # R11 + F80 (11 Dec web): the 'not leaving the chapter' trend, a relatable real-life angle the footage can show
+    # (Jason fishing, diving, lifting, basketball). No story spoilers.
+    title="Players Keep Jason FISHING Instead of Finishing GTA 6",
+    thumb_text="NOT LEAVING",
+    hook_card="JASON GONE FISHING",
+    cover_lines=["LUCIA LEFT IN PRISON", "FOR EIGHTEEN HOURS", "JASON WAS BUSY"],
+    cover_frame={"shot": "trailer_1_00065", "f": 0.5, "x": 0.33},
+    headline="Nobody wants to finish GTA 6",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("One player left Lucia in prison for up to eighteen hours in GTA 6, because Jason was busy.",
+         "CLIP:free_9FL_IE9FJnM_r0278_00180", None, "curious"),
+        ("Busy doing what? A juice bar every morning.", "OFFICIAL:vi_Jason_Duval_02", None, "amused"),
+        ("Another player hit forty-one hours without a single heist.", "CLIP:extended_look_10330", None, None),
+        ("Others spend whole days fishing,", "OFFICIAL:vi_Jason_Duval_03", None, None),
+        ("scuba diving,", "CLIP:free_Ri94O2FlMGw_00337", None, None),
+        ("fixing up the house, and working out.", "OFFICIAL:vi_Jason_Duval_15", None, None),
+        ("And it shows. Trophy trackers checked over a hundred and seventy thousand players.", "FACT",
+         "174,208 PLAYERS|TRACKED", "serious"),
+        ("Only about one in ten had finished chapter four.", "FACT", "9 IN 10 HAVEN'T|FINISHED CHAPTER 4", None),
+        ("A Forbes writer says random fights and people pull him off the missions for an hour or more.",
+         "OFFICIAL:vi_Jason_Duval_14", None, None),
+        ("On TikTok it's a whole trend: I'm not leaving chapter three.", "FACT", "I'M NOT LEAVING|CHAPTER 3",
+         "excited"),
+        ("Lucia's out by now. Probably.", "OFFICIAL:vi_Jason_and_Lucia_01", None, "amused"),
+        ("Are you rushing the story, or living in Leonida? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
+    ],
+    facts=[
+        {"claim": "Everything Edinburgh (25 Nov 2026): Aaron Espionza spent 15 to 18 hours before collecting Lucia from "
+                  "prison and visited a juice bar each morning; @CS11__ had 41 hours without doing a heist; fans spend "
+                  "Chapter 1 fishing, scuba diving, fixing up their house, working out, playing basketball.",
+         "sources": [EE_CH1], "main": True},
+        {"claim": "IBTimes UK (7 Dec 2026): on 3 December about 9.6 % of 174,208 tracked profiles (PSNProfiles + "
+                  "TrueAchievements) had completed Chapter 4; Forbes contributor Brian Mazique says random encounters, "
+                  "fights and NPC interactions pull him away from missions, an hour or 90 minutes at a time. Tracker "
+                  "figures, not Rockstar's.",
+         "sources": [IBT_CH4], "main": True},
+        {"claim": "Cut.pro (10 Dec 2026, citing Polygon): players stay in chapter 3; 'im not leaving chapter 3' has "
+                  "become a TikTok trend.",
+         "sources": [CUT_CH3], "main": True},
+    ],
+    description="GTA 6 players are fishing, diving and lifting as Jason instead of finishing the story: trackers say "
+                "about 9 in 10 hadn't finished chapter 4 by 3 December.\nSources: Everything Edinburgh, IBTimes UK, "
+                "Cut.pro.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTAVI"],
+)
+
+KOT_SAM = ("https://kotaku.com/rockstar-wouldnt-confirm-or-deny-if-thats-studio-president-sam-houser-in-gta-6-"
+           "2000758489")
+NBC_SAM = ("https://notebookcheck.net/GTA-6-s-Little-Sam-looks-a-lot-like-Sam-Houser-and-Rockstar-is-enjoying-the-"
+           "mystery.1456044.0.html")
+S["gta6-little-sam"] = dict(
+    # R11-style mystery about a real person: a silent man in a Rockstar shirt, 'Little Sam', in a Jason mission. Fans
+    # think he is Sam Houser; Rockstar won't say. Never stated as fact. Quote word for word over places (no faces).
+    title="Rockstar Won't Say If SAM HOUSER Is in GTA 6",
+    thumb_text="LITTLE SAM",
+    hook_card="WHO IS LITTLE SAM",
+    cover_lines=["A SILENT OLD MAN", "IN A ROCKSTAR SHIRT", "ROCKSTAR WON'T SAY"],
+    cover_frame={"shot": "extended_look_11609", "f": 0.5, "x": 0.8},
+    headline="Who is Little Sam?",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("In one of Jason's missions in GTA 6, a silent old man shows up in a Rockstar Games T-shirt.",
+         "CLIP:free_Ri94O2FlMGw_03450", None, "curious"),
+        ("The game calls him Little Sam.", "FACT", "THE GAME CALLS HIM|LITTLE SAM", None),
+        ("It's a mission called Boobie Time.", "OFFICIAL:vi_Boobie_Ike_01", "BOOBIE IKE", None),
+        ("Jason drives Boobie Ike around Vice City to collect payments.", "OFFICIAL:vi_Jason_Duval_19", None, None),
+        ("Little Sam barely says a word.", "CLIP:extended_look_07446", None, None),
+        ("Fans think he's Sam Houser, Rockstar's co-founder and president.", "FACT", "SAM HOUSER?|ROCKSTAR CO-FOUNDER",
+         "excited"),
+        ("So Kotaku asked Rob Nelson, co-head of Rockstar North.", "FACT", "ROB NELSON|ROCKSTAR NORTH", None),
+        ("He smirked: that's little Sam; his name is little Sam.", "CLIP:launch_trailer_00026",
+         "QUOTE: ROB NELSON", "amused"),
+        ("He don't say much.", "CLIP:launch_trailer_00026", None, None),
+        ("And in the credits, Little Sam is listed as himself.", "OFFICIAL:vi_Jason_and_Lucia_06", None, "serious"),
+        ("The boss in his own game, or just a guy called Sam? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_03", None,
+         None),
+    ],
+    facts=[
+        {"claim": "Kotaku (19 Nov 2026): an older man who 'doesn't say anything' appears 'wearing a shirt featuring the "
+                  "Rockstar Games logo'; 'All signs pointed to this being Sam Houser'; Rob Nelson: '\"Little Sam?\" "
+                  "replied Nelson with a smirk' ... 'That's little Sam; his name is little Sam. He don't say much.' "
+                  "Rockstar did not confirm it.",
+         "sources": [KOT_SAM], "main": True},
+        {"claim": "Notebookcheck (21 Nov 2026): the game labels him 'Little Sam'; he appears in Chapter 3's 'Boobie Time' "
+                  "mission, in which Jason Duval drives Boobie Ike around Vice City to collect payments; fans believe he "
+                  "is Rockstar co-founder Sam Houser; Rob Nelson is head of development and co-studio head at Rockstar "
+                  "North; Rockstar's credits list Little Sam as 'Himself'.",
+         "sources": [NBC_SAM], "main": True},
+    ],
+    description="A silent old man in a Rockstar Games T-shirt turns up in Jason's Boobie Time mission. The game calls "
+                "him Little Sam. Fans think he's Sam Houser; Rockstar won't confirm or deny.\nSources: Kotaku, "
+                "Notebookcheck.",
+    hashtags=["#GTA6", "#SamHouser", "#GTAVI"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):
