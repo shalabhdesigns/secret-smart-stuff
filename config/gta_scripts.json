@@ -26667,31 +26667,33 @@
    }
   }
  },
- "gta6-jason-hangar-plane": {
+ "gta6-jason-flying-tip": {
   "viable": true,
-  "title": "Jason Found a Hidden PLANE in an Old Hangar in GTA 6 💀",
-  "thumb_text": "HIDDEN PLANE",
-  "hook_card": "A PLANE IN THE HANGAR",
+  "title": "Jason Took the Game's Flying Tip Too SERIOUSLY in GTA 6 💀",
+  "thumb_text": "FLY LOWER",
+  "hook_card": "FLY LOWER, JASON",
   "hooks": [
-   "Jason found a plane hidden in an abandoned hangar in GTA 6."
+   "Jason flew a plane into the sea in GTA 6, and woke up on a bench."
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:free_yQkb6x6IavY_r0172_00150",
-   "img2": "CLIP:free_yQkb6x6IavY_r0172_00000",
-   "img3": "CLIP:free_yQkb6x6IavY_r0172_00060",
-   "img4": "CLIP:free_yQkb6x6IavY_r0172_00240",
-   "img5": "CLIP:free_yQkb6x6IavY_r0172_00460",
-   "img6": "CLIP:free_yQkb6x6IavY_r0172_00330",
-   "img7": "CLIP:free_yQkb6x6IavY_r0172_00500",
-   "img8": "CLIP:free_yQkb6x6IavY_r0172_00800"
+   "img1": "CLIP:free_2od0N-Lh4Yc_r0255_00610",
+   "img2": "CLIP:free_2od0N-Lh4Yc_r0000_00000",
+   "img3": "CLIP:free_2od0N-Lh4Yc_r0000_00150",
+   "img4": "CLIP:free_2od0N-Lh4Yc_r0000_00550",
+   "img5": "CLIP:free_2od0N-Lh4Yc_r0255_00000",
+   "img6": "CLIP:free_2od0N-Lh4Yc_r0255_00200",
+   "img7": "CLIP:free_2od0N-Lh4Yc_r0255_00300",
+   "img8": "CLIP:free_2od0N-Lh4Yc_r0255_00380",
+   "img9": "CLIP:free_2od0N-Lh4Yc_r0255_00530",
+   "img10": "CLIP:free_2od0N-Lh4Yc_r0255_00560"
   },
   "scenes": [
    {
     "id": "b1",
-    "narration": "Jason found a plane hidden in an abandoned hangar in GTA 6.",
+    "narration": "Jason flew a plane into the sea in GTA 6, and woke up on a bench.",
     "image": "img1",
-    "delivery": "curious",
+    "delivery": "amused",
     "focus": null,
     "motion": "push",
     "transition": "cut",
@@ -26704,7 +26706,7 @@
    },
    {
     "id": "b2",
-    "narration": "He rode a motorbike out to an old airfield,",
+    "narration": "It started in an old overgrown hangar.",
     "image": "img2",
     "delivery": null,
     "focus": null,
@@ -26719,7 +26721,7 @@
    },
    {
     "id": "b3",
-    "narration": "parked it, and walked into the dark hangar.",
+    "narration": "He took off from a cracked airstrip,",
     "image": "img3",
     "delivery": null,
     "focus": null,
@@ -26734,9 +26736,9 @@
    },
    {
     "id": "b4",
-    "narration": "And there it was. A little red plane.",
+    "narration": "and flew low over the islands.",
     "image": "img4",
-    "delivery": "excited",
+    "delivery": null,
     "focus": null,
     "motion": "push",
     "transition": "cut",
@@ -26749,9 +26751,9 @@
    },
    {
     "id": "b5",
-    "narration": "The game told him: you've found a standout vehicle.",
-    "image": "img4",
-    "delivery": null,
+    "narration": "Then he landed at a real airport.",
+    "image": "img5",
+    "delivery": "curious",
     "focus": null,
     "motion": "push",
     "transition": "cut",
@@ -26760,13 +26762,12 @@
     "arrow": null,
     "card_text": null,
     "tone": "normal",
-    "markers": null,
-    "fact": "YOU'VE FOUND A|STANDOUT VEHICLE"
+    "markers": null
    },
    {
     "id": "b6",
-    "narration": "Some of its parts may be unique and can't be reapplied if modified.",
-    "image": "img5",
+    "narration": "The police noticed.",
+    "image": "img6",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -26780,8 +26781,24 @@
    },
    {
     "id": "b7",
-    "narration": "So he rolled it straight out of the hangar,",
+    "narration": "And the game gave him a tip: flying at a lower altitude can reduce your chance of being spotted by law enforcement.",
     "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "FLYING LOWER CAN|REDUCE YOUR CHANCE|OF BEING SPOTTED"
+   },
+   {
+    "id": "b8",
+    "narration": "So he took off again,",
+    "image": "img7",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -26794,10 +26811,25 @@
     "markers": null
    },
    {
-    "id": "b8",
-    "narration": "onto a runway full of weeds.",
-    "image": "img7",
-    "delivery": "amused",
+    "id": "b9",
+    "narration": "and flew lower. Much lower.",
+    "image": "img8",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "Straight into the sea.",
+    "image": "img9",
+    "delivery": null,
     "focus": null,
     "motion": "push",
     "transition": "cut",
@@ -26809,9 +26841,24 @@
     "markers": null
    },
    {
-    "id": "b9",
-    "narration": "Where should Jason fly it first? Tell me.",
-    "image": "img8",
+    "id": "b11",
+    "narration": "Wasted.",
+    "image": "img10",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b12",
+    "narration": "Too low, or not low enough? Tell me.",
+    "image": "img1",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -26826,14 +26873,14 @@
   ],
   "facts": [
    {
-    "claim": "Gameplay video (GameOn Sonu, free to use, https://www.youtube.com/watch?v=yQkb6x6IavY): Jason rides a motorbike to an old hangar on an abandoned airfield, walks in, finds a small red plane (N26614V); the game shows 'You've found a standout vehicle. Some of its parts may be unique and can't be reapplied if modified.'; the plane rolls out of the hangar and taxis on the overgrown airstrip.",
+    "claim": "Gameplay video (GTA6SHORTS, free to use, https://www.youtube.com/watch?v=2od0N-Lh4Yc): a small red-and-white plane in an old overgrown hangar taxis and takes off from a cracked airstrip, flies low over the islands, lands at a big airport; wanted stars appear and the game shows 'Flying at a lower altitude can reduce your chance of being spotted by law enforcement.'; the plane takes off again, flies low over the sea, dives into it ('Wasted'); Jason then sits on a bench outside at night.",
     "sources": [
-     "https://www.youtube.com/watch?v=yQkb6x6IavY"
+     "https://www.youtube.com/watch?v=2od0N-Lh4Yc"
     ],
     "main": true
    }
   ],
-  "description": "Jason rides out to an abandoned airfield, opens an old hangar, and finds a plane the game calls a standout vehicle. Real GTA 6 gameplay.",
+  "description": "The game told Jason that flying lower keeps the police off him. He listened. Real GTA 6 gameplay.",
   "hashtags": [
    "#GTA6",
    "#JasonDuval",
@@ -26843,18 +26890,18 @@
   "written_by": "Claude in session (verified)",
   "experiment": "G1-gameplay-story",
   "open": "motion",
-  "headline": "Jason's hidden plane",
+  "headline": "Jason's flying lesson",
   "cover": {
    "image": "img1",
    "lines": [
-    "AN OLD HANGAR",
-    "HID A PLANE",
-    "JASON TOOK IT"
+    "THE GAME SAID",
+    "FLY LOWER",
+    "SO JASON DID"
    ],
    "why": "written in session",
    "frame": {
-    "shot": "free_yQkb6x6IavY_r0172_00150",
-    "f": 0.4,
+    "shot": "free_2od0N-Lh4Yc_r0255_00380",
+    "f": 0.3,
     "x": 0.5
    }
   }

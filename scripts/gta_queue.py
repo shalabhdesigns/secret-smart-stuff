@@ -363,8 +363,8 @@ V = {
   "R11 + F80 (11 Dec): players stay in early chapters; 9 in 10 hadn't finished chapter 4 (Everything Edinburgh, IBTimes, Cut.pro)."),
   "gta6-little-sam": ("Rockstar Won't Say If SAM HOUSER Is in GTA 6",
   "R11 real-person mystery (11 Dec): Little Sam in Boobie Time; Rob Nelson won't confirm (Kotaku, Notebookcheck)."),
-  "gta6-jason-hangar-plane": ("Jason Found a Hidden PLANE in an Old Hangar in GTA 6 💀",
-  "G1 single moment (11 Dec): a red plane in an abandoned hangar, 'standout vehicle' (GameOn Sonu free footage)."),
+  "gta6-jason-flying-tip": ("Jason Took the Game's Flying Tip Too SERIOUSLY in GTA 6 💀",
+  "G1 single moment (11 Dec): the game says fly lower to avoid the police; Jason flies into the sea (GTA6SHORTS free footage)."),
   "gta6-jason-gator": ("Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
   "G1 single moment (10 Dec): an alligator grabs Jason; the game's psycho-profile warning is the payoff (Playlon free footage)."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
@@ -641,7 +641,7 @@ PLAN = [
  ("2026-12-12", "2026-12-12T17:00:00Z", "gta6-jason-fishing"),      # 11 Dec run: R11 + F80 relatable players story
  ("2026-12-12", "2026-12-12T20:00:00Z", "gta6-little-sam"),         # 11 Dec run: real-person mystery (Sam Houser)
  ("2026-12-12", "2026-12-12T23:00:00Z", "gta6-jason-bridge-jump"),  # 11 Dec run: G1. Not 14:00: kordell-tyson was approved without publish_at and sits at 12 Dec 13:30, island-fight at 12 Dec 02:00 (F81)
- ("2026-12-13", "2026-12-13T14:00:00Z", "gta6-jason-hangar-plane"), # 11 Dec run: G1, moved to 13 Dec (radio-stars took 13 Dec 02:00, gator 13 Dec 13:30; F81)
+ ("2026-12-13", "2026-12-13T14:00:00Z", "gta6-jason-flying-tip"),   # 11 Dec run: G1 for 13 Dec (radio-stars took 13 Dec 02:00, gator 13 Dec 13:30; F81). The hangar-only plane story (no ending) was swapped for this one
 ]
 
 

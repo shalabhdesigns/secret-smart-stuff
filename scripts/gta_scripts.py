@@ -5787,40 +5787,44 @@ S["gta6-jason-bridge-jump"] = dict(
     hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
 )
 
-YQKB = "https://www.youtube.com/watch?v=yQkb6x6IavY"
-S["gta6-jason-hangar-plane"] = dict(
-    # G1 single moment, the 'one cool moment' pattern (F75: the hangar raid). The plane never takes off in this cut,
-    # so the script never says it flies. The game's message is cropped out of 9:16: FACT card, exact words.
-    title="Jason Found a Hidden PLANE in an Old Hangar in GTA 6 💀",
-    thumb_text="HIDDEN PLANE",
-    hook_card="A PLANE IN THE HANGAR",
-    cover_lines=["AN OLD HANGAR", "HID A PLANE", "JASON TOOK IT"],
-    cover_frame={"shot": "free_yQkb6x6IavY_r0172_00150", "f": 0.4, "x": 0.5},
-    headline="Jason's hidden plane",
+OD0N = "https://www.youtube.com/watch?v=2od0N-Lh4Yc"
+S["gta6-jason-flying-tip"] = dict(
+    # G1 single moment with the game's own words as the joke (Kuza's 'Jason Took the Invitation Too Seriously', 4M):
+    # the game says flying lower avoids the police; Jason flies into the sea. Tip text sits at the left edge and is
+    # cropped out of 9:16, so it is a FACT card (F73). Replaces the hangar-only plane story (no ending; F81).
+    title="Jason Took the Game's Flying Tip Too SERIOUSLY in GTA 6 💀",
+    thumb_text="FLY LOWER",
+    hook_card="FLY LOWER, JASON",
+    cover_lines=["THE GAME SAID", "FLY LOWER", "SO JASON DID"],
+    cover_frame={"shot": "free_2od0N-Lh4Yc_r0255_00380", "f": 0.3, "x": 0.5},
+    headline="Jason's flying lesson",
     open="motion",
     experiment="G1-gameplay-story",
     beats=[
-        ("Jason found a plane hidden in an abandoned hangar in GTA 6.", "CLIP:free_yQkb6x6IavY_r0172_00150", None,
-         "curious"),
-        ("He rode a motorbike out to an old airfield,", "CLIP:free_yQkb6x6IavY_r0172_00000", None, None),
-        ("parked it, and walked into the dark hangar.", "CLIP:free_yQkb6x6IavY_r0172_00060", None, None),
-        ("And there it was. A little red plane.", "CLIP:free_yQkb6x6IavY_r0172_00240", None, "excited"),
-        ("The game told him: you've found a standout vehicle.", "FACT", "YOU'VE FOUND A|STANDOUT VEHICLE", None),
-        ("Some of its parts may be unique and can't be reapplied if modified.", "CLIP:free_yQkb6x6IavY_r0172_00460",
-         None, None),
-        ("So he rolled it straight out of the hangar,", "CLIP:free_yQkb6x6IavY_r0172_00330", None, None),
-        ("onto a runway full of weeds.", "CLIP:free_yQkb6x6IavY_r0172_00500", None, "amused"),
-        ("Where should Jason fly it first? Tell me.", "CLIP:free_yQkb6x6IavY_r0172_00800", None, None),
+        ("Jason flew a plane into the sea in GTA 6, and woke up on a bench.", "CLIP:free_2od0N-Lh4Yc_r0255_00610",
+         None, "amused"),
+        ("It started in an old overgrown hangar.", "CLIP:free_2od0N-Lh4Yc_r0000_00000", None, None),
+        ("He took off from a cracked airstrip,", "CLIP:free_2od0N-Lh4Yc_r0000_00150", None, None),
+        ("and flew low over the islands.", "CLIP:free_2od0N-Lh4Yc_r0000_00550", None, None),
+        ("Then he landed at a real airport.", "CLIP:free_2od0N-Lh4Yc_r0255_00000", None, "curious"),
+        ("The police noticed.", "CLIP:free_2od0N-Lh4Yc_r0255_00200", None, None),
+        ("And the game gave him a tip: flying at a lower altitude can reduce your chance of being spotted by law "
+         "enforcement.", "FACT", "FLYING LOWER CAN|REDUCE YOUR CHANCE|OF BEING SPOTTED", None),
+        ("So he took off again,", "CLIP:free_2od0N-Lh4Yc_r0255_00300", None, None),
+        ("and flew lower. Much lower.", "CLIP:free_2od0N-Lh4Yc_r0255_00380", None, "excited"),
+        ("Straight into the sea.", "CLIP:free_2od0N-Lh4Yc_r0255_00530", None, None),
+        ("Wasted.", "CLIP:free_2od0N-Lh4Yc_r0255_00560", None, None),
+        ("Too low, or not low enough? Tell me.", "CLIP:free_2od0N-Lh4Yc_r0255_00610", None, None),
     ],
     facts=[
-        {"claim": "Gameplay video (GameOn Sonu, free to use, " + YQKB + "): Jason rides a motorbike to an old hangar on "
-                  "an abandoned airfield, walks in, finds a small red plane (N26614V); the game shows 'You've found a "
-                  "standout vehicle. Some of its parts may be unique and can't be reapplied if modified.'; the plane "
-                  "rolls out of the hangar and taxis on the overgrown airstrip.",
-         "sources": [YQKB], "main": True},
+        {"claim": "Gameplay video (GTA6SHORTS, free to use, " + OD0N + "): a small red-and-white plane in an old "
+                  "overgrown hangar taxis and takes off from a cracked airstrip, flies low over the islands, lands at a "
+                  "big airport; wanted stars appear and the game shows 'Flying at a lower altitude can reduce your "
+                  "chance of being spotted by law enforcement.'; the plane takes off again, flies low over the sea, "
+                  "dives into it ('Wasted'); Jason then sits on a bench outside at night.",
+         "sources": [OD0N], "main": True},
     ],
-    description="Jason rides out to an abandoned airfield, opens an old hangar, and finds a plane the game calls a "
-                "standout vehicle. Real GTA 6 gameplay.",
+    description="The game told Jason that flying lower keeps the police off him. He listened. Real GTA 6 gameplay.",
     hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
 )
 
