@@ -616,6 +616,10 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   almost no long footage. Try 3, "Jason and Lucia's WORST Days in GTA 6" (Sat 12 Dec 15:30 UTC), is built only from
   free-to-use gameplay that shows every line (1,708 words, 7 chapters, 10 FACT cards in 200 beats, a verdict that takes
   Lucia's side). If it is under 500 views by Thu 17 Dec, long videos go to 1 a week.
+  Bug found in its preview: every shot with an "x" crop (all gameplay shots, and official shots catalogued with
+  "x" since 4 Dec) came out as a narrow 9:16 strip on black in the 16:9 video. Fixed (segment(vertical=False) for
+  long videos). "20 Old GTA Secrets" v2 (6 Dec) did not have it (checked its sheet): 26 of its 36 sample frames
+  are blurred FACT cards, which is the likelier cause of its 59 views. Try 3 has 10 FACT cards in 200 beats.
 
 ## Adopted rules (proven on our GTA numbers)
 - R12 (11 Dec): every narrated Short keeps P1 packaging (headline box all video, small logo, 88 px captions):

@@ -304,7 +304,8 @@ def render(spec: dict, d: Path, recs: list[dict]) -> dict:
     plan = A.AudioPlan(narration=narration, music=music if music.exists() else None, music_gain_db=-24.0)
     audio = A.mix_audio(plan, duration, d / "audio.wav")
     overlays.insert(0, (logo_png, 0.0, duration + 1))
-    final = A.finalize(video, audio, None, d / "final.mp4", overlays=overlays)
+    # 11 Dec 2026: a 10-min full-frame gameplay video timed out at 600 s on "medium"
+    final = A.finalize(video, audio, None, d / "final.mp4", overlays=overlays, preset="veryfast", timeout=3600)
     return {"video": final, "duration": duration, "chapters": chapters}
 
 
