@@ -778,7 +778,7 @@ SPECS["worst-days"] = {
             ["Then she walked into a robbery, and out in handcuffs.", "free_9FL_IE9FJnM_r0210_00220", None],
             ["This is real GTA 6 gameplay, from creators who share their footage free to use.",
              "free_Ri94O2FlMGw_00337", None],
-            ["None of it is a cutscene. Every one of these is a player's own idea going wrong.",
+            ["Not a trailer. Real play, and most of it is a player's own idea going wrong.",
              "free_OeD5o14j6sw_r0190_00110", None],
             ["Every bad day, one at a time. No story spoilers.", "free_fIyXySnqDi8_r0196_00360", None],
             ["And at the end, you decide who had the worst day in Leonida: Jason or Lucia.",

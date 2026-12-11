@@ -724,3 +724,37 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - Fixed after the dry renders: two dark openings, a backpack shot under a line about Lucia, game menus in the gator
     story, three weak covers.
   - Not used: Vicki (Taryn Manning) and Mario (Bad Bunny): both strip-club stories. Mandy: a thirst-trap topic.
+
+## 11 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made, checked frame by frame (match.jpg + covers), uploaded.** Gameplay videos credit their
+  creators (GTA 6 No Copyright Gameplay; Playlon). Island-fight got a new cover (three faces in the fight instead of a
+  blurred frame).
+- **My mistake: 4 of today's videos went out at the wrong times (F81).** I approved them without the slot, so they got
+  the old fallback times. YouTube won't let our login move them (403) and there is no upload quota to redo them.
+  New times (IST): secret-son 19:00 today · island-fight 07:30 (12 Dec) · Kordell 19:00 (12 Dec) · radio-stars 07:30
+  (13 Dec) · gator 19:00 (13 Dec). Instagram follows the same times. Fixed in code: an approve now always uses the
+  video's planned slot. Tomorrow's plan was moved around them.
+- **G1 gameplay vs narrated (F80):** 10 of 10 G1 inside the old band. Best G1 on YouTube: car-sea 1,402. Best of the
+  day: narrated jason-quiet, YouTube 1,658 at 11 h. G1 stays at 2 a day, single moments where the game's own words are
+  the joke.
+- **P1 headline: WIN, now rule R12.** YouTube stayed ~62 % vs ~51 % before; Instagram skip ~22.7 % vs 25-30 %.
+- **E9 two-part stories: ENDED.** No follower gain (Instagram 20 since 8 Dec; YouTube +13/-6 vs +11/-1 the 4 days
+  before). Part 2s only when the footage has two parts.
+- **Instagram holds:** 1-2 of the 10 Dec Reels held (car-sea 271, real-dimez 110 at 5 h). Under the bar of 3: all 5
+  Reels a day continue.
+- **Web (F80):** no new 48-hour breakout with numbers. Trend of the week: "im not leaving chapter 3" (players refuse to
+  finish; ~90 % hadn't finished chapter 4 on 3 Dec). Used in tomorrow's 22:30 IST Short.
+- **Gameplay footage: LOW.** footage_left.py = 5 stories (Jason-at-home cuts marked unusable). FOOTAGE ALERT sent
+  11 Dec 2026, 5 stories left. New find: the 2od0N cut holds a full plane story (used for 13 Dec).
+- **Cost:** last 24 h $0.25 (~$0.05 a Short, voice only). Waste $0. Nothing to cut.
+- **Tomorrow (12 Dec), IST - 4 new + 2 moved from today:**
+  - 07:30 Jason Picked the WRONG Beach in GTA 6 💀 (G1, moved)
+  - 17:30 Lucia Takes Down a Rapper Played by DENZEL CURRY in GTA 6 (Headliners mission; Tyreek Hill too)
+  - 19:00 The Actor Who Played Mike TYSON Is in GTA 6 (moved)
+  - 22:30 Players Keep Jason FISHING Instead of Finishing GTA 6 (the chapter trend)
+  - 01:30 (13 Dec) Rockstar Won't Say If SAM HOUSER Is in GTA 6 (Little Sam)
+  - 04:30 (13 Dec) Jason Jumped a BROKEN Bridge in GTA 6 💀 (G1)
+  - Queued for 13 Dec 19:30 IST: Jason Took the Game's Flying Tip Too SERIOUSLY in GTA 6 💀 (G1)
+  - Fixed after the dry renders: a strip-club logo on Lucia's cap (cover + opening swapped), a dark bridge cover, Lucia's
+    face hidden on the fishing cover, an unrelated subtitle in the Little Sam opening, a cover that read as if Jason were
+    the old man.

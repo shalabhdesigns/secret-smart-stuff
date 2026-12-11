@@ -33117,7 +33117,7 @@
       "thumb_text": "LITTLE SAM",
       "hook_card": "WHO IS LITTLE SAM",
       "hooks": [
-       "Jason's GTA 6 story has a silent old man in a Rockstar shirt."
+       "Rockstar's own boss may be hiding in Jason's GTA 6 story."
       ],
       "chosen_hook": 0,
       "images": {
@@ -33132,7 +33132,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "Jason's GTA 6 story has a silent old man in a Rockstar shirt.",
+        "narration": "Rockstar's own boss may be hiding in Jason's GTA 6 story.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -33147,7 +33147,7 @@
        },
        {
         "id": "b2",
-        "narration": "The game calls him Little Sam.",
+        "narration": "A silent old man in a Rockstar shirt. The game calls him Little Sam.",
         "image": "img1",
         "delivery": null,
         "focus": null,
@@ -33666,11 +33666,10 @@
        "img3": "CLIP:free_2od0N-Lh4Yc_r0000_00150",
        "img4": "CLIP:free_2od0N-Lh4Yc_r0000_00550",
        "img5": "CLIP:free_2od0N-Lh4Yc_r0255_00000",
-       "img6": "CLIP:free_2od0N-Lh4Yc_r0255_00200",
-       "img7": "CLIP:free_2od0N-Lh4Yc_r0255_00300",
-       "img8": "CLIP:free_2od0N-Lh4Yc_r0255_00380",
-       "img9": "CLIP:free_2od0N-Lh4Yc_r0255_00530",
-       "img10": "CLIP:free_2od0N-Lh4Yc_r0255_00560"
+       "img6": "CLIP:free_2od0N-Lh4Yc_r0255_00300",
+       "img7": "CLIP:free_2od0N-Lh4Yc_r0255_00380",
+       "img8": "CLIP:free_2od0N-Lh4Yc_r0255_00530",
+       "img9": "CLIP:free_2od0N-Lh4Yc_r0255_00560"
       },
       "scenes": [
        {
@@ -33750,26 +33749,11 @@
        },
        {
         "id": "b6",
-        "narration": "The police noticed.",
-        "image": "img6",
+        "narration": "The police noticed, and the game gave him a tip: flying at a lower altitude can reduce your chance of being spotted by law enforcement.",
+        "image": "img5",
         "delivery": null,
         "focus": null,
         "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b7",
-        "narration": "And the game gave him a tip: flying at a lower altitude can reduce your chance of being spotted by law enforcement.",
-        "image": "img6",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -33780,10 +33764,25 @@
         "fact": "FLYING LOWER CAN|REDUCE YOUR CHANCE|OF BEING SPOTTED"
        },
        {
-        "id": "b8",
+        "id": "b7",
         "narration": "So he took off again,",
-        "image": "img7",
+        "image": "img6",
         "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "and flew lower. Much lower.",
+        "image": "img7",
+        "delivery": "excited",
         "focus": null,
         "motion": "push",
         "transition": "cut",
@@ -33796,9 +33795,9 @@
        },
        {
         "id": "b9",
-        "narration": "and flew lower. Much lower.",
+        "narration": "Straight into the sea.",
         "image": "img8",
-        "delivery": "excited",
+        "delivery": null,
         "focus": null,
         "motion": "drift",
         "transition": "cut",
@@ -33811,7 +33810,7 @@
        },
        {
         "id": "b10",
-        "narration": "Straight into the sea.",
+        "narration": "Wasted.",
         "image": "img9",
         "delivery": null,
         "focus": null,
@@ -33826,26 +33825,11 @@
        },
        {
         "id": "b11",
-        "narration": "Wasted.",
-        "image": "img10",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b12",
         "narration": "Too low, or not low enough? Tell me.",
         "image": "img1",
         "delivery": null,
         "focus": null,
-        "motion": "drift",
+        "motion": "push",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -33884,9 +33868,10 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "free_2od0N-Lh4Yc_r0255_00380",
-        "f": 0.3,
-        "x": 0.5
+        "shot": "free_2od0N-Lh4Yc_r0255_00530",
+        "f": 0.1,
+        "x": 0.55,
+        "zone": "upper"
        }
       }
      },

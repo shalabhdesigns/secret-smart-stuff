@@ -5796,7 +5796,7 @@ S["gta6-jason-flying-tip"] = dict(
     thumb_text="FLY LOWER",
     hook_card="FLY LOWER, JASON",
     cover_lines=["THE GAME SAID", "FLY LOWER", "SO JASON DID"],
-    cover_frame={"shot": "free_2od0N-Lh4Yc_r0255_00380", "f": 0.3, "x": 0.5},
+    cover_frame={"shot": "free_2od0N-Lh4Yc_r0255_00530", "f": 0.1, "x": 0.55, "zone": "upper"},   # the plane nose-diving at the sea, big (dry render: the low-flight frame hid it under the logo)
     headline="Jason's flying lesson",
     open="motion",
     experiment="G1-gameplay-story",
@@ -5807,8 +5807,7 @@ S["gta6-jason-flying-tip"] = dict(
         ("He took off from a cracked airstrip,", "CLIP:free_2od0N-Lh4Yc_r0000_00150", None, None),
         ("and flew low over the islands.", "CLIP:free_2od0N-Lh4Yc_r0000_00550", None, None),
         ("Then he landed at a real airport.", "CLIP:free_2od0N-Lh4Yc_r0255_00000", None, "curious"),
-        ("The police noticed.", "CLIP:free_2od0N-Lh4Yc_r0255_00200", None, None),
-        ("And the game gave him a tip: flying at a lower altitude can reduce your chance of being spotted by law "
+        ("The police noticed, and the game gave him a tip: flying at a lower altitude can reduce your chance of being spotted by law "
          "enforcement.", "FACT", "FLYING LOWER CAN|REDUCE YOUR CHANCE|OF BEING SPOTTED", None),
         ("So he took off again,", "CLIP:free_2od0N-Lh4Yc_r0255_00300", None, None),
         ("and flew lower. Much lower.", "CLIP:free_2od0N-Lh4Yc_r0255_00380", None, "excited"),
@@ -5961,9 +5960,9 @@ S["gta6-little-sam"] = dict(
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Jason's GTA 6 story has a silent old man in a Rockstar shirt.", "CLIP:extended_look_10330", None,
+        ("Rockstar's own boss may be hiding in Jason's GTA 6 story.", "CLIP:extended_look_10330", None,
          "curious"),   # dry render: the Fox cutscene showed an unrelated subtitle
-        ("The game calls him Little Sam.", "FACT", "THE GAME CALLS HIM|LITTLE SAM", None),
+        ("A silent old man in a Rockstar shirt. The game calls him Little Sam.", "FACT", "THE GAME CALLS HIM|LITTLE SAM", None),
         ("It's a mission called Boobie Time.", "OFFICIAL:vi_Boobie_Ike_01", "BOOBIE IKE", None),
         ("Jason drives Boobie Ike around Vice City to collect payments.", "OFFICIAL:vi_Jason_Duval_19", None, None),
         ("Little Sam barely says a word.", "CLIP:extended_look_07446", None, None),
