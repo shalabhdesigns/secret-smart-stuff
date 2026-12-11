@@ -277,7 +277,7 @@ def render(spec: dict, d: Path, recs: list[dict]) -> dict:
                 raw.unlink(missing_ok=True)
                 k += 1
                 continue
-            oc.segment(b[1], raw, dur, offset=used.get(b[1], 0.0))
+            oc.segment(b[1], raw, dur, offset=used.get(b[1], 0.0), vertical=False)
             used[b[1]] = used.get(b[1], 0.0) + dur + 0.3
             segs.append(_conform(raw, d / f"seg_{ci:02d}_{bi:03d}.mp4", dur))
             last_real = segs[-1]

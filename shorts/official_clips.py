@@ -346,7 +346,7 @@ RUN_ON = False
 _OVERLAY = re.compile(r"social|livestream|in-game app|tv news|on-screen text|text card|suggestive", re.I)
 
 
-def segment(shot_id: str, out: Path, seconds: float, offset: float = 0.0) -> Path:
+def segment(shot_id: str, out: Path, seconds: float, offset: float = 0.0, vertical: bool = True) -> Path:
     """The shot as its own muted file, at least `seconds` long (runs on into the next shot if it is shorter).
     Black bars are cropped off so the vertical frame is all picture."""
     sh = shots_catalogue()[shot_id]
@@ -388,7 +388,8 @@ def segment(shot_id: str, out: Path, seconds: float, offset: float = 0.0) -> Pat
         start = start + off if start + off + length <= end else start
     avail = max(0.5, end - start - 0.05)
     vf = f"{_letterbox(src, start)}scale=-2:1080"
-    if sh.get("x") is not None:           # 4 Dec 2026: the 9:16 crop centres on x (0-1), e.g. a face right of centre
+    # 11 Dec 2026: long videos are 16:9 and keep the whole frame (the 9:16 crop made them a narrow strip on black)
+    if vertical and sh.get("x") is not None:   # 4 Dec 2026: the 9:16 crop centres on x (0-1), e.g. a face right of centre
         X = float(sh["x"])
         vf = (f"{_letterbox(src, start)}crop=ih*9/16:ih:max(0\\,min(iw-ih*9/16\\,iw*{X:.3f}-ih*9/32)):0,"
               "scale=1080:1920")
