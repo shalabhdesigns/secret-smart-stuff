@@ -983,7 +983,7 @@ S["gta6-lucia-actor"] = dict(
     thumb_text="SHE WAS IN GTA 5",
     hook_card="SHE WAS IN GTA 5?",
     cover_lines=["LUCIA'S ACTRESS", "WAS IN GTA 5?", "SPOT HER ROLE"],
-    cover_frame={"shot": "trailer_1_00065", "f": 0.5, "x": 0.33},   # Lucia in prison orange at a window (R3: face; 23 Nov: trailer_2_00961 showed her back)
+    cover_frame={"shot": "free_9FL_IE9FJnM_r0278_00180", "f": 0.06, "x": 0.5, "zone": "lower"},   # Lucia in prison, eyes above the logo (dry render: the trailer frame hid her face)   # Lucia in prison orange at a window (R3: face; 23 Nov: trailer_2_00961 showed her back)
     experiment="E1-long",
     beats=[
         ("The woman who plays Lucia in GTA 6 was already in GTA 5. You just never noticed.",
@@ -5758,13 +5758,13 @@ S["gta6-jason-bridge-jump"] = dict(
     thumb_text="BRIDGE JUMP",
     hook_card="JASON VS THE BRIDGE",
     cover_lines=["JASON JUMPED THE GAP", "THEN IT SAID FAILED", "STRAIGHT INTO THE SEA"],
-    cover_frame={"shot": "free_D6KjrSVCb-E_r0212_00190", "f": 0.15, "x": 0.45},
+    cover_frame={"shot": "free_D6KjrSVCb-E_r0212_00110", "f": 0.63, "x": 0.45, "zone": "upper"},   # the truck in the air, big, under the words (dry render: the tipping frame was dark HUD)
     headline="Jason vs the broken bridge",
     open="motion",
     experiment="G1-gameplay-story",
     beats=[
         ("Jason jumped his truck off a broken bridge in GTA 6.", "CLIP:free_D6KjrSVCb-E_r0212_00070", None, "excited"),
-        ("He flew the gap and landed on the next piece.", "CLIP:free_D6KjrSVCb-E_r0212_00110", None, None),
+        ("He flew the gap and landed on the next piece.", "CLIP:free_D6KjrSVCb-E_r0212_00135", None, None),
         ("The game said: stunt jump complete.", "FACT", "STUNT JUMP|COMPLETE", None),
         ("Then the front wheels rolled over the edge.", "CLIP:free_D6KjrSVCb-E_r0212_00190", None, "serious"),
         ("Stunt jump failed.", "FACT", "STUNT JUMP|FAILED", "amused"),
@@ -5842,14 +5842,13 @@ S["gta6-lucia-denzel"] = dict(
     thumb_text="LUCIA VS DWNPLY",
     hook_card="LUCIA VS A RAPPER",
     cover_lines=["LUCIA VS A RAPPER", "PLAYED BY DENZEL CURRY", "HIS GUN JAMMED"],
-    cover_frame={"shot": "free_95zY2c2IKxg_00951", "f": 0.5, "x": 0.5},
+    cover_frame={"image": "img2", "zone": "lower"},   # Jason and Lucia in a neon club (dry render: the shop close-up showed a strip-club cap logo, F37)
     headline="Lucia vs Denzel Curry's rapper",
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Lucia pulls a rapper off his own stage in GTA 6, and Denzel Curry plays him.",
-         "CLIP:free_95zY2c2IKxg_00951", None, "curious"),
-        ("Yes, the real rapper from Miami Gardens. He voices a rival called DWNPLY.", "FACT",
+        ("Lucia pulls a rapper off his own stage in GTA 6.", "CLIP:extended_look_10132", None, "curious"),
+        ("And he's voiced by Denzel Curry, the real rapper from Miami Gardens. His name: DWNPLY.", "FACT",
          "DENZEL CURRY|PLAYS DWNPLY", None),
         ("It happens in a mission called Headliners, at a club's launch party.", "OFFICIAL:vi_Jason_and_Lucia_14",
          None, None),
@@ -5904,7 +5903,7 @@ S["gta6-jason-fishing"] = dict(
     thumb_text="NOT LEAVING",
     hook_card="JASON GONE FISHING",
     cover_lines=["LUCIA LEFT IN PRISON", "FOR EIGHTEEN HOURS", "JASON WAS BUSY"],
-    cover_frame={"shot": "trailer_1_00065", "f": 0.5, "x": 0.33},
+    cover_frame={"shot": "free_9FL_IE9FJnM_r0278_00180", "f": 0.06, "x": 0.5, "zone": "lower"},   # Lucia in prison, eyes above the logo (dry render: the trailer frame hid her face)
     headline="Nobody wants to finish GTA 6",
     open="motion",
     experiment="R11-real-people",
@@ -5956,14 +5955,14 @@ S["gta6-little-sam"] = dict(
     title="Rockstar Won't Say If SAM HOUSER Is in GTA 6",
     thumb_text="LITTLE SAM",
     hook_card="WHO IS LITTLE SAM",
-    cover_lines=["A SILENT OLD MAN", "IN A ROCKSTAR SHIRT", "ROCKSTAR WON'T SAY"],
+    cover_lines=["A ROCKSTAR SHIRT", "IN JASON'S MISSION", "IS IT SAM HOUSER"],   # dry render: "old man" over Jason's face read as if Jason were him
     cover_frame={"shot": "extended_look_11609", "f": 0.5, "x": 0.8},
     headline="Who is Little Sam?",
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("In one of Jason's missions in GTA 6, a silent old man shows up in a Rockstar Games T-shirt.",
-         "CLIP:free_Ri94O2FlMGw_03450", None, "curious"),
+        ("Jason's GTA 6 story has a silent old man in a Rockstar shirt.", "CLIP:extended_look_10330", None,
+         "curious"),   # dry render: the Fox cutscene showed an unrelated subtitle
         ("The game calls him Little Sam.", "FACT", "THE GAME CALLS HIM|LITTLE SAM", None),
         ("It's a mission called Boobie Time.", "OFFICIAL:vi_Boobie_Ike_01", "BOOBIE IKE", None),
         ("Jason drives Boobie Ike around Vice City to collect payments.", "OFFICIAL:vi_Jason_Duval_19", None, None),

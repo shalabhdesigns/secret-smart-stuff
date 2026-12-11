@@ -5453,9 +5453,10 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "trailer_1_00065",
-    "f": 0.5,
-    "x": 0.33
+    "shot": "free_9FL_IE9FJnM_r0278_00180",
+    "f": 0.06,
+    "x": 0.5,
+    "zone": "lower"
    }
   }
  },
@@ -26471,7 +26472,7 @@
   "chosen_hook": 0,
   "images": {
    "img1": "CLIP:free_D6KjrSVCb-E_r0212_00070",
-   "img2": "CLIP:free_D6KjrSVCb-E_r0212_00110",
+   "img2": "CLIP:free_D6KjrSVCb-E_r0212_00135",
    "img3": "CLIP:free_D6KjrSVCb-E_r0212_00190",
    "img4": "CLIP:free_D6KjrSVCb-E_r0212_00214",
    "img5": "CLIP:free_D6KjrSVCb-E_r0212_00280",
@@ -26661,9 +26662,10 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "free_D6KjrSVCb-E_r0212_00190",
-    "f": 0.15,
-    "x": 0.45
+    "shot": "free_D6KjrSVCb-E_r0212_00110",
+    "f": 0.63,
+    "x": 0.45,
+    "zone": "upper"
    }
   }
  },
@@ -26912,11 +26914,11 @@
   "thumb_text": "LUCIA VS DWNPLY",
   "hook_card": "LUCIA VS A RAPPER",
   "hooks": [
-   "Lucia pulls a rapper off his own stage in GTA 6, and Denzel Curry plays him."
+   "Lucia pulls a rapper off his own stage in GTA 6."
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:free_95zY2c2IKxg_00951",
+   "img1": "CLIP:extended_look_10132",
    "img2": "OFFICIAL:vi_Jason_and_Lucia_14",
    "img3": "OFFICIAL:vi_Jason_and_Lucia_05",
    "img4": "OFFICIAL:vi_Lucia_Caminos_06",
@@ -26929,7 +26931,7 @@
   "scenes": [
    {
     "id": "b1",
-    "narration": "Lucia pulls a rapper off his own stage in GTA 6, and Denzel Curry plays him.",
+    "narration": "Lucia pulls a rapper off his own stage in GTA 6.",
     "image": "img1",
     "delivery": "curious",
     "focus": null,
@@ -26944,7 +26946,7 @@
    },
    {
     "id": "b2",
-    "narration": "Yes, the real rapper from Miami Gardens. He voices a rival called DWNPLY.",
+    "narration": "And he's voiced by Denzel Curry, the real rapper from Miami Gardens. His name: DWNPLY.",
     "image": "img1",
     "delivery": null,
     "focus": null,
@@ -27179,9 +27181,8 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "free_95zY2c2IKxg_00951",
-    "f": 0.5,
-    "x": 0.5
+    "image": "img2",
+    "zone": "lower"
    }
   }
  },
@@ -27433,9 +27434,10 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "trailer_1_00065",
-    "f": 0.5,
-    "x": 0.33
+    "shot": "free_9FL_IE9FJnM_r0278_00180",
+    "f": 0.06,
+    "x": 0.5,
+    "zone": "lower"
    }
   }
  },
@@ -27445,11 +27447,11 @@
   "thumb_text": "LITTLE SAM",
   "hook_card": "WHO IS LITTLE SAM",
   "hooks": [
-   "In one of Jason's missions in GTA 6, a silent old man shows up in a Rockstar Games T-shirt."
+   "Jason's GTA 6 story has a silent old man in a Rockstar shirt."
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:free_Ri94O2FlMGw_03450",
+   "img1": "CLIP:extended_look_10330",
    "img2": "OFFICIAL:vi_Boobie_Ike_01",
    "img3": "OFFICIAL:vi_Jason_Duval_19",
    "img4": "CLIP:extended_look_07446",
@@ -27460,7 +27462,7 @@
   "scenes": [
    {
     "id": "b1",
-    "narration": "In one of Jason's missions in GTA 6, a silent old man shows up in a Rockstar Games T-shirt.",
+    "narration": "Jason's GTA 6 story has a silent old man in a Rockstar shirt.",
     "image": "img1",
     "delivery": "curious",
     "focus": null,
@@ -27657,9 +27659,9 @@
   "cover": {
    "image": "img1",
    "lines": [
-    "A SILENT OLD MAN",
-    "IN A ROCKSTAR SHIRT",
-    "ROCKSTAR WON'T SAY"
+    "A ROCKSTAR SHIRT",
+    "IN JASON'S MISSION",
+    "IS IT SAM HOUSER"
    ],
    "why": "written in session",
    "frame": {

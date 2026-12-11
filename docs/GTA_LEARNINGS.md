@@ -557,6 +557,32 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   (official_clips.py), the shot un-banned, sir-todd remade before upload (no extra quota) and approved. Lesson: a
   swapped shot only shows on match.jpg, so every match.jpg stays a required look before approving.
 
+- F80 G1 third read + decisions due today (11 Dec 07:25 UTC). 10 G1 now, all inside the old band. New: drive-thru
+  (~19 h) IG reach 1,195 / YouTube 1,119; car-sea (~17 h) IG 271 (held) / YouTube 1,402, the best G1 on YouTube so far;
+  sir-todd (~14 h) IG 1,008 / YouTube 943. Narrated same day: jason-quiet (Rockstar's own words on Jason) IG 1,198 /
+  YouTube 1,658 at ~11 h, the best of the day. G1 stays at 2 a day, single moments where the game's own words are the
+  joke (gator, bridge-jump, flying-tip).
+  - P1 decided: WIN -> rule R12. Narrated YouTube "stayed" median ~62 % on 12 P1 videos (5-10 Dec) vs ~51 % on the 6
+    narrated before (30 Nov-1 Dec); Instagram skip median ~22.7 % vs 25-30 %. Both past the bar (5 points).
+  - E9 decided: ENDS as a daily rule. Subscribers gained 5-8 Dec: 13 (6 lost) vs 1-4 Dec: 11 (1 lost); Instagram
+    followers 20 since 8 Dec. Part 2 vs part 1 on YouTube: love-tree 1,321 vs 1,011, why-couple 1,202 vs 1,065, sir-todd
+    943 vs 1,066: a small lift at best, no follows. Two-part stories only when the footage has two parts.
+  - Instagram held 1-2 of the 10 Dec Reels (car-sea 271; real-dimez 110 at 5 h): under the 3-held bar, so all 5 Reels
+    keep going.
+  - Web (11 Dec): no new 48-hour GTA 6 breakout with numbers. The trend of the week is "im not leaving chapter 3"
+    (Polygon via Cut.pro, 10 Dec): players refuse to advance the story; trackers say ~90 % had not finished chapter 4
+    on 3 Dec (IBTimes, 174,208 profiles); one player spent 15-18 h before picking Lucia up from prison (Everything
+    Edinburgh). Earlier TikTok "is dating Lucia cheating" videos passed 5M each (Kotaku, Sep). Pattern to steal: a
+    relatable real-life habit told through Jason/Lucia (used: jason-fishing, 12 Dec 17:00).
+- F81 Approval bug (11 Dec, this run): the 5 approvals sent without "publish_at" went to the old fallback slots
+  (secret-son 11 Dec 13:30, island-fight 12 Dec 02:00, kordell 12 Dec 13:30, radio 13 Dec 02:00, gator 13 Dec 13:30)
+  instead of 12:00/14:00/17:00/20:00/02:00. Same cause as F50; YouTube refused "reschedule" again (403, the login has
+  only the upload scope) and there is no upload quota for re-uploads. Fixed in code: an approve without publish_at now
+  uses the slot planned in the topic's notes. The 12 Dec plan was moved around the shifted videos (denzel 12:00,
+  fishing 17:00, little-sam 20:00, bridge-jump 23:00) and hangar-plane went to 13 Dec as flying-tip (14:00).
+  Footage: 2od0N (GTA6SHORTS) holds a full plane story (hangar, take-off, airport, the game's "fly lower" tip, the sea,
+  Wasted, a bench) that footage_left.py did not count (few shots say "Jason"). footage_left.py = 5 cuts left -> LOW.
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day
@@ -586,7 +612,14 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   on gameplay + trailer clips, or long-form gets official-still support first. If try 3 is also under 500 views in
   5 days, long-form goes to 1 a week (owner's rule).
 
+- 11 Dec (Friday read): "Who Is Lucia?" 273 views in 12 days, "20 Old GTA Secrets" 59 in 5 days. Both topics had
+  almost no long footage. Try 3, "Jason and Lucia's WORST Days in GTA 6" (Sat 12 Dec 15:30 UTC), is built only from
+  free-to-use gameplay that shows every line (1,708 words, 7 chapters, 10 FACT cards in 200 beats, a verdict that takes
+  Lucia's side). If it is under 500 views by Thu 17 Dec, long videos go to 1 a week.
+
 ## Adopted rules (proven on our GTA numbers)
+- R12 (11 Dec): every narrated Short keeps P1 packaging (headline box all video, small logo, 88 px captions):
+  YouTube stayed ~62 % vs ~51 %, Instagram skip ~22.7 % vs 25-30 % (F80).
 - R1 (20 Nov): real GTA VI logo on the cover and first screen + story format (F1).
 - R2 (20 Nov): favour character, "does this affect me" (price/console/storage) and record topics; avoid event and
   trailer-trivia topics (F3). Re-check when 10 more videos have numbers.

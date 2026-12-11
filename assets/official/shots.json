@@ -2965,7 +2965,8 @@
    "end": 10.0,
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason (shirtless, in boxers) in the hallway; Lucia in a grey hoodie walks past (subtitle 'Aww, thanks, babe.' at 5 s)",
    "source": "free",
-   "x": 0.45
+   "x": 0.45,
+   "avoid": "Jason in boxers at home, dim, faces mostly hidden: ruled unusable 9 Dec (F76; Instagram suppression risk)"
   },
   "free_UUAHtTzBoug_r0008_00100": {
    "clip": "free_UUAHtTzBoug_r0008",
@@ -2973,7 +2974,8 @@
    "end": 16.0,
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason walks to the kitchen where Lucia, in an orange hi-vis work vest, is at the fridge (subtitles 'So... what ya been up to?' 11 s, 'You know... same old...' 15 s)",
    "source": "free",
-   "x": 0.5
+   "x": 0.5,
+   "avoid": "Jason in boxers at home, dim, faces mostly hidden: ruled unusable 9 Dec (F76; Instagram suppression risk)"
   },
   "free_UUAHtTzBoug_r0008_00160": {
    "clip": "free_UUAHtTzBoug_r0008",
@@ -2981,7 +2983,8 @@
    "end": 24.0,
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason and Lucia face each other in the kitchen (subtitle \"You're looking good. Hittin' those kettlebells?\" 20-22 s; 'I did not.' 24 s)",
    "source": "free",
-   "x": 0.5
+   "x": 0.5,
+   "avoid": "Jason in boxers at home, dim, faces mostly hidden: ruled unusable 9 Dec (F76; Instagram suppression risk)"
   },
   "free_UUAHtTzBoug_r0008_00240": {
    "clip": "free_UUAHtTzBoug_r0008",
@@ -2989,7 +2992,8 @@
    "end": 42.0,
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason pours coffee at the counter while Lucia, in the hi-vis vest, drinks from a bottle",
    "source": "free",
-   "x": 0.45
+   "x": 0.45,
+   "avoid": "Jason in boxers at home, dim, faces mostly hidden: ruled unusable 9 Dec (F76; Instagram suppression risk)"
   },
   "free_UUAHtTzBoug_r0145_00050": {
    "clip": "free_UUAHtTzBoug_r0145",
@@ -3602,6 +3606,14 @@
    "shows": "Gameplay (GameOn Sonu, free to use): the red plane rolls head-on down the runway towards the camera",
    "source": "free",
    "x": 0.5
+  },
+  "free_D6KjrSVCb-E_r0212_00135": {
+   "clip": "free_D6KjrSVCb-E_r0212",
+   "start": 13.5,
+   "end": 17.0,
+   "shows": "Gameplay (Gta6 Origins, free to use): replay angle: Jason's pickup flies across the gap of the broken bridge and lands on the next piece",
+   "source": "free",
+   "x": 0.45
   }
  }
 }
