@@ -365,6 +365,14 @@ V = {
   "R11 real-person mystery (11 Dec): Little Sam in Boobie Time; Rob Nelson won't confirm (Kotaku, Notebookcheck)."),
   "gta6-jason-flying-tip": ("Jason Took the Game's Flying Tip Too SERIOUSLY in GTA 6 💀",
   "G1 single moment (11 Dec): the game says fly lower to avoid the police; Jason flies into the sea (GTA6SHORTS free footage)."),
+  "gta6-perez-wins": ("GTA 6's Lucia BEAT James Bond at the Game Awards",
+  "R11 famous name (12 Dec): Manni L. Perez won Best Performance on 10 Dec over 007 First Light's Bond; her speech word for word (Voice Over Herald, BroBible)."),
+  "gta6-girls-gta": ("GTA 6's Lucia Made a Girls-Only Subreddit EXPLODE",
+  "Relatable Lucia story (12 Dec): r/GirlsGTA passed 450,000 members since launch, mostly Lucia's outfits (GTA BOOM, Altchar, Kotaku)."),
+  "gta6-jason-quad": ("Jason Sank His Truck, Then STOLE a Quad in GTA 6 💀",
+  "G1 part 2 of bridge-jump (12 Dec): Jason swims out, calls Joey ('What took you so long, man?'), takes a stranger's quad (Gta6 Origins free footage)."),
+  "gta6-jason-snub": ("GTA 6's Jason Actor Was LEFT OUT at the Game Awards",
+  "R11 real person behind Jason (12 Dec): Dylan Rourke not nominated while Perez won; fans' reasons attributed (Geeks + Gamers, GGRecon, GamesRadar)."),
   "gta6-jason-gator": ("Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
   "G1 single moment (10 Dec): an alligator grabs Jason; the game's psycho-profile warning is the payoff (Playlon free footage)."),
   "gta6-lucia-robbery": ("Lucia's Robbery in GTA 6 Went HORRIBLY Wrong 💀",
@@ -642,6 +650,10 @@ PLAN = [
  ("2026-12-12", "2026-12-12T20:00:00Z", "gta6-little-sam"),         # 11 Dec run: real-person mystery (Sam Houser)
  ("2026-12-12", "2026-12-12T23:00:00Z", "gta6-jason-bridge-jump"),  # 11 Dec run: G1. Not 14:00: kordell-tyson was approved without publish_at and sits at 12 Dec 13:30, island-fight at 12 Dec 02:00 (F81)
  ("2026-12-13", "2026-12-13T14:00:00Z", "gta6-jason-flying-tip"),   # 11 Dec run: G1 for 13 Dec (radio-stars took 13 Dec 02:00, gator 13 Dec 13:30; F81). The hangar-only plane story (no ending) was swapped for this one
+ ("2026-12-13", "2026-12-13T12:00:00Z", "gta6-perez-wins"),         # 12 Dec run: R11 famous name (Game Awards win), best slot (R8)
+ ("2026-12-13", "2026-12-13T17:00:00Z", "gta6-girls-gta"),          # 12 Dec run: relatable Lucia story (F78/F80)
+ ("2026-12-13", "2026-12-13T20:00:00Z", "gta6-jason-quad"),         # 12 Dec run: G1 part 2 of bridge-jump (the footage has two parts)
+ ("2026-12-13", "2026-12-14T02:00:00Z", "gta6-jason-snub"),         # 12 Dec run: R11 real person behind Jason
 ]
 
 

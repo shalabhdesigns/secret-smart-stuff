@@ -33900,6 +33900,1244 @@
      "open": "motion"
     }
    }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-perez-wins",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-perez-wins-2026-12-13",
+   "day": "2026-12-13",
+   "topic_def": {
+    "id": "gta6-perez-wins",
+    "title": "GTA 6's Lucia BEAT James Bond at the Game Awards",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6's Lucia BEAT James Bond at the Game Awards",
+     "angle": "R11 famous name (12 Dec): Manni L. Perez won Best Performance on 10 Dec over 007 First Light's Bond; her speech word for word (Voice Over Herald, BroBible).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6's Lucia BEAT James Bond at the Game Awards",
+      "thumb_text": "LUCIA WON",
+      "hook_card": "LUCIA'S ACTRESS WON",
+      "hooks": [
+       "The woman who plays Lucia just beat James Bond."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_1_00084",
+       "img2": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img3": "CLIP:extended_look_10196",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_20",
+       "img5": "OFFICIAL:vi_Jason_and_Lucia_01",
+       "img6": "OFFICIAL:vi_Leonida_Keys_01",
+       "img7": "OFFICIAL:vi_Lucia_Caminos_02",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_13",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_03"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "The woman who plays Lucia just beat James Bond.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Manni L. Perez won Best Performance at The Game Awards.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "MANNI L. PEREZ|BEST PERFORMANCE"
+       },
+       {
+        "id": "b3",
+        "narration": "Up against her: 007 First Light's James Bond, Marvel's Wolverine, and the stars of Resident Evil Requiem and Saros.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "VS JAMES BOND|VS WOLVERINE"
+       },
+       {
+        "id": "b4",
+        "narration": "It was her first time speaking in public since the game came out.",
+        "image": "img2",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Her first words: I had this whole speech planned and everything, but I'm gonna wing it.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Sorry, Rockstar.",
+        "image": "img4",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "She called GTA 6 a testament of what happens when actual artists, real people, real creatives come together.",
+        "image": "img5",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Not just systems, not just AI, but people.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "NOT JUST AI|BUT PEOPLE"
+       },
+       {
+        "id": "b9",
+        "narration": "She said Rockstar's five thousand plus employees worked day in and day out, for eight years.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "5,000+ PEOPLE, 8 YEARS",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "So without them, I would not be up here.",
+        "image": "img7",
+        "delivery": "warm",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "And GTA 6 took Game of the Year too.",
+        "image": "img8",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "GAME OF THE YEAR",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Lucia's actress or James Bond: who really deserved it? Pick a side.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Voice Over Herald + BroBible (11 Dec 2026): Manni L. Perez won Best Performance at The Game Awards on Thursday 10 December 2026 (Peacock Theater, Los Angeles) for Lucia in GTA VI, beating Angela Sant'Albano (Resident Evil Requiem), Liam McIntyre (Marvel's Wolverine), Patrick Gibson (007 First Light) and Rahul Kohli (Saros). BroBible: it was her first time speaking in a public forum since the game's release. Speech, word for word: 'You know, I had this whole speech planned and everything, but, you know, I feel like I'm gonna wing it,' 'Sorry, Rockstar.' 'a testament of what happens when actual artists, real people, real creatives come together and collaborate on something.' 'Not just systems, not just AI, but people.' 'Rockstar has 5,000-plus employees that I've got to work with' 'I've seen these people work tirelessly day in and day out to make sure that this game was done. Eight years.' 'So without them, I would not be up here,'",
+        "sources": [
+         "https://www.voiceoverherald.com/manni-l-perez-wins-best-performance-gta-vi-lucia-real-people-not-just-ai/",
+         "https://brobible.com/culture/article/manni-perez-the-game-awards-acceptance-speech-lucia-actress/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Vice (30 Nov 2026): Patrick Gibson plays James Bond in 007 First Light.",
+        "sources": [
+         "https://www.vice.com/en/article/gta-6s-lucia-actress-breaks-her-silence-following-the-games-record-breaking-launch/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Game Rant (10 Dec 2026): GTA 6 won Game of the Year at The Game Awards 2026.",
+        "sources": [
+         "https://gamerant.com/gta-6-game-awards-2026-goty-all-wins/"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Manni L. Perez, the actress behind Lucia, won Best Performance at The Game Awards 2026, beating 007 First Light's James Bond (Patrick Gibson), Marvel's Wolverine (Liam McIntyre), Resident Evil Requiem and Saros. Then she winged her speech: 'Not just systems, not just AI, but people.' GTA 6 also won Game of the Year.\nSources: Voice Over Herald, BroBible, Game Rant.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#TheGameAwards"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Lucia's actress won",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA'S ACTRESS",
+        "BEAT JAMES BOND",
+        "THEN SHE WINGED IT"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00084",
+        "f": 0.6,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-13T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-girls-gta",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-girls-gta-2026-12-13",
+   "day": "2026-12-13",
+   "topic_def": {
+    "id": "gta6-girls-gta",
+    "title": "GTA 6's Lucia Made a Girls-Only Subreddit EXPLODE",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6's Lucia Made a Girls-Only Subreddit EXPLODE",
+     "angle": "Relatable Lucia story (12 Dec): r/GirlsGTA passed 450,000 members since launch, mostly Lucia's outfits (GTA BOOM, Altchar, Kotaku).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6's Lucia Made a Girls-Only Subreddit EXPLODE",
+      "thumb_text": "GIRLS GTA",
+      "hook_card": "LUCIA'S FASHION CLUB",
+      "hooks": [
+       "A girls-only GTA subreddit just blew up, and it's mostly Lucia's outfits."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_95zY2c2IKxg_00951",
+       "img2": "OFFICIAL:vi_ULTIMATE_EDITION_01",
+       "img3": "CLIP:free_95zY2c2IKxg_00576",
+       "img4": "CLIP:free_95zY2c2IKxg_01041",
+       "img5": "CLIP:free_95zY2c2IKxg_02336",
+       "img6": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img7": "CLIP:free_95zY2c2IKxg_03757",
+       "img8": "OFFICIAL:vi_Lucia_Caminos_09",
+       "img9": "OFFICIAL:vi_Lucia_Caminos_03",
+       "img10": "CLIP:extended_look_10132"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "A girls-only GTA subreddit just blew up, and it's mostly Lucia's outfits.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "It's called r/GirlsGTA. It opened in April 2023 and sat mostly quiet.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "R/GIRLSGTA|SINCE APRIL 2023"
+       },
+       {
+        "id": "b3",
+        "narration": "Then GTA 6 came out on November 19, and everything changed.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "In about three weeks, it passed four hundred and fifty thousand members.",
+        "image": "img2",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "450,000+|MEMBERS"
+       },
+       {
+        "id": "b5",
+        "narration": "What do they post? Lucia's outfits.",
+        "image": "img3",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Tops,",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "sneakers,",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "makeup looks,",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "and exactly where to buy each piece in the game.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Lucia is GTA's first female lead to share top billing.",
+        "image": "img8",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Members say it's a break from how Lucia gets talked about on the bigger GTA subreddits.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Even Kotaku put it in a headline: GTA is for the girls now.",
+        "image": "img9",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "GTA IS FOR|THE GIRLS NOW"
+       },
+       {
+        "id": "b13",
+        "narration": "Dress Lucia for style, or dress her for the heist? Pick a side.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "GTA BOOM (Ray Ampoloquio, 10 Dec 2026): r/GirlsGTA, a women-only GTA subreddit, opened in April 2023 and 'sat mostly quiet' until GTA 6 launched on November 19; it has passed 450,000 members, the jump 'almost entirely over the past three weeks'; it 'has filled up with Lucia Caminos outfits, hairstyles and makeup since GTA 6 came out'; members trade outfit combinations and where to buy each piece; 'Lucia outfits and shopping tips dominate r/GirlsGTA'; Lucia is the game's first female lead to share top billing; members describe the subreddit as a break from how Lucia is discussed on the larger GTA VI subreddits.",
+        "sources": [
+         "https://www.gtaboom.com/a-women-only-gta-subreddit-is-going-viral-thanks-to-gta-6-and-lucia-ddd6"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Altchar (9 Dec 2026): r/GirlsGTA has more than 453,000 members, a women-only GTA subreddit since April 2023, flooded with Lucia outfit combinations, makeup looks and fashion threads since GTA 6 launched.",
+        "sources": [
+         "https://www.altchar.com/game-news/a-women-only-gta-subreddit-is-going-viral-thanks-to-gta-6s-lucia-aQwHG3E1v9iq"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Kotaku (Jess Joho, 2 Dec 2026), headline: 'GTA is for the girls now, and better for it'.",
+        "sources": [
+         "https://kotaku.com/gta-is-for-the-girls-now-and-better-for-it-2001002679"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Gameplay (Ftug, free to use, https://www.youtube.com/watch?v=95zY2c2IKxg): Lucia tries on jackets, a pink knotted t-shirt and sneakers in a clothing store.",
+        "sources": [
+         "https://www.youtube.com/watch?v=95zY2c2IKxg"
+        ],
+        "main": false
+       }
+      ],
+      "description": "r/GirlsGTA, a women-only GTA subreddit, sat quiet for years. Since GTA 6 came out it passed 450,000 members, mostly trading Lucia's outfits, makeup looks and where to buy each piece.\nSources: GTA BOOM, Altchar, Kotaku.",
+      "hashtags": [
+       "#GTA6",
+       "#LuciaCaminos",
+       "#GTAVI"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Lucia's fashion fans",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "A GIRLS-ONLY GTA CLUB",
+        "450,000 MEMBERS",
+        "THANKS TO LUCIA"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_95zY2c2IKxg_00951",
+        "f": 0.5,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-13T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-quad",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-quad-2026-12-13",
+   "day": "2026-12-13",
+   "topic_def": {
+    "id": "gta6-jason-quad",
+    "title": "Jason Sank His Truck, Then STOLE a Quad in GTA 6 💀",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason Sank His Truck, Then STOLE a Quad in GTA 6 💀",
+     "angle": "G1 part 2 of bridge-jump (12 Dec): Jason swims out, calls Joey ('What took you so long, man?'), takes a stranger's quad (Gta6 Origins free footage).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason Sank His Truck, Then STOLE a Quad in GTA 6 💀",
+      "thumb_text": "NO TRUCK",
+      "hook_card": "JASON AFTER THE BRIDGE",
+      "hooks": [
+       "Jason just sank his truck. Now he's shirtless, barefoot, and late."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_D6KjrSVCb-E_r0318_00090",
+       "img2": "CLIP:free_D6KjrSVCb-E_r0318_00000",
+       "img3": "CLIP:free_D6KjrSVCb-E_r0318_00060",
+       "img4": "CLIP:free_D6KjrSVCb-E_r0318_00120",
+       "img5": "CLIP:free_D6KjrSVCb-E_r0318_00165",
+       "img6": "CLIP:free_D6KjrSVCb-E_r0318_00205",
+       "img7": "CLIP:free_D6KjrSVCb-E_r0318_00255",
+       "img8": "CLIP:free_D6KjrSVCb-E_r0318_00315",
+       "img9": "CLIP:free_D6KjrSVCb-E_r0318_00335",
+       "img10": "CLIP:free_D6KjrSVCb-E_r0318_00365",
+       "img11": "CLIP:free_D6KjrSVCb-E_r0318_00405",
+       "img12": "CLIP:free_D6KjrSVCb-E_r0318_00440"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason just sank his truck. Now he's shirtless, barefoot, and late.",
+        "image": "img1",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "He swam out right under the broken bridge.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "Jason: Okay. Guess I'd better call this Joey guy.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "He calls while running down the road.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Hey man, this is Jason. A friend of Cal's.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Joey: With the Ganado? Jason: Uhh, yeah.",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "What took you so long, man? You gonna bring her in?",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Jason: Yeah. It's time.",
+        "image": "img8",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Then he jumps on a stranger's quad bike. Oh, it's like that?",
+        "image": "img9",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "The guy runs after him and grabs on.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Jason: Thanks. See ya. And the guy hits the road.",
+        "image": "img11",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Smooth getaway, or total disaster? Tell me.",
+        "image": "img12",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Gameplay video (Gta6 Origins, free to use, https://www.youtube.com/watch?v=D6KjrSVCb-E), from 5:18: shirtless Jason in red shorts wades out of the water beside the broken bridge (in frame), subtitle 'Okay. Guess I'd better call this Joey guy...'; he runs down the road calling Joey: 'Hey, man, this is Jason. A friend of Cal's. Uh, you texted me.' 'Yeah. Jason. With the Ganado?' 'Uhh, yeah...' 'What took you so long, man?' 'You gonna bring her in?' 'Yeah. It's time.'; he jumps on a quad bike on a trailer by two men ('Ohh shit, it's like that?'), one man runs after him and grabs on, then falls onto the road as Jason rides off ('Thanks. See ya.'). Earlier in the same video (3:32) his pickup sank off the broken bridge.",
+        "sources": [
+         "https://www.youtube.com/watch?v=D6KjrSVCb-E"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Part 2 of the broken-bridge jump. Jason swims out, shirtless and barefoot, calls Joey about the Ganado... and takes a stranger's quad bike. Real GTA 6 gameplay.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTA6Gameplay"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "G1-gameplay-story",
+      "open": "motion",
+      "headline": "Jason after the bridge",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "NO TRUCK, NO SHIRT",
+        "SO JASON STOLE A QUAD",
+        "THE GUY FELL OFF"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_D6KjrSVCb-E_r0318_00405",
+        "f": 0.2,
+        "x": 0.55,
+        "zone": "upper"
+       }
+      }
+     },
+     "publish_at": "2026-12-13T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-snub",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-snub-2026-12-13",
+   "day": "2026-12-13",
+   "topic_def": {
+    "id": "gta6-jason-snub",
+    "title": "GTA 6's Jason Actor Was LEFT OUT at the Game Awards",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6's Jason Actor Was LEFT OUT at the Game Awards",
+     "angle": "R11 real person behind Jason (12 Dec): Dylan Rourke not nominated while Perez won; fans' reasons attributed (Geeks + Gamers, GGRecon, GamesRadar).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6's Jason Actor Was LEFT OUT at the Game Awards",
+      "thumb_text": "JASON LEFT OUT",
+      "hook_card": "JASON GOT NOTHING",
+      "hooks": [
+       "Lucia's actress won Best Performance. Jason's actor wasn't even nominated."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:launch_trailer_00119",
+       "img2": "OFFICIAL:vi_Jason_Duval_01",
+       "img3": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img4": "OFFICIAL:vi_ULTIMATE_EDITION_02",
+       "img5": "OFFICIAL:vi_Lucia_Caminos_02",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_13",
+       "img7": "CLIP:trailer_2_00976",
+       "img8": "OFFICIAL:vi_Jason_Duval_09",
+       "img9": "OFFICIAL:vi_Lucia_Caminos_06",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_06"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia's actress won Best Performance. Jason's actor wasn't even nominated.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Jason is played by Dylan Rourke.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "DYLAN ROURKE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "He confirmed it on launch day, in a joint Instagram post with Lucia's actress, Manni Perez.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "They signed off: see y'all in Leonida.",
+        "image": "img4",
+        "delivery": "warm",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "But when the nominees came out, only Lucia's actress was on the Best Performance list.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Fans were baffled. The whole game is sold as a story about the two of them.",
+        "image": "img6",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "And there's no rule against two actors from one game being nominated.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "NO RULE AGAINST|TWO FROM ONE GAME"
+       },
+       {
+        "id": "b8",
+        "narration": "So why? One Reddit user said Jason's voice lacks diction.",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "'LACKS DICTION'|A REDDIT USER"
+       },
+       {
+        "id": "b9",
+        "narration": "Another said the flat delivery is on purpose: a man of few words.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "And Rockstar did build Jason on Steve McQueen, famous for saying things with his presence alone.",
+        "image": "img8",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Then on December 10, Lucia's actress won.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BEST PERFORMANCE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Robbed, or is Jason meant to be quiet? Pick a side.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Geeks + Gamers (Nov 2026): Jason's actor was not nominated for Best Performance at The Game Awards while Lucia's actor, Manni L. Perez, was; many fans expected both co-leads because the game is sold as a love story between the two; 'there is no rule against two actors from the same game being nominated' (citing IGN); one Reddit user said Jason's voice 'lacks diction'; another suggested the bland delivery is intentional, reflecting a man of few words.",
+        "sources": [
+         "https://geeksandgamers.com/gta-6-fans-baffled-after-jasons-actor-is-left-out-of-the-game-awards-nominations/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GGRecon (20 Nov 2026): Dylan Rourke confirmed he plays Jason on 19 Nov 2026 (launch day) in a joint Instagram post with Manni L. Perez, signed off 'See y'all in Leonida'.",
+        "sources": [
+         "https://www.ggrecon.com/articles/gta-6-jason-actor-dylan-rourke-confirmed/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GamesRadar (21 Nov 2026): Rockstar's Rupert Humphries said Steve McQueen in The Getaway 'was famous for pulling lines out of scripts and saying things with his presence alone' and the team wanted Jason to have some of that.",
+        "sources": [
+         "https://gamesradar.com/uk/games/grand-theft-auto/gta-6s-narrative-lead-says-jasons-reserved-demeanor-was-inspired-by-a-1972-crime-movie-and-research-we-were-doing-around-veterans"
+        ],
+        "main": true
+       },
+       {
+        "claim": "BroBible (11 Dec 2026): Manni L. Perez won Best Performance at The Game Awards on Thursday 10 December 2026; the nominees were Perez, Angela Sant'Albano, Liam McIntyre, Patrick Gibson and Rahul Kohli.",
+        "sources": [
+         "https://brobible.com/culture/article/manni-perez-the-game-awards-acceptance-speech-lucia-actress/"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Lucia's actress Manni L. Perez won Best Performance at The Game Awards 2026. Jason's actor, Dylan Rourke, was never nominated, and fans were baffled. Was he robbed, or is quiet Jason the point?\nSources: Geeks + Gamers, GGRecon, GamesRadar, BroBible.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#TheGameAwards"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Jason's actor got left out",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LUCIA GOT NOMINATED",
+        "JASON GOT NOTHING",
+        "FANS ARE BAFFLED"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "launch_trailer_00119",
+        "f": 0.5,
+        "x": 0.67
+       }
+      }
+     },
+     "publish_at": "2026-12-14T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
   }
  ]
 }

@@ -3614,6 +3614,94 @@
    "shows": "Gameplay (Gta6 Origins, free to use): replay angle: Jason's pickup flies across the gap of the broken bridge and lands on the next piece",
    "source": "free",
    "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0318_00090": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 9.0,
+   "end": 11.8,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason (shirtless, barefoot, red shorts) vaults a guardrail onto an old bridge road and runs toward the camera at dusk",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_D6KjrSVCb-E_r0318_00060": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 6.0,
+   "end": 9.0,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason (shirtless, red shorts) jogs up the grassy bank under the old bridge; subtitle 'Okay. Guess I'd better call this Joey guy...'",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0318_00120": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 12.0,
+   "end": 16.5,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason (shirtless) runs down an empty road at sunset, phone call to Joey dialing (seen from behind)",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0318_00165": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 16.5,
+   "end": 20.5,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason runs down the road at sunset (seen from behind); subtitle 'Hey, man, this is Jason. A friend of Cal's. Uh, you texted me.'",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0318_00205": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 20.5,
+   "end": 25.5,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason runs down the road past an RV (seen from behind); subtitles 'Yeah. Jason. With the Ganado?' / 'Uhh, yeah...'",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0318_00255": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 25.5,
+   "end": 31.5,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason runs toward a red pickup with a trailer (seen from behind); subtitles 'What took you so long, man?' / 'I seen that big block rolling up and down past this shop for six months now.' / 'You gonna bring her in?'",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0318_00315": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 31.5,
+   "end": 33.5,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason runs up to a red pickup towing a trailer; subtitle 'Yeah. It's time.'",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_D6KjrSVCb-E_r0318_00335": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 33.5,
+   "end": 36.5,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason jumps onto a yellow quad bike on the trailer while two men stand by; subtitle 'Ohh shit, it's like that?'",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_D6KjrSVCb-E_r0318_00365": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 36.5,
+   "end": 40.5,
+   "shows": "Gameplay (Gta6 Origins, free to use): high view: Jason backs the quad bike off the trailer; a man in a white tee runs after him and grabs on",
+   "source": "free",
+   "x": 0.55
+  },
+  "free_D6KjrSVCb-E_r0318_00405": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 40.5,
+   "end": 43.5,
+   "shows": "Gameplay (Gta6 Origins, free to use): the man hangs on to the side of the quad, then falls onto the road as Jason rides off (subtitle 'Thanks. See ya.')",
+   "source": "free",
+   "x": 0.55
+  },
+  "free_D6KjrSVCb-E_r0318_00440": {
+   "clip": "free_D6KjrSVCb-E_r0318",
+   "start": 43.5,
+   "end": 52.0,
+   "shows": "Gameplay (Gta6 Origins, free to use): Jason rides the quad bike away down a dark road, headlights on (seen from behind)",
+   "source": "free",
+   "x": 0.5
   }
  }
 }

@@ -5995,6 +5995,224 @@ S["gta6-little-sam"] = dict(
 )
 
 
+# ---- 13 Dec 2026 Shorts (written by the 12 Dec run). The Game Awards (10 Dec): Lucia's actress won Best Performance
+# and Jason's actor was never nominated -> two people stories with famous names (R11, F77). G1: part 2 of the bridge
+# jump from the same free-to-use video (the footage has two parts). girls-gta: a relatable Lucia story (F78, F80).
+VOH_PEREZ = "https://www.voiceoverherald.com/manni-l-perez-wins-best-performance-gta-vi-lucia-real-people-not-just-ai/"
+BRO_PEREZ = "https://brobible.com/culture/article/manni-perez-the-game-awards-acceptance-speech-lucia-actress/"
+GR_TGA = "https://gamerant.com/gta-6-game-awards-2026-goty-all-wins/"
+GG_SNUB = "https://geeksandgamers.com/gta-6-fans-baffled-after-jasons-actor-is-left-out-of-the-game-awards-nominations/"
+GGR_ROURKE = "https://www.ggrecon.com/articles/gta-6-jason-actor-dylan-rourke-confirmed/"
+BOOM_GIRLS = "https://www.gtaboom.com/a-women-only-gta-subreddit-is-going-viral-thanks-to-gta-6-and-lucia-ddd6"
+ALT_GIRLS = ("https://www.altchar.com/game-news/a-women-only-gta-subreddit-is-going-viral-thanks-to-gta-6s-lucia-"
+             "aQwHG3E1v9iq")
+KOT_GIRLS = "https://kotaku.com/gta-is-for-the-girls-now-and-better-for-it-2001002679"
+S["gta6-perez-wins"] = dict(
+    # R11 famous name, payoff of the 5 Dec 'vs James Bond' video: she won. Her speech quoted word for word.
+    title="GTA 6's Lucia BEAT James Bond at the Game Awards",
+    thumb_text="LUCIA WON",
+    hook_card="LUCIA'S ACTRESS WON",
+    cover_lines=["LUCIA'S ACTRESS", "BEAT JAMES BOND", "THEN SHE WINGED IT"],
+    cover_frame={"shot": "trailer_1_00084", "f": 0.6, "x": 0.5},   # Lucia in prison orange, face clear (faces list; not used in 7 days)
+    headline="Lucia's actress won",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("The woman who plays Lucia just beat James Bond.", "CLIP:trailer_1_00084", None, "excited"),
+        ("Manni L. Perez won Best Performance at The Game Awards.", "FACT", "MANNI L. PEREZ|BEST PERFORMANCE", None),
+        ("Up against her: 007 First Light's James Bond, Marvel's Wolverine, and the stars of Resident Evil Requiem "
+         "and Saros.", "FACT", "VS JAMES BOND|VS WOLVERINE", None),
+        ("It was her first time speaking in public since the game came out.", "OFFICIAL:vi_Lucia_Caminos_10", None,
+         "curious"),
+        ("Her first words: I had this whole speech planned and everything, but I'm gonna wing it.",
+         "CLIP:extended_look_10196", None, None),
+        ("Sorry, Rockstar.", "OFFICIAL:vi_Jason_and_Lucia_20", None, "amused"),
+        ("She called GTA 6 a testament of what happens when actual artists, real people, real creatives come together.",
+         "OFFICIAL:vi_Jason_and_Lucia_01", None, "serious"),
+        ("Not just systems, not just AI, but people.", "FACT", "NOT JUST AI|BUT PEOPLE", None),
+        ("She said Rockstar's five thousand plus employees worked day in and day out, for eight years.",
+         "OFFICIAL:vi_Leonida_Keys_01", "5,000+ PEOPLE, 8 YEARS", None),
+        ("So without them, I would not be up here.", "OFFICIAL:vi_Lucia_Caminos_02", None, "warm"),
+        ("And GTA 6 took Game of the Year too.", "OFFICIAL:vi_Jason_and_Lucia_13", "GAME OF THE YEAR", "excited"),
+        ("Lucia's actress or James Bond: who really deserved it? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_03", None,
+         None),
+    ],
+    facts=[
+        {"claim": "Voice Over Herald + BroBible (11 Dec 2026): Manni L. Perez won Best Performance at The Game Awards on "
+                  "Thursday 10 December 2026 (Peacock Theater, Los Angeles) for Lucia in GTA VI, beating Angela "
+                  "Sant'Albano (Resident Evil Requiem), Liam McIntyre (Marvel's Wolverine), Patrick Gibson (007 First "
+                  "Light) and Rahul Kohli (Saros). BroBible: it was her first time speaking in a public forum since the "
+                  "game's release. Speech, word for word: 'You know, I had this whole speech planned and everything, "
+                  "but, you know, I feel like I'm gonna wing it,' 'Sorry, Rockstar.' 'a testament of what happens when "
+                  "actual artists, real people, real creatives come together and collaborate on something.' 'Not just "
+                  "systems, not just AI, but people.' 'Rockstar has 5,000-plus employees that I've got to work with' "
+                  "'I've seen these people work tirelessly day in and day out to make sure that this game was done. "
+                  "Eight years.' 'So without them, I would not be up here,'",
+         "sources": [VOH_PEREZ, BRO_PEREZ], "main": True},
+        {"claim": "Vice (30 Nov 2026): Patrick Gibson plays James Bond in 007 First Light.",
+         "sources": [VICE_MANNI], "main": True},
+        {"claim": "Game Rant (10 Dec 2026): GTA 6 won Game of the Year at The Game Awards 2026.",
+         "sources": [GR_TGA], "main": True},
+    ],
+    description="Manni L. Perez, the actress behind Lucia, won Best Performance at The Game Awards 2026, beating 007 "
+                "First Light's James Bond (Patrick Gibson), Marvel's Wolverine (Liam McIntyre), Resident Evil Requiem "
+                "and Saros. Then she winged her speech: 'Not just systems, not just AI, but people.' GTA 6 also won "
+                "Game of the Year.\nSources: Voice Over Herald, BroBible, Game Rant.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#TheGameAwards"],
+)
+
+S["gta6-girls-gta"] = dict(
+    # Relatable Lucia story (F78/F80 pattern): a women-only subreddit grew past 450,000 after launch, mostly Lucia's
+    # outfits. Shown with free-to-use Lucia shopping gameplay (Ftug). Nothing sexual.
+    title="GTA 6's Lucia Made a Girls-Only Subreddit EXPLODE",
+    thumb_text="GIRLS GTA",
+    hook_card="LUCIA'S FASHION CLUB",
+    cover_lines=["A GIRLS-ONLY GTA CLUB", "450,000 MEMBERS", "THANKS TO LUCIA"],
+    cover_frame={"shot": "free_95zY2c2IKxg_00951", "f": 0.5, "x": 0.5},
+    headline="Lucia's fashion fans",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("A girls-only GTA subreddit just blew up, and it's mostly Lucia's outfits.", "CLIP:free_95zY2c2IKxg_00951",
+         None, "excited"),
+        ("It's called r/GirlsGTA. It opened in April 2023 and sat mostly quiet.", "FACT", "R/GIRLSGTA|SINCE APRIL 2023",
+         None),
+        ("Then GTA 6 came out on November 19, and everything changed.", "OFFICIAL:vi_ULTIMATE_EDITION_01", None, None),
+        ("In about three weeks, it passed four hundred and fifty thousand members.", "FACT", "450,000+|MEMBERS",
+         "surprised"),
+        ("What do they post? Lucia's outfits.", "CLIP:free_95zY2c2IKxg_00576", None, "curious"),
+        ("Tops,", "CLIP:free_95zY2c2IKxg_01041", None, None),
+        ("sneakers,", "CLIP:free_95zY2c2IKxg_02336", None, None),
+        ("makeup looks,", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("and exactly where to buy each piece in the game.", "CLIP:free_95zY2c2IKxg_03757", None, None),
+        ("Lucia is GTA's first female lead to share top billing.", "OFFICIAL:vi_Lucia_Caminos_09", None, "serious"),
+        ("Members say it's a break from how Lucia gets talked about on the bigger GTA subreddits.",
+         "OFFICIAL:vi_Lucia_Caminos_03", None, None),
+        ("Even Kotaku put it in a headline: GTA is for the girls now.", "FACT", "GTA IS FOR|THE GIRLS NOW", "amused"),
+        ("Dress Lucia for style, or dress her for the heist? Pick a side.", "CLIP:extended_look_10132", None, None),
+    ],
+    facts=[
+        {"claim": "GTA BOOM (Ray Ampoloquio, 10 Dec 2026): r/GirlsGTA, a women-only GTA subreddit, opened in April 2023 and "
+                  "'sat mostly quiet' until GTA 6 launched on November 19; it has passed 450,000 members, the jump "
+                  "'almost entirely over the past three weeks'; it 'has filled up with Lucia Caminos outfits, hairstyles "
+                  "and makeup since GTA 6 came out'; members trade outfit combinations and where to buy each piece; "
+                  "'Lucia outfits and shopping tips dominate r/GirlsGTA'; Lucia is the game's first female lead to share "
+                  "top billing; members describe the subreddit as a break from how Lucia is discussed on the larger "
+                  "GTA VI subreddits.",
+         "sources": [BOOM_GIRLS], "main": True},
+        {"claim": "Altchar (9 Dec 2026): r/GirlsGTA has more than 453,000 members, a women-only GTA subreddit since April "
+                  "2023, flooded with Lucia outfit combinations, makeup looks and fashion threads since GTA 6 launched.",
+         "sources": [ALT_GIRLS], "main": True},
+        {"claim": "Kotaku (Jess Joho, 2 Dec 2026), headline: 'GTA is for the girls now, and better for it'.",
+         "sources": [KOT_GIRLS], "main": True},
+        {"claim": "Gameplay (Ftug, free to use, " + FT + "): Lucia tries on jackets, a pink knotted t-shirt and sneakers "
+                  "in a clothing store.", "sources": [FT], "main": False},
+    ],
+    description="r/GirlsGTA, a women-only GTA subreddit, sat quiet for years. Since GTA 6 came out it passed 450,000 "
+                "members, mostly trading Lucia's outfits, makeup looks and where to buy each piece.\nSources: GTA BOOM, "
+                "Altchar, Kotaku.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTAVI"],
+)
+
+D6K2 = "https://www.youtube.com/watch?v=D6KjrSVCb-E"
+S["gta6-jason-quad"] = dict(
+    # G1 part 2 of gta6-jason-bridge-jump (same free-to-use video, later minutes: the broken bridge is in frame at 0 s).
+    # The game's own phone call is the joke ('What took you so long, man?'); every line is on screen or shown.
+    title="Jason Sank His Truck, Then STOLE a Quad in GTA 6 💀",
+    thumb_text="NO TRUCK",
+    hook_card="JASON AFTER THE BRIDGE",
+    cover_lines=["NO TRUCK, NO SHIRT", "SO JASON STOLE A QUAD", "THE GUY FELL OFF"],
+    cover_frame={"shot": "free_D6KjrSVCb-E_r0318_00405", "f": 0.2, "x": 0.55, "zone": "upper"},   # the man hanging on to the quad
+    headline="Jason after the bridge",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Jason just sank his truck. Now he's shirtless, barefoot, and late.", "CLIP:free_D6KjrSVCb-E_r0318_00090",
+         None, "amused"),
+        ("He swam out right under the broken bridge.", "CLIP:free_D6KjrSVCb-E_r0318_00000", None, None),
+        ("Jason: Okay. Guess I'd better call this Joey guy.", "CLIP:free_D6KjrSVCb-E_r0318_00060", None, None),
+        ("He calls while running down the road.", "CLIP:free_D6KjrSVCb-E_r0318_00120", None, None),
+        ("Hey man, this is Jason. A friend of Cal's.", "CLIP:free_D6KjrSVCb-E_r0318_00165", None, None),
+        ("Joey: With the Ganado? Jason: Uhh, yeah.", "CLIP:free_D6KjrSVCb-E_r0318_00205", None, "amused"),
+        ("What took you so long, man? You gonna bring her in?", "CLIP:free_D6KjrSVCb-E_r0318_00255", None, None),
+        ("Jason: Yeah. It's time.", "CLIP:free_D6KjrSVCb-E_r0318_00315", None, "serious"),
+        ("Then he jumps on a stranger's quad bike. Oh, it's like that?", "CLIP:free_D6KjrSVCb-E_r0318_00335", None,
+         "excited"),
+        ("The guy runs after him and grabs on.", "CLIP:free_D6KjrSVCb-E_r0318_00365", None, None),
+        ("Jason: Thanks. See ya. And the guy hits the road.", "CLIP:free_D6KjrSVCb-E_r0318_00405", None, "amused"),
+        ("Smooth getaway, or total disaster? Tell me.", "CLIP:free_D6KjrSVCb-E_r0318_00440", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video (Gta6 Origins, free to use, " + D6K2 + "), from 5:18: shirtless Jason in red shorts "
+                  "wades out of the water beside the broken bridge (in frame), subtitle 'Okay. Guess I'd better call this "
+                  "Joey guy...'; he runs down the road calling Joey: 'Hey, man, this is Jason. A friend of Cal's. Uh, you "
+                  "texted me.' 'Yeah. Jason. With the Ganado?' 'Uhh, yeah...' 'What took you so long, man?' 'You gonna "
+                  "bring her in?' 'Yeah. It's time.'; he jumps on a quad bike on a trailer by two men ('Ohh shit, it's "
+                  "like that?'), one man runs after him and grabs on, then falls onto the road as Jason rides off "
+                  "('Thanks. See ya.'). Earlier in the same video (3:32) his pickup sank off the broken bridge.",
+         "sources": [D6K2], "main": True},
+    ],
+    description="Part 2 of the broken-bridge jump. Jason swims out, shirtless and barefoot, calls Joey about the "
+                "Ganado... and takes a stranger's quad bike. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+S["gta6-jason-snub"] = dict(
+    # R11 real person behind Jason: Dylan Rourke was left out of Best Performance while Lucia's actress won. Fans'
+    # explanations are attributed (Reddit via Geeks + Gamers); Rockstar's own words on Jason from jason-quiet (F80).
+    title="GTA 6's Jason Actor Was LEFT OUT at the Game Awards",
+    thumb_text="JASON LEFT OUT",
+    hook_card="JASON GOT NOTHING",
+    cover_lines=["LUCIA GOT NOMINATED", "JASON GOT NOTHING", "FANS ARE BAFFLED"],
+    cover_frame={"shot": "launch_trailer_00119", "f": 0.5, "x": 0.67},   # Jason on the phone at the marina (faces list)
+    headline="Jason's actor got left out",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Lucia's actress won Best Performance. Jason's actor wasn't even nominated.", "CLIP:launch_trailer_00119",
+         None, "curious"),
+        ("Jason is played by Dylan Rourke.", "OFFICIAL:vi_Jason_Duval_01", "DYLAN ROURKE", None),
+        ("He confirmed it on launch day, in a joint Instagram post with Lucia's actress, Manni Perez.",
+         "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+        ("They signed off: see y'all in Leonida.", "OFFICIAL:vi_ULTIMATE_EDITION_02", None, "warm"),
+        ("But when the nominees came out, only Lucia's actress was on the Best Performance list.",
+         "OFFICIAL:vi_Lucia_Caminos_02", None, None),
+        ("Fans were baffled. The whole game is sold as a story about the two of them.", "OFFICIAL:vi_Jason_and_Lucia_13",
+         None, "surprised"),
+        ("And there's no rule against two actors from one game being nominated.", "FACT", "NO RULE AGAINST|TWO FROM ONE GAME",
+         None),
+        ("So why? One Reddit user said Jason's voice lacks diction.", "FACT", "'LACKS DICTION'|A REDDIT USER", "amused"),
+        ("Another said the flat delivery is on purpose: a man of few words.", "CLIP:trailer_2_00976", None, None),
+        ("And Rockstar did build Jason on Steve McQueen, famous for saying things with his presence alone.",
+         "OFFICIAL:vi_Jason_Duval_09", None, "serious"),
+        ("Then on December 10, Lucia's actress won.", "OFFICIAL:vi_Lucia_Caminos_06", "BEST PERFORMANCE", None),
+        ("Robbed, or is Jason meant to be quiet? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_06", None, None),
+    ],
+    facts=[
+        {"claim": "Geeks + Gamers (Nov 2026): Jason's actor was not nominated for Best Performance at The Game Awards while "
+                  "Lucia's actor, Manni L. Perez, was; many fans expected both co-leads because the game is sold as a "
+                  "love story between the two; 'there is no rule against two actors from the same game being nominated' "
+                  "(citing IGN); one Reddit user said Jason's voice 'lacks diction'; another suggested the bland delivery "
+                  "is intentional, reflecting a man of few words.",
+         "sources": [GG_SNUB], "main": True},
+        {"claim": "GGRecon (20 Nov 2026): Dylan Rourke confirmed he plays Jason on 19 Nov 2026 (launch day) in a joint "
+                  "Instagram post with Manni L. Perez, signed off 'See y'all in Leonida'.",
+         "sources": [GGR_ROURKE], "main": True},
+        {"claim": "GamesRadar (21 Nov 2026): Rockstar's Rupert Humphries said Steve McQueen in The Getaway 'was famous for "
+                  "pulling lines out of scripts and saying things with his presence alone' and the team wanted Jason to "
+                  "have some of that.",
+         "sources": [GR_JASON_QUIET], "main": True},
+        {"claim": "BroBible (11 Dec 2026): Manni L. Perez won Best Performance at The Game Awards on Thursday 10 December "
+                  "2026; the nominees were Perez, Angela Sant'Albano, Liam McIntyre, Patrick Gibson and Rahul Kohli.",
+         "sources": [BRO_PEREZ], "main": True},
+    ],
+    description="Lucia's actress Manni L. Perez won Best Performance at The Game Awards 2026. Jason's actor, Dylan "
+                "Rourke, was never nominated, and fans were baffled. Was he robbed, or is quiet Jason the point?\n"
+                "Sources: Geeks + Gamers, GGRecon, GamesRadar, BroBible.",
+    hashtags=["#GTA6", "#JasonDuval", "#TheGameAwards"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):
