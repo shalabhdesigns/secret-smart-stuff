@@ -6068,23 +6068,22 @@ S["gta6-girls-gta"] = dict(
     thumb_text="GIRLS GTA",
     hook_card="LUCIA'S FASHION CLUB",
     cover_lines=["A GIRLS-ONLY GTA CLUB", "450,000 MEMBERS", "THANKS TO LUCIA"],
-    cover_frame={"shot": "free_95zY2c2IKxg_00951", "f": 0.5, "x": 0.5},
+    cover_frame={"shot": "free_95zY2c2IKxg_03757", "f": 0.15, "x": 0.5},   # Lucia facing the camera in shades, no cap (00951: strip-club logo on the cap)
     headline="Lucia's fashion fans",
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("A girls-only GTA subreddit just blew up, and it's mostly Lucia's outfits.", "CLIP:free_95zY2c2IKxg_00951",
-         None, "excited"),
+        ("A girls-only GTA subreddit just blew up, and it's mostly Lucia's outfits.", "CLIP:free_95zY2c2IKxg_03757",
+         None, "excited"),   # dry render: 00951 showed a strip-club logo on Lucia's cap
         ("It's called r/GirlsGTA. It opened in April 2023 and sat mostly quiet.", "FACT", "R/GIRLSGTA|SINCE APRIL 2023",
          None),
         ("Then GTA 6 came out on November 19, and everything changed.", "OFFICIAL:vi_ULTIMATE_EDITION_01", None, None),
         ("In about three weeks, it passed four hundred and fifty thousand members.", "FACT", "450,000+|MEMBERS",
          "surprised"),
-        ("What do they post? Lucia's outfits.", "CLIP:free_95zY2c2IKxg_00576", None, "curious"),
-        ("Tops,", "CLIP:free_95zY2c2IKxg_01041", None, None),
-        ("sneakers,", "CLIP:free_95zY2c2IKxg_02336", None, None),
+        ("What do they post? Lucia's outfits,", "OFFICIAL:vi_ULTIMATE_EDITION_02", None, "curious"),
         ("makeup looks,", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
-        ("and exactly where to buy each piece in the game.", "CLIP:free_95zY2c2IKxg_03757", None, None),
+        ("and exactly where to buy each piece in the game, down to the sneakers.", "CLIP:free_95zY2c2IKxg_02336",
+         None, None),   # dry render: 00576 (cap logo, Lucia out of the crop) and 01041 (shelves only) dropped
         ("Lucia is GTA's first female lead to share top billing.", "OFFICIAL:vi_Lucia_Caminos_09", None, "serious"),
         ("Members say it's a break from how Lucia gets talked about on the bigger GTA subreddits.",
          "OFFICIAL:vi_Lucia_Caminos_03", None, None),
@@ -6122,7 +6121,7 @@ S["gta6-jason-quad"] = dict(
     thumb_text="NO TRUCK",
     hook_card="JASON AFTER THE BRIDGE",
     cover_lines=["NO TRUCK, NO SHIRT", "SO JASON STOLE A QUAD", "THE GUY FELL OFF"],
-    cover_frame={"shot": "free_D6KjrSVCb-E_r0318_00405", "f": 0.2, "x": 0.55, "zone": "upper"},   # the man hanging on to the quad
+    cover_frame={"shot": "free_D6KjrSVCb-E_r0318_00335", "f": 0.4, "x": 0.58, "zone": "upper"},   # Jason jumping on the quad by the two men (dry render: the hanging-on frame was too dark to read)
     headline="Jason after the bridge",
     open="motion",
     experiment="G1-gameplay-story",
@@ -6182,7 +6181,8 @@ S["gta6-jason-snub"] = dict(
         ("And there's no rule against two actors from one game being nominated.", "FACT", "NO RULE AGAINST|TWO FROM ONE GAME",
          None),
         ("So why? One Reddit user said Jason's voice lacks diction.", "FACT", "'LACKS DICTION'|A REDDIT USER", "amused"),
-        ("Another said the flat delivery is on purpose: a man of few words.", "CLIP:trailer_2_00976", None, None),
+        ("Another said the flat delivery is on purpose: a man of few words.", "OFFICIAL:vi_Jason_Duval_02", None,
+         None),   # dry render: trailer_2_00976 showed only hands at this point
         ("And Rockstar did build Jason on Steve McQueen, famous for saying things with his presence alone.",
          "OFFICIAL:vi_Jason_Duval_09", None, "serious"),
         ("Then on December 10, Lucia's actress won.", "OFFICIAL:vi_Lucia_Caminos_06", "BEST PERFORMANCE", None),
