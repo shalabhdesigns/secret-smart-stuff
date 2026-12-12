@@ -6020,8 +6020,7 @@ S["gta6-perez-wins"] = dict(
     beats=[
         ("The woman who plays Lucia just beat James Bond.", "CLIP:trailer_1_00084", None, "excited"),
         ("Manni L. Perez won Best Performance at The Game Awards.", "FACT", "MANNI L. PEREZ|BEST PERFORMANCE", None),
-        ("Up against her: 007 First Light's James Bond, Marvel's Wolverine, and the stars of Resident Evil Requiem "
-         "and Saros.", "FACT", "VS JAMES BOND|VS WOLVERINE", None),
+        ("Up against her: 007 First Light's James Bond and Marvel's Wolverine.", "FACT", "VS JAMES BOND|VS WOLVERINE", None),
         ("It was her first time speaking in public since the game came out.", "OFFICIAL:vi_Lucia_Caminos_10", None,
          "curious"),
         ("Her first words: I had this whole speech planned and everything, but I'm gonna wing it.",
@@ -6120,7 +6119,7 @@ S["gta6-jason-quad"] = dict(
     title="Jason Sank His Truck, Then STOLE a Quad in GTA 6 💀",
     thumb_text="NO TRUCK",
     hook_card="JASON AFTER THE BRIDGE",
-    cover_lines=["NO TRUCK, NO SHIRT", "SO JASON STOLE A QUAD", "THE GUY FELL OFF"],
+    cover_lines=["NO TRUCK, NO SHIRT", "JASON STOLE A QUAD", "THE GUY FELL OFF"],
     cover_frame={"shot": "free_D6KjrSVCb-E_r0318_00335", "f": 0.4, "x": 0.58, "zone": "upper"},   # Jason jumping on the quad by the two men (dry render: the hanging-on frame was too dark to read)
     headline="Jason after the bridge",
     open="motion",
@@ -6174,7 +6173,7 @@ S["gta6-jason-snub"] = dict(
         ("He confirmed it on launch day, in a joint Instagram post with Lucia's actress, Manni Perez.",
          "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
         ("They signed off: see y'all in Leonida.", "OFFICIAL:vi_ULTIMATE_EDITION_02", None, "warm"),
-        ("But when the nominees came out, only Lucia's actress was on the Best Performance list.",
+        ("But when the nominees came out, Lucia's actress was on the Best Performance list. Jason's actor wasn't.",
          "OFFICIAL:vi_Lucia_Caminos_02", None, None),
         ("Fans were baffled. The whole game is sold as a story about the two of them.", "OFFICIAL:vi_Jason_and_Lucia_13",
          None, "surprised"),

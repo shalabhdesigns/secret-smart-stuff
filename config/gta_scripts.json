@@ -27710,7 +27710,7 @@
    },
    {
     "id": "b3",
-    "narration": "Up against her: 007 First Light's James Bond, Marvel's Wolverine, and the stars of Resident Evil Requiem and Saros.",
+    "narration": "Up against her: 007 First Light's James Bond and Marvel's Wolverine.",
     "image": "img1",
     "delivery": null,
     "focus": null,
@@ -27921,16 +27921,14 @@
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:free_95zY2c2IKxg_00951",
+   "img1": "CLIP:free_95zY2c2IKxg_03757",
    "img2": "OFFICIAL:vi_ULTIMATE_EDITION_01",
-   "img3": "CLIP:free_95zY2c2IKxg_00576",
-   "img4": "CLIP:free_95zY2c2IKxg_01041",
+   "img3": "OFFICIAL:vi_ULTIMATE_EDITION_02",
+   "img4": "OFFICIAL:vi_Lucia_Caminos_10",
    "img5": "CLIP:free_95zY2c2IKxg_02336",
-   "img6": "OFFICIAL:vi_Lucia_Caminos_10",
-   "img7": "CLIP:free_95zY2c2IKxg_03757",
-   "img8": "OFFICIAL:vi_Lucia_Caminos_09",
-   "img9": "OFFICIAL:vi_Lucia_Caminos_03",
-   "img10": "CLIP:extended_look_10132"
+   "img6": "OFFICIAL:vi_Lucia_Caminos_09",
+   "img7": "OFFICIAL:vi_Lucia_Caminos_03",
+   "img8": "CLIP:extended_look_10132"
   },
   "scenes": [
    {
@@ -27997,7 +27995,7 @@
    },
    {
     "id": "b5",
-    "narration": "What do they post? Lucia's outfits.",
+    "narration": "What do they post? Lucia's outfits,",
     "image": "img3",
     "delivery": "curious",
     "focus": null,
@@ -28012,7 +28010,7 @@
    },
    {
     "id": "b6",
-    "narration": "Tops,",
+    "narration": "makeup looks,",
     "image": "img4",
     "delivery": null,
     "focus": null,
@@ -28027,7 +28025,7 @@
    },
    {
     "id": "b7",
-    "narration": "sneakers,",
+    "narration": "and exactly where to buy each piece in the game, down to the sneakers.",
     "image": "img5",
     "delivery": null,
     "focus": null,
@@ -28042,9 +28040,9 @@
    },
    {
     "id": "b8",
-    "narration": "makeup looks,",
+    "narration": "Lucia is GTA's first female lead to share top billing.",
     "image": "img6",
-    "delivery": null,
+    "delivery": "serious",
     "focus": null,
     "motion": "push",
     "transition": "cut",
@@ -28057,7 +28055,7 @@
    },
    {
     "id": "b9",
-    "narration": "and exactly where to buy each piece in the game.",
+    "narration": "Members say it's a break from how Lucia gets talked about on the bigger GTA subreddits.",
     "image": "img7",
     "delivery": null,
     "focus": null,
@@ -28072,41 +28070,11 @@
    },
    {
     "id": "b10",
-    "narration": "Lucia is GTA's first female lead to share top billing.",
-    "image": "img8",
-    "delivery": "serious",
-    "focus": null,
-    "motion": "push",
-    "transition": "cut",
-    "callout": null,
-    "pop": null,
-    "arrow": null,
-    "card_text": null,
-    "tone": "normal",
-    "markers": null
-   },
-   {
-    "id": "b11",
-    "narration": "Members say it's a break from how Lucia gets talked about on the bigger GTA subreddits.",
-    "image": "img9",
-    "delivery": null,
-    "focus": null,
-    "motion": "push",
-    "transition": "cut",
-    "callout": null,
-    "pop": null,
-    "arrow": null,
-    "card_text": null,
-    "tone": "normal",
-    "markers": null
-   },
-   {
-    "id": "b12",
     "narration": "Even Kotaku put it in a headline: GTA is for the girls now.",
-    "image": "img9",
+    "image": "img7",
     "delivery": "amused",
     "focus": null,
-    "motion": "drift",
+    "motion": "push",
     "transition": "cut",
     "callout": null,
     "pop": null,
@@ -28117,9 +28085,9 @@
     "fact": "GTA IS FOR|THE GIRLS NOW"
    },
    {
-    "id": "b13",
+    "id": "b11",
     "narration": "Dress Lucia for style, or dress her for the heist? Pick a side.",
-    "image": "img10",
+    "image": "img8",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -28182,8 +28150,8 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "free_95zY2c2IKxg_00951",
-    "f": 0.5,
+    "shot": "free_95zY2c2IKxg_03757",
+    "f": 0.15,
     "x": 0.5
    }
   }
@@ -28417,14 +28385,14 @@
    "image": "img1",
    "lines": [
     "NO TRUCK, NO SHIRT",
-    "SO JASON STOLE A QUAD",
+    "JASON STOLE A QUAD",
     "THE GUY FELL OFF"
    ],
    "why": "written in session",
    "frame": {
-    "shot": "free_D6KjrSVCb-E_r0318_00405",
-    "f": 0.2,
-    "x": 0.55,
+    "shot": "free_D6KjrSVCb-E_r0318_00335",
+    "f": 0.4,
+    "x": 0.58,
     "zone": "upper"
    }
   }
@@ -28445,7 +28413,7 @@
    "img4": "OFFICIAL:vi_ULTIMATE_EDITION_02",
    "img5": "OFFICIAL:vi_Lucia_Caminos_02",
    "img6": "OFFICIAL:vi_Jason_and_Lucia_13",
-   "img7": "CLIP:trailer_2_00976",
+   "img7": "OFFICIAL:vi_Jason_Duval_02",
    "img8": "OFFICIAL:vi_Jason_Duval_09",
    "img9": "OFFICIAL:vi_Lucia_Caminos_06",
    "img10": "OFFICIAL:vi_Jason_and_Lucia_06"
@@ -28513,7 +28481,7 @@
    },
    {
     "id": "b5",
-    "narration": "But when the nominees came out, only Lucia's actress was on the Best Performance list.",
+    "narration": "But when the nominees came out, Lucia's actress was on the Best Performance list. Jason's actor wasn't.",
     "image": "img5",
     "delivery": null,
     "focus": null,
