@@ -791,3 +791,5 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - 07:30 (14 Dec) GTA 6's Jason Actor Was LEFT OUT at the Game Awards (Dylan Rourke)
   - Fixed after the dry renders: a strip-club logo on Lucia's cap (girls-gta opening + cover swapped), girls beats that
     showed shelves instead of Lucia, a too-dark quad cover, hands instead of Jason's face, three checker errors.
+  - The quad cover is the sunset run (the night quad frames stay too dark at cover size); the 13 Dec run checks its
+    cover.jpg in the review bundle before approving.
