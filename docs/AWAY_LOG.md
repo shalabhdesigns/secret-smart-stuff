@@ -764,3 +764,30 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   verdict takes Lucia's side. Thumbnail: Jason and Lucia on the motorbike (checked). Fixed on the way: long videos
   showed gameplay as a narrow strip on black (9:16 crop), and the final encode timed out. Earlier long videos: "Who Is
   Lucia?" 273 views, "20 Old GTA Secrets" 59. If this one is under 500 by Thu 17 Dec, long videos go to 1 a week.
+
+## 12 Dec 2026 (daily run, 12:41 IST)
+- **Today's 4 new videos: all made, checked frame by frame (match.jpg + covers), uploaded with their planned slots.**
+  IST: 17:30 Lucia vs DENZEL CURRY · 22:30 Players Keep Jason FISHING · 01:30 (13 Dec) SAM HOUSER · 04:30 (13 Dec)
+  Jason's BROKEN Bridge (G1). Gameplay descriptions credit their creators (FusionRix, Fox; Gta6 Origins). Already out
+  today: island-fight 07:30, Kordell (Mike Tyson actor) 19:00. Long video "Jason and Lucia's WORST Days" goes public
+  21:00 IST today (scheduled, checked in the uploads table).
+- **G1 gameplay vs narrated (F82):** 12 G1, all still inside the old band (best: car-sea YouTube 1,540, one-jacket
+  1,455). Narrated famous people win: jason-quiet 2,462, Lucia's mom 2,393, real-dimez 1,562. G1 stays at 2 a day.
+- **Instagram is holding our Reels:** real-dimez 112, secret-son 115, island-fight 128 = 3 in a row; account reach
+  1,019 on 11 Dec (3,880 the day before). YouTube is fine. **Test I1 started (12-15 Dec): 3 Reels a day on Instagram,
+  YouTube keeps 5.** Taken off Instagram: Kordell + Little Sam (today), radio-stars + gator (13 Dec). The 13 Dec run
+  must also hold flying-tip on Instagram (ig_hold). Win = median IG reach >= 1,000 with at most 1 held a day.
+- **Web:** no 48-hour GTA 6 Short with published numbers. Big news: GTA 6 won Game of the Year (10 Dec) and Lucia's
+  actress Manni L. Perez won Best Performance over 007's James Bond; Jason's actor was never nominated. Used for
+  13 Dec 17:30 and 14 Dec 07:30 IST.
+- **Gameplay footage:** 11 new shots catalogued (part 2 of the bridge video). footage_left.py = 4 stories left (LOW).
+  Alert already sent 11 Dec, so none today (next allowed 14 Dec).
+- **Cost:** last 24 h $0.95 ($0.04-0.06 a Short, voice only; $0.75 the long video's voice). Waste $0. Nothing to cut.
+- **Tomorrow (13 Dec), IST - 2 G1 + 3 people stories (+ radio-stars 07:30 and gator 19:00, made 11 Dec):**
+  - 17:30 GTA 6's Lucia BEAT James Bond at the Game Awards (Perez's speech, word for word)
+  - 19:30 Jason Took the Game's Flying Tip Too SERIOUSLY in GTA 6 💀 (G1, written 11 Dec)
+  - 22:30 GTA 6's Lucia Made a Girls-Only Subreddit EXPLODE (r/GirlsGTA, 450,000 members)
+  - 01:30 (14 Dec) Jason Sank His Truck, Then STOLE a Quad in GTA 6 💀 (G1, part 2 of the bridge)
+  - 07:30 (14 Dec) GTA 6's Jason Actor Was LEFT OUT at the Game Awards (Dylan Rourke)
+  - Fixed after the dry renders: a strip-club logo on Lucia's cap (girls-gta opening + cover swapped), girls beats that
+    showed shelves instead of Lucia, a too-dark quad cover, hands instead of Jason's face, three checker errors.
