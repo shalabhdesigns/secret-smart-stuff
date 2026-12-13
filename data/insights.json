@@ -1,54 +1,54 @@
 {
-  "videos_considered": 65,
+  "videos_considered": 70,
   "enough_data": true,
   "pillars": {
     "by_country": {
       "n": 1,
-      "median_views_vs_channel": 1.0,
+      "median_views_vs_channel": 1.01,
       "avg_view_pct": 50.3,
       "subs_per_1k_views": 0.8
     },
     "walk_past": {
       "n": 2,
-      "median_views_vs_channel": 1.95,
+      "median_views_vs_channel": 1.96,
       "avg_view_pct": 63.4,
       "subs_per_1k_views": 0.21
     },
     "why_detail": {
       "n": 2,
-      "median_views_vs_channel": 1.03,
+      "median_views_vs_channel": 1.04,
       "avg_view_pct": 68.1,
       "subs_per_1k_views": 1.17
     },
     "india_asia": {
       "n": 1,
-      "median_views_vs_channel": 1.19,
+      "median_views_vs_channel": 1.2,
       "avg_view_pct": 55.2,
       "subs_per_1k_views": 1.36
     },
     "news": {
       "n": 5,
-      "median_views_vs_channel": 1.65,
+      "median_views_vs_channel": 1.66,
       "avg_view_pct": 74.9,
       "subs_per_1k_views": 0.63
     },
     "film": {
       "n": 1,
-      "median_views_vs_channel": 1.16,
+      "median_views_vs_channel": 1.17,
       "avg_view_pct": 42.1,
       "subs_per_1k_views": 0.69
     },
     "virality": {
       "n": 2,
-      "median_views_vs_channel": 0.83,
+      "median_views_vs_channel": 0.84,
       "avg_view_pct": 57.4,
       "subs_per_1k_views": 0.0
     },
     "gta6": {
-      "n": 51,
+      "n": 56,
       "median_views_vs_channel": 0.97,
-      "avg_view_pct": 67.4,
-      "subs_per_1k_views": 0.5
+      "avg_view_pct": 66.8,
+      "subs_per_1k_views": 0.51
     }
   }
 }
