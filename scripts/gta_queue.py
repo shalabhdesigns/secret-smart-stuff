@@ -371,6 +371,16 @@ V = {
   "Relatable Lucia story (12 Dec): r/GirlsGTA passed 450,000 members since launch, mostly Lucia's outfits (GTA BOOM, Altchar, Kotaku)."),
   "gta6-jason-quad": ("Jason Sank His Truck, Then STOLE a Quad in GTA 6 💀",
   "G1 part 2 of bridge-jump (12 Dec): Jason swims out, calls Joey ('What took you so long, man?'), takes a stranger's quad (Gta6 Origins free footage)."),
+  "gta6-lucia-travis": ("GTA 6's Lucia Was Spotted Filming With TRAVIS SCOTT",
+  "R11 famous name (13 Dec): Lucia's actress reportedly in a Travis Scott music video for his GTA 6 album song; not confirmed (TMZ, Beebom, PSLS)."),
+  "gta6-jason-cop-call": ("Jason Took a Cop's Car MID-CALL in GTA 6 💀",
+  "G1 single moment (13 Dec): Kenton's 'We gettin' to the riches, Jay', then Jason fights a cop and drives off in her car (GTA 6 No Copyright Gameplay)."),
+  "gta6-lucia-theory": ("Players Say GTA 6 Treats Lucia WORSE Than Jason",
+  "Relatable side-taking Lucia story (13 Dec): the 'Lucia theory' TikTok (1.8M views); both sides; Rockstar unconfirmed (BuzzFeed)."),
+  "gta6-jason-ev": ("Jason Fought for This Car, Then Just LEFT in GTA 6 💀",
+  "G1 single moment (13 Dec): the game offers DEFUSE / PROVOKE; two fights for an EV, then Jason walks away from it (GTA 6 No Copyright Gameplay)."),
+  "gta6-actors-dating": ("Fans Think GTA 6's Jason and Lucia Are DATING for Real",
+  "R11 real people (13 Dec): fans' theory that Rourke and Perez are a couple; unconfirmed, denial of the kiss clip included (The Tab, Dexerto)."),
   "gta6-jason-snub": ("GTA 6's Jason Actor Was LEFT OUT at the Game Awards",
   "R11 real person behind Jason (12 Dec): Dylan Rourke not nominated while Perez won; fans' reasons attributed (Geeks + Gamers, GGRecon, GamesRadar)."),
   "gta6-jason-gator": ("Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
@@ -654,6 +664,11 @@ PLAN = [
  ("2026-12-13", "2026-12-13T17:00:00Z", "gta6-girls-gta"),          # 12 Dec run: relatable Lucia story (F78/F80)
  ("2026-12-13", "2026-12-13T20:00:00Z", "gta6-jason-quad"),         # 12 Dec run: G1 part 2 of bridge-jump (the footage has two parts)
  ("2026-12-13", "2026-12-14T02:00:00Z", "gta6-jason-snub"),         # 12 Dec run: R11 real person behind Jason
+ ("2026-12-14", "2026-12-14T12:00:00Z", "gta6-lucia-travis"),       # 13 Dec run: R11 famous name + Lucia (best slot)
+ ("2026-12-14", "2026-12-14T14:00:00Z", "gta6-jason-cop-call"),     # 13 Dec run: G1 (BrUkf cut, the call's own words)
+ ("2026-12-14", "2026-12-14T17:00:00Z", "gta6-lucia-theory"),       # 13 Dec run: relatable side-taking Lucia story (fishing pattern: likes)
+ ("2026-12-14", "2026-12-14T20:00:00Z", "gta6-jason-ev"),           # 13 Dec run: G1 (YUUqK cut, the game's DEFUSE/PROVOKE)
+ ("2026-12-14", "2026-12-15T02:00:00Z", "gta6-actors-dating"),      # 13 Dec run: R11 real people behind Jason and Lucia
 ]
 
 

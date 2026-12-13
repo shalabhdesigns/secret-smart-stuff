@@ -6212,6 +6212,251 @@ S["gta6-jason-snub"] = dict(
 )
 
 
+TMZ_TRAVIS = "https://www.tmz.com/2026/12/09/travis-scott-and-manni-l-perez-shoot-music-video/"
+BEE_TRAVIS = "https://beebom.com/travis-scott-gta-6-song-music-video-rumor/"
+PSLS_TRAVIS = "https://www.playstationlifestyle.net/2026/12/10/gta-6-lucia-new-partner-in-crime"
+S["gta6-lucia-travis"] = dict(
+    # R11 famous name tied to Lucia (13 Dec web): Lucia's actress reportedly filming a Travis Scott music video for his
+    # song on GTA 6's album. Reported, not confirmed: said so on screen. The song's title has a swear: never said.
+    title="GTA 6's Lucia Was Spotted Filming With TRAVIS SCOTT",
+    thumb_text="LUCIA + TRAVIS",
+    hook_card="LUCIA X TRAVIS SCOTT",
+    cover_lines=["LUCIA'S ACTRESS", "FILMING WITH TRAVIS", "FOR HIS GTA 6 SONG"],
+    cover_frame={"shot": "trailer_1_00625", "f": 0.5, "x": 0.44},   # Lucia, red bandana, cash in a car (faces list; not a cover in 7+ days)
+    headline="Lucia's actress + Travis Scott",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Lucia's actress was just spotted filming with Travis Scott.", "CLIP:extended_look_10196", None, "excited"),
+        ("Manni L. Perez was seen with his crew in Miami's Little Haiti on December 9.", "FACT",
+         "MANNI L. PEREZ|+ TRAVIS SCOTT", None),
+        ("TMZ says they were shooting a music video, and she was picked to be in it.", "OFFICIAL:vi_Lucia_Caminos_09",
+         None, "curious"),
+        ("And the song isn't random.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("It's Travis Scott's track from GTA 6's own album.", "FACT", "TRAVIS SCOTT|ON GTA 6'S ALBUM", "surprised"),
+        ("In the game, it plays near the end of chapter one, while Lucia gets away from the police.",
+         "OFFICIAL:vi_Lucia_Caminos_07", None, "serious"),
+        ("It's not clear yet if she plays Lucia in the video, or just herself.", "OFFICIAL:vi_Lucia_Caminos_02", None, None),
+        ("There's no release date, and no sign Rockstar is involved.", "FACT", "NO RELEASE DATE|NOT CONFIRMED", None),
+        ("The very next day, she won Best Performance at The Game Awards.", "OFFICIAL:vi_Lucia_Caminos_06",
+         "BEST PERFORMANCE", "excited"),
+        ("A Travis Scott video starring Lucia's actress: yes or no? Tell me.", "OFFICIAL:vi_Lucia_Caminos_03", None,
+         None),
+    ],
+    facts=[
+        {"claim": "TMZ (9 Dec 2026): sources say Travis Scott's crew is shooting a music video for his song 'Burn This "
+                  "S*** Down' in Miami's Little Haiti; Manni L. Perez, who voices Lucia Caminos in GTA VI, was "
+                  "photographed with the crew and sources say she was picked to appear in the video; the song is "
+                  "featured in GTA VI.",
+         "sources": [TMZ_TRAVIS], "main": True},
+        {"claim": "Beebom (10 Dec 2026): the Travis Scott track is on Grand Theft Auto VI: The Album (Deluxe Edition); in "
+                  "the game it plays near the end of Chapter 1 as Lucia escapes the police while Jason Duval's house "
+                  "burns down; behind-the-scenes photos surfaced on 9 Dec (cameras, equipment, a monitor); unclear "
+                  "whether Perez reprises Lucia; no release date announced; no indication Rockstar is directly involved.",
+         "sources": [BEE_TRAVIS], "main": True},
+        {"claim": "PlayStation LifeStyle (10 Dec 2026): neither Scott nor Perez has commented; nothing official.",
+         "sources": [PSLS_TRAVIS], "main": True},
+        {"claim": "BroBible (11 Dec 2026): Manni L. Perez won Best Performance at The Game Awards on Thursday 10 December "
+                  "2026.", "sources": [BRO_PEREZ], "main": True},
+    ],
+    description="Manni L. Perez, the actress behind GTA 6's Lucia, was reportedly spotted filming a Travis Scott music "
+                "video in Miami's Little Haiti, for his song from GTA 6's own album. Not confirmed yet: no release date, "
+                "and no sign Rockstar is involved. A day later she won Best Performance at The Game Awards.\n"
+                "Sources: TMZ, Beebom, PlayStation LifeStyle, BroBible.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#TravisScott"],
+)
+
+BRK = "https://www.youtube.com/watch?v=BrUkfMb7pj4"
+S["gta6-jason-cop-call"] = dict(
+    # G1 single moment (13 Dec): the call's last words ('We gettin' to the riches, Jay') against what Jason does next.
+    # Every line is a subtitle on screen or what the clip shows. Free-to-use gameplay (GTA 6 No Copyright Gameplay).
+    title="Jason Took a Cop's Car MID-CALL in GTA 6 💀",
+    thumb_text="RICHES, JAY",
+    hook_card="JASON MEETS A COP",
+    cover_lines=["JASON MET A COP", "SHE LOST HER CAR", "MID PHONE CALL"],
+    cover_frame={"shot": "free_BrUkfMb7pj4_r0055_00180", "f": 0.5, "x": 0.45},   # Jason on the phone face to face with the officer
+    headline="Jason meets a cop",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Kenton promised Jason riches. Seconds later, Jason was fighting a cop.",
+         "CLIP:free_BrUkfMb7pj4_r0055_00215", None, "excited"),
+        ("It started as a normal call. Kenton knows a couple more wrecks to check out.",
+         "CLIP:free_BrUkfMb7pj4_r0055_00005", None, None),
+        ("Then a cop nearby says: I'm gonna have to write you a ticket today.", "CLIP:free_BrUkfMb7pj4_r0055_00045",
+         None, None),
+        ("Jason, to Kenton: Yeah, sure. Sounds good.", "CLIP:free_BrUkfMb7pj4_r0055_00095", None, "amused"),
+        ("Kenton: We gettin' to the riches, Jay.", "CLIP:free_BrUkfMb7pj4_r0055_00140", None, None),
+        ("Then the cop turns to Jason: Is there a problem here?", "CLIP:free_BrUkfMb7pj4_r0055_00180", None, "serious"),
+        ("Apparently, yes. Get on the ground! Just... stop!", "CLIP:free_BrUkfMb7pj4_r0055_00255", None, "excited"),
+        ("Seconds later, the officer is down on the road.", "CLIP:free_BrUkfMb7pj4_r0055_00295", None, None),
+        ("And Jason gets into her police car,", "CLIP:free_BrUkfMb7pj4_r0055_00340", None, None),
+        ("and drives off like nothing happened.", "CLIP:free_BrUkfMb7pj4_r0055_00365", None, "amused"),
+        ("Getting to the riches, or getting arrested? Tell me.", "CLIP:free_BrUkfMb7pj4_r0055_00405", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video (GTA 6 No Copyright Gameplay, free to use, " + BRK + "), from 0:55: Jason drives his red "
+                  "pickup on a call with Kenton ('I know about a couple more wrecks just like that one if you down to "
+                  "check 'em out...'); subtitle 'I'm gonna have to write you a ticket today, do you understand?'; Jason: "
+                  "'Yeah, sure. Sounds good.'; Kenton: 'Nice, man. You got your own gear?' ... 'We gettin' to the riches, "
+                  "Jay.'; Jason walks up to a female police officer by her car: 'Is there a problem here?'; they fight "
+                  "('Get on the ground!' 'Just... stop!'); she lies on the road; Jason gets into her police car and "
+                  "drives away.",
+         "sources": [BRK], "main": True},
+    ],
+    description="Kenton tells Jason they're getting to the riches. Ten seconds later Jason is fighting a cop, and then "
+                "drives off in her police car. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+BUZZ_THEORY = "https://www.buzzfeed.com/mariamsharia/grand-theft-auto-players-have-come-up-with-the-lucia-theory"
+S["gta6-lucia-theory"] = dict(
+    # Relatable side-taking Lucia story (13 Dec web, BuzzFeed 9 Dec): the 'Lucia theory' TikTok (1.8M views). Both
+    # sides given; Rockstar has not confirmed. Claims we have no footage of are FACT cards (at most 3).
+    title="Players Say GTA 6 Treats Lucia WORSE Than Jason",
+    thumb_text="LUCIA THEORY",
+    hook_card="THE LUCIA THEORY",
+    cover_lines=["PLAY AS LUCIA", "STRANGERS GO AFTER HER", "JASON GETS TRASH TALK"],
+    cover_frame={"shot": "extended_look_09026", "f": 0.5, "x": 0.58},   # Lucia driving, looking back, face clear (faces list)
+    headline="The Lucia theory",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Players say the strangers in GTA 6 treat Lucia worse than Jason.", "CLIP:free_95zY2c2IKxg_03757", None,
+         "curious"),
+        ("They call it the Lucia theory.", "OFFICIAL:vi_Lucia_Caminos_03", None, None),
+        ("One TikTok, captioned Lucia theory is real, passed one point eight million views.", "FACT",
+         "LUCIA THEORY IS REAL|1.8M VIEWS", "surprised"),
+        ("Players say people on the street follow her, harass her, or attack her for no reason.", "FACT",
+         "FOLLOWED, HARASSED|ATTACKED", None),
+        ("Jason, they say, mostly just gets trash talk.", "OFFICIAL:vi_Jason_Duval_04", None, "amused"),
+        ("The top comment, with over eight thousand likes: Just so you remember, she's a woman.", "FACT",
+         "JUST SO YOU REMEMBER|SHE'S A WOMAN", "serious"),
+        ("Many women replied that this is exactly what real life feels like.", "OFFICIAL:vi_Lucia_Caminos_09", None,
+         None),
+        ("But other players say the same things happen to Jason, and have since GTA 4.", "OFFICIAL:vi_Jason_Duval_02",
+         None, None),
+        ("Rockstar hasn't confirmed any of it.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("But its design director, Dan Van Zant, did say this:", "OFFICIAL:vi_Lucia_Caminos_08", None, None),
+        ("NPC interactions have had a lot of focus for GTA 6.", "CLIP:free_95zY2c2IKxg_00392",
+         None, "serious"),
+        ("Built on purpose, or just GTA being GTA? Pick a side.", "OFFICIAL:vi_Lucia_Caminos_05", None, None),
+    ],
+    facts=[
+        {"claim": "BuzzFeed (Mariam Sharia, 9 Dec 2026): fans say NPCs treat Lucia differently from Jason, following, "
+                  "harassing or attacking her more often, while Jason mostly gets trash talk; @swaysimsie's TikTok "
+                  "captioned 'Lucia theory is real' has over 1.8 million views; a top comment, 'Just so you remember, "
+                  "she's a woman,' has 8,604 likes; many women said it matches real life; other players say the same "
+                  "things happen to Jason and aggressive NPCs have been in the series since GTA IV; Rockstar has not "
+                  "confirmed it; Dan Van Zant, senior design director of world and population, told Destructoid in "
+                  "November 'NPC interactions have had a lot of focus for GTA 6.'",
+         "sources": [BUZZ_THEORY], "main": True},
+        {"claim": "Gameplay (Ftug, free to use, " + FT + "): Lucia walks into a crowded clothing store.", "sources": [FT],
+         "main": False},
+    ],
+    description="The 'Lucia theory': GTA 6 players say strangers follow, harass and attack Lucia far more than Jason. "
+                "A TikTok about it passed 1.8 million views. Others say it happens to Jason too. Rockstar hasn't "
+                "confirmed anything. Which side are you on?\nSources: BuzzFeed.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#GTAVI"],
+)
+
+YUU = "https://www.youtube.com/watch?v=YUUqKqzF1_8"
+S["gta6-jason-ev"] = dict(
+    # G1 single moment (13 Dec): the game's own options (DEFUSE / PROVOKE, cropped out of 9:16, so a FACT card with the
+    # exact words); two fights for a car he then leaves. Only what the clip shows: no reason given for leaving.
+    title="Jason Fought for This Car, Then Just LEFT in GTA 6 💀",
+    thumb_text="TWO FIGHTS, NO CAR",
+    hook_card="JASON WANTS AN EV",
+    cover_lines=["TWO FIGHTS, ONE CAR", "THEN JASON LEFT IT", "AT THE CHARGER"],
+    cover_frame={"shot": "free_YUUqKqzF1_8_r0120_00045", "f": 0.4, "x": 0.45},   # Jason and the worker by the black car
+    headline="Jason wants this car",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Jason fought two workers for this car. Then he just left.",
+         "CLIP:free_YUUqKqzF1_8_r0120_00280", None, "excited"),
+        ("He walked up to a worker at a charging station,", "CLIP:free_YUUqKqzF1_8_r0120_00010", None, None),
+        ("and the game gave him two options: defuse, or provoke.", "FACT", "DEFUSE|PROVOKE", "amused"),
+        ("You can guess which one.", "CLIP:free_YUUqKqzF1_8_r0120_00120", None, None),
+        ("Worker one, down.", "CLIP:free_YUUqKqzF1_8_r0120_00160", None, None),
+        ("Then Jason walked all the way across the lot to find a second worker.", "CLIP:free_YUUqKqzF1_8_r0120_00200",
+         None, None),
+        ("Worker two, down.", "CLIP:free_YUUqKqzF1_8_r0120_00310", None, "amused"),
+        ("He walked back to the car,", "CLIP:free_YUUqKqzF1_8_r0120_00340", None, None),
+        ("broke in,", "CLIP:free_YUUqKqzF1_8_r0120_00500", None, None),
+        ("and sat inside for about ten seconds.", "CLIP:free_YUUqKqzF1_8_r0120_00570", None, "serious"),
+        ("Then he got out and walked away. The car stayed right there.", "CLIP:free_YUUqKqzF1_8_r0120_00680", None,
+         "amused"),
+        ("Two fights, zero cars. Genius or useless? Tell me.", "CLIP:free_YUUqKqzF1_8_r0120_00720", None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video (GTA 6 No Copyright Gameplay, free to use, " + YUU + "), from 2:00: Jason walks up to a "
+                  "worker in a hi-vis vest at an EV charging station at sunset; the game shows the options 'DEFUSE' and "
+                  "'PROVOKE'; Jason fights him and he goes down by a black electric car; Jason walks across the lot to a "
+                  "second worker by the substation and fights him to the ground; he walks back, breaks into the black "
+                  "car (prompt 'BREAK IN'), sits inside for about ten seconds, gets out and runs off; the car stays at "
+                  "the charger.",
+         "sources": [YUU], "main": True},
+    ],
+    description="Jason picks a fight at an EV charging station, then another one, breaks into the car... and walks "
+                "away. Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+TAB_DATING = "https://thetab.com/2026/12/11/game-awards-goss-as-people-spot-moment-jason-and-lucias-gta-6-actors-soft-launch-relationship"
+DEX_DATING = "https://www.dexerto.com/gta/gta-6-players-convinced-jason-and-lucia-actors-are-dating-in-real-life-3433011/"
+S["gta6-actors-dating"] = dict(
+    # R11 real people behind Jason and Lucia (13 Dec web): fans' dating theory about the two actors. Told as a theory
+    # only; neither actor has confirmed; the denial of the 'kiss' clip is included. Nothing sexual.
+    title="Fans Think GTA 6's Jason and Lucia Are DATING for Real",
+    thumb_text="DATING FOR REAL",
+    hook_card="JASON + LUCIA FOR REAL",
+    cover_lines=["FANS THINK JASON", "AND LUCIA ARE DATING", "THE ACTORS, FOR REAL"],
+    cover_frame={"shot": "trailer_2_00795", "f": 0.5, "x": 0.31},   # Jason and Lucia with drinks at an outdoor bar (faces list)
+    headline="Jason and Lucia's actors",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Fans are convinced Jason and Lucia are dating in real life.", "CLIP:extended_look_07899", None, "curious"),
+        ("Not the characters. The actors.", "OFFICIAL:vi_Jason_and_Lucia_01", None, None),
+        ("Dylan Rourke plays Jason.", "OFFICIAL:vi_Jason_Duval_01", "DYLAN ROURKE", None),
+        ("Manni L. Perez plays Lucia.", "OFFICIAL:vi_Lucia_Caminos_02", "MANNI L. PEREZ", None),
+        ("On Thanksgiving, both posted Instagram stories with the same two dogs.", "FACT", "SAME TWO DOGS|SAME DAY",
+         "amused"),
+        ("Then came The Game Awards, where they were seen close on the red carpet.", "OFFICIAL:vi_Jason_and_Lucia_09",
+         None, None),
+        ("When she won Best Performance, Rourke reportedly stood up and led the applause.", "OFFICIAL:vi_Jason_Duval_09", None,
+         None),
+        ("Fans say she mouthed I love you to him.", "OFFICIAL:vi_Lucia_Caminos_10", None, "warm"),
+        ("One fan wrote: they are literally Jason and Lucia IRL.", "OFFICIAL:vi_Jason_and_Lucia_14", None, None),
+        ("But neither of them has confirmed anything.", "FACT", "NOT CONFIRMED|BY EITHER ACTOR", "serious"),
+        ("And that launch party kiss clip? A Perez fan account says he was just helping her stand up.",
+         "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
+        ("Real couple, or just great co-stars? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_06", None, None),
+    ],
+    facts=[
+        {"claim": "The Tab (11 Dec 2026): at The Game Awards 2026 Manni Perez (Lucia) and Dylan Rourke (Jason) were seen "
+                  "very close on the red carpet; per a tweet from GTA 6 Info Brasil, Rourke stood up and led the "
+                  "audience in applause for her Best Performance win; she is said to have mouthed 'I love you' to "
+                  "Rourke in the audience; one fan: 'They are literally Jason and Lucia IRL.'; neither actor has "
+                  "confirmed or denied the rumours.",
+         "sources": [TAB_DATING], "main": True},
+        {"claim": "Dexerto (1 Dec 2026): on 26 November (Thanksgiving) both actors posted Instagram Stories featuring the "
+                  "same two dogs; some fans say they kissed at the launch party, while a Perez fan account posted on X "
+                  "that 'In the full video, Dylan Rourke is simply helping Manni L. Perez stand up'; neither actor has "
+                  "confirmed they are dating.",
+         "sources": [DEX_DATING], "main": True},
+        {"claim": "GGRecon (20 Nov 2026): Dylan Rourke plays Jason and Manni L. Perez plays Lucia.",
+         "sources": [GGR_ROURKE], "main": True},
+    ],
+    description="GTA 6 fans think Dylan Rourke and Manni L. Perez, the actors behind Jason and Lucia, are a couple in "
+                "real life: the same dogs on Thanksgiving, The Game Awards moments. Neither has confirmed anything, "
+                "and a fan account says the 'kiss' clip was him helping her stand up.\nSources: The Tab, Dexerto, "
+                "GGRecon.",
+    hashtags=["#GTA6", "#JasonDuval", "#LuciaCaminos"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

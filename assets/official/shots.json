@@ -2947,7 +2947,7 @@
    "clip": "free_BrUkfMb7pj4_r0055",
    "start": 29.0,
    "end": 35.0,
-   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The officer is down on the road; Jason stands by the police car",
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): The officer is down on the road; Jason stands by the police car with a pistol",
    "source": "free",
    "x": 0.4
   },
@@ -3296,10 +3296,10 @@
   "free_YUUqKqzF1_8_r0120_00120": {
    "clip": "free_YUUqKqzF1_8_r0120",
    "start": 12.0,
-   "end": 30.0,
-   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason follows a worker in a hi-vis vest across the lot and fights him",
+   "end": 16.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason swings at the worker in the hi-vis vest beside the black electric car",
    "source": "free",
-   "x": 0.45
+   "x": 0.4
   },
   "free_YUUqKqzF1_8_r0120_00300": {
    "clip": "free_YUUqKqzF1_8_r0120",
@@ -3320,10 +3320,10 @@
   "free_YUUqKqzF1_8_r0120_00570": {
    "clip": "free_YUUqKqzF1_8_r0120",
    "start": 57.0,
-   "end": 72.0,
-   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason drives the black electric car out of the charging station",
+   "end": 68.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason sits in the black electric car at the charger, then gets out and walks away; the car stays (it does not drive off)",
    "source": "free",
-   "x": 0.5
+   "x": 0.45
   },
   "free_yQkb6x6IavY_r0085_00000": {
    "clip": "free_yQkb6x6IavY_r0085",
@@ -3409,9 +3409,10 @@
    "clip": "free_Zd2flFFeXHY_r0000",
    "start": 44.0,
    "end": 84.0,
-   "shows": "Gameplay (Ftug - No Copyright Gameplay, free to use): Lucia hides crouched behind tanks and crates, talking on the phone (subtitles)",
+   "shows": "Gameplay (Ftug - No Copyright Gameplay, free to use): Lucia hides crouched behind tanks and crates, talking on the phone (subtitles) (subtitles: drug joke and an ethnic remark: avoid)",
    "source": "free",
-   "x": 0.5
+   "x": 0.5,
+   "avoid": "phone call subtitles with a drug joke and an ethnic remark (56-88 s); 13 Dec check"
   },
   "free_Zd2flFFeXHY_r0000_00840": {
    "clip": "free_Zd2flFFeXHY_r0000",
@@ -3702,6 +3703,174 @@
    "shows": "Gameplay (Gta6 Origins, free to use): Jason rides the quad bike away down a dark road, headlights on (seen from behind)",
    "source": "free",
    "x": 0.5
+  },
+  "free_BrUkfMb7pj4_r0055_00005": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 0.5,
+   "end": 4.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason drives his red pickup on a sunny road, phone call with Kenton on screen (subtitles 'I know about a couple more wrecks...', 'I'm gonna have to write you a ticket today, do you understand?')",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_BrUkfMb7pj4_r0055_00045": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 4.5,
+   "end": 9.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason pulls his red pickup over by a white car on the roadside; people stand by the white car ahead",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_BrUkfMb7pj4_r0055_00095": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 9.5,
+   "end": 14.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason, phone to his ear, walks along the roadside towards a white car and a police officer",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_BrUkfMb7pj4_r0055_00140": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 14.0,
+   "end": 18.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason, still on the phone, walks up to a police car where a female officer stands",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_BrUkfMb7pj4_r0055_00180": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 18.0,
+   "end": 21.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason on the phone stands face to face with the female officer beside her police car (subtitle 'Is there a problem here?' at 21 s)",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_BrUkfMb7pj4_r0055_00215": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 21.5,
+   "end": 25.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason lunges at the female officer and they grapple against the police car",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_BrUkfMb7pj4_r0055_00255": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 25.5,
+   "end": 29.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason and the officer keep fighting by the police car ('Get on the ground!' 'Just... stop!')",
+   "source": "free",
+   "x": 0.42
+  },
+  "free_BrUkfMb7pj4_r0055_00295": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 29.5,
+   "end": 34.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason swings at the officer; she falls and lies on the road by her police car, Jason standing over her with a pistol",
+   "source": "free",
+   "x": 0.42
+  },
+  "free_BrUkfMb7pj4_r0055_00340": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 34.0,
+   "end": 36.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason opens the police car's door and gets in; the officer lies on the road",
+   "source": "free",
+   "x": 0.42
+  },
+  "free_BrUkfMb7pj4_r0055_00365": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 36.5,
+   "end": 40.5,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason drives the police car away down the road (seen from behind)",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_BrUkfMb7pj4_r0055_00405": {
+   "clip": "free_BrUkfMb7pj4_r0055",
+   "start": 40.5,
+   "end": 45.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason drives the police car through a quiet neighbourhood (seen from behind)",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_YUUqKqzF1_8_r0120_00010": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 1.0,
+   "end": 4.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason (white tank top) faces a worker in a hi-vis vest and hard hat at a charging station at sunset; the game's options DEFUSE / PROVOKE in the bottom-right corner (cropped out of 9:16)",
+   "source": "free",
+   "x": 0.42
+  },
+  "free_YUUqKqzF1_8_r0120_00045": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 4.5,
+   "end": 8.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason and the worker in the hi-vis vest stand beside a black electric car at the chargers",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_YUUqKqzF1_8_r0120_00160": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 16.0,
+   "end": 19.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): the first worker lies on the ground by the black electric car; Jason stands over him",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_YUUqKqzF1_8_r0120_00200": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 20.0,
+   "end": 28.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason walks across the lot towards a second worker by the power substation",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_YUUqKqzF1_8_r0120_00280": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 28.0,
+   "end": 31.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason fights the second worker on the gravel by the substation",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_YUUqKqzF1_8_r0120_00310": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 31.0,
+   "end": 34.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): the second worker lies on the gravel; Jason stands over him",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_YUUqKqzF1_8_r0120_00340": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 34.0,
+   "end": 40.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason walks back across the parking lot towards the black electric car",
+   "source": "free",
+   "x": 0.42
+  },
+  "free_YUUqKqzF1_8_r0120_00500": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 50.0,
+   "end": 56.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason opens the black electric car's door at the charger and climbs in",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_YUUqKqzF1_8_r0120_00680": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 68.0,
+   "end": 72.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason gets back out of the black electric car and walks away from it",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_YUUqKqzF1_8_r0120_00720": {
+   "clip": "free_YUUqKqzF1_8_r0120",
+   "start": 72.0,
+   "end": 80.0,
+   "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason runs off across the parking lot, the black electric car left behind at the chargers",
+   "source": "free",
+   "x": 0.45
   }
  }
 }
