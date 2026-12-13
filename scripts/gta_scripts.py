@@ -6274,7 +6274,7 @@ S["gta6-jason-cop-call"] = dict(
     thumb_text="RICHES, JAY",
     hook_card="JASON MEETS A COP",
     cover_lines=["JASON MET A COP", "SHE LOST HER CAR", "MID PHONE CALL"],
-    cover_frame={"shot": "free_BrUkfMb7pj4_r0055_00180", "f": 0.5, "x": 0.45},   # Jason on the phone face to face with the officer
+    cover_frame={"shot": "free_BrUkfMb7pj4_r0055_00255", "f": 0.125, "x": 0.42},   # Jason and the officer grappling, heads above the logo (dry render: the 00180 frame put Jason's face under the logo)
     headline="Jason meets a cop",
     open="motion",
     experiment="G1-gameplay-story",
@@ -6283,7 +6283,7 @@ S["gta6-jason-cop-call"] = dict(
          "CLIP:free_BrUkfMb7pj4_r0055_00215", None, "excited"),
         ("It started as a normal call. Kenton knows a couple more wrecks to check out.",
          "CLIP:free_BrUkfMb7pj4_r0055_00005", None, None),
-        ("Then a cop nearby says: I'm gonna have to write you a ticket today.", "CLIP:free_BrUkfMb7pj4_r0055_00045",
+        ("Somewhere nearby, a voice says: I'm gonna have to write you a ticket today.", "CLIP:free_BrUkfMb7pj4_r0055_00045",
          None, None),
         ("Jason, to Kenton: Yeah, sure. Sounds good.", "CLIP:free_BrUkfMb7pj4_r0055_00095", None, "amused"),
         ("Kenton: We gettin' to the riches, Jay.", "CLIP:free_BrUkfMb7pj4_r0055_00140", None, None),
@@ -6317,7 +6317,7 @@ S["gta6-lucia-theory"] = dict(
     thumb_text="LUCIA THEORY",
     hook_card="THE LUCIA THEORY",
     cover_lines=["PLAY AS LUCIA", "STRANGERS GO AFTER HER", "JASON GETS TRASH TALK"],
-    cover_frame={"shot": "extended_look_09026", "f": 0.5, "x": 0.58},   # Lucia driving, looking back, face clear (faces list)
+    cover_frame={"image": "img4", "zone": "lower"},   # vi_Lucia_Caminos_09: Lucia on a staircase, face high above the logo (dry render: 09026 put her dark face under the logo)
     headline="The Lucia theory",
     open="motion",
     experiment="R11-real-people",
@@ -6417,7 +6417,7 @@ S["gta6-actors-dating"] = dict(
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Fans are convinced Jason and Lucia are dating in real life.", "CLIP:extended_look_07899", None, "curious"),
+        ("Fans think Jason and Lucia are dating for real.", "CLIP:extended_look_03869", None, "curious"),   # dry render: 07899 opened dark
         ("Not the characters. The actors.", "OFFICIAL:vi_Jason_and_Lucia_01", None, None),
         ("Dylan Rourke plays Jason.", "OFFICIAL:vi_Jason_Duval_01", "DYLAN ROURKE", None),
         ("Manni L. Perez plays Lucia.", "OFFICIAL:vi_Lucia_Caminos_02", "MANNI L. PEREZ", None),

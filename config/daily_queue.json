@@ -35467,7 +35467,7 @@
        },
        {
         "id": "b3",
-        "narration": "Then a cop nearby says: I'm gonna have to write you a ticket today.",
+        "narration": "Somewhere nearby, a voice says: I'm gonna have to write you a ticket today.",
         "image": "img3",
         "delivery": null,
         "focus": null,
@@ -35630,9 +35630,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "free_BrUkfMb7pj4_r0055_00180",
-        "f": 0.5,
-        "x": 0.45
+        "shot": "free_BrUkfMb7pj4_r0055_00255",
+        "f": 0.125,
+        "x": 0.42
        }
       }
      },
@@ -35928,9 +35928,8 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "extended_look_09026",
-        "f": 0.5,
-        "x": 0.58
+        "image": "img4",
+        "zone": "lower"
        }
       }
      },
@@ -36282,11 +36281,11 @@
       "thumb_text": "DATING FOR REAL",
       "hook_card": "JASON + LUCIA FOR REAL",
       "hooks": [
-       "Fans are convinced Jason and Lucia are dating in real life."
+       "Fans think Jason and Lucia are dating for real."
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_07899",
+       "img1": "CLIP:extended_look_03869",
        "img2": "OFFICIAL:vi_Jason_and_Lucia_01",
        "img3": "OFFICIAL:vi_Jason_Duval_01",
        "img4": "OFFICIAL:vi_Lucia_Caminos_02",
@@ -36300,7 +36299,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "Fans are convinced Jason and Lucia are dating in real life.",
+        "narration": "Fans think Jason and Lucia are dating for real.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
