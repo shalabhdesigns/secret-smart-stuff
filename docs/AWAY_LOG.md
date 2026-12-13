@@ -793,3 +793,37 @@ Results of each scheduled run while the owner is away (newest last). Simple word
     showed shelves instead of Lucia, a too-dark quad cover, hands instead of Jason's face, three checker errors.
   - The quad cover is the sunset run (the night quad frames stay too dark at cover size); the 13 Dec run checks its
     cover.jpg in the review bundle before approving.
+
+## 13 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made, checked frame by frame (match.jpg + covers), uploaded with their planned slots.**
+  IST: 17:30 Lucia's actress BEAT James Bond · 19:30 Jason's flying tip (G1) · 22:30 Girls-only subreddit ·
+  01:30 (14 Dec) Jason's quad (G1) · 07:30 (14 Dec) Jason's actor LEFT OUT. Gameplay descriptions credit their creators
+  (GTA6SHORTS; Gta6 Origins; Ftug). Already out: radio-stars 07:30, gator 19:00 (made 11 Dec).
+- **Instagram test I1 (3 Reels a day), day 1 = good:** 12 Dec Reels denzel 1,155, fishing 1,127, bridge-jump 1,093
+  reach, none held; account reach 3,612 (1,036 the day before with 5 Reels, 3 held). Continues to 15 Dec.
+  Today flying-tip is held off Instagram (radio-stars + gator already were): Instagram posts perez, girls-gta, quad.
+  **The 14 Dec run must hold 2 of tomorrow's 5 on Instagram** (ig_hold after approving; suggest the 2 G1s, cop-call
+  + ev, unless the numbers say otherwise). Win/lose call on the 15 Dec run.
+- **G1 gameplay vs narrated (F83):** 14 G1, all still in the old band (bridge-jump IG 1,093 / YouTube 1,037 at ~8 h).
+  Famous people on YouTube: little-sam 1,354, kordell 1,181. Relatable "players do X" gets liked: fishing 36 likes
+  per 1,000 (best this week). G1 stays at 2 a day; one more relatable players story tomorrow.
+- **Web:** no 48-hour GTA 6 Short with published numbers. Big real-people stories: Lucia's actress filming a Travis
+  Scott video (TMZ), fans' theory that Jason's and Lucia's actors are dating (The Tab, Dexerto), the "Lucia theory"
+  TikTok (1.8M views). All three used tomorrow, told as reports/theories with both sides.
+- **Gameplay footage: LOW, almost out.** footage_left.py = 2 stories left, and really 1: the Ftug scrapyard cut has a
+  drug joke and an ethnic remark in its phone-call subtitles (marked avoid). 23 new shots catalogued (cop cut, EV cut;
+  the EV cut's old description was wrong). Alert was sent 11 Dec, so none today (3-day rule); **the 14 Dec run sends
+  it** if still LOW. After tomorrow only the hangar-plane cut is left for G1.
+- **Cost:** last 24 h $0.27 ($0.04-0.07 a Short, voice only). Waste $0. Nothing to cut.
+- **Long video:** none today (Sunday). "Jason and Lucia's WORST Days" (public 12 Dec 21:00 IST): 57 views at ~16 h.
+  Earlier: Who Is Lucia 279, Old GTA Secrets 213 / 61. Under 500 by Thu 17 Dec -> 1 a week.
+- **Heads-up for the owner:** auto-publish (`approval.auto_until`) and `daily_paused_until` both end 15 Dec.
+- **Tomorrow (14 Dec), IST - 2 G1 + 3 people stories, all checked on dry renders:**
+  - 17:30 GTA 6's Lucia Was Spotted Filming With TRAVIS SCOTT
+  - 19:30 Jason Took a Cop's Car MID-CALL in GTA 6 💀 (G1)
+  - 22:30 Players Say GTA 6 Treats Lucia WORSE Than Jason (the "Lucia theory")
+  - 01:30 (15 Dec) Jason Fought for This Car, Then Just LEFT in GTA 6 💀 (G1)
+  - 07:30 (15 Dec) Fans Think GTA 6's Jason and Lucia Are DATING for Real
+  - Fixed after the dry renders: two covers with faces under the logo (cop, Lucia theory), a dark opener (dating),
+    crops that missed the officer and the worker, a "cop says" line where only a voice is heard, two "avoid" pictures
+    (a gun, a crime scene) and a house-fire line with no matching picture (dropped).
