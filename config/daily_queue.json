@@ -36554,6 +36554,1497 @@
      "open": "motion"
     }
    }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-lana-husband",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-lana-husband-2026-12-15",
+   "day": "2026-12-15",
+   "topic_def": {
+    "id": "gta6-lana-husband",
+    "title": "Lana Del Rey's REAL Husband Is in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Lana Del Rey's REAL Husband Is in GTA 6",
+     "angle": "R11 famous name (14 Dec): Lana Del Rey hosts Back Country Radio; her husband Jeremy Dufrene, a Louisiana airboat captain, is its swamp weatherman Mud Dog Mike (WAFB, GTA Wiki).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Lana Del Rey's REAL Husband Is in GTA 6",
+      "thumb_text": "LANA'S HUSBAND",
+      "hook_card": "LANA DEL REY'S HUSBAND",
+      "hooks": [
+       "When Jason and Lucia turn on the radio, they can hear Lana Del Rey."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_07899",
+       "img2": "OFFICIAL:vi_Grassrivers_05",
+       "img3": "OFFICIAL:vi_Grassrivers_03",
+       "img4": "CLIP:extended_look_10298",
+       "img5": "CLIP:trailer_1_00183",
+       "img6": "CLIP:free_KGPht-3mp9Y_r0300_00170",
+       "img7": "CLIP:free_KGPht-3mp9Y_r0300_00230",
+       "img8": "OFFICIAL:vi_Grassrivers_04",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img10": "CLIP:extended_look_10196"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "When Jason and Lucia turn on the radio, they can hear Lana Del Rey.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "She plays Delta Dawne, a host on Back Country Radio.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "DELTA DAWNE|BACK COUNTRY RADIO"
+       },
+       {
+        "id": "b3",
+        "narration": "But that station also has a swamp weatherman.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Mud Dog Mike, who reports live from his airboat in Grassrivers.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "He's voiced by Jeremy Dufrene. Lana Del Rey's real husband.",
+        "image": "img3",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "JEREMY DUFRENE|LANA'S HUSBAND"
+       },
+       {
+        "id": "b6",
+        "narration": "And in real life, he's an airboat captain from Louisiana.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "He guides alligator tours.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Jason, meanwhile, meets his alligators up close.",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Too close.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "And the best part? In the game, Mud Dog Mike and Delta Dawne are a couple.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "So a real couple plays a couple, on the radio in Jason and Lucia's car.",
+        "image": "img9",
+        "delivery": "warm",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Lana even gave GTA 6 one of her unreleased songs, Crazy for You.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "CRAZY FOR YOU|UNRELEASED SONG"
+       },
+       {
+        "id": "b13",
+        "narration": "Back Country Radio: keep it on, or switch it off? Tell me.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "WAFB (24 Nov 2026): Lana Del Rey plays Delta Dawne, a radio personality who co-hosts Back Country Radio (with Morgan Wallen); her husband Jeremy Dufrene, an airboat captain from Des Allemands, Louisiana (headline: 'Louisiana alligator tour guide husband'), plays Mud Dog Mike, who reports from the swamps as the station's weather reporter; she also gave her previously unreleased song 'Crazy for You' to the soundtrack.",
+        "sources": [
+         "https://wafb.com/2026/11/24/lana-del-rey-louisiana-alligator-tour-guide-husband-featured-gta-vi"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GTA Wiki, Mud Dog Mike: voiced by Jeremy Dufrene (airboat captain and wildlife tour guide); Back Country Radio meteorologist who broadcasts live from his airboat in Grassrivers; the lover (partner) of co-host Delta Dawne, voiced by Lana Del Rey, Dufrene's wife.",
+        "sources": [
+         "https://gta.wiki/w/Mud_Dog_Mike"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Gameplay (Playlon, free to use): Jason on the shore beside an alligator, which lunges and grabs him.",
+        "sources": [
+         "https://www.youtube.com/watch?v=KGPht-3mp9Y"
+        ],
+        "main": false
+       }
+      ],
+      "description": "Lana Del Rey hosts Back Country Radio in GTA 6 as Delta Dawne, and her real husband, Louisiana airboat captain Jeremy Dufrene, is the station's swamp weatherman, Mud Dog Mike. In the game they are a couple too.\nSources: WAFB, GTA Wiki.",
+      "hashtags": [
+       "#GTA6",
+       "#LanaDelRey",
+       "#GTA6Radio"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Lana Del Rey's husband is in GTA 6",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "LANA DEL REY'S",
+        "REAL HUSBAND IS IN IT",
+        "AS A SWAMP WEATHERMAN"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_10196",
+        "f": 0.3,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-15T12:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-hangar",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-hangar-2026-12-15",
+   "day": "2026-12-15",
+   "topic_def": {
+    "id": "gta6-jason-hangar",
+    "title": "Jason Found a FORGOTTEN Plane in GTA 6 💀",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason Found a FORGOTTEN Plane in GTA 6 💀",
+     "angle": "G1 (14 Dec): a bike from a lot, an abandoned airfield, a red plane in the hangar, the game's 'standout vehicle' message, the cracked runway (GameOn Sonu free footage; the last fresh cut).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason Found a FORGOTTEN Plane in GTA 6 💀",
+      "thumb_text": "A FORGOTTEN PLANE",
+      "hook_card": "JASON FINDS A PLANE",
+      "hooks": [
+       "Jason rode out to a dead airfield, and found this inside."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:free_yQkb6x6IavY_r0172_00060",
+       "img2": "CLIP:free_yQkb6x6IavY_r0085_00150",
+       "img3": "CLIP:free_yQkb6x6IavY_r0085_00240",
+       "img4": "CLIP:free_yQkb6x6IavY_r0172_00000",
+       "img5": "CLIP:free_yQkb6x6IavY_r0172_00150",
+       "img6": "CLIP:free_yQkb6x6IavY_r0172_00240",
+       "img7": "CLIP:free_yQkb6x6IavY_r0172_00330",
+       "img8": "CLIP:free_yQkb6x6IavY_r0172_00500",
+       "img9": "CLIP:free_yQkb6x6IavY_r0172_00640",
+       "img10": "CLIP:free_yQkb6x6IavY_r0172_00800",
+       "img11": "CLIP:free_yQkb6x6IavY_r0172_00720"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason rode out to a dead airfield, and found this inside.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "It started with a row of parked motorbikes.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "He picked one and rode off.",
+        "image": "img3",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "All the way to an old hangar, overgrown and empty.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Inside, in the dark: a small red plane.",
+        "image": "img5",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "And the game told him: you've found a standout vehicle.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "YOU'VE FOUND A|STANDOUT VEHICLE"
+       },
+       {
+        "id": "b7",
+        "narration": "Some of its parts may be unique, and can't be reapplied if modified.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "So Jason rolled it out into the sun.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Onto a runway full of cracks and weeds.",
+        "image": "img8",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "He turned it around, lined it up,",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "and rolled down the runway, straight at us.",
+        "image": "img10",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "A random bike for a forgotten plane. Would you fly it? Tell me.",
+        "image": "img11",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "Gameplay video (GameOn Sonu, free to use, https://www.youtube.com/watch?v=yQkb6x6IavY), from 1:25: Jason (floral shirt) walks up to parked motorbikes in a sandy lot and rides off on one; from 2:52: he rides up to an old overgrown hangar on an abandoned airfield, walks in and finds a small red plane (N26614V); the game shows 'You've found a standout vehicle. Some of its parts may be unique and can't be reapplied if modified.'; the plane rolls out of the hangar, taxis along a cracked, overgrown runway, turns, and rolls head-on towards the camera. The cut does not show it take off.",
+        "sources": [
+         "https://www.youtube.com/watch?v=yQkb6x6IavY"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Jason takes a bike from a lot, rides to an abandoned airfield and finds a red plane in the hangar. Real GTA 6 gameplay.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#GTA6Gameplay"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "G1-gameplay-story",
+      "open": "motion",
+      "headline": "Jason finds a hidden plane",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON TOOK A BIKE",
+        "FOUND A HIDDEN PLANE",
+        "ON A DEAD AIRFIELD"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "free_yQkb6x6IavY_r0172_00060",
+        "f": 0.22,
+        "x": 0.45,
+        "zone": "upper"
+       }
+      }
+     },
+     "publish_at": "2026-12-15T14:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-actors-uta",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-actors-uta-2026-12-15",
+   "day": "2026-12-15",
+   "topic_def": {
+    "id": "gta6-actors-uta",
+    "title": "GTA 6's Jason and Lucia Actors Just Got HOLLYWOOD Agents",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6's Jason and Lucia Actors Just Got HOLLYWOOD Agents",
+     "angle": "R11 real people (14 Dec): Manni L. Perez and Dylan Rourke signed with UTA (Variety via ComingSoon, 8 Dec); their credits.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6's Jason and Lucia Actors Just Got HOLLYWOOD Agents",
+      "thumb_text": "HOLLYWOOD AGENTS",
+      "hook_card": "JASON + LUCIA GO HOLLYWOOD",
+      "hooks": [
+       "Jason and Lucia's actors just signed with a big Hollywood talent agency."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10196",
+       "img2": "OFFICIAL:vi_Lucia_Caminos_02",
+       "img3": "OFFICIAL:vi_Jason_Duval_01",
+       "img4": "OFFICIAL:vi_Lucia_Caminos_03",
+       "img5": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img6": "OFFICIAL:vi_Jason_Duval_04",
+       "img7": "OFFICIAL:vi_Jason_Duval_09",
+       "img8": "OFFICIAL:vi_Lucia_Caminos_06",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_09",
+       "img10": "OFFICIAL:vi_Jason_and_Lucia_06"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason and Lucia's actors just signed with a big Hollywood talent agency.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "It's called UTA, and it signed both of them.",
+        "image": "img1",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "UTA|SIGNED BOTH"
+       },
+       {
+        "id": "b3",
+        "narration": "Manni L. Perez plays Lucia.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": "MANNI L. PEREZ",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Dylan Rourke plays Jason.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "DYLAN ROURKE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "UTA will represent them in film, TV, endorsements and speaking.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "FILM + TV|ENDORSEMENTS"
+       },
+       {
+        "id": "b6",
+        "narration": "Perez studied acting at NYU, and you've seen her in Law and Order and Jessica Jones.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "She even played a clubber in GTA 5.",
+        "image": "img5",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Rourke has been on Grey's Anatomy, Station 19 and Modern Family.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "On stage, he played Happy in Death of a Salesman.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "And Perez just won Best Performance at The Game Awards.",
+        "image": "img8",
+        "delivery": "warm",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BEST PERFORMANCE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "So the next time you see Jason and Lucia's faces, it might be on a movie screen.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Who do you want to see in a movie first: Jason or Lucia? Tell me.",
+        "image": "img10",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "ComingSoon.net (8 Dec 2026, citing Variety): Manni L. Perez and Dylan Rourke, who play Lucia Caminos and Jason Duval in GTA 6, have both signed with the talent agency UTA, which will represent them across film, television, endorsements, speaking engagements and more. Perez studied acting at NYU's Tisch School of the Arts; TV: Law & Order: SVU, The Blacklist, Jessica Jones, Chicago P.D.; she played Clubber #2 in GTA V. Rourke: Grey's Anatomy, Station 19, Modern Family, 9-1-1: Lone Star; on stage Happy Loman in a 70th-anniversary revival of Death of a Salesman.",
+        "sources": [
+         "https://www.comingsoon.net/movies/news/2240886-gta-6-jason-lucia-actors-hollywood-career-move-uta",
+         "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Manni L. Perez won Best Performance at The Game Awards (10 Dec 2026) for Lucia.",
+        "sources": [
+         "https://www.voiceoverherald.com/manni-l-perez-wins-best-performance-gta-vi-lucia-real-people-not-just-ai/"
+        ],
+        "main": false
+       }
+      ],
+      "description": "Manni L. Perez (Lucia) and Dylan Rourke (Jason) have both signed with Hollywood talent agency UTA, for film, TV, endorsements and speaking. Her credits: Law & Order: SVU, Jessica Jones, a clubber in GTA V. His: Grey's Anatomy, Station 19, Modern Family, Death of a Salesman on stage.\nSources: Variety, ComingSoon.net.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonDuval",
+       "#LuciaCaminos"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Jason and Lucia's actors",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON AND LUCIA",
+        "SIGNED IN HOLLYWOOD",
+        "THE ACTORS, FOR REAL"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_2_00882",
+        "f": 0.5,
+        "x": 0.45
+       }
+      }
+     },
+     "publish_at": "2026-12-15T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-lucia-pigs",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-lucia-pigs-2026-12-15",
+   "day": "2026-12-15",
+   "topic_def": {
+    "id": "gta6-jason-lucia-pigs",
+    "title": "Miami Pardoned Pigs Named After GTA 6's JASON and Lucia",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Miami Pardoned Pigs Named After GTA 6's JASON and Lucia",
+     "angle": "R11 + real Miami (14 Dec): Miami-Dade's ninth pig pardon, 'Grand Theft Lechon', the mayor's 'zero wanted stars' (WUSF, WLRN, 9 Dec).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Miami Pardoned Pigs Named After GTA 6's JASON and Lucia",
+      "thumb_text": "PARDONED PIGS",
+      "hook_card": "JASON + LUCIA PARDONED",
+      "hooks": [
+       "Jason and Lucia just got pardoned in real-life Miami."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10132",
+       "img2": "OFFICIAL:vi_Vice_City_15",
+       "img3": "OFFICIAL:vi_Vice_City_03",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_01",
+       "img5": "OFFICIAL:vi_Grassrivers_02",
+       "img6": "OFFICIAL:vi_Lucia_Caminos_07",
+       "img7": "OFFICIAL:vi_Vice_City_01",
+       "img8": "OFFICIAL:vi_Vice_City_08",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_13"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason and Lucia just got pardoned in real-life Miami.",
+        "image": "img1",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Well, two pigs named after them.",
+        "image": "img1",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "TWO PIGS NAMED|JASON + LUCIA"
+       },
+       {
+        "id": "b3",
+        "narration": "On December 9th, Miami-Dade's mayor, Daniella Levine Cava, spared them in a Christmas tradition.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "It's the ninth year Miami has pardoned pigs before the holiday feasts.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "This year, Latin Cafe named the pair after GTA 6's heroes.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "They called it Grand Theft Lechon.",
+        "image": "img4",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "GRAND THEFT|LECHON"
+       },
+       {
+        "id": "b7",
+        "narration": "And the mayor played along. These pigs are gonna spend their days at the animal sanctuary run by a firefighter,",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "and they are gonna live happily with zero wanted stars.",
+        "image": "img6",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "Some local leaders fought the county's Vice City deal with Rockstar.",
+        "image": "img7",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "But the mayor said: I think we were able to show that this game actually would highlight us in a good way.",
+        "image": "img8",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "Would you name a pet after Jason or Lucia? Tell me.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "WUSF / WLRN (9 Dec 2026): at the ninth annual Miami-Dade pig pardoning (Wednesday 9 Dec), Mayor Daniella Levine Cava pardoned two pigs; 'Latin Cafe called the event \"Grand Theft Lechón\" and named the pigs after the game's main characters' Jason and Lucia; modeled on the turkey pardon, since many families eat pork for the winter holidays. Levine Cava: 'These pigs are gonna spend their days at the animal sanctuary run by a firefighter,' 'they're gonna soak up the Florida sunshine and they are gonna live happily with zero wanted stars'; on the county's Vice City branding deal with Rockstar, which some local leaders criticized: 'I think we were able to show that this game actually would highlight us in a good way.'",
+        "sources": [
+         "https://www.wusf.org/arts-culture/2026-12-09/jason-and-lucia-pardoned-pigs-named-after-gta-vi-given-clemency-in-miami-dade",
+         "https://www.wlrn.org/government-politics/2026-12-09/jason-lucia-pigs-pardon-gta-vi-miami"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Miami-Dade's mayor pardoned two pigs named Jason and Lucia at the county's ninth annual pig pardon ('Grand Theft Lechón', Latin Cafe). They'll live at an animal sanctuary 'with zero wanted stars'.\nSources: WUSF, WLRN.",
+      "hashtags": [
+       "#GTA6",
+       "#Miami",
+       "#JasonAndLucia"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Pigs named Jason and Lucia",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON AND LUCIA",
+        "GOT PARDONED IN MIAMI",
+        "THE PIGS, FOR REAL"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "launch_trailer_00263",
+        "f": 0.5,
+        "x": 0.5
+       }
+      }
+     },
+     "publish_at": "2026-12-15T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-florida-joker",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-florida-joker-2026-12-15",
+   "day": "2026-12-15",
+   "topic_def": {
+    "id": "gta6-florida-joker",
+    "title": "The Florida Joker Said GTA 6 STOLE His Face. Now He's In It",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "The Florida Joker Said GTA 6 STOLE His Face. Now He's In It",
+     "angle": "R11 real person (14 Dec): the trailer-1 news-flash prisoner he called himself, 'a mill or two', now credited under 'The Local Population' (PC Gamer, GamesRadar, VGC); Rockstar never said it's him.",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "The Florida Joker Said GTA 6 STOLE His Face. Now He's In It",
+      "thumb_text": "HE'S IN IT NOW",
+      "hook_card": "THE FLORIDA JOKER",
+      "hooks": [
+       "Lucia wasn't the only prisoner in GTA 6's first trailer."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:trailer_1_00084",
+       "img2": "CLIP:trailer_1_00645",
+       "img3": "OFFICIAL:vi_Vice_City_17",
+       "img4": "OFFICIAL:vi_Vice_City_08",
+       "img5": "OFFICIAL:vi_Vice_City_27",
+       "img6": "OFFICIAL:vi_Vice_City_06"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Lucia wasn't the only prisoner in GTA 6's first trailer.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "Look at this one.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "A real Florida man saw it, and said that face was his.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Lawrence Sullivan, known online as the Florida Joker. Purple hair, face tattoos.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "THE FLORIDA JOKER|LAWRENCE SULLIVAN"
+       },
+       {
+        "id": "b5",
+        "narration": "That's me. That's me.",
+        "image": "img2",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b6",
+        "narration": "Then he told Rockstar:",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "You gotta give me like a mill or two.",
+        "image": "img4",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "A MILL OR TWO"
+       },
+       {
+        "id": "b8",
+        "narration": "Rockstar didn't respond. Three years later, GTA 6 came out.",
+        "image": "img5",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "And in its credits, under The Local Population, is the name Lawrence Sullivan.",
+        "image": "img6",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "He posted: Special voice actor for GTA 6. This ain't no gimmick, this ain't no lie!",
+        "image": "img6",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "SPECIAL VOICE ACTOR|FOR GTA 6"
+       },
+       {
+        "id": "b11",
+        "narration": "Is it really him?",
+        "image": "img2",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Rockstar hasn't said. Copied, or did he talk his way in? Pick a side.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "VGC (10 Dec 2023): trailer 1 has 'a brief flash of a Spanish-language news bulletin' showing 'a character in prison clothes, with purple hair, dark tattoos around his eyes and around his mouth'; Sullivan: 'Ya'll took my likeness, you took my life.'",
+        "sources": [
+         "https://www.videogameschronicle.com/news/florida-man-claims-joker-like-character-from-gta-6-trailer-is-based-on-his-likeness"
+        ],
+        "main": true
+       },
+       {
+        "claim": "GamesRadar (9 Dec 2023): 'That's me. That's the person they got the inspiration from. That's me. That's me.' / 'GTA, we gotta talk. Or no, you gotta give me like a mill or two.'",
+        "sources": [
+         "https://gamesradar.com/infamous-florida-joker-who-believes-gta-6-trailer-parodies-him-now-wants-dollar1-2m-from-rockstar-games"
+        ],
+        "main": true
+       },
+       {
+        "claim": "PC Gamer (20 Nov 2026): Lawrence Sullivan, known online as Florida Joker; Rockstar did not respond to his calls; Rockstar's full GTA 6 credits list him among 'The Local Population'; in an Instagram video he said 'Special voice actor for GTA 6. This ain't no gimmick, this ain't no lie!' and 'For the last three years a lot of people were saying I was not going to be in the game.' Rockstar has not said the trailer character is based on him.",
+        "sources": [
+         "https://www.pcgamer.com/games/grand-theft-auto/florida-joker-gets-his-wish-hes-a-special-voice-actor-in-grand-theft-auto-6/"
+        ],
+        "main": true
+       }
+      ],
+      "description": "In 2023 the 'Florida Joker', Lawrence Sullivan, said a face-tattooed prisoner in GTA 6's first trailer was him and asked Rockstar for 'a mill or two'. Now GTA 6's credits list a Lawrence Sullivan under 'The Local Population'. Rockstar has never said the trailer character is him.\nSources: PC Gamer, GamesRadar, VGC.",
+      "hashtags": [
+       "#GTA6",
+       "#FloridaJoker",
+       "#GTA6Trailer"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "The Florida Joker vs GTA 6",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "HE SAID GTA 6",
+        "STOLE HIS FACE",
+        "NOW HE'S IN THE GAME"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00084",
+        "f": 0.3,
+        "x": 0.5,
+        "zone": "upper"
+       }
+      }
+     },
+     "publish_at": "2026-12-16T02:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
   }
  ]
 }

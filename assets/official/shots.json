@@ -3871,6 +3871,38 @@
    "shows": "Gameplay (GTA 6 No Copyright Gameplay, free to use): Jason runs off across the parking lot, the black electric car left behind at the chargers",
    "source": "free",
    "x": 0.45
+  },
+  "free_yQkb6x6IavY_r0085_00150": {
+   "clip": "free_yQkb6x6IavY_r0085",
+   "start": 15.0,
+   "end": 21.0,
+   "shows": "Gameplay (GameOn Sonu, free to use): Jason (floral shirt) stands by a row of parked motorbikes in a sandy lot, then climbs onto one",
+   "source": "free",
+   "x": 0.45
+  },
+  "free_yQkb6x6IavY_r0085_00240": {
+   "clip": "free_yQkb6x6IavY_r0085",
+   "start": 24.0,
+   "end": 33.0,
+   "shows": "Gameplay (GameOn Sonu, free to use): Jason rides off on the motorbike across the lot and down the road",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_yQkb6x6IavY_r0172_00640": {
+   "clip": "free_yQkb6x6IavY_r0172",
+   "start": 64.0,
+   "end": 72.0,
+   "shows": "Gameplay (GameOn Sonu, free to use): the red plane turns around on the cracked, overgrown runway",
+   "source": "free",
+   "x": 0.5
+  },
+  "free_yQkb6x6IavY_r0172_00720": {
+   "clip": "free_yQkb6x6IavY_r0172",
+   "start": 72.0,
+   "end": 80.0,
+   "shows": "Gameplay (GameOn Sonu, free to use): the red plane lined up at the end of the overgrown runway, nose towards the camera",
+   "source": "free",
+   "x": 0.5
   }
  }
 }

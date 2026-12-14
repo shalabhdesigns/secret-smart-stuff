@@ -6457,6 +6457,260 @@ S["gta6-actors-dating"] = dict(
 )
 
 
+# ---- 15 Dec 2026 (daily run 14 Dec): Lana Del Rey's husband (R11), Jason's hangar plane (G1, the last fresh cut),
+# Jason and Lucia's actors sign with UTA (R11), the Jason and Lucia pigs (R11 + Miami), the Florida Joker (R11) ----
+WAFB_LANA = "https://wafb.com/2026/11/24/lana-del-rey-louisiana-alligator-tour-guide-husband-featured-gta-vi"
+WIKI_MUDDOG = "https://gta.wiki/w/Mud_Dog_Mike"
+S["gta6-lana-husband"] = dict(
+    # R11 famous name (14 Dec web): Lana Del Rey hosts Back Country Radio as Delta Dawne; her real husband Jeremy
+    # Dufrene, a Louisiana airboat captain and alligator tour guide, plays the station's swamp weatherman Mud Dog Mike,
+    # who reports from his airboat in Grassrivers. The airboat/swamp footage shows the words.
+    title="Lana Del Rey's REAL Husband Is in GTA 6",
+    thumb_text="LANA'S HUSBAND",
+    hook_card="LANA DEL REY'S HUSBAND",
+    cover_lines=["LANA DEL REY'S", "REAL HUSBAND IS IN IT", "AS A SWAMP WEATHERMAN"],
+    cover_frame={"shot": "extended_look_10196", "f": 0.3, "x": 0.5},   # Lucia close-up (faces list; not a cover in 7 days)
+    headline="Lana Del Rey's husband is in GTA 6",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("When Jason and Lucia turn on the radio, they can hear Lana Del Rey.", "CLIP:extended_look_07899", None,
+         "curious"),
+        ("She plays Delta Dawne, a host on Back Country Radio.", "FACT", "DELTA DAWNE|BACK COUNTRY RADIO", None),
+        ("But that station also has a swamp weatherman.", "OFFICIAL:vi_Grassrivers_05", None, None),
+        ("Mud Dog Mike, who reports live from his airboat in Grassrivers.", "OFFICIAL:vi_Grassrivers_03", None, None),
+        ("He's voiced by Jeremy Dufrene. Lana Del Rey's real husband.", "FACT", "JEREMY DUFRENE|LANA'S HUSBAND",
+         "surprised"),
+        ("And in real life, he's an airboat captain from Louisiana.", "CLIP:extended_look_10298", None, None),
+        ("He guides alligator tours.", "CLIP:trailer_1_00183", None, None),
+        ("Jason, meanwhile, meets his alligators up close.", "CLIP:free_KGPht-3mp9Y_r0300_00170", None, "amused"),
+        ("Too close.", "CLIP:free_KGPht-3mp9Y_r0300_00230", None, None),
+        ("And the best part? In the game, Mud Dog Mike and Delta Dawne are a couple.", "OFFICIAL:vi_Grassrivers_04",
+         None, None),
+        ("So a real couple plays a couple, on the radio in Jason and Lucia's car.", "OFFICIAL:vi_Jason_and_Lucia_03",
+         None, "warm"),
+        ("Lana even gave GTA 6 one of her unreleased songs, Crazy for You.", "FACT", "CRAZY FOR YOU|UNRELEASED SONG",
+         None),
+        ("Back Country Radio: keep it on, or switch it off? Tell me.", "CLIP:extended_look_10196", None, None),
+    ],
+    facts=[
+        {"claim": "WAFB (24 Nov 2026): Lana Del Rey plays Delta Dawne, a radio personality who co-hosts Back Country "
+                  "Radio (with Morgan Wallen); her husband Jeremy Dufrene, an airboat captain from Des Allemands, "
+                  "Louisiana (headline: 'Louisiana alligator tour guide husband'), plays Mud Dog Mike, who reports from "
+                  "the swamps as the station's weather reporter; she also gave her previously unreleased song 'Crazy "
+                  "for You' to the soundtrack.",
+         "sources": [WAFB_LANA], "main": True},
+        {"claim": "GTA Wiki, Mud Dog Mike: voiced by Jeremy Dufrene (airboat captain and wildlife tour guide); "
+                  "Back Country Radio meteorologist who broadcasts live from his airboat in Grassrivers; the lover "
+                  "(partner) of co-host Delta Dawne, voiced by Lana Del Rey, Dufrene's wife.",
+         "sources": [WIKI_MUDDOG], "main": True},
+        {"claim": "Gameplay (Playlon, free to use): Jason on the shore beside an alligator, which lunges and grabs him.",
+         "sources": ["https://www.youtube.com/watch?v=KGPht-3mp9Y"], "main": False},
+    ],
+    description="Lana Del Rey hosts Back Country Radio in GTA 6 as Delta Dawne, and her real husband, Louisiana "
+                "airboat captain Jeremy Dufrene, is the station's swamp weatherman, Mud Dog Mike. In the game they are "
+                "a couple too.\nSources: WAFB, GTA Wiki.",
+    hashtags=["#GTA6", "#LanaDelRey", "#GTA6Radio"],
+)
+
+YQK = "https://www.youtube.com/watch?v=yQkb6x6IavY"
+S["gta6-jason-hangar"] = dict(
+    # G1 (14 Dec): the last fresh gameplay cut (GameOn Sonu). A bike from a lot, an abandoned airfield, a plane in the
+    # hangar, the game's 'standout vehicle' message (corner text, cropped out of 9:16: FACT card with its exact words),
+    # then the plane rolls out and down a cracked runway. The cut never shows it take off, so the script never says.
+    title="Jason Found a FORGOTTEN Plane in GTA 6 💀",
+    thumb_text="A FORGOTTEN PLANE",
+    hook_card="JASON FINDS A PLANE",
+    cover_lines=["JASON TOOK A BIKE", "FOUND A HIDDEN PLANE", "ON A DEAD AIRFIELD"],
+    cover_frame={"shot": "free_yQkb6x6IavY_r0172_00060", "f": 0.22, "x": 0.45, "zone": "upper"},   # Jason faces the camera by the hangar
+    headline="Jason finds a hidden plane",
+    open="motion",
+    experiment="G1-gameplay-story",
+    beats=[
+        ("Jason rode out to a dead airfield, and found this inside.", "CLIP:free_yQkb6x6IavY_r0172_00060", None,
+         "curious"),
+        ("It started with a row of parked motorbikes.", "CLIP:free_yQkb6x6IavY_r0085_00150", None, None),
+        ("He picked one and rode off.", "CLIP:free_yQkb6x6IavY_r0085_00240", None, "amused"),
+        ("All the way to an old hangar, overgrown and empty.", "CLIP:free_yQkb6x6IavY_r0172_00000", None, None),
+        ("Inside, in the dark: a small red plane.", "CLIP:free_yQkb6x6IavY_r0172_00150", None, "surprised"),
+        ("And the game told him: you've found a standout vehicle.", "FACT", "YOU'VE FOUND A|STANDOUT VEHICLE", None),
+        ("Some of its parts may be unique, and can't be reapplied if modified.", "CLIP:free_yQkb6x6IavY_r0172_00240",
+         None, None),
+        ("So Jason rolled it out into the sun.", "CLIP:free_yQkb6x6IavY_r0172_00330", None, None),
+        ("Onto a runway full of cracks and weeds.", "CLIP:free_yQkb6x6IavY_r0172_00500", None, "amused"),
+        ("He turned it around, lined it up,", "CLIP:free_yQkb6x6IavY_r0172_00640", None, None),
+        ("and rolled down the runway, straight at us.", "CLIP:free_yQkb6x6IavY_r0172_00800", None, "excited"),
+        ("A random bike for a forgotten plane. Would you fly it? Tell me.", "CLIP:free_yQkb6x6IavY_r0172_00720",
+         None, None),
+    ],
+    facts=[
+        {"claim": "Gameplay video (GameOn Sonu, free to use, " + YQK + "), from 1:25: Jason (floral shirt) walks up to "
+                  "parked motorbikes in a sandy lot and rides off on one; from 2:52: he rides up to an old overgrown "
+                  "hangar on an abandoned airfield, walks in and finds a small red plane (N26614V); the game shows "
+                  "'You've found a standout vehicle. Some of its parts may be unique and can't be reapplied if "
+                  "modified.'; the plane rolls out of the hangar, taxis along a cracked, overgrown runway, turns, and "
+                  "rolls head-on towards the camera. The cut does not show it take off.",
+         "sources": [YQK], "main": True},
+    ],
+    description="Jason takes a bike from a lot, rides to an abandoned airfield and finds a red plane in the hangar. "
+                "Real GTA 6 gameplay.",
+    hashtags=["#GTA6", "#JasonDuval", "#GTA6Gameplay"],
+)
+
+VAR_UTA = "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/"
+CS_UTA = "https://www.comingsoon.net/movies/news/2240886-gta-6-jason-lucia-actors-hollywood-career-move-uta"
+S["gta6-actors-uta"] = dict(
+    # R11 real people behind Jason and Lucia (14 Dec web): both actors signed with UTA (Variety via ComingSoon, 8 Dec).
+    title="GTA 6's Jason and Lucia Actors Just Got HOLLYWOOD Agents",
+    thumb_text="HOLLYWOOD AGENTS",
+    hook_card="JASON + LUCIA GO HOLLYWOOD",
+    cover_lines=["JASON AND LUCIA", "SIGNED IN HOLLYWOOD", "THE ACTORS, FOR REAL"],
+    cover_frame={"shot": "trailer_2_00882", "f": 0.5, "x": 0.45},   # Lucia and Jason in the kitchen, both faces (faces list)
+    headline="Jason and Lucia's actors",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason and Lucia's actors just signed with a big Hollywood talent agency.", "CLIP:extended_look_10196", None,
+         "excited"),
+        ("It's called UTA, and it signed both of them.", "FACT", "UTA|SIGNED BOTH", None),
+        ("Manni L. Perez plays Lucia.", "OFFICIAL:vi_Lucia_Caminos_02", "MANNI L. PEREZ", None),
+        ("Dylan Rourke plays Jason.", "OFFICIAL:vi_Jason_Duval_01", "DYLAN ROURKE", None),
+        ("UTA will represent them in film, TV, endorsements and speaking.", "FACT", "FILM + TV|ENDORSEMENTS", None),
+        ("Perez studied acting at NYU, and you've seen her in Law and Order and Jessica Jones.",
+         "OFFICIAL:vi_Lucia_Caminos_03", None, None),
+        ("She even played a clubber in GTA 5.", "OFFICIAL:vi_Lucia_Caminos_10", None, "amused"),
+        ("Rourke has been on Grey's Anatomy, Station 19 and Modern Family.", "OFFICIAL:vi_Jason_Duval_04", None, None),
+        ("On stage, he played Happy in Death of a Salesman.", "OFFICIAL:vi_Jason_Duval_09", None, None),
+        ("And Perez just won Best Performance at The Game Awards.", "OFFICIAL:vi_Lucia_Caminos_06", "BEST PERFORMANCE",
+         "warm"),
+        ("So the next time you see Jason and Lucia's faces, it might be on a movie screen.",
+         "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+        ("Who do you want to see in a movie first: Jason or Lucia? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_06", None,
+         None),
+    ],
+    facts=[
+        {"claim": "ComingSoon.net (8 Dec 2026, citing Variety): Manni L. Perez and Dylan Rourke, who play Lucia Caminos "
+                  "and Jason Duval in GTA 6, have both signed with the talent agency UTA, which will represent them "
+                  "across film, television, endorsements, speaking engagements and more. Perez studied acting at "
+                  "NYU's Tisch School of the Arts; TV: Law & Order: SVU, The Blacklist, Jessica Jones, Chicago P.D.; "
+                  "she played Clubber #2 in GTA V. Rourke: Grey's Anatomy, Station 19, Modern Family, 9-1-1: Lone "
+                  "Star; on stage Happy Loman in a 70th-anniversary revival of Death of a Salesman.",
+         "sources": [CS_UTA, VAR_UTA], "main": True},
+        {"claim": "Manni L. Perez won Best Performance at The Game Awards (10 Dec 2026) for Lucia.",
+         "sources": [VOH_PEREZ], "main": False},
+    ],
+    description="Manni L. Perez (Lucia) and Dylan Rourke (Jason) have both signed with Hollywood talent agency UTA, "
+                "for film, TV, endorsements and speaking. Her credits: Law & Order: SVU, Jessica Jones, a clubber in "
+                "GTA V. His: Grey's Anatomy, Station 19, Modern Family, Death of a Salesman on stage.\nSources: "
+                "Variety, ComingSoon.net.",
+    hashtags=["#GTA6", "#JasonDuval", "#LuciaCaminos"],
+)
+
+WLRN_PIGS = "https://www.wlrn.org/government-politics/2026-12-09/jason-lucia-pigs-pardon-gta-vi-miami"
+WUSF_PIGS = "https://www.wusf.org/arts-culture/2026-12-09/jason-and-lucia-pardoned-pigs-named-after-gta-vi-given-clemency-in-miami-dade"
+S["gta6-jason-lucia-pigs"] = dict(
+    # R11 + real Miami (14 Dec web): Miami-Dade's mayor pardoned two pigs named Jason and Lucia (9 Dec, 9th annual pig
+    # pardon; Latin Cafe named them and called it 'Grand Theft Lechon'). Quotes word for word from WUSF/WLRN.
+    title="Miami Pardoned Pigs Named After GTA 6's JASON and Lucia",
+    thumb_text="PARDONED PIGS",
+    hook_card="JASON + LUCIA PARDONED",
+    cover_lines=["JASON AND LUCIA", "GOT PARDONED IN MIAMI", "THE PIGS, FOR REAL"],
+    cover_frame={"shot": "launch_trailer_00263", "f": 0.5, "x": 0.5},   # Lucia on a red convertible, city towers (faces list)
+    headline="Pigs named Jason and Lucia",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason and Lucia just got pardoned in real-life Miami.", "CLIP:extended_look_10132", None, "excited"),
+        ("Well, two pigs named after them.", "FACT", "TWO PIGS NAMED|JASON + LUCIA", "amused"),
+        ("On December 9th, Miami-Dade's mayor, Daniella Levine Cava, spared them in a Christmas tradition.",
+         "OFFICIAL:vi_Vice_City_15", None, None),
+        ("It's the ninth year Miami has pardoned pigs before the holiday feasts.", "OFFICIAL:vi_Vice_City_03", None,
+         None),
+        ("This year, Latin Cafe named the pair after GTA 6's heroes.", "OFFICIAL:vi_Jason_and_Lucia_01", None, None),
+        ("They called it Grand Theft Lechon.", "FACT", "GRAND THEFT|LECHON", "amused"),
+        ("And the mayor played along. These pigs are gonna spend their days at the animal sanctuary run by a "
+         "firefighter,", "OFFICIAL:vi_Grassrivers_02", None, None),
+        ("and they are gonna live happily with zero wanted stars.", "OFFICIAL:vi_Lucia_Caminos_07", None, "amused"),
+        ("Some local leaders fought the county's Vice City deal with Rockstar.",
+         "OFFICIAL:vi_Vice_City_01", None, "serious"),
+        ("But the mayor said: I think we were able to show that this game actually would highlight us in a good way.",
+         "OFFICIAL:vi_Vice_City_08", None, None),
+        ("Would you name a pet after Jason or Lucia? Tell me.", "OFFICIAL:vi_Jason_and_Lucia_13", None, None),
+    ],
+    facts=[
+        {"claim": "WUSF / WLRN (9 Dec 2026): at the ninth annual Miami-Dade pig pardoning (Wednesday 9 Dec), Mayor "
+                  "Daniella Levine Cava pardoned two pigs; 'Latin Cafe called the event \"Grand Theft Lechón\" and "
+                  "named the pigs after the game's main characters' Jason and Lucia; modeled on the turkey pardon, "
+                  "since many families eat pork for the winter holidays. Levine Cava: 'These pigs are gonna spend their "
+                  "days at the animal sanctuary run by a firefighter,' 'they're gonna soak up the Florida sunshine and "
+                  "they are gonna live happily with zero wanted stars'; on the county's Vice City branding deal with "
+                  "Rockstar, which some local leaders criticized: 'I think we were able to show that this game actually "
+                  "would highlight us in a good way.'",
+         "sources": [WUSF_PIGS, WLRN_PIGS], "main": True},
+    ],
+    description="Miami-Dade's mayor pardoned two pigs named Jason and Lucia at the county's ninth annual pig pardon "
+                "('Grand Theft Lechón', Latin Cafe). They'll live at an animal sanctuary 'with zero wanted stars'.\n"
+                "Sources: WUSF, WLRN.",
+    hashtags=["#GTA6", "#Miami", "#JasonAndLucia"],
+)
+
+PCG_JOKER = "https://www.pcgamer.com/games/grand-theft-auto/florida-joker-gets-his-wish-hes-a-special-voice-actor-in-grand-theft-auto-6/"
+GR_JOKER = "https://gamesradar.com/infamous-florida-joker-who-believes-gta-6-trailer-parodies-him-now-wants-dollar1-2m-from-rockstar-games"
+VGC_JOKER = "https://www.videogameschronicle.com/news/florida-man-claims-joker-like-character-from-gta-6-trailer-is-based-on-his-likeness"
+S["gta6-florida-joker"] = dict(
+    # R11 real person (14 Dec web): the 'Florida Joker' (Lawrence Sullivan) said the purple-haired, face-tattooed
+    # prisoner in trailer 1's news flash (1:05, trailer_1_00645) was him and asked for 'a mill or two' (Dec 2023);
+    # GTA 6's credits list a Lawrence Sullivan under 'The Local Population' (PC Gamer, 20 Nov 2026). Rockstar never
+    # said the trailer character is him: the script says so.
+    title="The Florida Joker Said GTA 6 STOLE His Face. Now He's In It",
+    thumb_text="HE'S IN IT NOW",
+    hook_card="THE FLORIDA JOKER",
+    cover_lines=["HE SAID GTA 6", "STOLE HIS FACE", "NOW HE'S IN THE GAME"],
+    cover_frame={"shot": "trailer_1_00084", "f": 0.3, "x": 0.5, "zone": "upper"},
+    headline="The Florida Joker vs GTA 6",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Lucia wasn't the only prisoner in GTA 6's first trailer.", "CLIP:trailer_1_00084", None, "curious"),
+        ("Look at this one.", "CLIP:trailer_1_00645", None, None),
+        ("A real Florida man saw it, and said that face was his.", "OFFICIAL:vi_Vice_City_17", None, None),
+        ("Lawrence Sullivan, known online as the Florida Joker. Purple hair, face tattoos.", "FACT",
+         "THE FLORIDA JOKER|LAWRENCE SULLIVAN", None),
+        ("That's me. That's me.", "CLIP:trailer_1_00645", None, "amused"),
+        ("Then he told Rockstar:", "OFFICIAL:vi_Vice_City_08", None, None),
+        ("You gotta give me like a mill or two.", "FACT", "A MILL OR TWO", "amused"),
+        ("Rockstar didn't respond. Three years later, GTA 6 came out.", "OFFICIAL:vi_Vice_City_27", None, None),
+        ("And in its credits, under The Local Population, is the name Lawrence Sullivan.", "OFFICIAL:vi_Vice_City_06",
+         None, "surprised"),
+        ("He posted: Special voice actor for GTA 6. This ain't no gimmick, this ain't no lie!", "FACT",
+         "SPECIAL VOICE ACTOR|FOR GTA 6", "excited"),
+        ("Is it really him?", "CLIP:trailer_1_00645", None, "serious"),
+        ("Rockstar hasn't said. Copied, or did he talk his way in? Pick a side.", "OFFICIAL:vi_Vice_City_17", None,
+         None),
+    ],
+    facts=[
+        {"claim": "VGC (10 Dec 2023): trailer 1 has 'a brief flash of a Spanish-language news bulletin' showing 'a "
+                  "character in prison clothes, with purple hair, dark tattoos around his eyes and around his mouth'; "
+                  "Sullivan: 'Ya'll took my likeness, you took my life.'",
+         "sources": [VGC_JOKER], "main": True},
+        {"claim": "GamesRadar (9 Dec 2023): 'That's me. That's the person they got the inspiration from. That's me. "
+                  "That's me.' / 'GTA, we gotta talk. Or no, you gotta give me like a mill or two.'",
+         "sources": [GR_JOKER], "main": True},
+        {"claim": "PC Gamer (20 Nov 2026): Lawrence Sullivan, known online as Florida Joker; Rockstar did not respond "
+                  "to his calls; Rockstar's full GTA 6 credits list him among 'The Local Population'; in an Instagram "
+                  "video he said 'Special voice actor for GTA 6. This ain't no gimmick, this ain't no lie!' and 'For "
+                  "the last three years a lot of people were saying I was not going to be in the game.' Rockstar has "
+                  "not said the trailer character is based on him.",
+         "sources": [PCG_JOKER], "main": True},
+    ],
+    description="In 2023 the 'Florida Joker', Lawrence Sullivan, said a face-tattooed prisoner in GTA 6's first "
+                "trailer was him and asked Rockstar for 'a mill or two'. Now GTA 6's credits list a Lawrence Sullivan "
+                "under 'The Local Population'. Rockstar has never said the trailer character is him.\nSources: PC "
+                "Gamer, GamesRadar, VGC.",
+    hashtags=["#GTA6", "#FloridaJoker", "#GTA6Trailer"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

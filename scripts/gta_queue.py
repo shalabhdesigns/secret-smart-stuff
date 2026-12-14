@@ -381,6 +381,16 @@ V = {
   "G1 single moment (13 Dec): the game offers DEFUSE / PROVOKE; two fights for an EV, then Jason walks away from it (GTA 6 No Copyright Gameplay)."),
   "gta6-actors-dating": ("Fans Think GTA 6's Jason and Lucia Are DATING for Real",
   "R11 real people (13 Dec): fans' theory that Rourke and Perez are a couple; unconfirmed, denial of the kiss clip included (The Tab, Dexerto)."),
+  "gta6-lana-husband": ("Lana Del Rey's REAL Husband Is in GTA 6",
+  "R11 famous name (14 Dec): Lana Del Rey hosts Back Country Radio; her husband Jeremy Dufrene, a Louisiana airboat captain, is its swamp weatherman Mud Dog Mike (WAFB, GTA Wiki)."),
+  "gta6-jason-hangar": ("Jason Found a FORGOTTEN Plane in GTA 6 💀",
+  "G1 (14 Dec): a bike from a lot, an abandoned airfield, a red plane in the hangar, the game's 'standout vehicle' message, the cracked runway (GameOn Sonu free footage; the last fresh cut)."),
+  "gta6-actors-uta": ("GTA 6's Jason and Lucia Actors Just Got HOLLYWOOD Agents",
+  "R11 real people (14 Dec): Manni L. Perez and Dylan Rourke signed with UTA (Variety via ComingSoon, 8 Dec); their credits."),
+  "gta6-jason-lucia-pigs": ("Miami Pardoned Pigs Named After GTA 6's JASON and Lucia",
+  "R11 + real Miami (14 Dec): Miami-Dade's ninth pig pardon, 'Grand Theft Lechon', the mayor's 'zero wanted stars' (WUSF, WLRN, 9 Dec)."),
+  "gta6-florida-joker": ("The Florida Joker Said GTA 6 STOLE His Face. Now He's In It",
+  "R11 real person (14 Dec): the trailer-1 news-flash prisoner he called himself, 'a mill or two', now credited under 'The Local Population' (PC Gamer, GamesRadar, VGC); Rockstar never said it's him."),
   "gta6-jason-snub": ("GTA 6's Jason Actor Was LEFT OUT at the Game Awards",
   "R11 real person behind Jason (12 Dec): Dylan Rourke not nominated while Perez won; fans' reasons attributed (Geeks + Gamers, GGRecon, GamesRadar)."),
   "gta6-jason-gator": ("Jason Walked Right Up to an ALLIGATOR in GTA 6 💀",
@@ -669,6 +679,11 @@ PLAN = [
  ("2026-12-14", "2026-12-14T17:00:00Z", "gta6-lucia-theory"),       # 13 Dec run: relatable side-taking Lucia story (fishing pattern: likes)
  ("2026-12-14", "2026-12-14T20:00:00Z", "gta6-jason-ev"),           # 13 Dec run: G1 (YUUqK cut, the game's DEFUSE/PROVOKE)
  ("2026-12-14", "2026-12-15T02:00:00Z", "gta6-actors-dating"),      # 13 Dec run: R11 real people behind Jason and Lucia
+ ("2026-12-15", "2026-12-15T12:00:00Z", "gta6-lana-husband"),       # 14 Dec run: R11 famous name (best slot)
+ ("2026-12-15", "2026-12-15T14:00:00Z", "gta6-jason-hangar"),       # 14 Dec run: G1, the last fresh gameplay cut (footage out: 1 G1)
+ ("2026-12-15", "2026-12-15T17:00:00Z", "gta6-actors-uta"),         # 14 Dec run: R11 real people behind Jason and Lucia
+ ("2026-12-15", "2026-12-15T20:00:00Z", "gta6-jason-lucia-pigs"),   # 14 Dec run: R11 + real Miami (absurd news)
+ ("2026-12-15", "2026-12-16T02:00:00Z", "gta6-florida-joker"),      # 14 Dec run: R11 real person + trailer 1
 ]
 
 
