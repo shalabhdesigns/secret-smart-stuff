@@ -1,5 +1,5 @@
 {
-  "videos_considered": 76,
+  "videos_considered": 77,
   "enough_data": true,
   "pillars": {
     "by_country": {
@@ -10,7 +10,7 @@
     },
     "walk_past": {
       "n": 2,
-      "median_views_vs_channel": 1.98,
+      "median_views_vs_channel": 1.99,
       "avg_view_pct": 63.4,
       "subs_per_1k_views": 0.21
     },
@@ -34,21 +34,21 @@
     },
     "film": {
       "n": 1,
-      "median_views_vs_channel": 1.18,
+      "median_views_vs_channel": 1.19,
       "avg_view_pct": 42.1,
       "subs_per_1k_views": 0.69
     },
     "virality": {
       "n": 2,
-      "median_views_vs_channel": 0.84,
+      "median_views_vs_channel": 0.85,
       "avg_view_pct": 57.4,
       "subs_per_1k_views": 0.0
     },
     "gta6": {
-      "n": 62,
+      "n": 63,
       "median_views_vs_channel": 0.98,
-      "avg_view_pct": 67.4,
-      "subs_per_1k_views": 0.5
+      "avg_view_pct": 67.0,
+      "subs_per_1k_views": 0.51
     }
   }
 }
