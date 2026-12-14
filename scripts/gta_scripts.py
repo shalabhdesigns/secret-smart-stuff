@@ -6680,7 +6680,7 @@ S["gta6-florida-joker"] = dict(
         ("Then he told Rockstar:", "OFFICIAL:vi_Vice_City_08", None, None),
         ("You gotta give me like a mill or two.", "FACT", "A MILL OR TWO", "amused"),
         ("Rockstar didn't respond. Three years later, GTA 6 came out.", "OFFICIAL:vi_Vice_City_27", None, None),
-        ("And in its credits, under The Local Population, is the name Lawrence Sullivan.", "OFFICIAL:vi_Vice_City_06",
+        ("And in its credits, under The Local Population, is the name Lawrence Sullivan.", "OFFICIAL:vi_Vice_City_03",
          None, "surprised"),
         ("He posted: Special voice actor for GTA 6. This ain't no gimmick, this ain't no lie!", "FACT",
          "SPECIAL VOICE ACTOR|FOR GTA 6", "excited"),

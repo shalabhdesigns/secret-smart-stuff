@@ -827,3 +827,33 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - Fixed after the dry renders: two covers with faces under the logo (cop, Lucia theory), a dark opener (dating),
     crops that missed the officer and the worker, a "cop says" line where only a voice is heard, two "avoid" pictures
     (a gun, a crime scene) and a house-fire line with no matching picture (dropped).
+
+## 14 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made, checked frame by frame (match.jpg + covers), approved and uploaded with their slots.**
+  IST: 17:30 Lucia's actress + TRAVIS SCOTT · 19:30 Jason's cop call (G1) · 22:30 the Lucia theory · 01:30 (15 Dec)
+  Jason's EV fight (G1) · 07:30 (15 Dec) Jason and Lucia DATING theory. Gameplay descriptions credit GTA 6 No Copyright
+  Gameplay. Instagram posts 3 (travis, theory, dating); cop-call and ev held off Instagram (test I1).
+- **Instagram test I1, day 2 failed:** 13 Dec Reels perez 119 and quad 123 were held, girls-gta 1,103 (bar: median
+  >= 1,000, at most 1 held). Day 1 passed. Account reach 13 Dec 2,609 (12 Dec 3,618). Held Reels always had skip 29-39 %,
+  passed ones 19-28 % (F84): the first second decides it. Final call on the 15 Dec run; that run must hold 2 of
+  tomorrow's 5 on Instagram if I1 continues (suggest hangar + pigs).
+- **G1 gameplay vs narrated:** 17 G1, all still in the old band (gator 608, quad 895, flying-tip 1,288 on YouTube).
+  Real-people stories lead: jason-quiet 2,548, girls-gta 1,501, perez 1,368 (median 1,299 vs G1 1,135). With footage
+  out, G1 drops to 1 tomorrow and 0 after until new footage.
+- **Web:** the biggest GTA 6 Shorts are game-rule tests ("What Happens If You Crouch in a Pool in GTA 6?" 20M,
+  MrBeast Gaming "Without Breaking Any Laws" 33M). Next footage batch: ask for "what happens if" tests.
+- **Gameplay footage: out.** footage_left.py = 2 (LOW), both unusable or used tomorrow. 6 new shots catalogued
+  (yQkb bike + hangar). FOOTAGE ALERT sent 14 Dec, 2 stories left.
+- **Cost:** last 24 h $0.26 ($0.04-0.06 a Short, voice only). Waste $0. Nothing to cut.
+- **Long video:** none today (Monday). "Jason and Lucia's WORST Days" check is Thu 17 Dec (under 500 -> 1 a week).
+- **Heads-up:** auto-publish (`approval.auto_until`) and `daily_paused_until` end 15 Dec. From 16 Dec the system sends
+  the owner a "period ended" Telegram message by itself; the daily run keeps approving checked videos.
+- **Tomorrow (15 Dec), IST - 1 G1 + 4 real-people stories, all checked on dry renders:**
+  - 17:30 Lana Del Rey's REAL Husband Is in GTA 6 (her husband is the swamp weatherman, Mud Dog Mike)
+  - 19:30 Jason Found a FORGOTTEN Plane in GTA 6 💀 (G1, the last fresh cut)
+  - 22:30 GTA 6's Jason and Lucia Actors Just Got HOLLYWOOD Agents (UTA)
+  - 01:30 (16 Dec) Miami Pardoned Pigs Named After GTA 6's JASON and Lucia
+  - 07:30 (16 Dec) The Florida Joker Said GTA 6 STOLE His Face. Now He's In It (Rockstar never said it's him; said so)
+  - Fixed after the dry renders: a dark Lana opener, the hangar plane outside the 9:16 crop (2 new shots), the Joker
+    mugshot cropped out (badge shown instead; x fixed to 1.0), covers with the logo over a mouth or faces at the edges,
+    a sanctuary line over unrelated swamp houses (now a FACT card), a nightclub still with a revealing outfit (Joker b9 now an aerial city shot).
