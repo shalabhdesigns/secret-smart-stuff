@@ -36586,11 +36586,11 @@
       "thumb_text": "LANA'S HUSBAND",
       "hook_card": "LANA DEL REY'S HUSBAND",
       "hooks": [
-       "When Jason and Lucia turn on the radio, they can hear Lana Del Rey."
+       "Jason and Lucia's car radio hides a real celebrity couple."
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_07899",
+       "img1": "CLIP:extended_look_10132",
        "img2": "OFFICIAL:vi_Grassrivers_05",
        "img3": "OFFICIAL:vi_Grassrivers_03",
        "img4": "CLIP:extended_look_10298",
@@ -36604,7 +36604,7 @@
       "scenes": [
        {
         "id": "b1",
-        "narration": "When Jason and Lucia turn on the radio, they can hear Lana Del Rey.",
+        "narration": "Jason and Lucia's car radio hides a real celebrity couple.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -36619,7 +36619,7 @@
        },
        {
         "id": "b2",
-        "narration": "She plays Delta Dawne, a host on Back Country Radio.",
+        "narration": "First, Lana Del Rey. She plays Delta Dawne, a host on Back Country Radio.",
         "image": "img1",
         "delivery": null,
         "focus": null,
@@ -36844,9 +36844,8 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "extended_look_10196",
-        "f": 0.3,
-        "x": 0.5
+        "image": "img9",
+        "zone": "lower"
        }
       }
      },
@@ -36915,8 +36914,8 @@
        "img2": "CLIP:free_yQkb6x6IavY_r0085_00150",
        "img3": "CLIP:free_yQkb6x6IavY_r0085_00240",
        "img4": "CLIP:free_yQkb6x6IavY_r0172_00000",
-       "img5": "CLIP:free_yQkb6x6IavY_r0172_00150",
-       "img6": "CLIP:free_yQkb6x6IavY_r0172_00240",
+       "img5": "CLIP:free_yQkb6x6IavY_r0172_00180",
+       "img6": "CLIP:free_yQkb6x6IavY_r0172_00300",
        "img7": "CLIP:free_yQkb6x6IavY_r0172_00330",
        "img8": "CLIP:free_yQkb6x6IavY_r0172_00500",
        "img9": "CLIP:free_yQkb6x6IavY_r0172_00640",
@@ -37135,10 +37134,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "free_yQkb6x6IavY_r0172_00060",
-        "f": 0.22,
-        "x": 0.45,
-        "zone": "upper"
+        "shot": "free_yQkb6x6IavY_r0172_00180",
+        "f": 0.25,
+        "x": 0.4
        }
       }
      },
@@ -37435,9 +37433,8 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "trailer_2_00882",
-        "f": 0.5,
-        "x": 0.45
+        "image": "img9",
+        "zone": "lower"
        }
       }
      },
@@ -37506,11 +37503,10 @@
        "img2": "OFFICIAL:vi_Vice_City_15",
        "img3": "OFFICIAL:vi_Vice_City_03",
        "img4": "OFFICIAL:vi_Jason_and_Lucia_01",
-       "img5": "OFFICIAL:vi_Grassrivers_02",
-       "img6": "OFFICIAL:vi_Lucia_Caminos_07",
-       "img7": "OFFICIAL:vi_Vice_City_01",
-       "img8": "OFFICIAL:vi_Vice_City_08",
-       "img9": "OFFICIAL:vi_Jason_and_Lucia_13"
+       "img5": "OFFICIAL:vi_Lucia_Caminos_07",
+       "img6": "OFFICIAL:vi_Vice_City_01",
+       "img7": "OFFICIAL:vi_Vice_City_08",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_13"
       },
       "scenes": [
        {
@@ -37608,7 +37604,7 @@
        {
         "id": "b7",
         "narration": "And the mayor played along. These pigs are gonna spend their days at the animal sanctuary run by a firefighter,",
-        "image": "img5",
+        "image": "img4",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -37618,12 +37614,13 @@
         "arrow": null,
         "card_text": null,
         "tone": "normal",
-        "markers": null
+        "markers": null,
+        "fact": "ANIMAL SANCTUARY|RUN BY A FIREFIGHTER"
        },
        {
         "id": "b8",
         "narration": "and they are gonna live happily with zero wanted stars.",
-        "image": "img6",
+        "image": "img5",
         "delivery": "amused",
         "focus": null,
         "motion": "push",
@@ -37638,7 +37635,7 @@
        {
         "id": "b9",
         "narration": "Some local leaders fought the county's Vice City deal with Rockstar.",
-        "image": "img7",
+        "image": "img6",
         "delivery": "serious",
         "focus": null,
         "motion": "drift",
@@ -37653,7 +37650,7 @@
        {
         "id": "b10",
         "narration": "But the mayor said: I think we were able to show that this game actually would highlight us in a good way.",
-        "image": "img8",
+        "image": "img7",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -37668,7 +37665,7 @@
        {
         "id": "b11",
         "narration": "Would you name a pet after Jason or Lucia? Tell me.",
-        "image": "img9",
+        "image": "img8",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -37711,9 +37708,8 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "launch_trailer_00263",
-        "f": 0.5,
-        "x": 0.5
+        "image": "img4",
+        "zone": "lower"
        }
       }
      },
@@ -38013,10 +38009,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "trailer_1_00084",
-        "f": 0.3,
-        "x": 0.5,
-        "zone": "upper"
+        "shot": "trailer_1_00645",
+        "f": 0.5,
+        "x": 1.0
        }
       }
      },

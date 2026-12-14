@@ -6469,14 +6469,14 @@ S["gta6-lana-husband"] = dict(
     thumb_text="LANA'S HUSBAND",
     hook_card="LANA DEL REY'S HUSBAND",
     cover_lines=["LANA DEL REY'S", "REAL HUSBAND IS IN IT", "AS A SWAMP WEATHERMAN"],
-    cover_frame={"shot": "extended_look_10196", "f": 0.3, "x": 0.5},   # Lucia close-up (faces list; not a cover in 7 days)
+    cover_frame={"image": "img9", "zone": "lower"},   # vi_Jason_and_Lucia_03: both faces high (dry render: the 10196 frame put her mouth under the logo)
     headline="Lana Del Rey's husband is in GTA 6",
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("When Jason and Lucia turn on the radio, they can hear Lana Del Rey.", "CLIP:extended_look_07899", None,
-         "curious"),
-        ("She plays Delta Dawne, a host on Back Country Radio.", "FACT", "DELTA DAWNE|BACK COUNTRY RADIO", None),
+        ("Jason and Lucia's car radio hides a real celebrity couple.", "CLIP:extended_look_10132", None, "curious"),
+        ("First, Lana Del Rey. She plays Delta Dawne, a host on Back Country Radio.", "FACT",
+         "DELTA DAWNE|BACK COUNTRY RADIO", None),
         ("But that station also has a swamp weatherman.", "OFFICIAL:vi_Grassrivers_05", None, None),
         ("Mud Dog Mike, who reports live from his airboat in Grassrivers.", "OFFICIAL:vi_Grassrivers_03", None, None),
         ("He's voiced by Jeremy Dufrene. Lana Del Rey's real husband.", "FACT", "JEREMY DUFRENE|LANA'S HUSBAND",
@@ -6522,7 +6522,7 @@ S["gta6-jason-hangar"] = dict(
     thumb_text="A FORGOTTEN PLANE",
     hook_card="JASON FINDS A PLANE",
     cover_lines=["JASON TOOK A BIKE", "FOUND A HIDDEN PLANE", "ON A DEAD AIRFIELD"],
-    cover_frame={"shot": "free_yQkb6x6IavY_r0172_00060", "f": 0.22, "x": 0.45, "zone": "upper"},   # Jason faces the camera by the hangar
+    cover_frame={"shot": "free_yQkb6x6IavY_r0172_00180", "f": 0.25, "x": 0.4},   # Jason under the red plane's wing (dry render: the bike frame hid his face under the logo)
     headline="Jason finds a hidden plane",
     open="motion",
     experiment="G1-gameplay-story",
@@ -6532,9 +6532,9 @@ S["gta6-jason-hangar"] = dict(
         ("It started with a row of parked motorbikes.", "CLIP:free_yQkb6x6IavY_r0085_00150", None, None),
         ("He picked one and rode off.", "CLIP:free_yQkb6x6IavY_r0085_00240", None, "amused"),
         ("All the way to an old hangar, overgrown and empty.", "CLIP:free_yQkb6x6IavY_r0172_00000", None, None),
-        ("Inside, in the dark: a small red plane.", "CLIP:free_yQkb6x6IavY_r0172_00150", None, "surprised"),
+        ("Inside, in the dark: a small red plane.", "CLIP:free_yQkb6x6IavY_r0172_00180", None, "surprised"),
         ("And the game told him: you've found a standout vehicle.", "FACT", "YOU'VE FOUND A|STANDOUT VEHICLE", None),
-        ("Some of its parts may be unique, and can't be reapplied if modified.", "CLIP:free_yQkb6x6IavY_r0172_00240",
+        ("Some of its parts may be unique, and can't be reapplied if modified.", "CLIP:free_yQkb6x6IavY_r0172_00300",
          None, None),
         ("So Jason rolled it out into the sun.", "CLIP:free_yQkb6x6IavY_r0172_00330", None, None),
         ("Onto a runway full of cracks and weeds.", "CLIP:free_yQkb6x6IavY_r0172_00500", None, "amused"),
@@ -6565,7 +6565,7 @@ S["gta6-actors-uta"] = dict(
     thumb_text="HOLLYWOOD AGENTS",
     hook_card="JASON + LUCIA GO HOLLYWOOD",
     cover_lines=["JASON AND LUCIA", "SIGNED IN HOLLYWOOD", "THE ACTORS, FOR REAL"],
-    cover_frame={"shot": "trailer_2_00882", "f": 0.5, "x": 0.45},   # Lucia and Jason in the kitchen, both faces (faces list)
+    cover_frame={"image": "img9", "zone": "lower"},   # vi_Jason_and_Lucia_09: both on the motorbike, faces high (dry render: the kitchen frame put the logo on Lucia's mouth)
     headline="Jason and Lucia's actors",
     open="motion",
     experiment="R11-real-people",
@@ -6615,7 +6615,7 @@ S["gta6-jason-lucia-pigs"] = dict(
     thumb_text="PARDONED PIGS",
     hook_card="JASON + LUCIA PARDONED",
     cover_lines=["JASON AND LUCIA", "GOT PARDONED IN MIAMI", "THE PIGS, FOR REAL"],
-    cover_frame={"shot": "launch_trailer_00263", "f": 0.5, "x": 0.5},   # Lucia on a red convertible, city towers (faces list)
+    cover_frame={"image": "img4", "zone": "lower"},   # vi_Jason_and_Lucia_01: both faces, skyline (dry render: the convertible frame cut both faces at the edges)
     headline="Pigs named Jason and Lucia",
     open="motion",
     experiment="R11-real-people",
@@ -6629,7 +6629,7 @@ S["gta6-jason-lucia-pigs"] = dict(
         ("This year, Latin Cafe named the pair after GTA 6's heroes.", "OFFICIAL:vi_Jason_and_Lucia_01", None, None),
         ("They called it Grand Theft Lechon.", "FACT", "GRAND THEFT|LECHON", "amused"),
         ("And the mayor played along. These pigs are gonna spend their days at the animal sanctuary run by a "
-         "firefighter,", "OFFICIAL:vi_Grassrivers_02", None, None),
+         "firefighter,", "FACT", "ANIMAL SANCTUARY|RUN BY A FIREFIGHTER", None),
         ("and they are gonna live happily with zero wanted stars.", "OFFICIAL:vi_Lucia_Caminos_07", None, "amused"),
         ("Some local leaders fought the county's Vice City deal with Rockstar.",
          "OFFICIAL:vi_Vice_City_01", None, "serious"),
@@ -6666,7 +6666,7 @@ S["gta6-florida-joker"] = dict(
     thumb_text="HE'S IN IT NOW",
     hook_card="THE FLORIDA JOKER",
     cover_lines=["HE SAID GTA 6", "STOLE HIS FACE", "NOW HE'S IN THE GAME"],
-    cover_frame={"shot": "trailer_1_00084", "f": 0.3, "x": 0.5, "zone": "upper"},
+    cover_frame={"shot": "trailer_1_00645", "f": 0.5, "x": 1.0},   # the purple-haired prisoner's face, top half (dry render: the 00084 frame showed a prison clerk)
     headline="The Florida Joker vs GTA 6",
     open="motion",
     experiment="R11-real-people",

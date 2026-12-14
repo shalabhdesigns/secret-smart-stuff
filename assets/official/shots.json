@@ -1058,7 +1058,8 @@
    "clip": "trailer_1",
    "start": 64.57,
    "end": 65.63,
-   "shows": "in-game news about a prisoner with a face tattoo (Spanish text)"
+   "shows": "in-game news (Mega Noticias, Spanish) about a prisoner with purple hair and face tattoos, mugshot at the right edge (x 1.0 centres his face; checked 14 Dec)",
+   "x": 1.0
   },
   "trailer_1_00656": {
    "clip": "trailer_1",
@@ -3903,6 +3904,22 @@
    "shows": "Gameplay (GameOn Sonu, free to use): the red plane lined up at the end of the overgrown runway, nose towards the camera",
    "source": "free",
    "x": 0.5
+  },
+  "free_yQkb6x6IavY_r0172_00180": {
+   "clip": "free_yQkb6x6IavY_r0172",
+   "start": 18.0,
+   "end": 22.0,
+   "shows": "Gameplay (GameOn Sonu, free to use): Jason walks under the wing of the small red plane inside the hangar (from behind, the plane big above him)",
+   "source": "free",
+   "x": 0.4
+  },
+  "free_yQkb6x6IavY_r0172_00300": {
+   "clip": "free_yQkb6x6IavY_r0172",
+   "start": 30.0,
+   "end": 35.0,
+   "shows": "Gameplay (GameOn Sonu, free to use): the small red plane (N26614V) parked inside the vine-covered hangar, the open door behind",
+   "source": "free",
+   "x": 0.6
   }
  }
 }
