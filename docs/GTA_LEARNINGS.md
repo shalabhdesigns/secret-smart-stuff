@@ -657,7 +657,9 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   - P1 stays (R12). E9 stays closed (F80): followers 110 YouTube (+4 in a day), Instagram 21.
   - Picture check: a still whose face sits in the top fifth loses its eyes behind the headline box. Stills with the face
     below the box: vi_Jason_Duval_10, vi_Lucia_Caminos_10, vi_Jason_Duval_15. Headless in the 9:16 crop:
-    vi_Jason_Duval_04 and vi_Jason_Duval_09 (both were in actors-uta: remade before upload, voice reused, $0).
+    vi_Jason_Duval_04 and vi_Jason_Duval_09 (both were in actors-uta: remade before upload, voice reused, $0). Fixed for good: stills
+    with a high face now carry "drop" in catalogue.json (the picture moves down, blurred strip behind the headline), and
+    headlines are one line (at most ~24 characters). Dry renders of 16 Dec show the faces clear.
   - Web (15 Dec): viralgta6.com (copy of 14 Dec; no length or date given): MrBeast Gaming "GTA 6 Without Breaking Any
     Laws!" 63.4M (33M a day earlier), "I did not expect things to escalate so quickly..." 14.5M, "Lucia's Perfect Revenge
     on Mandy in GTA 6" 11.1M, "Never Revive the Furry in GTA 6" 9.6M. Pattern: two named characters and one act of revenge or a

@@ -857,3 +857,34 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - Fixed after the dry renders: a dark Lana opener, the hangar plane outside the 9:16 crop (2 new shots), the Joker
     mugshot cropped out (badge shown instead; x fixed to 1.0), covers with the logo over a mouth or faces at the edges,
     a sanctuary line over unrelated swamp houses (now a FACT card), a nightclub still with a revealing outfit (Joker b9 now an aerial city shot).
+
+## 15 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos: all made, checked frame by frame, approved and uploaded with their slots.** IST: 17:30 Lana Del
+  Rey's REAL husband · 19:30 Jason's FORGOTTEN plane (G1) · 22:30 the actors' HOLLYWOOD agents · 01:30 (16 Dec) the
+  Jason and Lucia PIGS · 07:30 (16 Dec) the Florida JOKER. Gameplay descriptions credit their creators (Playlon; GameOn Sonu).
+  - Fixed: the actors video showed Jason without a head in 2 places. Remade before upload with clear faces, same voice ($0).
+- **Best first day ever on YouTube:** "GTA 6's Jason Actor Was LEFT OUT" 2,907 views in ~24 h (usual ~1,300). 3 of our
+  top 6 GTA Shorts are now about Jason's actor or quiet Jason -> 2 of tomorrow's 5 are about him.
+- **Instagram test I1 (3 Reels a day): lost.** Median reach 1,127 / 123 / 604 on the 3 days, 3 of 9 Reels held. Back to
+  5 Reels a day from today. Why Instagram holds some Reels is still unknown.
+- **G1 gameplay vs narrated:** 19 G1, none broke out; the last two are the weakest (cop call 338, EV 187 so far). 0 G1
+  tomorrow: no fresh footage, and people stories do better.
+- **P1** (headline box) stays. **E9** (two-part stories) stays closed. Subscribers 110 (+4 in a day), Instagram 21.
+- **Long videos: now 1 a week (Saturday).** All tries are under 500 views: 288, 213, 61, and "WORST Days" 152 in under
+  3 days. No Wednesday video tomorrow.
+- **Web:** the new big one is a tiny revenge story, "Lucia's Perfect Revenge on Mandy" (11.1M). Needs gameplay with Mandy.
+- **Gameplay footage: out.** footage_left.py = 1 (LOW), and that cut is unusable. Last alert 14 Dec, so none today; the
+  17 Dec run sends the next one if still LOW.
+- **Cost:** last 24 h $0.27 ($0.05-0.06 a Short, voice only). Waste $0. Nothing to cut.
+- **Auto-publish ends today** (`approval.auto_until` 15 Dec). Not extended: only the owner can do that. Correction to the
+  14 Dec note: the system does NOT tell him by itself (held videos never reach that message). The 16 Dec videos will be
+  made and held. Two things can still publish them after the end date: an approval by the daily run, and the 90-minute
+  safety net (`deadline_publish`), which does not check the date. The 16 Dec run must check for the owner's answer first.
+- **Tomorrow (16 Dec), IST - 5 people stories, all checked on dry renders:**
+  - 17:30 GTA 6's Jason Actor Congratulated Lucia With NO Words
+  - 19:30 GTA 5's Steve Haines Actor Got GHOSTED by GTA 6
+  - 22:30 Jessica Jones LOCKED Up GTA 6's Lucia Years Ago
+  - 01:30 (17 Dec) A FAKE Jason and Lucia Will Rob You in GTA 6
+  - 07:30 (17 Dec) Fans Named the WRONG Actor as GTA 6's Jason
+  - Fixed after the dry renders: faces hidden behind the headline box (all stills with a high face now sit lower),
+    two-line headlines, a hook shot with an offensive subtitle, dark or turned-away openings.

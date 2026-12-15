@@ -138,6 +138,9 @@
   G1 scripts (copy S["gta6-tank-army"]) use free-to-use gameplay cuts on the orphan branch `media` (owner approved
   6 Dec; `official_clips.ensure_media`). New footage: owner runs scripts/mac_fetch_free.sh (videos on his "Phone SSD"),
   Claude stages, cuts ranges, pushes to `media`, catalogues shots. No release uploads from Claude sessions (blocked).
+- **Faces above all, headline on one line** (15 Dec 2026, F85): `headline` at most ~24 characters; official stills with a
+  high face have `"drop"` in `assets/official/catalogue.json` so the headline box never covers the eyes. Long videos: 1 a
+  week (Saturday) since 15 Dec, all tries under 500 views.
 - **Daily cost check** (owner, 18 Nov 2026: "each day check how much we are spending on each video and find ways to
   further reduce it ... bring it down to bare minimum"). Every day run `scripts/cost_report.py` on the state db, report
   cost per video and the waste (spend on videos not published), find the biggest remaining cost and cut it.
