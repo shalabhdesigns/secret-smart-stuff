@@ -30372,11 +30372,11 @@
   "images": {
    "img1": "CLIP:extended_look_10196",
    "img2": "OFFICIAL:vi_Lucia_Caminos_02",
-   "img3": "OFFICIAL:vi_Jason_Duval_01",
+   "img3": "OFFICIAL:vi_Jason_Duval_02",
    "img4": "OFFICIAL:vi_Lucia_Caminos_03",
    "img5": "OFFICIAL:vi_Lucia_Caminos_10",
-   "img6": "OFFICIAL:vi_Jason_Duval_04",
-   "img7": "OFFICIAL:vi_Jason_Duval_09",
+   "img6": "OFFICIAL:vi_Jason_Duval_06",
+   "img7": "OFFICIAL:vi_Jason_Duval_10",
    "img8": "OFFICIAL:vi_Lucia_Caminos_06",
    "img9": "OFFICIAL:vi_Jason_and_Lucia_09",
    "img10": "OFFICIAL:vi_Jason_and_Lucia_06"
@@ -31079,6 +31079,1210 @@
     "shot": "trailer_1_00645",
     "f": 0.5,
     "x": 1.0
+   }
+  }
+ },
+ "gta6-rourke-reply": {
+  "viable": true,
+  "title": "GTA 6's Jason Actor Congratulated Lucia With NO Words",
+  "thumb_text": "NO WORDS",
+  "hook_card": "JASON SAID NOTHING",
+  "hooks": [
+   "Jason's actor congratulated Lucia's actress without a single word."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_10330",
+   "img2": "OFFICIAL:vi_Lucia_Caminos_09",
+   "img3": "OFFICIAL:vi_Jason_Duval_11",
+   "img4": "OFFICIAL:vi_Jason_Duval_10",
+   "img5": "OFFICIAL:vi_Jason_Duval_06",
+   "img6": "OFFICIAL:vi_Jason_Duval_02",
+   "img7": "OFFICIAL:vi_Jason_Duval_18",
+   "img8": "OFFICIAL:vi_Jason_Duval_01",
+   "img9": "OFFICIAL:vi_Jason_and_Lucia_07"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason's actor congratulated Lucia's actress without a single word.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "On December 10, Manni Perez, who plays Lucia, won Best Performance at The Game Awards.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": "MANNI L. PEREZ",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Dylan Rourke, who plays Jason, wasn't even nominated.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "DYLAN ROURKE",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b4",
+    "narration": "So the awards show posted about her win on Instagram, and he replied. With one picture.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "HIS REPLY:|ONE PICTURE"
+   },
+   {
+    "id": "b5",
+    "narration": "Jason, playing basketball.",
+    "image": "img1",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "That's it. No text. Fans on Reddit lost it.",
+    "image": "img4",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "One joked he's played Jason so long, he can't congratulate anyone in more than three words.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "Others answered the way Jason would: Yeah. Ok. Nice, Lu.",
+    "image": "img5",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "YEAH. OK.|NICE LU"
+   },
+   {
+    "id": "b9",
+    "narration": "Because in the game, Jason barely talks either. And Rockstar did that on purpose.",
+    "image": "img6",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "They looked at Steve McQueen, an actor famous for pulling lines out of scripts.",
+    "image": "img7",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "So is Rourke still in character, or is he just like that? It's not clear.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b12",
+    "narration": "Cold, or the perfect Jason reply? Pick a side.",
+    "image": "img9",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Notebookcheck (12 Dec 2026, citing a Reddit post) and ARY News: Dylan Rourke (Jason), who was not nominated, replied to The Game Awards' Instagram post about Manni L. Perez's Best Performance win with only an image of Jason playing basketball, no text. u/sleepywalnnut joked he has played Jason so long he can no longer congratulate someone in more than three words; fans replied 'Yeah', 'Ok' and 'Nice Lu'. It is unclear whether he is deliberately staying in character.",
+    "sources": [
+     "https://www.notebookcheck.net/GTA-6-Jason-is-apparently-a-man-of-few-words-in-real-life-too.1475732.0.html",
+     "https://arynews.tv/gta-6-actor-dylan-rourke-mirrors-jason-quiet-style-off-screen"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Rockstar said Jason's few words are intentional, drawing on Steve McQueen in The Getaway, who 'was famous for pulling lines out of scripts'.",
+    "sources": [
+     "https://gamesradar.com/uk/games/grand-theft-auto/gta-6s-narrative-lead-says-jasons-reserved-demeanor-was-inspired-by-a-1972-crime-movie-and-research-we-were-doing-around-veterans",
+     "https://www.notebookcheck.net/GTA-6-Jason-is-apparently-a-man-of-few-words-in-real-life-too.1475732.0.html"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Manni L. Perez won Best Performance at The Game Awards on 10 December 2026.",
+    "sources": [
+     "https://brobible.com/culture/article/manni-perez-the-game-awards-acceptance-speech-lucia-actress/"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Lucia's actress Manni L. Perez won Best Performance. Jason's actor, Dylan Rourke, replied with one picture of Jason playing basketball and no text, and fans say he's still in character.\nSources: Notebookcheck (citing Reddit), ARY News, GamesRadar, BroBible.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonDuval",
+   "#DylanRourke"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R11-real-people",
+  "open": "motion",
+  "headline": "Jason's actor replied with no words",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "LUCIA WON THE AWARD",
+    "JASON SAID NOTHING",
+    "JUST ONE PICTURE"
+   ],
+   "why": "written in session",
+   "frame": {
+    "image": "img5",
+    "zone": "lower"
+   }
+  }
+ },
+ "gta6-wrong-jason": {
+  "viable": true,
+  "title": "Fans Named the WRONG Actor as GTA 6's Jason",
+  "thumb_text": "WRONG ACTOR",
+  "hook_card": "NOT YOUR GUY",
+  "hooks": [
+   "Fans were sure they'd found Jason's real actor. They were wrong."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_03869",
+   "img2": "OFFICIAL:vi_Jason_Duval_10",
+   "img3": "OFFICIAL:vi_Jason_Duval_11",
+   "img4": "OFFICIAL:vi_Jason_Duval_02",
+   "img5": "OFFICIAL:vi_Jason_Duval_01",
+   "img6": "OFFICIAL:vi_Jason_Duval_06",
+   "img7": "OFFICIAL:vi_Jason_Duval_18",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_07"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Fans were sure they'd found Jason's real actor. They were wrong.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "It was October, weeks before launch, and Rockstar still hadn't named anyone.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Then a video of an actor called Rob Brinkmann spread online. Fans said he sounded just like Jason.",
+    "image": "img2",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "ROB BRINKMANN|THE SAME VOICE?"
+   },
+   {
+    "id": "b4",
+    "narration": "So he posted an answer. I'm so sorry, I'm not your guy.",
+    "image": "img2",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "I'M SO SORRY|I'M NOT YOUR GUY"
+   },
+   {
+    "id": "b5",
+    "narration": "And he wasn't the first one.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Back in 2025, the voice of Sonic the Hedgehog had to write: Nope. Not me.",
+    "image": "img3",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "THE VOICE OF SONIC|NOPE. NOT ME."
+   },
+   {
+    "id": "b7",
+    "narration": "Troy Baker, from The Last of Us, said it wasn't him either.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "He wanted that guy, whoever it is, to get credit for his work.",
+    "image": "img5",
+    "delivery": "warm",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "Then, on launch day, that guy finally posted: Dylan Rourke.",
+    "image": "img6",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "JASON: DYLAN ROURKE",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "And here's the wild part. One YouTuber had named him back in May 2024.",
+    "image": "img7",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "Could you keep a secret that big, or would you tell one friend? Be honest.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Dexerto (29 Oct 2026): after a video of actor Rob Brinkmann spread online, fans said his voice was remarkably similar to Jason's; he answered on Instagram 'I'm so sorry, I'm not your guy.' Rockstar had not officially named either actor.",
+    "sources": [
+     "https://dexerto.com/gta/rumored-gta-6-actor-denies-claims-hes-playing-jason-3422645"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GamesRadar: on 7 May 2025 Roger Craig Smith (Sonic the Hedgehog, Ezio) wrote 'Nope. Not me. Just to clarify. #GTA6.' Troy Baker (The Last of Us) also denied being Jason.",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/while-gta-6-fans-try-to-figure-out-whos-voicing-jason-sonic-the-hedgehog-and-assassins-creed-actor-denies-his-involvement-not-my-voice"
+    ],
+    "main": true
+   },
+   {
+    "claim": "IBTimes: Troy Baker denied it in April 2024: 'I want that guy, whoever it is, to get credit for his work.'",
+    "sources": [
+     "https://ibtimes.sg/who-jasons-voice-actor-gta-6-dylan-rourke-rumors-troy-baker-denial-what-rockstar-revealed-96395"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GGRecon (20 Nov 2026): Dylan Rourke confirmed the role on launch day, 19 Nov 2026, in a joint Instagram post; in May 2024 a YouTuber claimed a source had named Rourke as Jason.",
+    "sources": [
+     "https://www.ggrecon.com/articles/gta-6-jason-actor-dylan-rourke-confirmed/"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Weeks before GTA 6, fans decided Rob Brinkmann was the voice of Jason. 'I'm so sorry, I'm not your guy.' Sonic's voice actor and Troy Baker had to deny it too. The real one: Dylan Rourke.\nSources: Dexerto, GamesRadar, IBTimes, GGRecon.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonDuval",
+   "#DylanRourke"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-myth-test",
+  "open": "motion",
+  "headline": "Fans named the wrong Jason",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "HE SOUNDED LIKE JASON",
+    "I'M NOT YOUR GUY",
+    "WHO WAS IT THEN"
+   ],
+   "why": "written in session",
+   "frame": {
+    "image": "img3",
+    "zone": "lower"
+   }
+  }
+ },
+ "gta6-haines-ghosted": {
+  "viable": true,
+  "title": "GTA 5's Steve Haines Actor Got GHOSTED by GTA 6",
+  "thumb_text": "GHOSTED",
+  "hook_card": "ROCKSTAR GHOSTED HIM",
+  "hooks": [
+   "Rockstar ghosted one of its own GTA 5 actors."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:launch_trailer_00119",
+   "img2": "OFFICIAL:v_24ba6644de",
+   "img3": "OFFICIAL:vi_Vice_City_15",
+   "img4": "OFFICIAL:vi_Jason_Duval_10",
+   "img5": "OFFICIAL:v_fdac18d437",
+   "img6": "OFFICIAL:vi_Jason_Duval_02",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_05",
+   "img8": "OFFICIAL:vi_Jason_Duval_14"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Rockstar ghosted one of its own GTA 5 actors.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "Robert Bogue. He played Steve Haines, the FIB agent in GTA 5.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "For GTA 6, he said: I must've auditioned for over 60 characters.",
+    "image": "img2",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "60+ CHARACTERS|ONE ACTOR"
+   },
+   {
+    "id": "b4",
+    "narration": "Some big, some small. He so badly wanted to work on it.",
+    "image": "img3",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "And Rockstar's answer? Nothing. He says they never called back.",
+    "image": "img4",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "He said he felt like someone who's in love with a girl, and then she just dumped me.",
+    "image": "img4",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "THEN SHE JUST|DUMPED ME"
+   },
+   {
+    "id": "b7",
+    "narration": "And this is no stranger. He first worked with Rockstar in 2004, on Red Dead Revolver.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "RED DEAD REVOLVER|2004"
+   },
+   {
+    "id": "b8",
+    "narration": "Then The Ballad of Gay Tony, Red Dead Redemption, and GTA 5.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "But he's not bitter. He told GamesRadar rejection is part of the job, and he enjoyed working with them.",
+    "image": "img6",
+    "delivery": "warm",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "And he got one thing out of it: he'd read bits of the script before GTA 6 came out.",
+    "image": "img7",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "Ghosted 60 times. Would you try again, or walk away? Tell me.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "TechRadar (6 Aug 2026): Robert Bogue, GTA 5's FIB agent Steve Haines, said 'I must've auditioned for over 60 characters. Some were big, some were small.', 'I so badly wanted to work on GTA 6.' and that he feels 'like someone who's in love with a girl and then she just dumped me'; Rockstar never called him back.",
+    "sources": [
+     "https://techradar.com/gaming/gta-5-actor-says-i-mustve-auditioned-for-over-60-characters-for-gta-6-but-rockstar-ghosted-him-i-feel-like-someone-whos-in-love-with-a-girl-and-then-she-just-dumped-me"
+    ],
+    "main": true
+   },
+   {
+    "claim": "GamesRadar (9 Aug 2026): Bogue worked on Red Dead Revolver (2004), The Ballad of Gay Tony, Red Dead Redemption and GTA 5; he knows small details of GTA 6 from script excerpts he read in auditions; he told them rejection is part of the job and stressed how much he enjoyed working with Rockstar.",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/im-a-little-disappointed-with-rockstar-gta-5-and-red-dead-redemption-actor-auditioned-for-over-60-roles-in-gta-6-and-never-heard-back/"
+    ],
+    "main": true
+   }
+  ],
+  "description": "Robert Bogue played FIB agent Steve Haines in GTA 5. He says he auditioned for over 60 GTA 6 characters and never heard back: 'like someone who's in love with a girl and then she just dumped me.'\nSources: TechRadar, GamesRadar (August 2026).",
+  "hashtags": [
+   "#GTA6",
+   "#GTA5",
+   "#SteveHaines"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R9-older-gta",
+  "open": "motion",
+  "headline": "Rockstar ghosted a GTA 5 star",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "HE TRIED OVER AND OVER",
+    "ROCKSTAR GHOSTED HIM",
+    "A GTA 5 STAR"
+   ],
+   "why": "written in session",
+   "frame": {
+    "image": "img4",
+    "zone": "lower"
+   }
+  }
+ },
+ "gta6-lucia-marvel": {
+  "viable": true,
+  "title": "Jessica Jones LOCKED Up GTA 6's Lucia Years Ago",
+  "thumb_text": "LOCKED UP",
+  "hook_card": "MARVEL LOCKED HER UP",
+  "hooks": [
+   "Before Lucia went to prison, Marvel locked her actress in a dog kennel."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:free_9FL_IE9FJnM_r0000_00540",
+   "img2": "OFFICIAL:vi_Lucia_Caminos_10",
+   "img3": "CLIP:free_9FL_IE9FJnM_r0115_00000",
+   "img4": "CLIP:free_9FL_IE9FJnM_r0278_00180",
+   "img5": "OFFICIAL:vi_Lucia_Caminos_05",
+   "img6": "OFFICIAL:vi_Lucia_Caminos_09",
+   "img7": "OFFICIAL:vi_Lucia_Caminos_08",
+   "img8": "OFFICIAL:vi_Lucia_Caminos_03"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Before Lucia went to prison, Marvel locked her actress in a dog kennel.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "That's a real scene, and fans just found it again.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "Manni Perez, who plays Lucia, was in Netflix's Jessica Jones, back in 2018.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "JESSICA JONES|NETFLIX, 2018"
+   },
+   {
+    "id": "b4",
+    "narration": "She played Tina, who works at a vet clinic. Jessica shows up asking questions.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "SHE PLAYED TINA|AT A VET CLINIC"
+   },
+   {
+    "id": "b5",
+    "narration": "And Tina wants money first.",
+    "image": "img3",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b6",
+    "narration": "Bad idea. Jessica shoves her in a dog kennel until she talks.",
+    "image": "img3",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "IN A DOG KENNEL|UNTIL SHE TALKS"
+   },
+   {
+    "id": "b7",
+    "narration": "Years later, GTA 6 put the same actress behind bars again.",
+    "image": "img4",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b8",
+    "narration": "This time, in an orange jumpsuit.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "And last week, she won Best Performance at The Game Awards for it.",
+    "image": "img6",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": "MANNI L. PEREZ",
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "From a dog kennel, to one of gaming's biggest stages.",
+    "image": "img7",
+    "delivery": "warm",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "So, rematch. Lucia against Jessica Jones. Who wins? Pick a side.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "ComingSoon.net (14 Dec 2026): Manni L. Perez played Tina, an employee at Greenleaf Veterinary, in Jessica Jones season 2 episode 11 (Netflix, 8 March 2018); Tina asks for money for information and Jessica locks her in a dog cage to get her to cooperate; fans resurfaced it on 13 December 2026.",
+    "sources": [
+     "https://www.comingsoon.net/games/news/2244833-gta-6-lucia-actor-hidden-marvel-connection"
+    ],
+    "main": true
+   },
+   {
+    "claim": "TVmaze recap: 'the attendant Tina demands money for what they know ... Jessica shoves her in a dog kennel and demands answers'.",
+    "sources": [
+     "https://www.tvmaze.com/recaps/2973/marvels-jessica-jones-aka-three-lives-and-counting-recap"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Perez won Best Performance at The Game Awards (one of gaming's biggest stages) on 10 December 2026.",
+    "sources": [
+     "https://brobible.com/culture/article/manni-perez-the-game-awards-acceptance-speech-lucia-actress/"
+    ],
+    "main": true
+   }
+  ],
+  "description": "In 2018, GTA 6's Lucia actress Manni L. Perez played Tina in Marvel's Jessica Jones, and Jessica shoved her in a dog kennel until she talked. Now she's Lucia.\nSources: ComingSoon.net, TVmaze, BroBible.",
+  "hashtags": [
+   "#GTA6",
+   "#LuciaCaminos",
+   "#JessicaJones"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R11-real-people",
+  "open": "motion",
+  "headline": "Jessica Jones locked up Lucia's actress",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "MARVEL LOCKED HER UP",
+    "IN A DOG KENNEL",
+    "NOW SHE'S LUCIA"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "trailer_2_00631",
+    "f": 0.5,
+    "x": 0.43
+   }
+  }
+ },
+ "gta6-fake-couple": {
+  "viable": true,
+  "title": "A FAKE Jason and Lucia Will Rob You in GTA 6",
+  "thumb_text": "FAKE COUPLE",
+  "hook_card": "ROBBED BY THEMSELVES",
+  "hooks": [
+   "Jason and Lucia can get robbed in GTA 6. By Jason and Lucia."
+  ],
+  "chosen_hook": 0,
+  "images": {
+   "img1": "CLIP:extended_look_07899",
+   "img2": "CLIP:free_BrUkfMb7pj4_r0055_00005",
+   "img3": "OFFICIAL:vi_Jason_and_Lucia_07",
+   "img4": "OFFICIAL:vi_Jason_Duval_10",
+   "img5": "OFFICIAL:vi_Jason_and_Lucia_03",
+   "img6": "OFFICIAL:vi_Jason_and_Lucia_05",
+   "img7": "OFFICIAL:vi_Jason_and_Lucia_20",
+   "img8": "OFFICIAL:vi_Jason_and_Lucia_09"
+  },
+  "scenes": [
+   {
+    "id": "b1",
+    "narration": "Jason and Lucia can get robbed in GTA 6. By Jason and Lucia.",
+    "image": "img1",
+    "delivery": "curious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b2",
+    "narration": "You're driving along, and a red car is blocking the road.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b3",
+    "narration": "A couple wants your car, and the woman has a gun.",
+    "image": "img2",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "A STRANGE COUPLE|WANTS YOUR CAR"
+   },
+   {
+    "id": "b4",
+    "narration": "And they look a lot like these two.",
+    "image": "img3",
+    "delivery": "surprised",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b5",
+    "narration": "One player posted: I just got jumped by people cosplaying as Lucia and Jason?",
+    "image": "img3",
+    "delivery": "amused",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "JUMPED BY|LUCIA AND JASON?"
+   },
+   {
+    "id": "b6",
+    "narration": "But players noticed something. They look like the old Jason and Lucia.",
+    "image": "img4",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b7",
+    "narration": "In 2022, about 90 clips of the unfinished game leaked after a hack.",
+    "image": "img4",
+    "delivery": "serious",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null,
+    "fact": "2022|THE BIG LEAK"
+   },
+   {
+    "id": "b8",
+    "narration": "That was our first look at them, and their faces were very different.",
+    "image": "img5",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b9",
+    "narration": "TheGamer says Rockstar kept those old models, and turned them into strangers.",
+    "image": "img6",
+    "delivery": null,
+    "focus": null,
+    "motion": "drift",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b10",
+    "narration": "So the real Jason and Lucia end up fighting their own first draft.",
+    "image": "img7",
+    "delivery": "excited",
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   },
+   {
+    "id": "b11",
+    "narration": "Brilliant joke, or a bit creepy? Pick a side.",
+    "image": "img8",
+    "delivery": null,
+    "focus": null,
+    "motion": "push",
+    "transition": "cut",
+    "callout": null,
+    "pop": null,
+    "arrow": null,
+    "card_text": null,
+    "tone": "normal",
+    "markers": null
+   }
+  ],
+  "facts": [
+   {
+    "claim": "TheGamer (30 Nov 2026): GTA 6 reuses the Jason and Lucia models from the 2022 leak as NPCs who cut off the real pair and try to jack their car; the leak was the first time they were shown and the models looked very different from the final game.",
+    "sources": [
+     "https://www.thegamer.com/gta-6-leaked-2022-jason-lucia-character-models/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "BroBible (30 Nov 2026): players' posts, e.g. 'I just got jumped by people cosplaying as Lucia and Jason? They even got the same car WTF'; about 90 clips of unfinished gameplay leaked in September 2022 after a hack of Rockstar.",
+    "sources": [
+     "https://brobible.com/culture/article/leaked-versions-of-jason-lucia-in-grand-theft-auto-6/"
+    ],
+    "main": true
+   },
+   {
+    "claim": "Leonida Interactive: a red car sits across the road, a woman walks to the driver's door holding a gun, the game labels the attackers 'Stranger', and it turns into a fight beside the car.",
+    "sources": [
+     "https://leonidainteractive.com/news/gta-6-jason-lucia-lookalike-carjacking/"
+    ],
+    "main": true
+   }
+  ],
+  "description": "A couple who look a lot like Jason and Lucia can stop you in GTA 6 and go for your car. TheGamer says they're the old character models from the 2022 leak.\nSources: TheGamer, BroBible, Leonida Interactive.",
+  "hashtags": [
+   "#GTA6",
+   "#JasonAndLucia",
+   "#GTA6EasterEgg"
+  ],
+  "affiliate_product": null,
+  "written_by": "Claude in session (verified)",
+  "experiment": "R10-jaw-drop-secret",
+  "open": "motion",
+  "headline": "Jason and Lucia meet their fakes",
+  "cover": {
+   "image": "img1",
+   "lines": [
+    "A FAKE JASON + LUCIA",
+    "WANT YOUR CAR",
+    "LOOK FAMILIAR?"
+   ],
+   "why": "written in session",
+   "frame": {
+    "shot": "launch_trailer_00263",
+    "f": 0.5,
+    "x": 0.25
    }
   }
  }

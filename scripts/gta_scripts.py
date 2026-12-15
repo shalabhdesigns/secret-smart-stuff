@@ -6574,13 +6574,13 @@ S["gta6-actors-uta"] = dict(
          "excited"),
         ("It's called UTA, and it signed both of them.", "FACT", "UTA|SIGNED BOTH", None),
         ("Manni L. Perez plays Lucia.", "OFFICIAL:vi_Lucia_Caminos_02", "MANNI L. PEREZ", None),
-        ("Dylan Rourke plays Jason.", "OFFICIAL:vi_Jason_Duval_01", "DYLAN ROURKE", None),
+        ("Dylan Rourke plays Jason.", "OFFICIAL:vi_Jason_Duval_02", "DYLAN ROURKE", None),
         ("UTA will represent them in film, TV, endorsements and speaking.", "FACT", "FILM + TV|ENDORSEMENTS", None),
         ("Perez studied acting at NYU, and you've seen her in Law and Order and Jessica Jones.",
          "OFFICIAL:vi_Lucia_Caminos_03", None, None),
         ("She even played a clubber in GTA 5.", "OFFICIAL:vi_Lucia_Caminos_10", None, "amused"),
-        ("Rourke has been on Grey's Anatomy, Station 19 and Modern Family.", "OFFICIAL:vi_Jason_Duval_04", None, None),
-        ("On stage, he played Happy in Death of a Salesman.", "OFFICIAL:vi_Jason_Duval_09", None, None),
+        ("Rourke has been on Grey's Anatomy, Station 19 and Modern Family.", "OFFICIAL:vi_Jason_Duval_06", None, None),   # 15 Dec check: 04 and 09 showed a headless torso in the crop
+        ("On stage, he played Happy in Death of a Salesman.", "OFFICIAL:vi_Jason_Duval_10", None, None),
         ("And Perez just won Best Performance at The Game Awards.", "OFFICIAL:vi_Lucia_Caminos_06", "BEST PERFORMANCE",
          "warm"),
         ("So the next time you see Jason and Lucia's faces, it might be on a movie screen.",
@@ -6708,6 +6708,253 @@ S["gta6-florida-joker"] = dict(
                 "under 'The Local Population'. Rockstar has never said the trailer character is him.\nSources: PC "
                 "Gamer, GamesRadar, VGC.",
     hashtags=["#GTA6", "#FloridaJoker", "#GTA6Trailer"],
+)
+
+
+# ---- 16 Dec 2026 (15 Dec run). jason-snub (Jason's actor) got 2,907 YouTube views in its first day, the best first day of
+# all GTA Shorts; dylan-bro 3,069 and jason-quiet 2,554 are the same person/pattern -> two Dylan Rourke stories (F85).
+NBC_QUIET = "https://www.notebookcheck.net/GTA-6-Jason-is-apparently-a-man-of-few-words-in-real-life-too.1475732.0.html"
+ARY_QUIET = "https://arynews.tv/gta-6-actor-dylan-rourke-mirrors-jason-quiet-style-off-screen"
+S["gta6-rourke-reply"] = dict(
+    title="GTA 6's Jason Actor Congratulated Lucia With NO Words",
+    thumb_text="NO WORDS",
+    hook_card="JASON SAID NOTHING",
+    cover_lines=["LUCIA WON THE AWARD", "JASON SAID NOTHING", "JUST ONE PICTURE"],
+    cover_frame={"image": "img5", "zone": "lower"},   # vi_Jason_Duval_06: Jason at the bar, deadpan
+    headline="Jason's actor replied with no words",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason's actor congratulated Lucia's actress without a single word.", "CLIP:extended_look_10330", None,
+         "curious"),
+        ("On December 10, Manni Perez, who plays Lucia, won Best Performance at The Game Awards.",
+         "OFFICIAL:vi_Lucia_Caminos_09", "MANNI L. PEREZ", None),
+        ("Dylan Rourke, who plays Jason, wasn't even nominated.", "OFFICIAL:vi_Jason_Duval_11", "DYLAN ROURKE", None),
+        ("So the awards show posted about her win on Instagram, and he replied. With one picture.", "FACT",
+         "HIS REPLY:|ONE PICTURE", None),
+        ("Jason, playing basketball.", "CLIP:extended_look_10330", None, "amused"),
+        ("That's it. No text. Fans on Reddit lost it.", "OFFICIAL:vi_Jason_Duval_10", None, "amused"),
+        ("One joked he's played Jason so long, he can't congratulate anyone in more than three words.",
+         "OFFICIAL:vi_Jason_Duval_06", None, None),
+        ("Others answered the way Jason would: Yeah. Ok. Nice, Lu.", "FACT", "YEAH. OK.|NICE LU", "amused"),
+        ("Because in the game, Jason barely talks either. And Rockstar did that on purpose.",
+         "OFFICIAL:vi_Jason_Duval_02", None, "serious"),
+        ("They looked at Steve McQueen, an actor famous for pulling lines out of scripts.",
+         "OFFICIAL:vi_Jason_Duval_18", None, None),
+        ("So is Rourke still in character, or is he just like that? It's not clear.", "OFFICIAL:vi_Jason_Duval_01", None,
+         None),
+        ("Cold, or the perfect Jason reply? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_07", None, None),
+    ],
+    facts=[
+        {"claim": "Notebookcheck (12 Dec 2026, citing a Reddit post) and ARY News: Dylan Rourke (Jason), who was not "
+                  "nominated, replied to The Game Awards' Instagram post about Manni L. Perez's Best Performance win "
+                  "with only an image of Jason playing basketball, no text. u/sleepywalnnut joked he has played Jason "
+                  "so long he can no longer congratulate someone in more than three words; fans replied 'Yeah', 'Ok' and "
+                  "'Nice Lu'. It is unclear whether he is deliberately staying in character.",
+         "sources": [NBC_QUIET, ARY_QUIET], "main": True},
+        {"claim": "Rockstar said Jason's few words are intentional, drawing on Steve McQueen in The Getaway, who 'was "
+                  "famous for pulling lines out of scripts'.", "sources": [GR_JASON_QUIET, NBC_QUIET], "main": True},
+        {"claim": "Manni L. Perez won Best Performance at The Game Awards on 10 December 2026.",
+         "sources": [BRO_PEREZ], "main": True},
+    ],
+    description="Lucia's actress Manni L. Perez won Best Performance. Jason's actor, Dylan Rourke, replied with one "
+                "picture of Jason playing basketball and no text, and fans say he's still in character.\nSources: "
+                "Notebookcheck (citing Reddit), ARY News, GamesRadar, BroBible.",
+    hashtags=["#GTA6", "#JasonDuval", "#DylanRourke"],
+)
+
+DEX_BRINK = "https://dexerto.com/gta/rumored-gta-6-actor-denies-claims-hes-playing-jason-3422645"
+GR_SONIC = ("https://www.gamesradar.com/games/grand-theft-auto/while-gta-6-fans-try-to-figure-out-whos-voicing-jason-sonic-"
+            "the-hedgehog-and-assassins-creed-actor-denies-his-involvement-not-my-voice")
+IBT_BAKER = "https://ibtimes.sg/who-jasons-voice-actor-gta-6-dylan-rourke-rumors-troy-baker-denial-what-rockstar-revealed-96395"
+S["gta6-wrong-jason"] = dict(
+    # Pattern of wrong-actress (Instagram reach 1,806, our best of December) told about Jason's actor.
+    title="Fans Named the WRONG Actor as GTA 6's Jason",
+    thumb_text="WRONG ACTOR",
+    hook_card="NOT YOUR GUY",
+    cover_lines=["HE SOUNDED LIKE JASON", "I'M NOT YOUR GUY", "WHO WAS IT THEN"],
+    cover_frame={"image": "img3", "zone": "lower"},   # vi_Jason_Duval_11: Jason close-up on the motorbike
+    headline="Fans named the wrong Jason",
+    open="motion",
+    experiment="R10-myth-test",
+    beats=[
+        ("Fans were sure they'd found Jason's real actor. They were wrong.", "CLIP:extended_look_03869", None,
+         "curious"),
+        ("It was October, weeks before launch, and Rockstar still hadn't named anyone.", "OFFICIAL:vi_Jason_Duval_10",
+         None, None),
+        ("Then a video of an actor called Rob Brinkmann spread online. Fans said he sounded just like Jason.", "FACT",
+         "ROB BRINKMANN|THE SAME VOICE?", "excited"),
+        ("So he posted an answer. I'm so sorry, I'm not your guy.", "FACT", "I'M SO SORRY|I'M NOT YOUR GUY", "amused"),
+        ("And he wasn't the first one.", "OFFICIAL:vi_Jason_Duval_11", None, None),
+        ("Back in 2025, the voice of Sonic the Hedgehog had to write: Nope. Not me.", "FACT",
+         "THE VOICE OF SONIC|NOPE. NOT ME.", "amused"),
+        ("Troy Baker, from The Last of Us, said it wasn't him either.", "OFFICIAL:vi_Jason_Duval_02", None, None),
+        ("He wanted that guy, whoever it is, to get credit for his work.", "OFFICIAL:vi_Jason_Duval_01", None, "warm"),
+        ("Then, on launch day, that guy finally posted: Dylan Rourke.", "OFFICIAL:vi_Jason_Duval_06",
+         "JASON: DYLAN ROURKE", "surprised"),
+        ("And here's the wild part. One YouTuber had named him back in May 2024.", "OFFICIAL:vi_Jason_Duval_18", None,
+         "excited"),
+        ("Could you keep a secret that big, or would you tell one friend? Be honest.", "OFFICIAL:vi_Jason_and_Lucia_07",
+         None, None),
+    ],
+    facts=[
+        {"claim": "Dexerto (29 Oct 2026): after a video of actor Rob Brinkmann spread online, fans said his voice was "
+                  "remarkably similar to Jason's; he answered on Instagram 'I'm so sorry, I'm not your guy.' Rockstar "
+                  "had not officially named either actor.", "sources": [DEX_BRINK], "main": True},
+        {"claim": "GamesRadar: on 7 May 2025 Roger Craig Smith (Sonic the Hedgehog, Ezio) wrote 'Nope. Not me. Just to "
+                  "clarify. #GTA6.' Troy Baker (The Last of Us) also denied being Jason.", "sources": [GR_SONIC],
+         "main": True},
+        {"claim": "IBTimes: Troy Baker denied it in April 2024: 'I want that guy, whoever it is, to get credit for his "
+                  "work.'", "sources": [IBT_BAKER], "main": True},
+        {"claim": "GGRecon (20 Nov 2026): Dylan Rourke confirmed the role on launch day, 19 Nov 2026, in a joint Instagram "
+                  "post; in May 2024 a YouTuber claimed a source had named Rourke as Jason.", "sources": [GGR_ROURKE],
+         "main": True},
+    ],
+    description="Weeks before GTA 6, fans decided Rob Brinkmann was the voice of Jason. 'I'm so sorry, I'm not your guy.' "
+                "Sonic's voice actor and Troy Baker had to deny it too. The real one: Dylan Rourke.\nSources: Dexerto, "
+                "GamesRadar, IBTimes, GGRecon.",
+    hashtags=["#GTA6", "#JasonDuval", "#DylanRourke"],
+)
+
+TR_BOGUE = ("https://techradar.com/gaming/gta-5-actor-says-i-mustve-auditioned-for-over-60-characters-for-gta-6-but-rockstar-"
+            "ghosted-him-i-feel-like-someone-whos-in-love-with-a-girl-and-then-she-just-dumped-me")
+GR_BOGUE = ("https://www.gamesradar.com/games/grand-theft-auto/im-a-little-disappointed-with-rockstar-gta-5-and-red-dead-"
+            "redemption-actor-auditioned-for-over-60-roles-in-gta-6-and-never-heard-back/")
+S["gta6-haines-ghosted"] = dict(
+    # R9 older-GTA link + a real person + a feeling everyone knows (ghosted).
+    title="GTA 5's Steve Haines Actor Got GHOSTED by GTA 6",
+    thumb_text="GHOSTED",
+    hook_card="ROCKSTAR GHOSTED HIM",
+    cover_lines=["HE TRIED OVER AND OVER", "ROCKSTAR GHOSTED HIM", "A GTA 5 STAR"],
+    cover_frame={"image": "img4", "zone": "lower"},   # vi_Jason_Duval_10: hooded Jason, dark mood
+    headline="Rockstar ghosted a GTA 5 star",
+    open="motion",
+    experiment="R9-older-gta",
+    beats=[
+        ("Rockstar ghosted one of its own GTA 5 actors.", "CLIP:launch_trailer_00119", None, "curious"),
+        ("Robert Bogue. He played Steve Haines, the FIB agent in GTA 5.", "OFFICIAL:v_24ba6644de", None, None),
+        ("For GTA 6, he said: I must've auditioned for over 60 characters.", "FACT", "60+ CHARACTERS|ONE ACTOR",
+         "surprised"),
+        ("Some big, some small. He so badly wanted to work on it.", "OFFICIAL:vi_Vice_City_15", None, None),
+        ("And Rockstar's answer? Nothing. He says they never called back.", "OFFICIAL:vi_Jason_Duval_10", None, "serious"),
+        ("He said he felt like someone who's in love with a girl, and then she just dumped me.", "FACT",
+         "THEN SHE JUST|DUMPED ME", "amused"),
+        ("And this is no stranger. He first worked with Rockstar in 2004, on Red Dead Revolver.", "FACT",
+         "RED DEAD REVOLVER|2004", None),
+        ("Then The Ballad of Gay Tony, Red Dead Redemption, and GTA 5.", "OFFICIAL:v_fdac18d437", None, None),
+        ("But he's not bitter. He told GamesRadar rejection is part of the job, and he enjoyed working with them.",
+         "OFFICIAL:vi_Jason_Duval_02", None, "warm"),
+        ("And he got one thing out of it: he'd read bits of the script before GTA 6 came out.",
+         "OFFICIAL:vi_Jason_and_Lucia_05", None, "excited"),
+        ("Ghosted 60 times. Would you try again, or walk away? Tell me.", "OFFICIAL:vi_Jason_Duval_14", None, None),
+    ],
+    facts=[
+        {"claim": "TechRadar (6 Aug 2026): Robert Bogue, GTA 5's FIB agent Steve Haines, said 'I must've auditioned for "
+                  "over 60 characters. Some were big, some were small.', 'I so badly wanted to work on GTA 6.' and that he "
+                  "feels 'like someone who's in love with a girl and then she just dumped me'; Rockstar never called him "
+                  "back.", "sources": [TR_BOGUE], "main": True},
+        {"claim": "GamesRadar (9 Aug 2026): Bogue worked on Red Dead Revolver (2004), The Ballad of Gay Tony, Red Dead "
+                  "Redemption and GTA 5; he knows small details of GTA 6 from script excerpts he read in auditions; he told "
+                  "them rejection is part of the job and stressed how much he enjoyed working with Rockstar.",
+         "sources": [GR_BOGUE], "main": True},
+    ],
+    description="Robert Bogue played FIB agent Steve Haines in GTA 5. He says he auditioned for over 60 GTA 6 characters "
+                "and never heard back: 'like someone who's in love with a girl and then she just dumped me.'\nSources: "
+                "TechRadar, GamesRadar (August 2026).",
+    hashtags=["#GTA6", "#GTA5", "#SteveHaines"],
+)
+
+CS_MARVEL = "https://www.comingsoon.net/games/news/2244833-gta-6-lucia-actor-hidden-marvel-connection"
+TVM_JJ = "https://www.tvmaze.com/recaps/2973/marvels-jessica-jones-aka-three-lives-and-counting-recap"
+S["gta6-lucia-marvel"] = dict(
+    # R11 famous name (14 Dec web, trending): Lucia's actress in Marvel's Jessica Jones, shoved in a dog kennel.
+    title="Jessica Jones LOCKED Up GTA 6's Lucia Years Ago",
+    thumb_text="LOCKED UP",
+    hook_card="MARVEL LOCKED HER UP",
+    cover_lines=["MARVEL LOCKED HER UP", "IN A DOG KENNEL", "NOW SHE'S LUCIA"],
+    cover_frame={"shot": "trailer_2_00631", "f": 0.5, "x": 0.43},   # Lucia in the prison yard (faces list)
+    headline="Jessica Jones locked up Lucia's actress",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Before Lucia went to prison, Marvel locked her actress in a dog kennel.",
+         "CLIP:free_9FL_IE9FJnM_r0000_00540", None, "curious"),
+        ("That's a real scene, and fans just found it again.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("Manni Perez, who plays Lucia, was in Netflix's Jessica Jones, back in 2018.", "FACT",
+         "JESSICA JONES|NETFLIX, 2018", None),
+        ("She played Tina, who works at a vet clinic. Jessica shows up asking questions.", "FACT",
+         "SHE PLAYED TINA|AT A VET CLINIC", None),
+        ("And Tina wants money first.", "CLIP:free_9FL_IE9FJnM_r0115_00000", None, "amused"),
+        ("Bad idea. Jessica shoves her in a dog kennel until she talks.", "FACT", "IN A DOG KENNEL|UNTIL SHE TALKS",
+         "surprised"),
+        ("Years later, GTA 6 put the same actress behind bars again.", "CLIP:free_9FL_IE9FJnM_r0278_00180", None,
+         "serious"),
+        ("This time, in an orange jumpsuit.", "OFFICIAL:vi_Lucia_Caminos_05", None, None),
+        ("And last week, she won Best Performance at The Game Awards for it.", "OFFICIAL:vi_Lucia_Caminos_09",
+         "MANNI L. PEREZ", "excited"),
+        ("From a dog kennel, to one of gaming's biggest stages.", "OFFICIAL:vi_Lucia_Caminos_08", None, "warm"),
+        ("So, rematch. Lucia against Jessica Jones. Who wins? Pick a side.", "OFFICIAL:vi_Lucia_Caminos_03", None, None),
+    ],
+    facts=[
+        {"claim": "ComingSoon.net (14 Dec 2026): Manni L. Perez played Tina, an employee at Greenleaf Veterinary, in "
+                  "Jessica Jones season 2 episode 11 (Netflix, 8 March 2018); Tina asks for money for information and "
+                  "Jessica locks her in a dog cage to get her to cooperate; fans resurfaced it on 13 December 2026.",
+         "sources": [CS_MARVEL], "main": True},
+        {"claim": "TVmaze recap: 'the attendant Tina demands money for what they know ... Jessica shoves her in a dog "
+                  "kennel and demands answers'.", "sources": [TVM_JJ], "main": True},
+        {"claim": "Perez won Best Performance at The Game Awards (one of gaming's biggest stages) on 10 December 2026.",
+         "sources": [BRO_PEREZ], "main": True},
+    ],
+    description="In 2018, GTA 6's Lucia actress Manni L. Perez played Tina in Marvel's Jessica Jones, and Jessica shoved "
+                "her in a dog kennel until she talked. Now she's Lucia.\nSources: ComingSoon.net, TVmaze, BroBible.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#JessicaJones"],
+)
+
+TG_FAKE = "https://www.thegamer.com/gta-6-leaked-2022-jason-lucia-character-models/"
+BB_FAKE = "https://brobible.com/culture/article/leaked-versions-of-jason-lucia-in-grand-theft-auto-6/"
+LI_FAKE = "https://leonidainteractive.com/news/gta-6-jason-lucia-lookalike-carjacking/"
+S["gta6-fake-couple"] = dict(
+    # Jason + Lucia meet their own 2022 leak models. No leaked footage is shown.
+    title="A FAKE Jason and Lucia Will Rob You in GTA 6",
+    thumb_text="FAKE COUPLE",
+    hook_card="ROBBED BY THEMSELVES",
+    cover_lines=["A FAKE JASON + LUCIA", "WANT YOUR CAR", "LOOK FAMILIAR?"],
+    cover_frame={"shot": "launch_trailer_00263", "f": 0.5, "x": 0.25},   # Lucia at the red convertible (faces list)
+    headline="Jason and Lucia meet their fakes",
+    open="motion",
+    experiment="R10-jaw-drop-secret",
+    beats=[
+        ("Jason and Lucia can get robbed in GTA 6. By Jason and Lucia.", "CLIP:extended_look_07899", None, "curious"),
+        ("You're driving along, and a red car is blocking the road.", "CLIP:free_BrUkfMb7pj4_r0055_00005", None, None),
+        ("A couple wants your car, and the woman has a gun.", "FACT", "A STRANGE COUPLE|WANTS YOUR CAR", None),
+        ("And they look a lot like these two.", "OFFICIAL:vi_Jason_and_Lucia_07", None, "surprised"),
+        ("One player posted: I just got jumped by people cosplaying as Lucia and Jason?", "FACT",
+         "JUMPED BY|LUCIA AND JASON?", "amused"),
+        ("But players noticed something. They look like the old Jason and Lucia.", "OFFICIAL:vi_Jason_Duval_10", None,
+         None),
+        ("In 2022, about 90 clips of the unfinished game leaked after a hack.", "FACT", "2022|THE BIG LEAK", "serious"),
+        ("That was our first look at them, and their faces were very different.", "OFFICIAL:vi_Jason_and_Lucia_03", None,
+         None),
+        ("TheGamer says Rockstar kept those old models, and turned them into strangers.",
+         "OFFICIAL:vi_Jason_and_Lucia_05", None, None),
+        ("So the real Jason and Lucia end up fighting their own first draft.", "OFFICIAL:vi_Jason_and_Lucia_20", None,
+         "excited"),
+        ("Brilliant joke, or a bit creepy? Pick a side.", "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+    ],
+    facts=[
+        {"claim": "TheGamer (30 Nov 2026): GTA 6 reuses the Jason and Lucia models from the 2022 leak as NPCs who cut off "
+                  "the real pair and try to jack their car; the leak was the first time they were shown and the models "
+                  "looked very different from the final game.", "sources": [TG_FAKE], "main": True},
+        {"claim": "BroBible (30 Nov 2026): players' posts, e.g. 'I just got jumped by people cosplaying as Lucia and Jason? "
+                  "They even got the same car WTF'; about 90 clips of unfinished gameplay leaked in September 2022 after a "
+                  "hack of Rockstar.", "sources": [BB_FAKE], "main": True},
+        {"claim": "Leonida Interactive: a red car sits across the road, a woman walks to the driver's door holding a gun, "
+                  "the game labels the attackers 'Stranger', and it turns into a fight beside the car.",
+         "sources": [LI_FAKE], "main": True},
+    ],
+    description="A couple who look a lot like Jason and Lucia can stop you in GTA 6 and go for your car. TheGamer says "
+                "they're the old character models from the 2022 leak.\nSources: TheGamer, BroBible, Leonida Interactive.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#GTA6EasterEgg"],
 )
 
 

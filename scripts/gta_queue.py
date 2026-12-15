@@ -381,6 +381,16 @@ V = {
   "G1 single moment (13 Dec): the game offers DEFUSE / PROVOKE; two fights for an EV, then Jason walks away from it (GTA 6 No Copyright Gameplay)."),
   "gta6-actors-dating": ("Fans Think GTA 6's Jason and Lucia Are DATING for Real",
   "R11 real people (13 Dec): fans' theory that Rourke and Perez are a couple; unconfirmed, denial of the kiss clip included (The Tab, Dexerto)."),
+  "gta6-rourke-reply": ("GTA 6's Jason Actor Congratulated Lucia With NO Words",
+  "R11 Jason's real actor (15 Dec): Rourke answered Perez's award with one picture of Jason playing basketball (Notebookcheck, ARY News)."),
+  "gta6-haines-ghosted": ("GTA 5's Steve Haines Actor Got GHOSTED by GTA 6",
+  "R9 older GTA (15 Dec): Robert Bogue auditioned for 60+ GTA 6 characters and never heard back (TechRadar, GamesRadar)."),
+  "gta6-lucia-marvel": ("Jessica Jones LOCKED Up GTA 6's Lucia Years Ago",
+  "R11 famous name (15 Dec): Manni L. Perez as Tina in Jessica Jones, shoved in a dog kennel (ComingSoon, TVmaze)."),
+  "gta6-fake-couple": ("A FAKE Jason and Lucia Will Rob You in GTA 6",
+  "Couple secret (15 Dec): the 2022 leak models roam the game as carjackers (TheGamer, BroBible)."),
+  "gta6-wrong-jason": ("Fans Named the WRONG Actor as GTA 6's Jason",
+  "Myth test (15 Dec): Rob Brinkmann, Sonic's voice and Troy Baker all denied being Jason; it was Dylan Rourke (Dexerto, GamesRadar, GGRecon)."),
   "gta6-lana-husband": ("Lana Del Rey's REAL Husband Is in GTA 6",
   "R11 famous name (14 Dec): Lana Del Rey hosts Back Country Radio; her husband Jeremy Dufrene, a Louisiana airboat captain, is its swamp weatherman Mud Dog Mike (WAFB, GTA Wiki)."),
   "gta6-jason-hangar": ("Jason Found a FORGOTTEN Plane in GTA 6 💀",
@@ -684,6 +694,12 @@ PLAN = [
  ("2026-12-15", "2026-12-15T17:00:00Z", "gta6-actors-uta"),         # 14 Dec run: R11 real people behind Jason and Lucia
  ("2026-12-15", "2026-12-15T20:00:00Z", "gta6-jason-lucia-pigs"),   # 14 Dec run: R11 + real Miami (absurd news)
  ("2026-12-15", "2026-12-16T02:00:00Z", "gta6-florida-joker"),      # 14 Dec run: R11 real person + trailer 1
+ # 15 Dec run: no fresh gameplay left -> 0 G1 (F84/F85); 2 Dylan Rourke stories (jason-snub: 2,907 YouTube in a day)
+ ("2026-12-16", "2026-12-16T12:00:00Z", "gta6-rourke-reply"),
+ ("2026-12-16", "2026-12-16T14:00:00Z", "gta6-haines-ghosted"),
+ ("2026-12-16", "2026-12-16T17:00:00Z", "gta6-lucia-marvel"),
+ ("2026-12-16", "2026-12-16T20:00:00Z", "gta6-fake-couple"),
+ ("2026-12-16", "2026-12-17T02:00:00Z", "gta6-wrong-jason"),
 ]
 
 
