@@ -643,6 +643,28 @@ the next videos; identifying patterns and improving is Claude's job, not the own
     Florida Joker in the credits (PC Gamer).
   - YouTube channel 105 subscribers (102 on 13 Dec); 10 Dec 7,798 views. Instagram 21 followers. Cost 24 h $0.26.
 
+- F85 Seventh read (15 Dec 07:15 UTC). Best first day ever on YouTube: jason-snub ("GTA 6's Jason Actor Was LEFT OUT at the
+  Game Awards") 2,907 views in ~24 h (median narrated ~1,300), 25.4 s watched on Instagram (reach 1,171). With dylan-bro
+  3,069 and jason-quiet 2,554 that makes 3 of our top 6 GTA Shorts about Dylan Rourke / quiet Jason. Change: 2 of the 5
+  Shorts on 16 Dec are Rourke stories (his wordless reply to Perez's award at 12:00; the wrong-Jason myth at 02:00, the
+  slot snub won in). Expected: at least one >= 2,500 in 24 h; if both are under 1,500 the topic is worn out.
+  - Test I1 (3 Reels a day on Instagram) LOST: day 3 (14 Dec) travis 604, theory 1,039, dating 119 (held) = median 604
+    with 1 held; day 2 median 123; only day 1 passed. Over the 3 days 3 of 9 Reels were held. Back to 5 Reels a day from 15 Dec. The
+    skip explanation (F84) is weaker too: dating was held with a 26 % skip and travis stopped at 604 with 19 %.
+    Nothing we control explains the holds yet; YouTube treats the same videos normally (dating 1,048 at 5 h).
+  - G1: 19 videos, none out of the old band; the last two are the weakest (cop-call 338 at 17 h, ev 187 at 11 h; also
+    the two 14 Dec videos kept off Instagram). 0 G1 on 16 Dec: no fresh cut, and it loses to people stories.
+  - P1 stays (R12). E9 stays closed (F80): followers 110 YouTube (+4 in a day), Instagram 21.
+  - Picture check: a still whose face sits in the top fifth loses its eyes behind the headline box. Stills with the face
+    below the box: vi_Jason_Duval_10, vi_Lucia_Caminos_10, vi_Jason_Duval_15. Headless in the 9:16 crop:
+    vi_Jason_Duval_04 and vi_Jason_Duval_09 (both were in actors-uta: remade before upload, voice reused, $0).
+  - Web (15 Dec): viralgta6.com (copy of 14 Dec; no length or date given): MrBeast Gaming "GTA 6 Without Breaking Any
+    Laws!" 63.4M (33M a day earlier), "I did not expect things to escalate so quickly..." 14.5M, "Lucia's Perfect Revenge
+    on Mandy in GTA 6" 11.1M, "Never Revive the Furry in GTA 6" 9.6M. Pattern: two named characters and one act of revenge or a
+    warning ("never do X"), on real gameplay. No 48-hour numbers published. For the next footage batch: ask for clips with
+    Mandy, Cal and Brian, and "what happens if you ..." clips. Used now without footage: conflict titles between two
+    named people (Rourke/Lucia, Jessica Jones/Lucia, the fake couple).
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day
@@ -680,6 +702,12 @@ the next videos; identifying patterns and improving is Claude's job, not the own
   "x" since 4 Dec) came out as a narrow 9:16 strip on black in the 16:9 video. Fixed (segment(vertical=False) for
   long videos). "20 Old GTA Secrets" v2 (6 Dec) did not have it (checked its sheet): 26 of its 36 sample frames
   are blurred FACT cards, which is the likelier cause of its 59 views. Try 3 has 10 FACT cards in 200 beats.
+
+- 15 Dec (Tuesday read): "Who Is Lucia?" 288 views in 16 days, "20 Old GTA Secrets" 213 and 61, "WORST Days" 152 in
+  under 3 days (17 % watched; 65 of its first 68 views from related videos, 1 from subscribers' feeds). All tries are under
+  500, so long videos go to 1 a week (Saturday 15:30 UTC) from now; no Wednesday video. Saturday's is written on the
+  Friday run. Change for it: a Dylan Rourke / Manni Perez topic (the only subject that beats our Shorts median), and the
+  first 30 seconds must be tighter: "WORST Days" had lost 37 % of viewers by 5 % of the video.
 
 ## Adopted rules (proven on our GTA numbers)
 - R12 (11 Dec): every narrated Short keeps P1 packaging (headline box all video, small logo, 88 px captions):

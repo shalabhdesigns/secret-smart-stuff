@@ -173,7 +173,20 @@ def vertical(img_id: str, out: Path, focus_x: float | None = None) -> Path:
     if mode == "crop":
         cw = min(w, round(h * 9 / 16))
         left = int(min(max(fx * w - cw / 2, 0), w - cw))
-        im.crop((left, 0, left + cw, h)).resize((1080, 1920), Image.LANCZOS).save(out, "PNG")
+        pic = im.crop((left, 0, left + cw, h)).resize((1080, 1920), Image.LANCZOS)
+        drop = float((catalogue().get(img_id) or {}).get("drop") or 0)
+        if drop:
+            # 15 Dec 2026: the headline box (top 17-24 %) covered the eyes of every still with a high face. "drop" moves
+            # the picture down by that share of the frame; the strip above is the same picture, blurred, faded in.
+            dy = round(1920 * min(max(drop, 0.0), 0.3))
+            base = ImageEnhance.Brightness(pic.crop((0, 0, 1080, max(dy, 200))).resize((1080, 1920), Image.LANCZOS)
+                                           .filter(ImageFilter.GaussianBlur(60))).enhance(0.8)
+            fade = 140
+            mask = Image.new("L", (1080, 1920 - dy), 255)
+            mask.paste(Image.linear_gradient("L").resize((1080, fade)), (0, 0))
+            base.paste(pic.crop((0, 0, 1080, 1920 - dy)), (0, dy), mask)
+            pic = base
+        pic.save(out, "PNG")
         return out
     # blurred, darkened fill from the same picture, then the picture itself in the middle
     sc = max(1080 / w, 1920 / h)

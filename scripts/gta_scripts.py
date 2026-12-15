@@ -6720,12 +6720,12 @@ S["gta6-rourke-reply"] = dict(
     thumb_text="NO WORDS",
     hook_card="JASON SAID NOTHING",
     cover_lines=["LUCIA WON THE AWARD", "JASON SAID NOTHING", "JUST ONE PICTURE"],
-    cover_frame={"image": "img5", "zone": "lower"},   # vi_Jason_Duval_06: Jason at the bar, deadpan
-    headline="Jason's actor replied with no words",
+    cover_frame={"image": "img6", "zone": "lower"},   # vi_Jason_Duval_06: Jason at the bar, deadpan
+    headline="Jason's wordless reply",
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Jason's actor congratulated Lucia's actress without a single word.", "CLIP:extended_look_10330", None,
+        ("Jason's actor congratulated Lucia's actress without a single word.", "CLIP:free_Ri94O2FlMGw_03450", None,
          "curious"),
         ("On December 10, Manni Perez, who plays Lucia, won Best Performance at The Game Awards.",
          "OFFICIAL:vi_Lucia_Caminos_09", "MANNI L. PEREZ", None),
@@ -6774,11 +6774,11 @@ S["gta6-wrong-jason"] = dict(
     hook_card="NOT YOUR GUY",
     cover_lines=["HE SOUNDED LIKE JASON", "I'M NOT YOUR GUY", "WHO WAS IT THEN"],
     cover_frame={"image": "img3", "zone": "lower"},   # vi_Jason_Duval_11: Jason close-up on the motorbike
-    headline="Fans named the wrong Jason",
+    headline="The wrong Jason",
     open="motion",
     experiment="R10-myth-test",
     beats=[
-        ("Fans were sure they'd found Jason's real actor. They were wrong.", "CLIP:extended_look_03869", None,
+        ("Fans were sure they'd found Jason's real actor. They were wrong.", "CLIP:extended_look_11609", None,
          "curious"),
         ("It was October, weeks before launch, and Rockstar still hadn't named anyone.", "OFFICIAL:vi_Jason_Duval_10",
          None, None),
@@ -6827,7 +6827,7 @@ S["gta6-haines-ghosted"] = dict(
     hook_card="ROCKSTAR GHOSTED HIM",
     cover_lines=["HE TRIED OVER AND OVER", "ROCKSTAR GHOSTED HIM", "A GTA 5 STAR"],
     cover_frame={"image": "img4", "zone": "lower"},   # vi_Jason_Duval_10: hooded Jason, dark mood
-    headline="Rockstar ghosted a GTA 5 star",
+    headline="Ghosted by Rockstar",
     open="motion",
     experiment="R9-older-gta",
     beats=[
@@ -6873,7 +6873,7 @@ S["gta6-lucia-marvel"] = dict(
     hook_card="MARVEL LOCKED HER UP",
     cover_lines=["MARVEL LOCKED HER UP", "IN A DOG KENNEL", "NOW SHE'S LUCIA"],
     cover_frame={"shot": "trailer_2_00631", "f": 0.5, "x": 0.43},   # Lucia in the prison yard (faces list)
-    headline="Jessica Jones locked up Lucia's actress",
+    headline="Lucia vs Jessica Jones",
     open="motion",
     experiment="R11-real-people",
     beats=[
@@ -6882,10 +6882,10 @@ S["gta6-lucia-marvel"] = dict(
         ("That's a real scene, and fans just found it again.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
         ("Manni Perez, who plays Lucia, was in Netflix's Jessica Jones, back in 2018.", "FACT",
          "JESSICA JONES|NETFLIX, 2018", None),
-        ("She played Tina, who works at a vet clinic. Jessica shows up asking questions.", "FACT",
+        ("She played Tina, who works at a vet clinic. Jessica wants answers. Tina wants money.", "FACT",
          "SHE PLAYED TINA|AT A VET CLINIC", None),
-        ("And Tina wants money first.", "CLIP:free_9FL_IE9FJnM_r0115_00000", None, "amused"),
-        ("Bad idea. Jessica shoves her in a dog kennel until she talks.", "FACT", "IN A DOG KENNEL|UNTIL SHE TALKS",
+        ("Bad idea.", "CLIP:free_95zY2c2IKxg_04469", None, "amused"),
+        ("Jessica shoves her in a dog kennel until she talks.", "FACT", "IN A DOG KENNEL|UNTIL SHE TALKS",
          "surprised"),
         ("Years later, GTA 6 put the same actress behind bars again.", "CLIP:free_9FL_IE9FJnM_r0278_00180", None,
          "serious"),
@@ -6920,11 +6920,11 @@ S["gta6-fake-couple"] = dict(
     hook_card="ROBBED BY THEMSELVES",
     cover_lines=["A FAKE JASON + LUCIA", "WANT YOUR CAR", "LOOK FAMILIAR?"],
     cover_frame={"shot": "launch_trailer_00263", "f": 0.5, "x": 0.25},   # Lucia at the red convertible (faces list)
-    headline="Jason and Lucia meet their fakes",
+    headline="The fake Jason and Lucia",
     open="motion",
     experiment="R10-jaw-drop-secret",
     beats=[
-        ("Jason and Lucia can get robbed in GTA 6. By Jason and Lucia.", "CLIP:extended_look_07899", None, "curious"),
+        ("Jason and Lucia can get robbed in GTA 6. By Jason and Lucia.", "CLIP:extended_look_10081b", None, "curious"),
         ("You're driving along, and a red car is blocking the road.", "CLIP:free_BrUkfMb7pj4_r0055_00005", None, None),
         ("A couple wants your car, and the woman has a gun.", "FACT", "A STRANGE COUPLE|WANTS YOUR CAR", None),
         ("And they look a lot like these two.", "OFFICIAL:vi_Jason_and_Lucia_07", None, "surprised"),

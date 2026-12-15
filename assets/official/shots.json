@@ -475,7 +475,8 @@
    "clip": "extended_look",
    "start": 1033.0,
    "end": 1036.03,
-   "shows": "Jason in a white tank top and cap shooting basketball under his stilt house (checked 24 Nov)"
+   "shows": "Jason in a white tank top and cap shooting basketball under his stilt house (checked 24 Nov)",
+   "x": 0.35
   },
   "extended_look_10360": {
    "clip": "extended_look",
@@ -660,7 +661,8 @@
    "clip": "launch_trailer",
    "start": 11.9,
    "end": 14.2,
-   "shows": "Jason, bearded man in cap and tank top, talking on phone at marina, daytime (29 Nov render: the 9:16 centre crop shows boats for ~1 s before Jason's face comes in from the right)"
+   "shows": "Jason, bearded man in cap and tank top, talking on phone at marina, daytime (29 Nov render: the 9:16 centre crop shows boats for ~1 s before Jason's face comes in from the right)",
+   "x": 0.67
   },
   "launch_trailer_00142": {
    "clip": "launch_trailer",
@@ -1608,7 +1610,8 @@
    "clip": "extended_look",
    "start": 1160.93,
    "end": 1164.27,
-   "shows": "Jason in a dark suit with a blonde woman (pearls) and a dark-haired woman, airport lounge, daytime (checked 24 Nov)"
+   "shows": "Jason in a dark suit with a blonde woman (pearls) and a dark-haired woman, airport lounge, daytime (checked 24 Nov)",
+   "x": 0.8
   },
   "extended_look_11642": {
    "clip": "extended_look",
@@ -3920,6 +3923,13 @@
    "shows": "Gameplay (GameOn Sonu, free to use): the small red plane (N26614V) parked inside the vine-covered hangar, the open door behind",
    "source": "free",
    "x": 0.6
+  },
+  "extended_look_10081b": {
+   "clip": "extended_look",
+   "start": 1008.1,
+   "end": 1011.1,
+   "x": 0.55,
+   "shows": "Jason (backwards cap) and Lucia look out from a van down a sunny palm-lined alley, Jason's face clear (first 3 s of extended_look_10081)"
   }
  }
 }

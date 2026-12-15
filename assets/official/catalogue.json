@@ -263,11 +263,13 @@
    "focus_x": 0.5
   },
   "vi_Jason_Duval_01": {
+   "drop": 0.16,
    "game": "GTA VI",
    "shows": "Jason standing beside a sport motorbike under palm trees",
    "focus_x": 0.75
   },
   "vi_Jason_Duval_02": {
+   "drop": 0.14,
    "game": "GTA VI",
    "shows": "Jason in a tank top leaning out of a car window, sunny",
    "focus_x": 0.4
@@ -289,6 +291,7 @@
    "avoid": "weapons"
   },
   "vi_Jason_Duval_06": {
+   "drop": 0.16,
    "game": "GTA VI",
    "shows": "Jason in a trucker cap and tank top at a bar counter, neon behind (15 Dec shotframes: clear bright Jason face at the top of the 9:16 crop)",
    "focus_x": 0.5
@@ -316,6 +319,7 @@
    "focus_x": 0.5
   },
   "vi_Jason_Duval_11": {
+   "drop": 0.14,
    "game": "GTA VI",
    "shows": "Jason close-up on a speeding motorbike at night, face clear (15 Dec)",
    "focus_x": 0.5
@@ -354,6 +358,7 @@
    "avoid": "weapons"
   },
   "vi_Jason_Duval_18": {
+   "drop": 0.17,
    "game": "GTA VI",
    "shows": "Jason in a cap at a petrol pump at dusk, water tower behind (15 Dec)",
    "focus_x": 0.6
@@ -411,6 +416,7 @@
    "focus_x": 0.5
   },
   "vi_Lucia_Caminos_03": {
+   "drop": 0.15,
    "game": "GTA VI",
    "shows": "Lucia on a scooter outside a neon 'Liquor Bar' at night",
    "focus_x": 0.45
@@ -421,6 +427,7 @@
    "focus_x": 0.5
   },
   "vi_Lucia_Caminos_05": {
+   "drop": 0.15,
    "game": "GTA VI",
    "shows": "Lucia in an orange prison jumpsuit with other inmates",
    "focus_x": 0.5
@@ -436,11 +443,13 @@
    "focus_x": 0.5
   },
   "vi_Lucia_Caminos_08": {
+   "drop": 0.17,
    "game": "GTA VI",
    "shows": "Lucia with a backpack climbing stairs of a motel",
    "focus_x": 0.5
   },
   "vi_Lucia_Caminos_09": {
+   "drop": 0.15,
    "game": "GTA VI",
    "shows": "Lucia sitting on a staircase, sunlight behind",
    "focus_x": 0.5

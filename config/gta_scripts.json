@@ -31092,15 +31092,16 @@
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:extended_look_10330",
+   "img1": "CLIP:free_Ri94O2FlMGw_03450",
    "img2": "OFFICIAL:vi_Lucia_Caminos_09",
    "img3": "OFFICIAL:vi_Jason_Duval_11",
-   "img4": "OFFICIAL:vi_Jason_Duval_10",
-   "img5": "OFFICIAL:vi_Jason_Duval_06",
-   "img6": "OFFICIAL:vi_Jason_Duval_02",
-   "img7": "OFFICIAL:vi_Jason_Duval_18",
-   "img8": "OFFICIAL:vi_Jason_Duval_01",
-   "img9": "OFFICIAL:vi_Jason_and_Lucia_07"
+   "img4": "CLIP:extended_look_10330",
+   "img5": "OFFICIAL:vi_Jason_Duval_10",
+   "img6": "OFFICIAL:vi_Jason_Duval_06",
+   "img7": "OFFICIAL:vi_Jason_Duval_02",
+   "img8": "OFFICIAL:vi_Jason_Duval_18",
+   "img9": "OFFICIAL:vi_Jason_Duval_01",
+   "img10": "OFFICIAL:vi_Jason_and_Lucia_07"
   },
   "scenes": [
    {
@@ -31167,7 +31168,7 @@
    {
     "id": "b5",
     "narration": "Jason, playing basketball.",
-    "image": "img1",
+    "image": "img4",
     "delivery": "amused",
     "focus": null,
     "motion": "push",
@@ -31182,7 +31183,7 @@
    {
     "id": "b6",
     "narration": "That's it. No text. Fans on Reddit lost it.",
-    "image": "img4",
+    "image": "img5",
     "delivery": "amused",
     "focus": null,
     "motion": "drift",
@@ -31197,7 +31198,7 @@
    {
     "id": "b7",
     "narration": "One joked he's played Jason so long, he can't congratulate anyone in more than three words.",
-    "image": "img5",
+    "image": "img6",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -31212,7 +31213,7 @@
    {
     "id": "b8",
     "narration": "Others answered the way Jason would: Yeah. Ok. Nice, Lu.",
-    "image": "img5",
+    "image": "img6",
     "delivery": "amused",
     "focus": null,
     "motion": "push",
@@ -31228,7 +31229,7 @@
    {
     "id": "b9",
     "narration": "Because in the game, Jason barely talks either. And Rockstar did that on purpose.",
-    "image": "img6",
+    "image": "img7",
     "delivery": "serious",
     "focus": null,
     "motion": "drift",
@@ -31243,7 +31244,7 @@
    {
     "id": "b10",
     "narration": "They looked at Steve McQueen, an actor famous for pulling lines out of scripts.",
-    "image": "img7",
+    "image": "img8",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -31258,7 +31259,7 @@
    {
     "id": "b11",
     "narration": "So is Rourke still in character, or is he just like that? It's not clear.",
-    "image": "img8",
+    "image": "img9",
     "delivery": null,
     "focus": null,
     "motion": "push",
@@ -31273,7 +31274,7 @@
    {
     "id": "b12",
     "narration": "Cold, or the perfect Jason reply? Pick a side.",
-    "image": "img9",
+    "image": "img10",
     "delivery": null,
     "focus": null,
     "motion": "drift",
@@ -31321,7 +31322,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "R11-real-people",
   "open": "motion",
-  "headline": "Jason's actor replied with no words",
+  "headline": "Jason's wordless reply",
   "cover": {
    "image": "img1",
    "lines": [
@@ -31331,7 +31332,7 @@
    ],
    "why": "written in session",
    "frame": {
-    "image": "img5",
+    "image": "img6",
     "zone": "lower"
    }
   }
@@ -31346,7 +31347,7 @@
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:extended_look_03869",
+   "img1": "CLIP:extended_look_11609",
    "img2": "OFFICIAL:vi_Jason_Duval_10",
    "img3": "OFFICIAL:vi_Jason_Duval_11",
    "img4": "OFFICIAL:vi_Jason_Duval_02",
@@ -31565,7 +31566,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "R10-myth-test",
   "open": "motion",
-  "headline": "Fans named the wrong Jason",
+  "headline": "The wrong Jason",
   "cover": {
    "image": "img1",
    "lines": [
@@ -31795,7 +31796,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "R9-older-gta",
   "open": "motion",
-  "headline": "Rockstar ghosted a GTA 5 star",
+  "headline": "Ghosted by Rockstar",
   "cover": {
    "image": "img1",
    "lines": [
@@ -31822,7 +31823,7 @@
   "images": {
    "img1": "CLIP:free_9FL_IE9FJnM_r0000_00540",
    "img2": "OFFICIAL:vi_Lucia_Caminos_10",
-   "img3": "CLIP:free_9FL_IE9FJnM_r0115_00000",
+   "img3": "CLIP:free_95zY2c2IKxg_04469",
    "img4": "CLIP:free_9FL_IE9FJnM_r0278_00180",
    "img5": "OFFICIAL:vi_Lucia_Caminos_05",
    "img6": "OFFICIAL:vi_Lucia_Caminos_09",
@@ -31878,7 +31879,7 @@
    },
    {
     "id": "b4",
-    "narration": "She played Tina, who works at a vet clinic. Jessica shows up asking questions.",
+    "narration": "She played Tina, who works at a vet clinic. Jessica wants answers. Tina wants money.",
     "image": "img2",
     "delivery": null,
     "focus": null,
@@ -31894,7 +31895,7 @@
    },
    {
     "id": "b5",
-    "narration": "And Tina wants money first.",
+    "narration": "Bad idea.",
     "image": "img3",
     "delivery": "amused",
     "focus": null,
@@ -31909,7 +31910,7 @@
    },
    {
     "id": "b6",
-    "narration": "Bad idea. Jessica shoves her in a dog kennel until she talks.",
+    "narration": "Jessica shoves her in a dog kennel until she talks.",
     "image": "img3",
     "delivery": "surprised",
     "focus": null,
@@ -32032,7 +32033,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "R11-real-people",
   "open": "motion",
-  "headline": "Jessica Jones locked up Lucia's actress",
+  "headline": "Lucia vs Jessica Jones",
   "cover": {
    "image": "img1",
    "lines": [
@@ -32058,7 +32059,7 @@
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:extended_look_07899",
+   "img1": "CLIP:extended_look_10081b",
    "img2": "CLIP:free_BrUkfMb7pj4_r0055_00005",
    "img3": "OFFICIAL:vi_Jason_and_Lucia_07",
    "img4": "OFFICIAL:vi_Jason_Duval_10",
@@ -32270,7 +32271,7 @@
   "written_by": "Claude in session (verified)",
   "experiment": "R10-jaw-drop-secret",
   "open": "motion",
-  "headline": "Jason and Lucia meet their fakes",
+  "headline": "The fake Jason and Lucia",
   "cover": {
    "image": "img1",
    "lines": [
