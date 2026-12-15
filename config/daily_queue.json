@@ -38076,16 +38076,15 @@
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:free_Ri94O2FlMGw_03450",
+       "img1": "CLIP:extended_look_10330",
        "img2": "OFFICIAL:vi_Lucia_Caminos_09",
        "img3": "OFFICIAL:vi_Jason_Duval_11",
-       "img4": "CLIP:extended_look_10330",
-       "img5": "OFFICIAL:vi_Jason_Duval_10",
-       "img6": "OFFICIAL:vi_Jason_Duval_06",
-       "img7": "OFFICIAL:vi_Jason_Duval_02",
-       "img8": "OFFICIAL:vi_Jason_Duval_18",
-       "img9": "OFFICIAL:vi_Jason_Duval_01",
-       "img10": "OFFICIAL:vi_Jason_and_Lucia_07"
+       "img4": "OFFICIAL:vi_Jason_Duval_10",
+       "img5": "OFFICIAL:vi_Jason_Duval_06",
+       "img6": "OFFICIAL:vi_Jason_Duval_02",
+       "img7": "OFFICIAL:vi_Jason_Duval_18",
+       "img8": "OFFICIAL:vi_Jason_Duval_01",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_07"
       },
       "scenes": [
        {
@@ -38152,7 +38151,7 @@
        {
         "id": "b5",
         "narration": "Jason, playing basketball.",
-        "image": "img4",
+        "image": "img1",
         "delivery": "amused",
         "focus": null,
         "motion": "push",
@@ -38167,7 +38166,7 @@
        {
         "id": "b6",
         "narration": "That's it. No text. Fans on Reddit lost it.",
-        "image": "img5",
+        "image": "img4",
         "delivery": "amused",
         "focus": null,
         "motion": "drift",
@@ -38182,7 +38181,7 @@
        {
         "id": "b7",
         "narration": "One joked he's played Jason so long, he can't congratulate anyone in more than three words.",
-        "image": "img6",
+        "image": "img5",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -38197,7 +38196,7 @@
        {
         "id": "b8",
         "narration": "Others answered the way Jason would: Yeah. Ok. Nice, Lu.",
-        "image": "img6",
+        "image": "img5",
         "delivery": "amused",
         "focus": null,
         "motion": "push",
@@ -38213,7 +38212,7 @@
        {
         "id": "b9",
         "narration": "Because in the game, Jason barely talks either. And Rockstar did that on purpose.",
-        "image": "img7",
+        "image": "img6",
         "delivery": "serious",
         "focus": null,
         "motion": "drift",
@@ -38228,7 +38227,7 @@
        {
         "id": "b10",
         "narration": "They looked at Steve McQueen, an actor famous for pulling lines out of scripts.",
-        "image": "img8",
+        "image": "img7",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -38243,7 +38242,7 @@
        {
         "id": "b11",
         "narration": "So is Rourke still in character, or is he just like that? It's not clear.",
-        "image": "img9",
+        "image": "img8",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -38258,7 +38257,7 @@
        {
         "id": "b12",
         "narration": "Cold, or the perfect Jason reply? Pick a side.",
-        "image": "img10",
+        "image": "img9",
         "delivery": null,
         "focus": null,
         "motion": "drift",
@@ -38316,7 +38315,7 @@
        ],
        "why": "written in session",
        "frame": {
-        "image": "img6",
+        "image": "img5",
         "zone": "lower"
        }
       }
@@ -38948,23 +38947,24 @@
       "thumb_text": "FAKE COUPLE",
       "hook_card": "ROBBED BY THEMSELVES",
       "hooks": [
-       "Jason and Lucia can get robbed in GTA 6. By Jason and Lucia."
+       "Jason and Lucia can get robbed in GTA 6."
       ],
       "chosen_hook": 0,
       "images": {
-       "img1": "CLIP:extended_look_10081b",
-       "img2": "CLIP:free_BrUkfMb7pj4_r0055_00005",
-       "img3": "OFFICIAL:vi_Jason_and_Lucia_07",
-       "img4": "OFFICIAL:vi_Jason_Duval_10",
-       "img5": "OFFICIAL:vi_Jason_and_Lucia_03",
-       "img6": "OFFICIAL:vi_Jason_and_Lucia_05",
-       "img7": "OFFICIAL:vi_Jason_and_Lucia_20",
-       "img8": "OFFICIAL:vi_Jason_and_Lucia_09"
+       "img1": "CLIP:trailer_2_00795",
+       "img2": "CLIP:trailer_2_00882",
+       "img3": "CLIP:free_BrUkfMb7pj4_r0055_00005",
+       "img4": "OFFICIAL:vi_Jason_and_Lucia_07",
+       "img5": "OFFICIAL:vi_Jason_Duval_10",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_05",
+       "img8": "OFFICIAL:vi_Jason_and_Lucia_20",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_09"
       },
       "scenes": [
        {
         "id": "b1",
-        "narration": "Jason and Lucia can get robbed in GTA 6. By Jason and Lucia.",
+        "narration": "Jason and Lucia can get robbed in GTA 6.",
         "image": "img1",
         "delivery": "curious",
         "focus": null,
@@ -38979,9 +38979,9 @@
        },
        {
         "id": "b2",
-        "narration": "You're driving along, and a red car is blocking the road.",
+        "narration": "By Jason and Lucia.",
         "image": "img2",
-        "delivery": null,
+        "delivery": "amused",
         "focus": null,
         "motion": "push",
         "transition": "cut",
@@ -38994,11 +38994,26 @@
        },
        {
         "id": "b3",
-        "narration": "A couple wants your car, and the woman has a gun.",
-        "image": "img2",
+        "narration": "You're driving along, and a red car is blocking the road.",
+        "image": "img3",
         "delivery": null,
         "focus": null,
         "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "A couple wants your car, and the woman has a gun.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -39009,9 +39024,9 @@
         "fact": "A STRANGE COUPLE|WANTS YOUR CAR"
        },
        {
-        "id": "b4",
+        "id": "b5",
         "narration": "And they look a lot like these two.",
-        "image": "img3",
+        "image": "img4",
         "delivery": "surprised",
         "focus": null,
         "motion": "push",
@@ -39024,12 +39039,12 @@
         "markers": null
        },
        {
-        "id": "b5",
+        "id": "b6",
         "narration": "One player posted: I just got jumped by people cosplaying as Lucia and Jason?",
-        "image": "img3",
+        "image": "img4",
         "delivery": "amused",
         "focus": null,
-        "motion": "push",
+        "motion": "drift",
         "transition": "cut",
         "callout": null,
         "pop": null,
@@ -39040,39 +39055,8 @@
         "fact": "JUMPED BY|LUCIA AND JASON?"
        },
        {
-        "id": "b6",
-        "narration": "But players noticed something. They look like the old Jason and Lucia.",
-        "image": "img4",
-        "delivery": null,
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
         "id": "b7",
-        "narration": "In 2022, about 90 clips of the unfinished game leaked after a hack.",
-        "image": "img4",
-        "delivery": "serious",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "fact": "2022|THE BIG LEAK"
-       },
-       {
-        "id": "b8",
-        "narration": "That was our first look at them, and their faces were very different.",
+        "narration": "But players noticed something. They look like the old Jason and Lucia.",
         "image": "img5",
         "delivery": null,
         "focus": null,
@@ -39086,8 +39070,24 @@
         "markers": null
        },
        {
+        "id": "b8",
+        "narration": "In 2022, about 90 clips of the unfinished game leaked after a hack.",
+        "image": "img5",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "2022|THE BIG LEAK"
+       },
+       {
         "id": "b9",
-        "narration": "TheGamer says Rockstar kept those old models, and turned them into strangers.",
+        "narration": "That was our first look at them, and their faces were very different.",
         "image": "img6",
         "delivery": null,
         "focus": null,
@@ -39102,9 +39102,9 @@
        },
        {
         "id": "b10",
-        "narration": "So the real Jason and Lucia end up fighting their own first draft.",
+        "narration": "TheGamer says Rockstar kept those old models, and turned them into strangers.",
         "image": "img7",
-        "delivery": "excited",
+        "delivery": null,
         "focus": null,
         "motion": "push",
         "transition": "cut",
@@ -39117,11 +39117,26 @@
        },
        {
         "id": "b11",
-        "narration": "Brilliant joke, or a bit creepy? Pick a side.",
+        "narration": "So the real Jason and Lucia end up fighting their own first draft.",
         "image": "img8",
-        "delivery": null,
+        "delivery": "excited",
         "focus": null,
         "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b12",
+        "narration": "Brilliant joke, or a bit creepy? Pick a side.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
         "transition": "cut",
         "callout": null,
         "pop": null,

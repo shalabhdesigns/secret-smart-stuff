@@ -3472,10 +3472,9 @@
    "clip": "free_Ri94O2FlMGw",
    "start": 345.0,
    "end": 352.0,
-   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses) and the man in the teal tank top face each other",
+   "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses) and the man in the teal tank top face each other (15 Dec: from ~2 s the on-screen subtitle reads '...just get deported or something': do not use it in new scripts)",
    "source": "free",
-   "x": 0.6,
-   "avoid": "from ~2 s the subtitle reads '...just get deported or something' (15 Dec dry render)"
+   "x": 0.6
   },
   "free_Ri94O2FlMGw_03520": {
    "clip": "free_Ri94O2FlMGw",
