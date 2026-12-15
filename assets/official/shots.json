@@ -475,7 +475,7 @@
    "clip": "extended_look",
    "start": 1033.0,
    "end": 1036.03,
-   "shows": "Jason in a white tank top and cap shooting basketball under his stilt house (checked 24 Nov)",
+   "shows": "Jason in a white tank top and cap shooting basketball under his stilt house; x 0.35 shows his face first, then the shot (checked 15 Dec)",
    "x": 0.35
   },
   "extended_look_10360": {
@@ -1214,7 +1214,8 @@
    "clip": "trailer_2",
    "start": 79.5,
    "end": 81.4,
-   "shows": "Jason and Lucia sharing a drink at an outdoor bar"
+   "shows": "Jason and Lucia sharing a drink at an outdoor bar",
+   "x": 0.31
   },
   "trailer_1_00000": {
    "clip": "trailer_1",
@@ -1294,7 +1295,8 @@
    "clip": "trailer_2",
    "start": 88.23,
    "end": 89.5,
-   "shows": "Lucia in a white tank top and Jason in a black tee standing in a small kitchen, both faces clear (checked 23 Nov)"
+   "shows": "Lucia in a white tank top and Jason in a black tee standing in a small kitchen, both faces clear (checked 23 Nov)",
+   "x": 0.5
   },
   "trailer_2_00895": {
    "clip": "trailer_2",
@@ -3472,7 +3474,8 @@
    "end": 352.0,
    "shows": "Gameplay (Fox, free to use): Island Dreams cutscene: shirtless Jason (cap, sunglasses) and the man in the teal tank top face each other",
    "source": "free",
-   "x": 0.6
+   "x": 0.6,
+   "avoid": "from ~2 s the subtitle reads '...just get deported or something' (15 Dec dry render)"
   },
   "free_Ri94O2FlMGw_03520": {
    "clip": "free_Ri94O2FlMGw",
@@ -3923,13 +3926,6 @@
    "shows": "Gameplay (GameOn Sonu, free to use): the small red plane (N26614V) parked inside the vine-covered hangar, the open door behind",
    "source": "free",
    "x": 0.6
-  },
-  "extended_look_10081b": {
-   "clip": "extended_look",
-   "start": 1008.1,
-   "end": 1011.1,
-   "x": 0.55,
-   "shows": "Jason (backwards cap) and Lucia look out from a van down a sunny palm-lined alley, Jason's face clear (first 3 s of extended_look_10081)"
   }
  }
 }

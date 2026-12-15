@@ -291,7 +291,7 @@
    "avoid": "weapons"
   },
   "vi_Jason_Duval_06": {
-   "drop": 0.16,
+   "drop": 0.11,
    "game": "GTA VI",
    "shows": "Jason in a trucker cap and tank top at a bar counter, neon behind (15 Dec shotframes: clear bright Jason face at the top of the 9:16 crop)",
    "focus_x": 0.5
@@ -430,7 +430,7 @@
    "drop": 0.15,
    "game": "GTA VI",
    "shows": "Lucia in an orange prison jumpsuit with other inmates",
-   "focus_x": 0.5
+   "focus_x": 0.66
   },
   "vi_Lucia_Caminos_06": {
    "game": "GTA VI",

@@ -6720,12 +6720,12 @@ S["gta6-rourke-reply"] = dict(
     thumb_text="NO WORDS",
     hook_card="JASON SAID NOTHING",
     cover_lines=["LUCIA WON THE AWARD", "JASON SAID NOTHING", "JUST ONE PICTURE"],
-    cover_frame={"image": "img6", "zone": "lower"},   # vi_Jason_Duval_06: Jason at the bar, deadpan
+    cover_frame={"image": "img5", "zone": "lower"},   # vi_Jason_Duval_06: Jason at the bar, deadpan
     headline="Jason's wordless reply",
     open="motion",
     experiment="R11-real-people",
     beats=[
-        ("Jason's actor congratulated Lucia's actress without a single word.", "CLIP:free_Ri94O2FlMGw_03450", None,
+        ("Jason's actor congratulated Lucia's actress without a single word.", "CLIP:extended_look_10330", None,
          "curious"),
         ("On December 10, Manni Perez, who plays Lucia, won Best Performance at The Game Awards.",
          "OFFICIAL:vi_Lucia_Caminos_09", "MANNI L. PEREZ", None),
@@ -6924,7 +6924,8 @@ S["gta6-fake-couple"] = dict(
     open="motion",
     experiment="R10-jaw-drop-secret",
     beats=[
-        ("Jason and Lucia can get robbed in GTA 6. By Jason and Lucia.", "CLIP:extended_look_10081b", None, "curious"),
+        ("Jason and Lucia can get robbed in GTA 6.", "CLIP:trailer_2_00795", None, "curious"),
+        ("By Jason and Lucia.", "CLIP:trailer_2_00882", None, "amused"),
         ("You're driving along, and a red car is blocking the road.", "CLIP:free_BrUkfMb7pj4_r0055_00005", None, None),
         ("A couple wants your car, and the woman has a gun.", "FACT", "A STRANGE COUPLE|WANTS YOUR CAR", None),
         ("And they look a lot like these two.", "OFFICIAL:vi_Jason_and_Lucia_07", None, "surprised"),
