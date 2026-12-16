@@ -713,9 +713,9 @@ PLAN = [
  # 16 Dec run: no fresh gameplay -> 0 G1; people behind Jason and Lucia + one couple secret
  ("2026-12-17", "2026-12-17T12:00:00Z", "gta6-lucia-regular"),
  ("2026-12-17", "2026-12-17T14:00:00Z", "gta6-raul-nephew"),
- ("2026-12-17", "2026-12-17T17:00:00Z", "gta6-jason-confess"),
- ("2026-12-17", "2026-12-17T20:00:00Z", "gta6-actors-secret"),
- ("2026-12-17", "2026-12-18T02:00:00Z", "gta6-rourke-bafta"),
+ ("2026-12-17", "2026-12-17T17:00:00Z", "gta6-rourke-bafta"),    # F86: strongest people story in the slot Instagram holds least
+ ("2026-12-17", "2026-12-17T20:00:00Z", "gta6-jason-confess"),
+ ("2026-12-17", "2026-12-18T02:00:00Z", "gta6-actors-secret"),
 ]
 
 

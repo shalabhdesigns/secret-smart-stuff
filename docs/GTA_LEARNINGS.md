@@ -667,6 +667,28 @@ the next videos; identifying patterns and improving is Claude's job, not the own
     Mandy, Cal and Brian, and "what happens if you ..." clips. Used now without footage: conflict titles between two
     named people (Rourke/Lucia, Jessica Jones/Lucia, the fake couple).
 
+- F86 Eighth read (16 Dec 07:17 UTC). Instagram holds depend on the slot: since 8 Dec, 6 of 8 Reels posted at 02:00 UTC
+  stopped under 300 reach (median 124), against 1 of 7 at 17:00 (median 1,064), 3 of 7 at 12:00, 2 of 4 at 14:00 and 2 of 5
+  at 20:00. All since 20 Nov: 02:00 7 of 26, 17:00 2 of 25. YouTube shows no such gap (24 h median at 02:00: 1,136). Small
+  samples and different topics, so a lead, not proof. Change: from 17 Dec the strongest people story goes to 17:00 and the weakest for
+  Instagram to 02:00. Win if the 17:00 Reels stay at most 1 in 5 held by 22 Dec; if 02:00 is still mostly held then, post
+  that Reel at another hour than YouTube.
+  - 15 Dec (first day back at 5 Reels): lana 121, uta 127 and joker 124 held; hangar 1,084 and pigs 1,046 passed. 3 of 5 held.
+    uta had a 19.5 % skip, so the skip rate does not explain holds (F84 stays weak).
+  - G1 vs narrated, YouTube first 24 h, 12-15 Dec: G1 median 896 (8 videos: 252-1,304), narrated median 1,209 (12 videos:
+    931-2,907). 20 G1 in all, none broke out. hangar was the best G1 on Instagram in a week (1,084, 10 saves per 1,000).
+    0 G1 on 17 Dec: no fresh footage.
+  - jason-snub now 2,982 on YouTube. Its sequel (both leads on the BAFTA longlist) runs 17 Dec at 17:00. The two Rourke
+    stories of 16 Dec (F85 test) are made but held (auto-publish ended 15 Dec), so that test is not read yet.
+  - P1 stays (R12), E9 stays closed. Subscribers 114 on YouTube (+4 in a day), 21 on Instagram (no change).
+  - Web (viralgta6.com, copy of 15 Dec, ranked by views per hour; no length, likes or dates): MrBeast Gaming "GTA 6 Without
+    Breaking Any Laws!" 64.6M, "Jason Is Merciless" 16.1M, "I did not expect things to escalate so quickly..." 14.5M,
+    "Special gift for the police station" 13.7M, "Lucia's Perfect Revenge on Mandy" 11.5M, "Never Revive the Furry" 11.4M.
+    Pattern: a verdict on one named character, or a promise that something escalates. No 48-hour numbers published.
+    Used now: two-person conflict (Jason vs Lucia for one award; Jason confessing to Lucia).
+  - Pictures: an opening clip can hide the eyes behind the headline box too (trailer_2_00882 and extended_look_11609, both
+    in 16 Dec videos, both replaced before upload). Clips have no "drop", so openings must use clips with a low face.
+
 ## Long-form
 - "Who Is Lucia?" (8:10, public 29 Nov 15:30 UTC): 23 YouTube views at ~14 h, 0 likes, 0 comments; no retention
   data yet. Shorts viewers are not clicking through to long videos on their own. Change: from 1 Dec, 2 Shorts a day

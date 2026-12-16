@@ -40072,548 +40072,6 @@
   },
   {
    "action": "produce",
-   "topic": "gta6-jason-confess",
-   "fresh": true,
-   "nonce": "gta-footage-gta6-jason-confess-2026-12-17",
-   "day": "2026-12-17",
-   "topic_def": {
-    "id": "gta6-jason-confess",
-    "title": "Jason CONFESSES Something to Lucia in GTA 6",
-    "pillar": "gta6",
-    "notes": {
-     "object": "official GTA 6 footage",
-     "question": "Jason CONFESSES Something to Lucia in GTA 6",
-     "angle": "Couple secret (16 Dec): the meditation dialogue, 'we hooked up once'; Mandy is only a fan theory (FandomWire, Xboxygen).",
-     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
-     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
-     "official_images": "required",
-     "open_hook": true,
-     "words": [
-      65,
-      155
-     ],
-     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
-     "style": "story",
-     "badge": "GTA 6",
-     "script": {
-      "viable": true,
-      "title": "Jason CONFESSES Something to Lucia in GTA 6",
-      "thumb_text": "JASON CONFESSED",
-      "hook_card": "HIS CONFESSION",
-      "hooks": [
-       "Jason has a confession for Lucia. And you can miss it."
-      ],
-      "chosen_hook": 0,
-      "images": {
-       "img1": "CLIP:extended_look_03869",
-       "img2": "OFFICIAL:vi_Lucia_Caminos_09",
-       "img3": "OFFICIAL:vi_Lucia_Caminos_10",
-       "img4": "OFFICIAL:vi_Jason_Duval_02",
-       "img5": "OFFICIAL:vi_Jason_Duval_06",
-       "img6": "OFFICIAL:vi_Jason_Duval_10",
-       "img7": "OFFICIAL:vi_Jason_and_Lucia_13",
-       "img8": "OFFICIAL:vi_Jason_Duval_18",
-       "img9": "OFFICIAL:vi_Jason_and_Lucia_14"
-      },
-      "scenes": [
-       {
-        "id": "b1",
-        "narration": "Jason has a confession for Lucia. And you can miss it.",
-        "image": "img1",
-        "delivery": "curious",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b2",
-        "narration": "It only comes out when Lucia sits down to meditate.",
-        "image": "img2",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b3",
-        "narration": "That's when you hear old conversations again.",
-        "image": "img3",
-        "delivery": null,
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b4",
-        "narration": "And in one of them, Jason admits there was another woman.",
-        "image": "img4",
-        "delivery": "surprised",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b5",
-        "narration": "Yeah, okay, we hooked up once, but, you know, barely.",
-        "image": "img4",
-        "delivery": "amused",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "fact": "WE HOOKED UP ONCE|BUT, BARELY"
-       },
-       {
-        "id": "b6",
-        "narration": "And it was a long time ago.",
-        "image": "img5",
-        "delivery": "amused",
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b7",
-        "narration": "He never says her name.",
-        "image": "img6",
-        "delivery": "serious",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b8",
-        "narration": "Fans think it's Mandy, who says she and Jason were supposed to get married. It's still only a theory.",
-        "image": "img6",
-        "delivery": "excited",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "fact": "FANS SAY: MANDY|JUST A THEORY"
-       },
-       {
-        "id": "b9",
-        "narration": "Then he tells Lucia: I know how good I got it. I'm not gonna screw that up.",
-        "image": "img7",
-        "delivery": "warm",
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b10",
-        "narration": "Again.",
-        "image": "img8",
-        "delivery": "amused",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b11",
-        "narration": "If you were Lucia: forgive him, or walk out? Be honest.",
-        "image": "img9",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       }
-      ],
-      "facts": [
-       {
-        "claim": "FandomWire (28 Nov 2026): in an optional dialogue heard during Lucia's meditation, Jason says 'Yeah, okay, we hooked up once, but, you know, barely. And it was a long time ago.' and 'I know how good I got it. I'm not gonna screw that up... again.' He never names the woman; fans suspect Mandy, who claims in the Pipework mission that they were supposed to get married; 'still a theory'.",
-        "sources": [
-         "https://fandomwire.com/gta-6-hidden-dialogue-confirms-jason-mandy-history/"
-        ],
-        "main": true
-       },
-       {
-        "claim": "Xboxygen (15 Dec 2026): Lucia's optional meditation sessions let players hear earlier conversations between characters; Mandy is never named in this one.",
-        "sources": [
-         "https://www.xboxygen.com/en/News-en/376228-gta-6-hidden-dialogue-jason-mandy-relationship"
-        ],
-        "main": true
-       }
-      ],
-      "description": "When Lucia meditates in GTA 6, you can hear Jason admit to another woman: 'Yeah, okay, we hooked up once, but, you know, barely.' He never names her. Fans suspect Mandy, but that's only a theory.\nSources: FandomWire, Xboxygen.",
-      "hashtags": [
-       "#GTA6",
-       "#JasonAndLucia",
-       "#GTA6EasterEgg"
-      ],
-      "affiliate_product": null,
-      "written_by": "Claude in session (verified)",
-      "experiment": "R10-jaw-drop-secret",
-      "open": "motion",
-      "headline": "Jason confesses to Lucia",
-      "cover": {
-       "image": "img1",
-       "lines": [
-        "JASON TOLD LUCIA",
-        "ABOUT ANOTHER WOMAN",
-        "FANS THINK THEY KNOW"
-       ],
-       "why": "written in session",
-       "frame": {
-        "shot": "trailer_1_00728",
-        "f": 0.5,
-        "x": 0.3
-       }
-      }
-     },
-     "publish_at": "2026-12-17T17:00:00Z",
-     "batch": "gta6-launch-footage",
-     "seo": {
-      "category_id": "20",
-      "hashtags": [
-       "#GTA6",
-       "#GTAVI",
-       "#GrandTheftAuto6"
-      ],
-      "tags": [
-       "GTA 6",
-       "GTA VI",
-       "Grand Theft Auto 6",
-       "Grand Theft Auto VI",
-       "GTA 6 news",
-       "GTA 6 trailer",
-       "Rockstar Games",
-       "Vice City",
-       "Jason and Lucia",
-       "Leonida"
-      ]
-     },
-     "open": "motion"
-    }
-   }
-  },
-  {
-   "action": "produce",
-   "topic": "gta6-actors-secret",
-   "fresh": true,
-   "nonce": "gta-footage-gta6-actors-secret-2026-12-17",
-   "day": "2026-12-17",
-   "topic_def": {
-    "id": "gta6-actors-secret",
-    "title": "GTA 6's Jason and Lucia Actors Hid This for YEARS",
-    "pillar": "gta6",
-    "notes": {
-     "object": "official GTA 6 footage",
-     "question": "GTA 6's Jason and Lucia Actors Hid This for YEARS",
-     "angle": "R11 (16 Dec): Mike Forbs (Boobie Ike) on years of secrecy and a 2020 start for the leads (VGTimes, iXBT).",
-     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
-     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
-     "official_images": "required",
-     "open_hook": true,
-     "words": [
-      65,
-      155
-     ],
-     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
-     "style": "story",
-     "badge": "GTA 6",
-     "script": {
-      "viable": true,
-      "title": "GTA 6's Jason and Lucia Actors Hid This for YEARS",
-      "thumb_text": "YEARS OF SECRETS",
-      "hook_card": "THEY TOLD NOBODY",
-      "hooks": [
-       "Jason and Lucia's actors reportedly started on GTA 6 back in 2020."
-      ],
-      "chosen_hook": 0,
-      "images": {
-       "img1": "CLIP:extended_look_10132",
-       "img2": "OFFICIAL:vi_Boobie_Ike_01",
-       "img3": "OFFICIAL:vi_Boobie_Ike_03",
-       "img4": "OFFICIAL:vi_Boobie_Ike_02",
-       "img5": "OFFICIAL:vi_Vice_City_11",
-       "img6": "OFFICIAL:vi_Jason_and_Lucia_03",
-       "img7": "OFFICIAL:vi_Jason_and_Lucia_09"
-      },
-      "scenes": [
-       {
-        "id": "b1",
-        "narration": "Jason and Lucia's actors reportedly started on GTA 6 back in 2020.",
-        "image": "img1",
-        "delivery": "curious",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b2",
-        "narration": "That's from a man who kept the same secret. Mike Forbs, the actor behind Boobie Ike.",
-        "image": "img2",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": "BOOBIE IKE",
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b3",
-        "narration": "At his audition, nobody told him what the game was.",
-        "image": "img3",
-        "delivery": null,
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b4",
-        "narration": "Only when rehearsals began did he find out. It was GTA 6.",
-        "image": "img3",
-        "delivery": "surprised",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "fact": "THE SECRET GAME:|GTA 6"
-       },
-       {
-        "id": "b5",
-        "narration": "Then came the rules. No photos in the studio. No talking about it. For almost five years.",
-        "image": "img3",
-        "delivery": "serious",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "fact": "NO PHOTOS|NO TALKING"
-       },
-       {
-        "id": "b6",
-        "narration": "To become Boobie, he shaved his beard.",
-        "image": "img4",
-        "delivery": null,
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b7",
-        "narration": "Then he spent half a day surrounded by about 100 cameras, just making faces.",
-        "image": "img4",
-        "delivery": "amused",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null,
-        "fact": "HALF A DAY|100 CAMERAS"
-       },
-       {
-        "id": "b8",
-        "narration": "He says great things take time.",
-        "image": "img5",
-        "delivery": "warm",
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b9",
-        "narration": "And if he's right about 2020, Jason and Lucia's actors had to stay quiet even longer.",
-        "image": "img6",
-        "delivery": null,
-        "focus": null,
-        "motion": "drift",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       },
-       {
-        "id": "b10",
-        "narration": "Who's the first person you would have told? Be honest.",
-        "image": "img7",
-        "delivery": null,
-        "focus": null,
-        "motion": "push",
-        "transition": "cut",
-        "callout": null,
-        "pop": null,
-        "arrow": null,
-        "card_text": null,
-        "tone": "normal",
-        "markers": null
-       }
-      ],
-      "facts": [
-       {
-        "claim": "VGTimes (24 Nov 2026) and iXBT (25 Nov 2026), from Mike Forbs' interview with the creator Burak: he plays Boobie Ike and worked on GTA 6 from 2021 to early 2026, nearly five years; he auditioned without knowing the project and learned it was GTA 6 when rehearsals began; confidentiality rules barred discussing it or taking photos in the studio; he shaved his facial hair and spent half a day in a capture rig with about 100 cameras; he said Manni L. Perez and Dylan Rourke started in 2020; 'Great things take time.'",
-        "sources": [
-         "https://vgtimes.com/gaming-news/175555-gta-6-actor-says-he-worked-on-the-game-for-nearly-five-years.html",
-         "https://ixbt.games/en/news/2026/11/25/pocti-piat-let-v-taine-akter-gta-vi-rasskazal-o-rabote-nad-igroi.html"
-        ],
-        "main": true
-       }
-      ],
-      "description": "Mike Forbs, who plays Boobie Ike, says he auditioned without knowing it was GTA 6, then kept quiet for almost five years. He also says Jason and Lucia's actors started back in 2020; Rockstar hasn't confirmed that.\nSources: VGTimes, iXBT.",
-      "hashtags": [
-       "#GTA6",
-       "#JasonAndLucia",
-       "#BoobieIke"
-      ],
-      "affiliate_product": null,
-      "written_by": "Claude in session (verified)",
-      "experiment": "R11-real-people",
-      "open": "motion",
-      "headline": "Hidden for years",
-      "cover": {
-       "image": "img1",
-       "lines": [
-        "THE ACTORS HID THIS",
-        "NO PHOTOS. NO TALKING",
-        "FOR YEARS"
-       ],
-       "why": "written in session",
-       "frame": {
-        "shot": "extended_look_10132",
-        "f": 0.5,
-        "x": 0.4
-       }
-      }
-     },
-     "publish_at": "2026-12-17T20:00:00Z",
-     "batch": "gta6-launch-footage",
-     "seo": {
-      "category_id": "20",
-      "hashtags": [
-       "#GTA6",
-       "#GTAVI",
-       "#GrandTheftAuto6"
-      ],
-      "tags": [
-       "GTA 6",
-       "GTA VI",
-       "Grand Theft Auto 6",
-       "Grand Theft Auto VI",
-       "GTA 6 news",
-       "GTA 6 trailer",
-       "Rockstar Games",
-       "Vice City",
-       "Jason and Lucia",
-       "Leonida"
-      ]
-     },
-     "open": "motion"
-    }
-   }
-  },
-  {
-   "action": "produce",
    "topic": "gta6-rourke-bafta",
    "fresh": true,
    "nonce": "gta-footage-gta6-rourke-bafta-2026-12-17",
@@ -40881,6 +40339,548 @@
        "frame": {
         "image": "img2",
         "zone": "lower"
+       }
+      }
+     },
+     "publish_at": "2026-12-17T17:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-jason-confess",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-jason-confess-2026-12-17",
+   "day": "2026-12-17",
+   "topic_def": {
+    "id": "gta6-jason-confess",
+    "title": "Jason CONFESSES Something to Lucia in GTA 6",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "Jason CONFESSES Something to Lucia in GTA 6",
+     "angle": "Couple secret (16 Dec): the meditation dialogue, 'we hooked up once'; Mandy is only a fan theory (FandomWire, Xboxygen).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "Jason CONFESSES Something to Lucia in GTA 6",
+      "thumb_text": "JASON CONFESSED",
+      "hook_card": "HIS CONFESSION",
+      "hooks": [
+       "Jason has a confession for Lucia. And you can miss it."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_03869",
+       "img2": "OFFICIAL:vi_Lucia_Caminos_09",
+       "img3": "OFFICIAL:vi_Lucia_Caminos_10",
+       "img4": "OFFICIAL:vi_Jason_Duval_02",
+       "img5": "OFFICIAL:vi_Jason_Duval_06",
+       "img6": "OFFICIAL:vi_Jason_Duval_10",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_13",
+       "img8": "OFFICIAL:vi_Jason_Duval_18",
+       "img9": "OFFICIAL:vi_Jason_and_Lucia_14"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason has a confession for Lucia. And you can miss it.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "It only comes out when Lucia sits down to meditate.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "That's when you hear old conversations again.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "And in one of them, Jason admits there was another woman.",
+        "image": "img4",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b5",
+        "narration": "Yeah, okay, we hooked up once, but, you know, barely.",
+        "image": "img4",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "WE HOOKED UP ONCE|BUT, BARELY"
+       },
+       {
+        "id": "b6",
+        "narration": "And it was a long time ago.",
+        "image": "img5",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "He never says her name.",
+        "image": "img6",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b8",
+        "narration": "Fans think it's Mandy, who says she and Jason were supposed to get married. It's still only a theory.",
+        "image": "img6",
+        "delivery": "excited",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "FANS SAY: MANDY|JUST A THEORY"
+       },
+       {
+        "id": "b9",
+        "narration": "Then he tells Lucia: I know how good I got it. I'm not gonna screw that up.",
+        "image": "img7",
+        "delivery": "warm",
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Again.",
+        "image": "img8",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b11",
+        "narration": "If you were Lucia: forgive him, or walk out? Be honest.",
+        "image": "img9",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "FandomWire (28 Nov 2026): in an optional dialogue heard during Lucia's meditation, Jason says 'Yeah, okay, we hooked up once, but, you know, barely. And it was a long time ago.' and 'I know how good I got it. I'm not gonna screw that up... again.' He never names the woman; fans suspect Mandy, who claims in the Pipework mission that they were supposed to get married; 'still a theory'.",
+        "sources": [
+         "https://fandomwire.com/gta-6-hidden-dialogue-confirms-jason-mandy-history/"
+        ],
+        "main": true
+       },
+       {
+        "claim": "Xboxygen (15 Dec 2026): Lucia's optional meditation sessions let players hear earlier conversations between characters; Mandy is never named in this one.",
+        "sources": [
+         "https://www.xboxygen.com/en/News-en/376228-gta-6-hidden-dialogue-jason-mandy-relationship"
+        ],
+        "main": true
+       }
+      ],
+      "description": "When Lucia meditates in GTA 6, you can hear Jason admit to another woman: 'Yeah, okay, we hooked up once, but, you know, barely.' He never names her. Fans suspect Mandy, but that's only a theory.\nSources: FandomWire, Xboxygen.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonAndLucia",
+       "#GTA6EasterEgg"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R10-jaw-drop-secret",
+      "open": "motion",
+      "headline": "Jason confesses to Lucia",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "JASON TOLD LUCIA",
+        "ABOUT ANOTHER WOMAN",
+        "FANS THINK THEY KNOW"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "trailer_1_00728",
+        "f": 0.5,
+        "x": 0.3
+       }
+      }
+     },
+     "publish_at": "2026-12-17T20:00:00Z",
+     "batch": "gta6-launch-footage",
+     "seo": {
+      "category_id": "20",
+      "hashtags": [
+       "#GTA6",
+       "#GTAVI",
+       "#GrandTheftAuto6"
+      ],
+      "tags": [
+       "GTA 6",
+       "GTA VI",
+       "Grand Theft Auto 6",
+       "Grand Theft Auto VI",
+       "GTA 6 news",
+       "GTA 6 trailer",
+       "Rockstar Games",
+       "Vice City",
+       "Jason and Lucia",
+       "Leonida"
+      ]
+     },
+     "open": "motion"
+    }
+   }
+  },
+  {
+   "action": "produce",
+   "topic": "gta6-actors-secret",
+   "fresh": true,
+   "nonce": "gta-footage-gta6-actors-secret-2026-12-17",
+   "day": "2026-12-17",
+   "topic_def": {
+    "id": "gta6-actors-secret",
+    "title": "GTA 6's Jason and Lucia Actors Hid This for YEARS",
+    "pillar": "gta6",
+    "notes": {
+     "object": "official GTA 6 footage",
+     "question": "GTA 6's Jason and Lucia Actors Hid This for YEARS",
+     "angle": "R11 (16 Dec): Mike Forbs (Boobie Ike) on years of secrecy and a 2020 start for the leads (VGTimes, iXBT).",
+     "format_rules": "GTA 6 SERIES - STORY FORMAT (owner, 18 Nov 2026; these win over everything else):\nThe owner's verdict on the old scripts: unnatural, badly built sentences, confusing, lines that don't say what they mean, no burning curiosity. So: tell it like a real person telling a friend the most interesting thing they heard today. Natural complete sentences, clear on one listen, real personality, a hook that makes people NEED the answer, reveals that escalate, a payoff that makes them say 'wow', then a comment question.\nBAD (never write like this): 'Game Boy Color GTA 2 added two.' / 'Power Up Gaming: first fully written, voiced lead.' / 'Twenty-nine years. Quite the loading screen.' / 'Now you know the answer to...'\nGOOD (style examples only - every video needs its OWN opening; never copy these): 'Go back to 1997, the very first Grand Theft Auto. At the start, you picked who to play as, and four of them were women.' / 'So what's actually new about Lucia? She's the first woman who leads a GTA story.'\nFOOTAGE: every beat shows Rockstar's OFFICIAL GTA VI footage: in \"images\", each value is exactly 'CLIP:<shot_id>' from the SHOT LIST below. Use 'OFFICIAL:<id>' (screenshot catalogue) only for GTA 5 (the cover v_c670974867, Los Santos v_24ba6644de / v_fdac18d437 / v_07edb091bb, the map v_3360902d78) when the line is about GTA 5, for one beat. Open on striking footage that fits the hook. A NEW shot every beat (10-20 different shots); a shot may come back only as a deliberate callback. Never use a shot marked avoid.\nSHOTS MATCH WORDS: a line about a person shows that person (Jason, Lucia), a place shows that place, an action shows that action. Read the SHOT LIST descriptions and pick the closest. Abstract lines (prices, dates, sizes) show on-mood footage with the number as a short callout.\nREAL PEOPLE: when the brief quotes a Rockstar or Take-Two person, use their exact words, say who they are, put 'QUOTE: <NAME>, <COMPANY>' in that beat's callout, and show a PLACE on that beat (never a character's face, so no one thinks the character is the real person). Never invent or reword a quote.\nFOR THE REVIEWERS: the game IS the topic, so Rockstar's official footage and characters are the approved pictures (commentary on the game), not 'a brand or logo as the subject'.\nFACTS: every number, date and claim comes from the verified brief or your sources. Rumours are never facts: say plainly who claims it ('fans think', 'one report says'). If a fact needs heavy hedging, drop it. The TITLE asserts nothing unconfirmed. No story spoilers beyond Rockstar's trailers. Never pretend the footage is our gameplay.\nLENGTH: 110-170 words (about 45-70 seconds); as long as the story needs, never padded.\nVERIFIED BRIEF: the angle below was researched and checked: use ITS facts, ITS wording and ITS sources first.\nLOOK AND FEEL: follow this video's own FORMAT (structure, pace, opening style); each video must feel different.\n\nSHOT LIST (CLIP:<id> | length | what it shows):\n@@SHOT_LIST@@\n\nSCREENSHOT CATALOGUE (OFFICIAL:<id> | game | what it shows; mainly for GTA 5):\nv_07edb091bb | GTA V | GTA V: Los Santos skyline at sunset with a palm tree in front (the GTA 5 city)\nv_9ca23774eb | GTA V | GTA V: the three GTA 5 heroes Franklin, Michael and Trevor posing together (cut-out on black)\nv_7f4ce4e75d | GTA V | GTA Online (GTA 5's world): a tattooed person in a cyan top in front of a graffiti-painted custom car (no casino; checked 23 Nov)\nv_24ba6644de | GTA V | GTA V: sunny Los Santos downtown towers and palm trees (the GTA 5 city by day)\nv_a9877dd12c | GTA V | GTA V: blue striped sports cars racing on a road at sunset\nv_a457313ec2 | GTA V | GTA V: helicopter flying over Los Santos on a sunny day\nv_fdac18d437 | GTA V | GTA V: Los Santos skyline at dusk over a lake and hills\nv_3360902d78 | GTA V | GTA V: the official map of Los Santos and Blaine County (whole GTA 5 map)\nv_c670974867 | GTA V | GTA V: the official GTA 5 cover art (2013 box art, with the 'Grand Theft Auto V' logo)\nv_bd8dd92adc | GTA V | GTA Online (GTA 5's world): museum plaza with palm trees on a sunny day",
+     "critic_rules": "\nGTA 6 series: the footage is OFFICIAL Rockstar GTA VI trailer footage (and GTA V screenshots) and that is required: never mark it down as game art or logos. Judge the SCRIPT hardest: BLOCKING if any sentence is unclear, unnatural or a fragment, if the hook creates no real curiosity, if the build doesn't escalate or the payoff doesn't land, if a person/place/action line shows something clearly different, or if a rumour is stated as fact.",
+     "official_images": "required",
+     "open_hook": true,
+     "words": [
+      65,
+      155
+     ],
+     "cover_rule": "The words are the QUESTION or the mystery only, 2-5 words, and never give away the answer. Keep them off faces.",
+     "style": "story",
+     "badge": "GTA 6",
+     "script": {
+      "viable": true,
+      "title": "GTA 6's Jason and Lucia Actors Hid This for YEARS",
+      "thumb_text": "YEARS OF SECRETS",
+      "hook_card": "THEY TOLD NOBODY",
+      "hooks": [
+       "Jason and Lucia's actors reportedly started on GTA 6 back in 2020."
+      ],
+      "chosen_hook": 0,
+      "images": {
+       "img1": "CLIP:extended_look_10132",
+       "img2": "OFFICIAL:vi_Boobie_Ike_01",
+       "img3": "OFFICIAL:vi_Boobie_Ike_03",
+       "img4": "OFFICIAL:vi_Boobie_Ike_02",
+       "img5": "OFFICIAL:vi_Vice_City_11",
+       "img6": "OFFICIAL:vi_Jason_and_Lucia_03",
+       "img7": "OFFICIAL:vi_Jason_and_Lucia_09"
+      },
+      "scenes": [
+       {
+        "id": "b1",
+        "narration": "Jason and Lucia's actors reportedly started on GTA 6 back in 2020.",
+        "image": "img1",
+        "delivery": "curious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b2",
+        "narration": "That's from a man who kept the same secret. Mike Forbs, the actor behind Boobie Ike.",
+        "image": "img2",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": "BOOBIE IKE",
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b3",
+        "narration": "At his audition, nobody told him what the game was.",
+        "image": "img3",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b4",
+        "narration": "Only when rehearsals began did he find out. It was GTA 6.",
+        "image": "img3",
+        "delivery": "surprised",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "THE SECRET GAME:|GTA 6"
+       },
+       {
+        "id": "b5",
+        "narration": "Then came the rules. No photos in the studio. No talking about it. For almost five years.",
+        "image": "img3",
+        "delivery": "serious",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "NO PHOTOS|NO TALKING"
+       },
+       {
+        "id": "b6",
+        "narration": "To become Boobie, he shaved his beard.",
+        "image": "img4",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b7",
+        "narration": "Then he spent half a day surrounded by about 100 cameras, just making faces.",
+        "image": "img4",
+        "delivery": "amused",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null,
+        "fact": "HALF A DAY|100 CAMERAS"
+       },
+       {
+        "id": "b8",
+        "narration": "He says great things take time.",
+        "image": "img5",
+        "delivery": "warm",
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b9",
+        "narration": "And if he's right about 2020, Jason and Lucia's actors had to stay quiet even longer.",
+        "image": "img6",
+        "delivery": null,
+        "focus": null,
+        "motion": "drift",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       },
+       {
+        "id": "b10",
+        "narration": "Who's the first person you would have told? Be honest.",
+        "image": "img7",
+        "delivery": null,
+        "focus": null,
+        "motion": "push",
+        "transition": "cut",
+        "callout": null,
+        "pop": null,
+        "arrow": null,
+        "card_text": null,
+        "tone": "normal",
+        "markers": null
+       }
+      ],
+      "facts": [
+       {
+        "claim": "VGTimes (24 Nov 2026) and iXBT (25 Nov 2026), from Mike Forbs' interview with the creator Burak: he plays Boobie Ike and worked on GTA 6 from 2021 to early 2026, nearly five years; he auditioned without knowing the project and learned it was GTA 6 when rehearsals began; confidentiality rules barred discussing it or taking photos in the studio; he shaved his facial hair and spent half a day in a capture rig with about 100 cameras; he said Manni L. Perez and Dylan Rourke started in 2020; 'Great things take time.'",
+        "sources": [
+         "https://vgtimes.com/gaming-news/175555-gta-6-actor-says-he-worked-on-the-game-for-nearly-five-years.html",
+         "https://ixbt.games/en/news/2026/11/25/pocti-piat-let-v-taine-akter-gta-vi-rasskazal-o-rabote-nad-igroi.html"
+        ],
+        "main": true
+       }
+      ],
+      "description": "Mike Forbs, who plays Boobie Ike, says he auditioned without knowing it was GTA 6, then kept quiet for almost five years. He also says Jason and Lucia's actors started back in 2020; Rockstar hasn't confirmed that.\nSources: VGTimes, iXBT.",
+      "hashtags": [
+       "#GTA6",
+       "#JasonAndLucia",
+       "#BoobieIke"
+      ],
+      "affiliate_product": null,
+      "written_by": "Claude in session (verified)",
+      "experiment": "R11-real-people",
+      "open": "motion",
+      "headline": "Hidden for years",
+      "cover": {
+       "image": "img1",
+       "lines": [
+        "THE ACTORS HID THIS",
+        "NO PHOTOS. NO TALKING",
+        "FOR YEARS"
+       ],
+       "why": "written in session",
+       "frame": {
+        "shot": "extended_look_10132",
+        "f": 0.5,
+        "x": 0.4
        }
       }
      },
