@@ -6959,6 +6959,236 @@ S["gta6-fake-couple"] = dict(
 )
 
 
+# ---- 17 Dec 2026 (16 Dec run): 0 G1 (no fresh footage), 5 stories around Jason, Lucia and the people behind them ----
+TABP_LIVE = "https://tabplugins.com/gta-6s-rumored-lucia-actor-breaks-silence-with-rare-live-appearance/"
+RETRO_LIVE = "https://www.retrocade.store/manni-perez-addresses-gta-6-lucia-casting-rumours/"
+GG_LIVE = "https://games.gg/news/gta-6-lucia-actress-manni-perez-livestream-viral/"
+IG_LIVE = "https://insider-gaming.com/gta-6s-rumored-lucia-refuses-to-acknowledge-the-game-in-new-livestream/"
+HF_LIVE = "https://www.hypefresh.com/gta-6-lucia-actress-manni-l-perez-shares-pre-fame-waitress-story-and-studio-life/"
+FW_RAUL = "https://fandomwire.com/gta-6-raul-bautista-actor-manny-perez-almost-rejected-role/"
+LH_YES = "https://leonidahub.org/en/news/how-each-actor-said-yes-to-gta-6-the-stories-behind-the-cast"
+NBC_RAUL = "https://notebookcheck.net/gta-6-actor-manny-perez-bought-a-ps5-just-to-play-the-game-he-s-part-of.1459748.0.html"
+FW_HOOKUP = "https://fandomwire.com/gta-6-hidden-dialogue-confirms-jason-mandy-history/"
+XBG_HOOKUP = "https://www.xboxygen.com/en/News-en/376228-gta-6-hidden-dialogue-jason-mandy-relationship"
+VGT_FORBS = "https://vgtimes.com/gaming-news/175555-gta-6-actor-says-he-worked-on-the-game-for-nearly-five-years.html"
+IXBT_FORBS = "https://ixbt.games/en/news/2026/11/25/pocti-piat-let-v-taine-akter-gta-vi-rasskazal-o-rabote-nad-igroi.html"
+NAC_BAFTA = "https://www.nacionale.com/en/articles/why-wasnt-dylan-rourke-nominated-game-awards-gta-6-jason-bafta-longlist"
+BEE_BAFTA = "https://beebom.com/bafta-game-awards-2027-longlist/"
+VGC_BAFTA = "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/"
+
+S["gta6-lucia-regular"] = dict(
+    # R11 real person behind Lucia, in her own public words. Her pay is unknown and we say so.
+    title="GTA 6's Lucia Told Everyone She's NOT Rich",
+    thumb_text="NOT RICH",
+    hook_card="NO MILLIONAIRE",
+    cover_lines=["LUCIA'S ACTRESS", "SAYS SHE'S NOT RICH", "THEN GTA 6 CAME OUT"],
+    cover_frame={"image": "img2", "zone": "lower"},   # vi_Lucia_Caminos_10: Lucia close-up in purple neon
+    headline="Lucia's actress: not rich",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Lucia's actress went live and told everyone: I am not rich, people.", "CLIP:extended_look_07899", None,
+         "curious"),
+        ("This was October. Fans only suspected Manni Perez was Lucia.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("So the chat filled up with: Hi Lucia. Vice City. When does the NDA end?", "FACT",
+         "HI LUCIA. WHEN DOES|THE NDA END?", "amused"),
+        ("She didn't answer a single one.", "OFFICIAL:vi_Lucia_Caminos_09", None, None),
+        ("Instead she talked about her cooking, her dog, and her small used car.", "CLIP:extended_look_09026", None,
+         "warm"),
+        ("Her words: I ain't no millionaire. I'm a regular person.", "OFFICIAL:vi_Lucia_Caminos_08", "NO MILLIONAIRE", None),
+        ("A few weeks later, GTA 6 came out. It made 3.79 billion dollars in one day.", "FACT",
+         "$3.79 BILLION|IN ONE DAY", "surprised"),
+        ("And the credits proved the fans right. She was Lucia all along.", "OFFICIAL:vi_Lucia_Caminos_05", None,
+         "excited"),
+        ("What did Rockstar pay her? Nobody outside knows. She's never said.", "OFFICIAL:vi_Lucia_Caminos_03", None,
+         None),
+        ("But last week, the regular person won Best Performance.", "OFFICIAL:vi_Lucia_Caminos_02", None, "warm"),
+        ("Should the stars get a share of those billions? Yes or no?", "CLIP:extended_look_10196", None, None),
+    ],
+    facts=[
+        {"claim": "Tab Plugins (26 Oct 2026) + Retrocade (27 Oct 2026): weeks before release, Manni Perez held an "
+                  "11-minute Instagram Live; she said she is not wealthy, drives a small used sedan and does her own "
+                  "cooking; 'I am not rich, people.' 'I ain't no millionaire ... I'm a regular person.' GAMES.GG: she "
+                  "talked about cooking and living with her dog and ignored GTA comments; Rockstar had not confirmed her.",
+         "sources": [TABP_LIVE, RETRO_LIVE, GG_LIVE], "main": True},
+        {"claim": "Insider Gaming (26 Oct 2026): commenters asked 'hi Lucia', 'Vice City' and 'When does the NDA end?'; "
+                  "she didn't acknowledge these.", "sources": [IG_LIVE], "main": True},
+        {"claim": "HypeFresh (15 Dec 2026): Rockstar's credits listed her as Lucia on 19 Nov; GTA VI reportedly made $3.79 "
+                  "billion on its first day; she has never published her pay; she won Best Performance on 10 Dec.",
+         "sources": [HF_LIVE], "main": True},
+    ],
+    description="Weeks before GTA 6, Manni L. Perez went live on Instagram: 'I am not rich, people. I ain't no "
+                "millionaire.' Then the credits named her as Lucia, and the game made $3.79 billion in a day. What she was "
+                "paid has never been made public.\nSources: Tab Plugins, Retrocade, GAMES.GG, Insider Gaming, HypeFresh.",
+    hashtags=["#GTA6", "#LuciaCaminos", "#ManniPerez"],
+)
+
+S["gta6-raul-nephew"] = dict(
+    # A funny human story: the nephew who made him say yes. Not the biography told on 10 Dec (raul-perez).
+    title="GTA 6's Bank Robber Said NO Until His NEPHEW Spoke Up",
+    thumb_text="HE SAID NO",
+    hook_card="NO TO GTA 6",
+    cover_lines=["HE SAID NO TO GTA 6", "ONE CALL CHANGED IT", "THANK HIS NEPHEW"],
+    cover_frame={"image": "img4", "zone": "lower"},   # Raul on the yacht
+    headline="He said no to GTA 6",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason and Lucia's bank robbing partner almost wasn't in GTA 6. His actor said no.",
+         "CLIP:free_9FL_IE9FJnM_r0115_00000", None, "curious"),
+        ("He's Manny Perez, and he plays Raul Bautista.", "OFFICIAL:vi_Raul_Bautista_01", "RAUL BAUTISTA", None),
+        ("About four years ago, his agent called about a video game. He said he had no time to play games.", "FACT",
+         "NO TIME TO|PLAY GAMES", "amused"),
+        ("Almost a year later, the agent tried again. So Manny called his nephew.", "OFFICIAL:vi_Raul_Bautista_02", None,
+         None),
+        ("And his nephew said: Bro, we've been waiting 13 years for that game.", "FACT", "BRO, WE'VE BEEN|WAITING 13 YEARS",
+         "excited"),
+        ("Suddenly, he had time.", "OFFICIAL:vi_Raul_Bautista_03", None, "amused"),
+        ("He told his agent to lock this thing ASAP.", "OFFICIAL:vi_Raul_Bautista_04", None, None),
+        ("He spent about three years on it. Now he calls it the biggest career break and opportunity I've ever had.",
+         "FACT", "THE BIGGEST|CAREER BREAK", "warm"),
+        ("He even bought a PS5 to play it. And he's struggling. He calls the controller the stick.",
+         "OFFICIAL:vi_Raul_Bautista_02", None, "amused"),
+        ("Who would yell at you for saying no to GTA 6? Tell me.", "OFFICIAL:vi_Raul_Bautista_04", None, None),
+    ],
+    facts=[
+        {"claim": "FandomWire (6 Dec 2026, citing the Providence Journal and LA Times): Manny Perez plays bank robber Raul "
+                  "Bautista; first contacted about four years ago, he said he didn't have time to play games; approached "
+                  "again almost a year later he called his nephew: 'Bro, we've been waiting 13 years for that game'; he "
+                  "told his agent to 'lock this thing ASAP'; about three years of work; 'the biggest career break and "
+                  "opportunity I've ever had'; he bought a PS5 and finds the controller challenging.",
+         "sources": [FW_RAUL, LH_YES], "main": True},
+        {"claim": "Notebookcheck (25 Nov 2026): he bought a PS5 to play the game and jokingly called the DualSense "
+                  "controller 'the stick'.", "sources": [NBC_RAUL], "main": True},
+    ],
+    description="Manny Perez plays Raul Bautista, GTA 6's bank robber. He first said he had no time for games. Then he "
+                "called his nephew: 'Bro, we've been waiting 13 years for that game.'\nSources: FandomWire (citing the "
+                "Providence Journal and LA Times), Leonida Hub, Notebookcheck.",
+    hashtags=["#GTA6", "#GTAVI", "#RaulBautista"],
+)
+
+S["gta6-jason-confess"] = dict(
+    # Couple secret with Jason's exact words. Mandy is fans' theory and said so.
+    title="Jason CONFESSES Something to Lucia in GTA 6",
+    thumb_text="JASON CONFESSED",
+    hook_card="HIS CONFESSION",
+    cover_lines=["JASON TOLD LUCIA", "ABOUT ANOTHER WOMAN", "FANS THINK THEY KNOW"],
+    cover_frame={"shot": "trailer_1_00728", "f": 0.5, "x": 0.3},   # Lucia leaning over Jason, motel (faces list)
+    headline="Jason confesses to Lucia",
+    open="motion",
+    experiment="R10-jaw-drop-secret",
+    beats=[
+        ("Jason has a confession for Lucia. And you can miss it.", "CLIP:extended_look_03869", None, "curious"),
+        ("It only comes out when Lucia sits down to meditate.", "OFFICIAL:vi_Lucia_Caminos_09", None, None),
+        ("That's when you hear old conversations again.", "OFFICIAL:vi_Lucia_Caminos_10", None, None),
+        ("And in one of them, Jason admits there was another woman.", "OFFICIAL:vi_Jason_Duval_02", None, "surprised"),
+        ("Yeah, okay, we hooked up once, but, you know, barely.", "FACT", "WE HOOKED UP ONCE|BUT, BARELY", "amused"),
+        ("And it was a long time ago.", "OFFICIAL:vi_Jason_Duval_06", None, "amused"),
+        ("He never says her name.", "OFFICIAL:vi_Jason_Duval_10", None, "serious"),
+        ("Fans think it's Mandy, who says she and Jason were supposed to get married. It's still only a theory.", "FACT",
+         "FANS SAY: MANDY|JUST A THEORY", "excited"),
+        ("Then he tells Lucia: I know how good I got it. I'm not gonna screw that up.", "OFFICIAL:vi_Jason_and_Lucia_13",
+         None, "warm"),
+        ("Again.", "OFFICIAL:vi_Jason_Duval_18", None, "amused"),
+        ("If you were Lucia: forgive him, or walk out? Be honest.", "OFFICIAL:vi_Jason_and_Lucia_14", None, None),
+    ],
+    facts=[
+        {"claim": "FandomWire (28 Nov 2026): in an optional dialogue heard during Lucia's meditation, Jason says 'Yeah, "
+                  "okay, we hooked up once, but, you know, barely. And it was a long time ago.' and 'I know how good I got "
+                  "it. I'm not gonna screw that up... again.' He never names the woman; fans suspect Mandy, who claims in "
+                  "the Pipework mission that they were supposed to get married; 'still a theory'.",
+         "sources": [FW_HOOKUP], "main": True},
+        {"claim": "Xboxygen (15 Dec 2026): Lucia's optional meditation sessions let players hear earlier conversations "
+                  "between characters; Mandy is never named in this one.", "sources": [XBG_HOOKUP], "main": True},
+    ],
+    description="When Lucia meditates in GTA 6, you can hear Jason admit to another woman: 'Yeah, okay, we hooked up once, "
+                "but, you know, barely.' He never names her. Fans suspect Mandy, but that's only a theory.\nSources: "
+                "FandomWire, Xboxygen.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#GTA6EasterEgg"],
+)
+
+S["gta6-actors-secret"] = dict(
+    # How long the leads' actors kept quiet, told through the one man who has talked about it (Mike Forbs).
+    title="GTA 6's Jason and Lucia Actors Hid This for YEARS",
+    thumb_text="YEARS OF SECRETS",
+    hook_card="THEY TOLD NOBODY",
+    cover_lines=["THE ACTORS HID THIS", "NO PHOTOS. NO TALKING", "FOR YEARS"],
+    cover_frame={"shot": "extended_look_10132", "f": 0.5, "x": 0.4},   # Lucia + Jason, sunny alley (faces list)
+    headline="Hidden for years",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason and Lucia's actors reportedly started on GTA 6 back in 2020.", "CLIP:extended_look_10132", None,
+         "curious"),
+        ("That's from a man who kept the same secret. Mike Forbs, the actor behind Boobie Ike.",
+         "OFFICIAL:vi_Boobie_Ike_01", "BOOBIE IKE", None),
+        ("At his audition, nobody told him what the game was.", "OFFICIAL:vi_Boobie_Ike_03", None, None),
+        ("Only when rehearsals began did he find out. It was GTA 6.", "FACT", "THE SECRET GAME:|GTA 6", "surprised"),
+        ("Then came the rules. No photos in the studio. No talking about it. For almost five years.", "FACT",
+         "NO PHOTOS|NO TALKING", "serious"),
+        ("To become Boobie, he shaved his beard.", "OFFICIAL:vi_Boobie_Ike_02", None, None),
+        ("Then he spent half a day surrounded by about 100 cameras, just making faces.", "FACT",
+         "HALF A DAY|100 CAMERAS", "amused"),
+        ("He says great things take time.", "OFFICIAL:vi_Vice_City_11", None, "warm"),
+        ("And if he's right about 2020, Jason and Lucia's actors had to stay quiet even longer.",
+         "OFFICIAL:vi_Jason_and_Lucia_03", None, None),
+        ("Who's the first person you would have told? Be honest.", "OFFICIAL:vi_Jason_and_Lucia_09", None, None),
+    ],
+    facts=[
+        {"claim": "VGTimes (24 Nov 2026) and iXBT (25 Nov 2026), from Mike Forbs' interview with the creator Burak: he plays "
+                  "Boobie Ike and worked on GTA 6 from 2021 to early 2026, nearly five years; he auditioned without "
+                  "knowing the project and learned it was GTA 6 when rehearsals began; confidentiality rules barred "
+                  "discussing it or taking photos in the studio; he shaved his facial hair and spent half a day in a "
+                  "capture rig with about 100 cameras; he said Manni L. Perez and Dylan Rourke started in 2020; 'Great "
+                  "things take time.'", "sources": [VGT_FORBS, IXBT_FORBS], "main": True},
+    ],
+    description="Mike Forbs, who plays Boobie Ike, says he auditioned without knowing it was GTA 6, then kept quiet for "
+                "almost five years. He also says Jason and Lucia's actors started back in 2020; Rockstar hasn't confirmed "
+                "that.\nSources: VGTimes, iXBT.",
+    hashtags=["#GTA6", "#JasonAndLucia", "#BoobieIke"],
+)
+
+S["gta6-rourke-bafta"] = dict(
+    # Sequel to jason-snub (2,982 on YouTube, our best first day): the BAFTA longlist has him, next to Lucia's actress.
+    title="GTA 6's Jason Actor Is Now Up AGAINST Lucia",
+    thumb_text="JASON VS LUCIA",
+    hook_card="JASON VS LUCIA",
+    cover_lines=["JASON WAS LEFT OUT", "NOW HE FACES LUCIA", "ONE AWARD"],
+    cover_frame={"image": "img2", "zone": "lower"},   # vi_Jason_Duval_02: Jason leaning out of the car, clear face
+    headline="Jason vs Lucia",
+    open="motion",
+    experiment="R11-real-people",
+    beats=[
+        ("Jason's actor is back in the awards race.", "CLIP:trailer_2_01418", None, "excited"),
+        ("He's Dylan Rourke. In November, The Game Awards left him off the Best Performance list.",
+         "OFFICIAL:vi_Jason_Duval_02", "DYLAN ROURKE", None),
+        ("Lucia's actress was on it. And on December 10, she won.", "OFFICIAL:vi_Lucia_Caminos_06", None, None),
+        ("Rourke was in the crowd. He led the standing ovation.", "FACT", "HE STOOD UP|FOR HER", "warm"),
+        ("But BAFTA has an award for leading roles too.", "OFFICIAL:vi_Jason_Duval_11", None, "curious"),
+        ("And on its longlist, both of them are there.", "OFFICIAL:vi_ULTIMATE_EDITION_02", "BOTH OF THEM", "surprised"),
+        ("So now it's Jason against Lucia.", "OFFICIAL:vi_Jason_and_Lucia_06", None, "excited"),
+        ("And against James Bond, Batman and Wolverine.", "FACT", "PLUS JAMES BOND|BATMAN, WOLVERINE", "amused"),
+        ("It's only a longlist. The final names come out on March 11.", "OFFICIAL:vi_Jason_Duval_10", None, None),
+        ("Some fans said his Jason was fine, just not award-worthy.", "OFFICIAL:vi_Jason_Duval_06", None, "serious"),
+        ("Others said quiet is exactly who Jason is.", "OFFICIAL:vi_Jason_Duval_18", None, None),
+        ("So who wins this one: Jason or Lucia? Pick one.", "OFFICIAL:vi_ULTIMATE_EDITION_01", None, None),
+    ],
+    facts=[
+        {"claim": "Nacionale (Dec 2026): Dylan Rourke was not among the five Best Performance nominees announced 17 Nov 2026; "
+                  "Manni L. Perez was, and won on 10 Dec; Rourke led a standing ovation (LADbible); BAFTA longlisted him for "
+                  "Performer in a Leading Role on 8 Dec 2026; final nominations 11 March 2027; some fans called his voice "
+                  "fine but not award-worthy, or suited to a quiet character.", "sources": [NAC_BAFTA], "main": True},
+        {"claim": "Beebom (10 Dec 2026) and VGC (8 Dec 2026): the BAFTA 2027 longlist for Performer in a Leading Role "
+                  "includes Dylan Rourke (Jason), Manni L. Perez (Lucia), Patrick Gibson (James Bond), Shai Matheson "
+                  "(Batman) and Liam McIntyre (Wolverine).", "sources": [BEE_BAFTA, VGC_BAFTA], "main": True},
+    ],
+    description="The Game Awards left Jason's actor, Dylan Rourke, off the Best Performance list. BAFTA's longlist has him, "
+                "right next to Lucia's actress, Manni L. Perez. Final nominees come out on 11 March 2027.\nSources: "
+                "Nacionale, Beebom, VGC.",
+    hashtags=["#GTA6", "#JasonDuval", "#DylanRourke"],
+)
+
+
 def build(topic: str, v: dict) -> dict:
     images, scenes = {}, []
     for i, beat in enumerate(v["beats"], 1):

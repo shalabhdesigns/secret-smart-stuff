@@ -387,6 +387,16 @@ V = {
   "R9 older GTA (15 Dec): Robert Bogue auditioned for 60+ GTA 6 characters and never heard back (TechRadar, GamesRadar)."),
   "gta6-lucia-marvel": ("Jessica Jones LOCKED Up GTA 6's Lucia Years Ago",
   "R11 famous name (15 Dec): Manni L. Perez as Tina in Jessica Jones, shoved in a dog kennel (ComingSoon, TVmaze)."),
+  "gta6-lucia-regular": ("GTA 6's Lucia Told Everyone She's NOT Rich",
+  "R11 (16 Dec): Manni Perez's October Instagram Live, 'I am not rich, people', vs the $3.79B first day (Tab Plugins, Retrocade, Insider Gaming, HypeFresh)."),
+  "gta6-raul-nephew": ("GTA 6's Bank Robber Said NO Until His NEPHEW Spoke Up",
+  "R11 (16 Dec): Manny Perez (Raul) turned the role down until his nephew said 'Bro, we've been waiting 13 years for that game' (FandomWire)."),
+  "gta6-jason-confess": ("Jason CONFESSES Something to Lucia in GTA 6",
+  "Couple secret (16 Dec): the meditation dialogue, 'we hooked up once'; Mandy is only a fan theory (FandomWire, Xboxygen)."),
+  "gta6-actors-secret": ("GTA 6's Jason and Lucia Actors Hid This for YEARS",
+  "R11 (16 Dec): Mike Forbs (Boobie Ike) on years of secrecy and a 2020 start for the leads (VGTimes, iXBT)."),
+  "gta6-rourke-bafta": ("GTA 6's Jason Actor Is Now Up AGAINST Lucia",
+  "R11, sequel to jason-snub (16 Dec): both leads on the BAFTA longlist (Nacionale, Beebom, VGC)."),
   "gta6-fake-couple": ("A FAKE Jason and Lucia Will Rob You in GTA 6",
   "Couple secret (15 Dec): the 2022 leak models roam the game as carjackers (TheGamer, BroBible)."),
   "gta6-wrong-jason": ("Fans Named the WRONG Actor as GTA 6's Jason",
@@ -700,6 +710,12 @@ PLAN = [
  ("2026-12-16", "2026-12-16T17:00:00Z", "gta6-lucia-marvel"),
  ("2026-12-16", "2026-12-16T20:00:00Z", "gta6-fake-couple"),
  ("2026-12-16", "2026-12-17T02:00:00Z", "gta6-wrong-jason"),
+ # 16 Dec run: no fresh gameplay -> 0 G1; people behind Jason and Lucia + one couple secret
+ ("2026-12-17", "2026-12-17T12:00:00Z", "gta6-lucia-regular"),
+ ("2026-12-17", "2026-12-17T14:00:00Z", "gta6-raul-nephew"),
+ ("2026-12-17", "2026-12-17T17:00:00Z", "gta6-jason-confess"),
+ ("2026-12-17", "2026-12-17T20:00:00Z", "gta6-actors-secret"),
+ ("2026-12-17", "2026-12-18T02:00:00Z", "gta6-rourke-bafta"),
 ]
 
 
