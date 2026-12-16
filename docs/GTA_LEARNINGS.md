@@ -913,7 +913,7 @@ the next videos; identifying patterns and improving is Claude's job, not the own
 ## Numbers
 
 <!-- AUTO:START -->
-_Numbers updated 2026-12-16 07:12 UTC by scripts/gta_learn.py (GTA videos only; no API cost)._
+_Numbers updated 2026-12-16 07:15 UTC by scripts/gta_learn.py (GTA videos only; no API cost)._
 
 **Accounts:** youtube 110 (first seen 15); instagram 21 (first seen 1)
 
