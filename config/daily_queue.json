@@ -40878,9 +40878,8 @@
        ],
        "why": "written in session",
        "frame": {
-        "shot": "extended_look_10196",
-        "f": 0.5,
-        "x": 0.5
+        "image": "img3",
+        "zone": "lower"
        }
       }
      },
