@@ -1,9 +1,13 @@
 {
- "collected_at": "2026-12-15T19:39:06Z",
+ "collected_at": "2026-12-16T11:48:37Z",
  "errors": [
   "@simplethingshistories: ERROR: [youtube:tab] @simplethingshistories: This channel does not have a shorts tab"
  ],
  "all_titles": [
+  {
+   "channel": "@historyofsimplethings",
+   "title": "December 15, 2026"
+  },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Railways Use Crushed Stones Under Tracks?"
@@ -1199,10 +1203,6 @@
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Salt Was Once So Valuable It Was Used as Money?"
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Breakfast Cereal Was Invented to Stop Bad Habits?"
   },
   {
    "channel": "@nameexplain",
