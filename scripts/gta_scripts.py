@@ -7029,17 +7029,17 @@ S["gta6-raul-nephew"] = dict(
     thumb_text="HE SAID NO",
     hook_card="NO TO GTA 6",
     cover_lines=["HE REFUSED GTA 6", "ONE CALL CHANGED IT", "THANK HIS NEPHEW"],
-    cover_frame={"image": "img2", "zone": "lower"},   # vi_Raul_Bautista_01: Raul on the phone, face clear (one call changed it)
+    cover_frame={"image": "img3", "zone": "lower"},   # vi_Raul_Bautista_01: Raul on the phone, face clear (one call changed it)
     headline="He said no to GTA 6",
     open="motion",
     experiment="R11-real-people",
     beats=[
         ("Jason and Lucia's bank robber friend first said no to GTA 6.",
          "CLIP:free_9FL_IE9FJnM_r0115_00400", None, "curious"),
-        ("He's Manny Perez, and he plays Raul Bautista.", "OFFICIAL:vi_Raul_Bautista_01", "RAUL BAUTISTA", None),
+        ("He's Manny Perez, and he plays Raul Bautista.", "OFFICIAL:vi_Raul_Bautista_04", "RAUL BAUTISTA", None),
         ("About four years ago, his agent called about a video game. He said he had no time to play games.", "FACT",
          "NO TIME TO|PLAY GAMES", "amused"),
-        ("Almost a year later, the agent tried again. So Manny called his nephew.", "OFFICIAL:vi_Raul_Bautista_02", None,
+        ("Almost a year later, the agent tried again. So Manny called his nephew.", "OFFICIAL:vi_Raul_Bautista_01", None,
          None),
         ("And his nephew said: Bro, we've been waiting 13 years for that game.", "FACT", "BRO, WE'VE BEEN|WAITING 13 YEARS",
          "excited"),
@@ -7048,7 +7048,7 @@ S["gta6-raul-nephew"] = dict(
         ("He spent about three years on it. Now he calls it the biggest career break and opportunity I've ever had.",
          "FACT", "THE BIGGEST|CAREER BREAK", "warm"),
         ("He even bought a PS5 to play it. And he's struggling. He calls the controller the stick.",
-         "OFFICIAL:vi_Raul_Bautista_02", None, "amused"),
+         "OFFICIAL:vi_Raul_Bautista_03", None, "amused"),
         ("Who would yell at you for saying no to GTA 6? Tell me.", "OFFICIAL:vi_Raul_Bautista_04", None, None),
     ],
     facts=[
@@ -7113,7 +7113,7 @@ S["gta6-actors-secret"] = dict(
     thumb_text="YEARS OF SECRETS",
     hook_card="THEY TOLD NOBODY",
     cover_lines=["THE ACTORS HID THIS", "NO PHOTOS. NO TALKING", "FOR YEARS"],
-    cover_frame={"image": "img6", "zone": "lower"},   # vi_Jason_and_Lucia_03: both faces, daylight
+    cover_frame={"shot": "extended_look_10196", "f": 0.5, "x": 0.5},   # Lucia close-up, Jason behind (last used 9 Dec)
     headline="Hidden for years",
     open="motion",
     experiment="R11-real-people",

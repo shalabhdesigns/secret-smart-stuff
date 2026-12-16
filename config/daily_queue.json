@@ -39842,10 +39842,9 @@
       "chosen_hook": 0,
       "images": {
        "img1": "CLIP:free_9FL_IE9FJnM_r0115_00400",
-       "img2": "OFFICIAL:vi_Raul_Bautista_01",
-       "img3": "OFFICIAL:vi_Raul_Bautista_02",
-       "img4": "OFFICIAL:vi_Raul_Bautista_03",
-       "img5": "OFFICIAL:vi_Raul_Bautista_04"
+       "img2": "OFFICIAL:vi_Raul_Bautista_04",
+       "img3": "OFFICIAL:vi_Raul_Bautista_01",
+       "img4": "OFFICIAL:vi_Raul_Bautista_03"
       },
       "scenes": [
        {
@@ -39943,7 +39942,7 @@
        {
         "id": "b7",
         "narration": "He told his agent to lock this thing ASAP.",
-        "image": "img5",
+        "image": "img2",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -39958,7 +39957,7 @@
        {
         "id": "b8",
         "narration": "He spent about three years on it. Now he calls it the biggest career break and opportunity I've ever had.",
-        "image": "img5",
+        "image": "img2",
         "delivery": "warm",
         "focus": null,
         "motion": "push",
@@ -39974,7 +39973,7 @@
        {
         "id": "b9",
         "narration": "He even bought a PS5 to play it. And he's struggling. He calls the controller the stick.",
-        "image": "img3",
+        "image": "img4",
         "delivery": "amused",
         "focus": null,
         "motion": "drift",
@@ -39989,7 +39988,7 @@
        {
         "id": "b10",
         "narration": "Who would yell at you for saying no to GTA 6? Tell me.",
-        "image": "img5",
+        "image": "img2",
         "delivery": null,
         "focus": null,
         "motion": "push",
@@ -40039,7 +40038,7 @@
        ],
        "why": "written in session",
        "frame": {
-        "image": "img2",
+        "image": "img3",
         "zone": "lower"
        }
       }
@@ -40879,8 +40878,9 @@
        ],
        "why": "written in session",
        "frame": {
-        "image": "img6",
-        "zone": "lower"
+        "shot": "extended_look_10196",
+        "f": 0.5,
+        "x": 0.5
        }
       }
      },

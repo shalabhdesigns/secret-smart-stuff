@@ -562,7 +562,8 @@
   "vi_Raul_Bautista_02": {
    "drop": 0.1,
    "game": "GTA VI",
-   "shows": "man driving a luxury car with a red leather interior",
+   "shows": "Raul driving a luxury car with a red leather interior (16 Dec: at focus 0.48 a pistol shows in his hand)",
+   "avoid": "pistol in the 9:16 crop",
    "focus_x": 0.48
   },
   "vi_Raul_Bautista_03": {
