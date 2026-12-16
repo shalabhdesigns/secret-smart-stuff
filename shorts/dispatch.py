@@ -118,9 +118,21 @@ def _iso(s: str) -> float | None:
         return None
 
 
+def auto_period_on(now: float | None = None) -> bool:
+    """The owner's auto-publish period (approval.auto_until, UTC day; same rule as run_command.auto_mode).
+    After it, nothing is approved without his yes."""
+    from .config import load
+    a = load().pipeline.get("approval") or {}
+    until = str(a.get("auto_until") or "")
+    day = time.strftime("%Y-%m-%d", time.gmtime(now or time.time()))
+    return a.get("mode") == "auto" and (not until or day <= until)
+
+
 def deadline_publish(state, now: float | None = None) -> dict:
     from pathlib import Path
     now = now or time.time()
+    if not auto_period_on(now):      # 16 Dec 2026: the period ended; held videos wait for the owner's yes
+        return {"deadline": [], "auto_publish": "ended"}
     done = set(json.loads(state.get_setting("deadline_done") or "[]"))
     qf = Path(__file__).resolve().parent.parent / "config" / "daily_queue.json"
     queue = json.loads(qf.read_text()).get("queue") or [] if qf.exists() else []
