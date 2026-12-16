@@ -888,3 +888,35 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - 07:30 (17 Dec) Fans Named the WRONG Actor as GTA 6's Jason
   - Fixed after the dry renders: faces hidden behind the headline box (all stills with a high face now sit lower),
     two-line headlines, a hook shot with an offensive subtitle, dark or turned-away openings.
+
+## 16 Dec 2026 (daily run, 12:41 IST)
+- **Today's 5 videos are made and checked, but HELD: they need the owner's yes.** His auto-publish period ended 15 Dec and
+  no extension was found (repo, config, state, GitHub). Nothing was approved or uploaded. He got one phone notification.
+  - To publish: he answers (in the run's chat), then dispatch `{"action":"approve","job":"<job>","publish_at":"<slot>"}` to
+    command.yml. To extend: change `approval.auto_until` to the date he names.
+  - Waiting jobs: gta6-rourke-reply-v1 (17:30 IST), gta6-haines-ghosted-v1 (19:30), gta6-lucia-marvel-v1 (22:30),
+    gta6-fake-couple-v3 (01:30), gta6-wrong-jason-v3 (07:30).
+  - **Safety net changed:** `deadline_publish` ignored the end date and would have published these 90 min before each slot.
+    It now stops after `auto_until`, and works again by itself when that date is extended.
+  - Fixed before upload: the fake couple's 2nd beat and the wrong-Jason opening hid Jason's eyes. Remade with the same
+    voice ($0).
+- **G1 gameplay vs narrated (YouTube, first 24 h, 12-15 Dec):** G1 median 896 (8 videos), narrated 1,209 (12 videos). 20 G1,
+  no breakout. Best narrated: jason-snub, now 2,982.
+- **Instagram:** 3 of yesterday's 5 Reels were held (lana, uta, joker, ~120 reach each). New lead (F86): since 8 Dec, 6 of 8
+  Reels at 07:30 IST were held, only 1 of 7 at 22:30 IST. The strongest story now goes to 22:30 IST.
+- **P1** stays. **E9** stays closed. Subscribers 114 (+4), Instagram 21 (no change). No format killed or doubled today.
+- **Web:** top GTA 6 Shorts are still rule tests and one-character verdicts ("Without Breaking Any Laws!" 64.6M, "Jason Is
+  Merciless" 16.1M). No 48-hour numbers are published.
+- **Gameplay footage: out.** footage_left.py = 1 (LOW), and that cut is unusable. No shots added. Last alert 14 Dec, so
+  none today; **the 17 Dec run sends it** if still LOW.
+- **Cost:** last 24 h $0.30 ($0.05-0.07 a Short, voice only). Waste $0 so far; if today's videos are never published, all
+  $0.30 is waste. If there is still no answer tomorrow, stop making new videos until he answers.
+- **Long video:** none (Wednesday; 1 a week now). "WORST Days" 156 views after 3.6 days. Next: Saturday, written Friday.
+- **Tomorrow (17 Dec), IST - 5 people stories (0 G1), checked on dry renders; also need his yes to publish:**
+  - 17:30 GTA 6's Lucia Told Everyone She's NOT Rich
+  - 19:30 GTA 6's Bank Robber Said NO Until His NEPHEW Spoke Up
+  - 22:30 GTA 6's Jason Actor Is Now Up AGAINST Lucia (BAFTA longlist)
+  - 01:30 (18 Dec) Jason CONFESSES Something to Lucia in GTA 6
+  - 07:30 (18 Dec) GTA 6's Jason and Lucia Actors Hid This for YEARS
+  - Fixed after the dry renders: two dark openings, cut-off faces of Raul and Boobie, a pistol in one Raul still, three covers.
+- **Lesson:** a dispatched run uses the code from the moment it was dispatched. Push first, then dispatch (2 wasted remakes, $0).
