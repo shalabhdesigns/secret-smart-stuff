@@ -32312,10 +32312,10 @@
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:extended_look_07899",
+   "img1": "CLIP:free_95zY2c2IKxg_04529",
    "img2": "OFFICIAL:vi_Lucia_Caminos_10",
    "img3": "OFFICIAL:vi_Lucia_Caminos_09",
-   "img4": "CLIP:extended_look_09026",
+   "img4": "OFFICIAL:vi_Jason_and_Lucia_20",
    "img5": "OFFICIAL:vi_Lucia_Caminos_08",
    "img6": "OFFICIAL:vi_Lucia_Caminos_05",
    "img7": "OFFICIAL:vi_Lucia_Caminos_03",
@@ -32547,11 +32547,11 @@
   "thumb_text": "HE SAID NO",
   "hook_card": "NO TO GTA 6",
   "hooks": [
-   "Jason and Lucia's bank robbing partner almost wasn't in GTA 6. His actor said no."
+   "Jason and Lucia's bank robber friend first said no to GTA 6."
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:free_9FL_IE9FJnM_r0115_00000",
+   "img1": "CLIP:free_9FL_IE9FJnM_r0115_00400",
    "img2": "OFFICIAL:vi_Raul_Bautista_01",
    "img3": "OFFICIAL:vi_Raul_Bautista_02",
    "img4": "OFFICIAL:vi_Raul_Bautista_03",
@@ -32560,7 +32560,7 @@
   "scenes": [
    {
     "id": "b1",
-    "narration": "Jason and Lucia's bank robbing partner almost wasn't in GTA 6. His actor said no.",
+    "narration": "Jason and Lucia's bank robber friend first said no to GTA 6.",
     "image": "img1",
     "delivery": "curious",
     "focus": null,
@@ -32749,7 +32749,7 @@
    ],
    "why": "written in session",
    "frame": {
-    "image": "img4",
+    "image": "img2",
     "zone": "lower"
    }
   }
@@ -32764,12 +32764,12 @@
   ],
   "chosen_hook": 0,
   "images": {
-   "img1": "CLIP:extended_look_03869",
+   "img1": "CLIP:trailer_1_00728",
    "img2": "OFFICIAL:vi_Lucia_Caminos_09",
    "img3": "OFFICIAL:vi_Lucia_Caminos_10",
    "img4": "OFFICIAL:vi_Jason_Duval_02",
    "img5": "OFFICIAL:vi_Jason_Duval_06",
-   "img6": "OFFICIAL:vi_Jason_Duval_10",
+   "img6": "OFFICIAL:vi_Jason_Duval_11",
    "img7": "OFFICIAL:vi_Jason_and_Lucia_13",
    "img8": "OFFICIAL:vi_Jason_Duval_18",
    "img9": "OFFICIAL:vi_Jason_and_Lucia_14"
@@ -32997,8 +32997,8 @@
   "images": {
    "img1": "CLIP:extended_look_10132",
    "img2": "OFFICIAL:vi_Boobie_Ike_01",
-   "img3": "OFFICIAL:vi_Boobie_Ike_03",
-   "img4": "OFFICIAL:vi_Boobie_Ike_02",
+   "img3": "OFFICIAL:vi_Boobie_Ike_02",
+   "img4": "OFFICIAL:vi_Boobie_Ike_03",
    "img5": "OFFICIAL:vi_Vice_City_11",
    "img6": "OFFICIAL:vi_Jason_and_Lucia_03",
    "img7": "OFFICIAL:vi_Jason_and_Lucia_09"
@@ -33188,9 +33188,8 @@
    ],
    "why": "written in session",
    "frame": {
-    "shot": "extended_look_10132",
-    "f": 0.5,
-    "x": 0.4
+    "image": "img6",
+    "zone": "lower"
    }
   }
  },
@@ -33209,7 +33208,7 @@
    "img3": "OFFICIAL:vi_Lucia_Caminos_06",
    "img4": "OFFICIAL:vi_Jason_Duval_11",
    "img5": "OFFICIAL:vi_ULTIMATE_EDITION_02",
-   "img6": "OFFICIAL:vi_Jason_and_Lucia_06",
+   "img6": "CLIP:extended_look_10132",
    "img7": "OFFICIAL:vi_Jason_Duval_10",
    "img8": "OFFICIAL:vi_Jason_Duval_06",
    "img9": "OFFICIAL:vi_Jason_Duval_18",
@@ -33436,8 +33435,9 @@
    ],
    "why": "written in session",
    "frame": {
-    "image": "img2",
-    "zone": "lower"
+    "shot": "trailer_2_01418",
+    "f": 0.5,
+    "x": 0.42
    }
   }
  }

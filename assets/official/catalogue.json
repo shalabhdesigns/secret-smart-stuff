@@ -32,19 +32,22 @@
    "focus_x": 0.45
   },
   "vi_Boobie_Ike_01": {
+   "drop": 0.1,
    "game": "GTA VI",
    "shows": "man in a patterned shirt sitting in a leather chair in an office (Boobie Ike)",
    "focus_x": 0.5
   },
   "vi_Boobie_Ike_02": {
+   "drop": 0.18,
    "game": "GTA VI",
    "shows": "two men outside a neon-lit club 'Jack of Hearts' at night",
-   "focus_x": 0.5
+   "focus_x": 0.37
   },
   "vi_Boobie_Ike_03": {
+   "drop": 0.12,
    "game": "GTA VI",
    "shows": "close-up of a man with gold chain in purple club light holding a phone",
-   "focus_x": 0.5
+   "focus_x": 0.44
   },
   "vi_Boobie_Ike_04": {
    "game": "GTA VI",
@@ -433,9 +436,10 @@
    "focus_x": 0.66
   },
   "vi_Lucia_Caminos_06": {
+   "drop": 0.12,
    "game": "GTA VI",
    "shows": "Lucia dancing at a party in pink light",
-   "focus_x": 0.45
+   "focus_x": 0.56
   },
   "vi_Lucia_Caminos_07": {
    "game": "GTA VI",
@@ -556,16 +560,19 @@
    "focus_x": 0.55
   },
   "vi_Raul_Bautista_02": {
+   "drop": 0.1,
    "game": "GTA VI",
    "shows": "man driving a luxury car with a red leather interior",
-   "focus_x": 0.6
+   "focus_x": 0.48
   },
   "vi_Raul_Bautista_03": {
+   "drop": 0.12,
    "game": "GTA VI",
    "shows": "man in a white shirt on a yacht with the city skyline behind",
-   "focus_x": 0.8
+   "focus_x": 0.66
   },
   "vi_Raul_Bautista_04": {
+   "drop": 0.12,
    "game": "GTA VI",
    "shows": "man in a white suit at a night party with neon lights",
    "focus_x": 0.45
