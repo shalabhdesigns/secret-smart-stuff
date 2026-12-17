@@ -920,3 +920,31 @@ Results of each scheduled run while the owner is away (newest last). Simple word
   - 07:30 (18 Dec) GTA 6's Jason and Lucia Actors Hid This for YEARS
   - Fixed after the dry renders: two dark openings, cut-off faces of Raul and Boobie, a pistol in one Raul still, three covers.
 - **Lesson:** a dispatched run uses the code from the moment it was dispatched. Push first, then dispatch (2 wasted remakes, $0).
+
+## 17 Dec 2026 (daily run, 12:41 IST)
+- **10 finished videos are HELD. They need the owner's yes.** Auto-publish ended 15 Dec and no answer was found (repo, config,
+  GitHub, state). Nothing was approved or uploaded, so nothing has gone public since 16 Dec 07:30 IST. He got a phone
+  notification.
+  - If he says yes: approve in the run's chat or dispatch `{"action":"approve","job":"<job>","publish_at":"<slot>"}`. About 6
+    uploads a day are possible, so 5 + 5. To extend auto-publish: change `approval.auto_until` to the date he names.
+  - 17 Dec set (IST): gta6-lucia-regular-v1 17:30, gta6-raul-nephew-v1 19:30, gta6-rourke-bafta-v1 22:30,
+    gta6-jason-confess-v1 01:30 (18 Dec), gta6-actors-secret-v1 07:30 (18 Dec).
+  - 18 Dec set (the 16 Dec videos, if he says yes): gta6-rourke-reply-v1 17:30, gta6-haines-ghosted-v1 19:30,
+    gta6-lucia-marvel-v1 22:30, gta6-fake-couple-v3 01:30 (19 Dec), gta6-wrong-jason-v3 07:30 (19 Dec).
+  - **Publish lucia-marvel and lucia-regular first if it gets late:** both say "last week" about the 10 Dec awards (good until about 20 Dec).
+- **No new videos planned for 18 Dec.** 5 finished ones are waiting for those slots; more would only be waste. The 05:47 IST run
+  will find no plan, make nothing while videos wait, and send its normal "waiting for your review" Telegram message.
+  Once the held videos are cleared and the plan is still empty, that run would try an old-style everyday-things video (the
+  pause also ended 15 Dec); it should stop at the script step because the paid API is off. Not tested.
+- **Today's 5 videos: all made, match.jpg and covers looked at.** No fixes needed. Small flaw left in: raul-nephew opens on Lucia
+  while the line is about "Jason and Lucia's bank robber friend". Gameplay creators are credited.
+- **G1 gameplay vs narrated (YouTube, first 24 h, 13-16 Dec):** G1 median 852 (6 videos), narrated 1,209 (10). No breakout.
+  jason-snub is our best GTA Short on YouTube: 3,142.
+- **Instagram:** reach fell to 88 on 16 Dec (2,831 the day before). 3 of the 5 Reels of 15 Dec were held by Instagram.
+- **P1** stays. **E9** stays closed. Subscribers 114, Instagram 21 (no change). No format killed or doubled.
+- **Web:** top GTA 6 Shorts are still verdicts on one character or place ("Jason Is Merciless" 17.2M). No 48-hour numbers published.
+- **Gameplay footage: out.** footage_left.py = 1 (LOW), that cut is unusable. No shots added.
+- **Cost:** last 24 h $0.26 ($0.05-0.06 a Short, voice only). About $0.56 of finished videos is waiting; it is waste if never published.
+- **Long video:** none (Thursday). Next: Saturday, written Friday; it also needs his yes.
+
+FOOTAGE ALERT sent 17 Dec 2026, 1 stories left
