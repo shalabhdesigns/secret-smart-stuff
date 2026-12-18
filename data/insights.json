@@ -1,5 +1,5 @@
 {
-  "videos_considered": 95,
+  "videos_considered": 96,
   "enough_data": true,
   "pillars": {
     "by_country": {
@@ -22,7 +22,7 @@
     },
     "india_asia": {
       "n": 1,
-      "median_views_vs_channel": 1.22,
+      "median_views_vs_channel": 1.21,
       "avg_view_pct": 55.2,
       "subs_per_1k_views": 1.36
     },
@@ -45,7 +45,7 @@
       "subs_per_1k_views": 0.0
     },
     "gta6": {
-      "n": 81,
+      "n": 82,
       "median_views_vs_channel": 0.98,
       "avg_view_pct": 64.4,
       "subs_per_1k_views": 0.5
