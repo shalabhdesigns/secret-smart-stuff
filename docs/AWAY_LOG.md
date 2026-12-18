@@ -948,3 +948,20 @@ Results of each scheduled run while the owner is away (newest last). Simple word
 - **Long video:** none (Thursday). Next: Saturday, written Friday; it also needs his yes.
 
 FOOTAGE ALERT sent 17 Dec 2026, 1 stories left
+
+## 18 Dec 2026 (daily run, 12:41 IST)
+- **Still no answer from the owner. 10 finished videos stay HELD.** Nothing approved or uploaded; nothing public since
+  16 Dec 07:30 IST (day 3). The 05:47 IST run made nothing (videos waiting), as planned. The 05:47 trigger was the Worker
+  timer, not the owner. He got one phone notification.
+  - If he says yes: approve in the run's chat or dispatch `{"action":"approve","job":"<job>","publish_at":"<slot>"}`.
+    Order: gta6-lucia-marvel-v1 and gta6-lucia-regular-v1 first ("last week" lines, stale after ~20 Dec), then
+    rourke-reply, haines-ghosted, raul-nephew, rourke-bafta, jason-confess, actors-secret, fake-couple-v3, wrong-jason-v3.
+    About 6 uploads a day, so 2 days.
+- **Numbers:** joker 1,113 YouTube in 24 h (old band). Instagram reach 110 on 17 Dec (2,831 on 15 Dec): no posts = no reach.
+  Subscribers 114, Instagram 21 (no change). P1 stays, E9 stays closed, G1 has no footage. No format killed or doubled.
+- **Web:** no new real format with numbers; the viral GTA 6 "gameplay" this week is AI-made fakes (not usable).
+- **Gameplay footage: out.** footage_left.py = 1 (LOW). Alert sent 17 Dec, so none today (next on 20 Dec if still LOW).
+- **Cost:** last 24 h $0.00. Waste $0 so far; ~$0.56 of finished videos is waiting.
+- **No new scripts for 19 Dec:** 10 finished videos already cover 2 days of slots.
+- **Long video:** not written this Friday. It could not be published without his yes, and the 4 tries are all under 500
+  views; the voice for a preview would likely be waste. Resume when publishing restarts.
