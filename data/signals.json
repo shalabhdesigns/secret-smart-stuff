@@ -1,9 +1,17 @@
 {
- "collected_at": "2026-12-18T05:34:56Z",
+ "collected_at": "2026-12-19T05:25:43Z",
  "errors": [
   "@simplethingshistories: ERROR: [youtube:tab] @simplethingshistories: This channel does not have a shorts tab"
  ],
  "all_titles": [
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Open Airplane Windows Are Part of Flight Safety?"
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Modern Cars Use Glue to Hold Them Together?"
+  },
   {
    "channel": "@historyofsimplethings",
    "title": "December 15, 2026"
@@ -1195,14 +1203,6 @@
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Crossing Your Fingers Started as a Group Ritual?"
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Toothbrushes Used to Be Made From Animal Hair?"
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Salt Was Once So Valuable It Was Used as Money?"
   },
   {
    "channel": "@nameexplain",
