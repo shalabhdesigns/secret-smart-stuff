@@ -982,3 +982,21 @@ FOOTAGE ALERT sent 17 Dec 2026, 1 stories left
 - **Cost:** last 24 h $0.00. Waste $0 so far; ~$0.56 of finished videos is waiting.
 - **No new scripts for 20 Dec:** 10 finished videos already cover 2 days of slots.
 - **Long video:** none this Saturday (needs his yes; 4 tries all under 500 views).
+
+## 20 Dec 2026 (daily run, 12:41 IST)
+- **Still no answer from the owner. 10 finished videos stay HELD.** Nothing approved or uploaded; nothing public since
+  16 Dec 07:30 IST (day 5). The 05:47 IST run (Worker timer) made nothing, as planned. He got one phone notification.
+  - If he says yes: approve in the run's chat or dispatch `{"action":"approve","job":"<job>","publish_at":"<slot>"}`.
+    Order: lucia-marvel and lucia-regular first (from 21 Dec change "last week" to "on 10 December" and remake the voice,
+    ~$0.05 each), then rourke-reply, haines-ghosted, raul-nephew, rourke-bafta, jason-confess, actors-secret,
+    fake-couple-v3, wrong-jason-v3. About 6 uploads a day, so 2 days.
+- **Numbers (F90):** 17 Dec, the first full day with no new Short: 421 YouTube views (6,961-8,147 a day on 12-15 Dec). About
+  94 % of our views come from new uploads. Instagram reach 40 on 19 Dec. Followers 22 (+1). P1 stays, E9 closed, G1 has no
+  footage. Nothing killed or doubled.
+- **Web:** no new real format with numbers; viral GTA 6 clips are still AI-made fakes.
+- **Gameplay footage: out.** footage_left.py = 1 (LOW).
+- **Cost:** last 24 h $0.00. Waste $0 so far; ~$0.56 of finished videos is waiting.
+- **No new scripts for 21 Dec:** 10 finished videos already cover 2 days of slots.
+- **Long video:** none (Sunday).
+
+FOOTAGE ALERT sent 20 Dec 2026, 1 stories left
