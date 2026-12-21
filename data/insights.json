@@ -1,5 +1,5 @@
 {
-  "videos_considered": 104,
+  "videos_considered": 105,
   "enough_data": true,
   "pillars": {
     "by_country": {
@@ -34,7 +34,7 @@
     },
     "film": {
       "n": 1,
-      "median_views_vs_channel": 1.19,
+      "median_views_vs_channel": 1.18,
       "avg_view_pct": 42.1,
       "subs_per_1k_views": 0.69
     },
@@ -45,10 +45,10 @@
       "subs_per_1k_views": 0.0
     },
     "gta6": {
-      "n": 90,
+      "n": 91,
       "median_views_vs_channel": 0.99,
-      "avg_view_pct": 63.4,
-      "subs_per_1k_views": 0.5
+      "avg_view_pct": 63.5,
+      "subs_per_1k_views": 0.52
     }
   }
 }
