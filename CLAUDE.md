@@ -14,6 +14,11 @@
   - to be asked only for real decisions or access.
 
 ## Owner rules (standing)
+- **STOPPED (owner, 22 Dec 2026: "Stop posting altogether because clearly we're not getting any views or any
+  subscribers. And the hype around GTA 6 has gone.")** Nothing posts. Disabled: the scheduled task "Daily GTA scripts +
+  cost check" and the workflows produce, command, igpost, instagram, longform, review. The 10 finished videos stay held,
+  never published. Last public video: 16 Dec 07:30 IST. Do not restart anything unless the owner asks; to restart,
+  re-enable those workflows (REST: PUT .../actions/workflows/<file>/enable) and the scheduled task.
 - **Auto-publishing until 25 Nov 2026** (owner, 28 Oct): a video that passes the final review is uploaded
   private + scheduled for its slot without waiting for him; he gets each video in Telegram with a "⏸ Stop it"
   button. A video that fails is never published: it is fixed (≤3 review rounds) or dropped and he is told.
