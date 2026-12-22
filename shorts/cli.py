@@ -104,7 +104,11 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(ig.publish_due(p.state, early_min=0, late_min=20), default=str))   # backup only
     elif a.cmd == "learn":
         from . import learn, dashboard
-        print(json.dumps(learn.weekly(p), default=str))
+        from .providers.llm import LLMError
+        try:
+            print(json.dumps(learn.weekly(p), default=str))
+        except LLMError as e:   # paid API off (owner, 29 Nov): Claude's daily run learns instead (scripts/gta_learn.py)
+            print("weekly learn skipped:", e)
         dashboard.upload(p.state, dashboard.build(p.state, p.cfg))
     elif a.cmd == "upload-resolve":
         row = p.state.db.execute("SELECT * FROM uploads WHERE job_id=?", (a.job,)).fetchone()

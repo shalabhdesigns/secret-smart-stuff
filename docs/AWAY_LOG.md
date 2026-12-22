@@ -1015,3 +1015,23 @@ FOOTAGE ALERT sent 20 Dec 2026, 1 stories left
 - **Cost:** last 24 h $0.00. Waste $0 so far; ~$0.56 of finished videos is waiting.
 - **No new scripts for 22 Dec:** 10 finished videos already cover 2 days of slots.
 - **Long video:** none (Monday).
+
+## 22 Dec 2026 (daily run, 12:41 IST)
+- **Still no answer from the owner. 10 finished videos stay HELD.** Nothing approved or uploaded; nothing public since
+  16 Dec 07:30 IST (day 7). The 05:47 IST command run was the Worker timer again; production made nothing, as planned.
+  - If he says yes: approve in the run's chat or dispatch `{"action":"approve","job":"<job>","publish_at":"<slot>"}`.
+    **lucia-marvel and lucia-regular are wrong as they are** ("last week" about 10 Dec): change to "on 10 December" and
+    remake the voice (~$0.05 each) first. Then rourke-reply, haines-ghosted, raul-nephew, rourke-bafta, jason-confess,
+    actors-secret, fake-couple-v3, wrong-jason-v3. About 6 uploads a day, so 2 days.
+- **Numbers (F92):** YouTube channel views 162 on 19 Dec (about 7,000 a day on 12-15 Dec). Instagram reach 49 on 21 Dec.
+  Subscribers flat (+1 -1), Instagram 22. P1 stays, E9 closed, G1 has no footage. Nothing killed or doubled.
+- **Web:** no new real format with numbers; viral GTA 6 clips are still AI-made fakes.
+- **Gameplay footage: out.** footage_left.py = LOW (one cut, 6 shots, not enough for a story). Last alert 20 Dec, so none
+  today (next 23 Dec if still LOW).
+- **Fixed:** the weekly run (`summary.yml`) failed on 17 and 21 Dec. Its learn step needed the paid API (off since 29 Nov):
+  it now skips that step and still refreshes the dashboard. Its tests step picked up `scripts/voice_test.py` (a tool, not a
+  test): `pytest.ini` now limits tests to `tests/` (58 collected).
+- **Cost:** last 24 h $0.00. Waste $0 so far; ~$0.56 of finished videos is waiting.
+- **No new scripts for 23 Dec:** 10 finished videos already cover 2 days of slots.
+- **Long video:** none this Tuesday. It could not be published without his yes, and the 4 tries are all under 500 views
+  (already cut to 1 a week).
