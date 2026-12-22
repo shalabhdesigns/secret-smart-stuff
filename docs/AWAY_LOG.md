@@ -1030,7 +1030,7 @@ FOOTAGE ALERT sent 20 Dec 2026, 1 stories left
   today (next 23 Dec if still LOW).
 - **Fixed:** the weekly run (`summary.yml`) failed on 17 and 21 Dec. Its learn step needed the paid API (off since 29 Nov):
   it now skips that step and still refreshes the dashboard. Its tests step picked up `scripts/voice_test.py` (a tool, not a
-  test): `pytest.ini` now limits tests to `tests/` (58 collected).
+  test): `pytest.ini` now limits tests to `tests/` (58 collected). Tested: weekly run green (both jobs).
 - **Cost:** last 24 h $0.00. Waste $0 so far; ~$0.56 of finished videos is waiting.
 - **No new scripts for 23 Dec:** 10 finished videos already cover 2 days of slots.
 - **Long video:** none this Tuesday. It could not be published without his yes, and the 4 tries are all under 500 views
