@@ -1,9 +1,17 @@
 {
- "collected_at": "2026-12-21T05:52:15Z",
+ "collected_at": "2026-12-22T06:51:08Z",
  "errors": [
   "@simplethingshistories: ERROR: [youtube:tab] @simplethingshistories: This channel does not have a shorts tab"
  ],
  "all_titles": [
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Dried Fish Can Last for Months Without Refrigeration?"
+  },
+  {
+   "channel": "@historyofsimplethings",
+   "title": "Did You Know Alcohol Proof Originally Involved Gunpowder?"
+  },
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Open Airplane Windows Are Part of Flight Safety?"
@@ -14,7 +22,7 @@
   },
   {
    "channel": "@historyofsimplethings",
-   "title": "December 15, 2026"
+   "title": "Did You Know Your Phone Controls How Fast It Charges?"
   },
   {
    "channel": "@historyofsimplethings",
@@ -1195,14 +1203,6 @@
   {
    "channel": "@historyofsimplethings",
    "title": "Did You Know Coca-Cola Was Originally Sold as Medicine?"
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Ketchup Was Originally Made From Fish?"
-  },
-  {
-   "channel": "@historyofsimplethings",
-   "title": "Did You Know Crossing Your Fingers Started as a Group Ritual?"
   },
   {
    "channel": "@nameexplain",
